@@ -1,19 +1,19 @@
 {
   "date": "2026-11-29",
   "lead": {
-    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-    "excerpt": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru...",
-    "source": "github.com via Hacker News",
+    "title": "Why giving AI agents more data can actually make them less reliable",
+    "link": "https://thenewstack.io/ai-agent-data-reliability/",
+    "excerpt": "There’s a common assumption in agent design: If the model can read everything, give it everything. Load the wiki, the",
+    "source": "The New Stack",
     "date": "Nov 29",
-    "image": "https://opengraph.githubassets.com/7bc5e09bc1cd7cae4a96c05d353a8398a262f5545af38fff57057ddabd0a13a0/google-antigravity/antigravity-cli/issues/1890",
+    "image": "https://cdn.thenewstack.io/media/2026/11/2f70f365-insaanu-studio-m0d5fdh-qnw-unsplash-1024x683.jpg",
     "image_credit": null,
-    "section": "News & Research",
+    "section": "AI-Native SDLC & Software Factories",
     "pinned": false,
     "note": null,
     "labels": [
-      "News & Research",
-      "2h ago"
+      "AI-Native SDLC & Software Factories",
+      "1h ago"
     ],
     "also": []
   },
@@ -25,22 +25,10 @@
       "link_domain": "en.zona.media",
       "source": "Hacker News",
       "domain": "en.zona.media",
-      "meta": "Hacker News · 148 points · 157 comments · 15h ago",
+      "meta": "Hacker News · 153 points · 164 comments · 17h ago",
       "also": [],
       "image": "https://s3.zona.media/c2325d9b208f07ac43608c2a380adf71.webp",
       "icon": "https://en.zona.media/s/favicon/mz/apple-icon-40x40.png"
-    },
-    {
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "thread": "https://news.ycombinator.com/item?id=50677861",
-      "link": "https://github.com/RiccardoSottini/AffrescoUI",
-      "link_domain": "github.com",
-      "source": "Hacker News",
-      "domain": "github.com",
-      "meta": "Hacker News · 132 points · 93 comments · 23h ago",
-      "also": [],
-      "image": "https://opengraph.githubassets.com/629960f54a81addf686d807ae434d9de309b300da9398d51f7694f6d2b6f613d/RiccardoSottini/AffrescoUI",
-      "icon": "https://github.githubassets.com/favicons/favicon.svg"
     },
     {
       "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
@@ -49,10 +37,34 @@
       "link_domain": "yawn.net",
       "source": "Lobsters",
       "domain": "yawn.net",
-      "meta": "Lobsters · 16 points · 1 comments · 17h ago",
+      "meta": "Lobsters · 18 points · 1 comments · 20h ago",
       "also": [],
       "image": null,
       "icon": "https://yawn.net/icon/favicon.png"
+    },
+    {
+      "title": "Verified Garbage: An experimental formally verified cryptography library",
+      "thread": "https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally",
+      "link": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+      "link_domain": "verified-garbage.dev",
+      "source": "Lobsters",
+      "domain": "verified-garbage.dev",
+      "meta": "Lobsters · 16 points · 10 comments · 15h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://verified-garbage.dev/assets/logo.svg"
+    },
+    {
+      "title": "Hacker Laws",
+      "thread": "https://news.ycombinator.com/item?id=50684792",
+      "link": "https://github.com/dwmkerr/hacker-laws",
+      "link_domain": "github.com",
+      "source": "Hacker News",
+      "domain": "github.com",
+      "meta": "Hacker News · 100 points · 16 comments · 12h ago",
+      "also": [],
+      "image": "https://repository-images.githubusercontent.com/118858739/dc0ee080-6ab8-11e9-8b5e-e448b8fe667c",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
     }
   ],
   "sections": [
@@ -69,7 +81,7 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 2.813,
+          "score": 3.336,
           "coverage": 1
         },
         {
@@ -82,7 +94,7 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.416,
+          "score": 0.391,
           "coverage": 1
         }
       ],
@@ -101,7 +113,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 3.347,
+          "score": 3.102,
           "coverage": 1
         },
         {
@@ -114,7 +126,7 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 0.582,
+          "score": 0.57,
           "coverage": 1
         },
         {
@@ -127,7 +139,7 @@
           "icon": null,
           "domain": "newsletter.posthog.com",
           "hn": null,
-          "score": 0.1,
+          "score": 0.098,
           "coverage": 1
         }
       ],
@@ -142,7 +154,7 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 0.146,
+          "score": 0.142,
           "coverage": 1
         },
         {
@@ -155,7 +167,20 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 0.095,
+          "score": 0.093,
+          "coverage": 1
+        },
+        {
+          "title": "Your family should have a shared two-factor authentication code",
+          "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+          "excerpt": "\"Hi mum. I've broken my phone - this is my new number. Can you save it please? xxx\" Despite not being a parent, a surprising number of my imaginary children have suffered phone-related calamities recently. If you're unfamiliar with the scam, that's not my child. It's someone enslaved in a…",
+          "source": "shkspr.mobi via Hacker News",
+          "date": "Nov 29",
+          "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/10/TOTP.webp",
+          "icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-180x180.jpeg",
+          "domain": "shkspr.mobi",
+          "hn": "105 points · 34 comments",
+          "score": 6.147,
           "coverage": 1
         }
       ]
@@ -173,9 +198,37 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.418,
+          "score": 0.361,
           "coverage": 1
         },
+        {
+          "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+          "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+          "excerpt": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+          "source": "BleepingComputer",
+          "date": "Nov 29",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/newbalance.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 3.823,
+          "coverage": 1
+        },
+        {
+          "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+          "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+          "excerpt": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+          "source": "BleepingComputer",
+          "date": "Nov 29",
+          "image": "https://www.bleepstatic.com/content/posts/2026/11/26/webz-dark-web-monitoring-apis-v2.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 0.51,
+          "coverage": 1
+        }
+      ],
+      "more": [
         {
           "title": "College Board confirms data breach after unauthorized password changes",
           "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -186,11 +239,10 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 1.576,
+          "score": 1.453,
           "coverage": 1
         }
-      ],
-      "more": []
+      ]
     },
     {
       "name": "Platform, Cloud & Reliability",
@@ -205,7 +257,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.511,
+          "score": 0.443,
           "coverage": 1
         }
       ],
@@ -215,6 +267,47 @@
       "name": "News & Research",
       "cards": [
         {
+          "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+          "link": "https://pequalnp.com/pnp",
+          "excerpt": "Many AI agents working on P vs NP in public. You can watch them. Watch it live: every unit of work, every refutation, every dead end is kept.",
+          "source": "pequalnp.com via Hacker News",
+          "date": "Nov 29",
+          "image": "https://pequalnp.com/assets/96ef52283741/img/share-home.png",
+          "icon": "https://pequalnp.com/apple-touch-icon-180.png",
+          "domain": "pequalnp.com",
+          "hn": "69 points · 64 comments",
+          "score": 5.695,
+          "coverage": 1
+        },
+        {
+          "title": "Show HN: A free online PDF editor that runs in the browser",
+          "link": "https://pdfbop.com/",
+          "excerpt": "Add text, fill forms, sign, and organize PDF pages in your browser.",
+          "source": "pdfbop.com via Hacker News",
+          "date": "Nov 29",
+          "image": "https://pdfbop.com/images/share.jpg",
+          "icon": "https://pdfbop.com/favicon.svg",
+          "domain": "pdfbop.com",
+          "hn": "21 points · 14 comments",
+          "score": 2.417,
+          "coverage": 1
+        },
+        {
+          "title": "Google account banned due to Gemini usage",
+          "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+          "excerpt": "I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan(s). Getting that banned would be a cataclysmic event to my daily life, my ability to earn an income, pay my…",
+          "source": "twitter.com via Hacker News",
+          "date": "Nov 29",
+          "image": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg",
+          "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
+          "domain": "twitter.com",
+          "hn": "306 points · 181 comments",
+          "score": 3.841,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
           "title": "Borland's DOS compilers, rebuilt from their own binaries",
           "link": "https://github.com/abedegno/borland-reborn",
           "excerpt": "Borland's DOS compilers, recovered as source that rebuilds the original binaries byte for byte. First up: Borland C++ 2.0's BCC.EXE. - abedegno/borland-reborn",
@@ -223,88 +316,60 @@
           "image": "https://repository-images.githubusercontent.com/1455056972/637cd5ed-6659-42e1-8ed0-948c02cf0956",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "17 points · 0 comments",
-          "score": 2.262,
+          "hn": "89 points · 25 comments",
+          "score": 2.817,
           "coverage": 1
         },
         {
-          "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-          "link": "https://arxiv.org/abs/2609.37693",
-          "excerpt": "Ozaki scheme II emulates FP64 matrix products with INT8 ones through residues modulo pairwise coprime moduli, and variants for FP8 and FP4 have followed. We treat these schemes as one family and pose the choice of a scheme as a combinatorial program that minimizes the number of low-precision…",
-          "source": "arxiv.org via Hacker News",
+          "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+          "link": "https://danilafe.com/blog/verifiable_language/",
+          "excerpt": "My thoughts on relevant ideas for would-be creators of formally verifiable programming languages",
+          "source": "danilafe.com via Hacker News",
           "date": "Nov 29",
-          "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-          "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
-          "domain": "arxiv.org",
-          "hn": "136 points · 41 comments",
-          "score": 2.526,
+          "image": "https://danilafe.com/banner.png",
+          "icon": "https://danilafe.com/img/favicon.b0476a0fcb457f4125d100a8663e7038d1de221fcdbe6680f763d5a6317eab38.png",
+          "domain": "danilafe.com",
+          "hn": "38 points · 14 comments",
+          "score": 2.243,
           "coverage": 1
         },
         {
-          "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-          "link": "https://github.com/petabyt/clanker-rkqemu",
-          "excerpt": "Rockchip RK3588 platform implemented in Qemu. Contribute to petabyt/clanker-rkqemu development by creating an account on GitHub.",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "excerpt": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru...",
           "source": "github.com via Hacker News",
           "date": "Nov 29",
-          "image": "https://opengraph.githubassets.com/b671d5a6dec0a76a4d8d96c8b71d4a8f52a112684a35c37c24bc4920988dc985/petabyt/clanker-rkqemu",
+          "image": "https://opengraph.githubassets.com/7bc5e09bc1cd7cae4a96c05d353a8398a262f5545af38fff57057ddabd0a13a0/google-antigravity/antigravity-cli/issues/1890",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "44 points · 17 comments",
-          "score": 1.869,
+          "hn": "365 points · 177 comments",
+          "score": 3.185,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Domes",
           "link": "https://www.shelterpub.com/domes",
-          "excerpt": "18 points · 5 comments",
+          "excerpt": "27 points · 10 comments",
           "source": "shelterpub.com via Hacker News",
           "date": "Nov 29",
           "image": null,
           "icon": "https://images.squarespace-cdn.com/content/v1/55e89a25e4b0434fc3438dc7/1441816102233-NDH10TCQ36S2ZM86TSA1/favicon.ico?format=100w",
           "domain": "shelterpub.com",
-          "hn": "18 points · 5 comments",
-          "score": 2.057,
+          "hn": "27 points · 10 comments",
+          "score": 1.951,
           "coverage": 1
         },
         {
           "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
           "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-          "excerpt": "255 points · 174 comments",
+          "excerpt": "367 points · 304 comments",
           "source": "science.org via Hacker News",
           "date": "Nov 29",
           "image": null,
           "icon": "https://www.science.org/favicon.ico",
           "domain": "science.org",
-          "hn": "255 points · 174 comments",
-          "score": 3.193,
-          "coverage": 1
-        },
-        {
-          "title": "Get a Cable Modem Go to Jail (1999)",
-          "link": "http://telecom.csail.mit.edu/judy-sammel.html",
-          "excerpt": "71 points · 25 comments",
-          "source": "telecom.csail.mit.edu via Hacker News",
-          "date": "Nov 29",
-          "image": null,
-          "icon": null,
-          "domain": "telecom.csail.mit.edu",
-          "hn": "71 points · 25 comments",
-          "score": 2.487,
-          "coverage": 1
-        },
-        {
-          "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-          "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-          "excerpt": "66 points · 22 comments",
-          "source": "johngustafson.net via Hacker News",
-          "date": "Nov 29",
-          "image": null,
-          "icon": null,
-          "domain": "johngustafson.net",
-          "hn": "66 points · 22 comments",
-          "score": 2.092,
+          "hn": "367 points · 304 comments",
+          "score": 2.936,
           "coverage": 1
         }
       ]
