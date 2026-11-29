@@ -47,7 +47,9 @@ AX_THEME_KEYWORDS = {
     "ai agent": 4, "autonomous agent": 4, "agent security": 5, "prompt injection": 4,
     "red team": 2, "jailbreak": 2, "ai safety": 3,
     # CI/CD software factories
-    "software factory": 5, "ci/cd": 2, "pipeline security": 4, "dependency firewall": 5,
+    "software factory": 5, "software factories": 5, "dark factory": 5, "harness engineering": 4,
+    "agentic engineering": 3, "spec-driven": 3, "ai-native": 3, "coding agent": 3,
+    "ci/cd": 2, "pipeline security": 4, "dependency firewall": 5,
     "supply chain": 3, "dependency confusion": 4, "malicious package": 4,
     # Reliability and multi-tenancy
     "rate limit": 3, "noisy neighbor": 4, "multi-tenant": 2, "postmortem": 2,

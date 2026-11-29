@@ -1,7 +1,7 @@
 assistant_name: "Mark's AI Assistant"
 user_name: "Mark"
 
-# Topics: 9 sections, each pooling the feeds of the narrower topics it replaced
+# Topics: 10 sections, each pooling the feeds of the narrower topics it replaced
 topics:
   - name: "AI-Assisted Engineering"
     category: "AI/ML"
@@ -167,6 +167,61 @@ topics:
       - type: "rss"
         url: "https://www.sentinelone.com/blog/feed/"
         name: "SentinelOne"
+
+  - name: "AI-Native SDLC & Software Factories"
+    category: "Software Factories"
+    weight: 1.25
+    always_show: true
+    sources:
+      # People who write about software factories and agent-run delivery a few times a month: a week's window,
+      # listed first (see AI-Assisted Engineering).
+      - type: "rss"
+        url: "https://ghuntley.com/rss/"
+        name: "Geoffrey Huntley"
+        hours_back: 168
+      - type: "rss"
+        url: "https://steve-yegge.medium.com/feed"
+        name: "Steve Yegge"
+        hours_back: 168
+      - type: "rss"
+        url: "https://www.danshapiro.com/blog/feed/"
+        name: "Dan Shapiro"
+        hours_back: 168
+      - type: "rss"
+        url: "https://registerspill.thorstenball.com/feed"
+        name: "Register Spill"
+        hours_back: 168
+      - type: "rss"
+        url: "https://newsletter.posthog.com/feed"
+        name: "PostHog"
+        hours_back: 168
+      - type: "rss"
+        url: "https://www.oreilly.com/radar/feed/index.xml"
+        name: "O'Reilly Radar"
+        hours_back: 168
+      - type: "rss"
+        url: "https://openai.com/news/engineering/rss.xml"
+        name: "OpenAI Engineering"
+        hours_back: 168
+      # Higher-volume feeds (normal window)
+      - type: "rss"
+        url: "https://tessl.io/blog/rss.xml"
+        name: "Tessl"
+      - type: "rss"
+        url: "https://ampcode.com/news.rss"
+        name: "Amp"
+      - type: "rss"
+        url: "https://www.thoughtworks.com/rss/insights.xml"
+        name: "Thoughtworks"
+      - type: "rss"
+        url: "https://thenewstack.io/ai-engineering/feed/"
+        name: "The New Stack"
+      - type: "rss"
+        url: "https://hnrss.org/newest?q=%22software+factory%22+OR+%22software+factories%22+OR+%22dark+factory%22"
+      - type: "rss"
+        url: "https://hnrss.org/newest?q=%22harness+engineering%22+OR+%22agentic+engineering%22+OR+%22spec-driven+development%22"
+      - type: "rss"
+        url: "https://hnrss.org/newest?q=%22AI-native%22+%28SDLC+OR+engineering+OR+development%29"
 
   - name: "Leadership"
     category: "Leadership"
