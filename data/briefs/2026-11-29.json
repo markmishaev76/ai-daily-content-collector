@@ -13,34 +13,58 @@
     "note": null,
     "labels": [
       "AI-Native SDLC & Software Factories",
-      "1h ago"
+      "5h ago"
     ],
     "also": []
   },
   "pulse": [
     {
-      "title": "Leaked Rosstat data reveals 500k Russian war dead",
-      "thread": "https://news.ycombinator.com/item?id=50682862",
-      "link": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
-      "link_domain": "en.zona.media",
+      "title": "Google account banned due to Gemini usage?",
+      "thread": "https://news.ycombinator.com/item?id=50687973",
+      "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "link_domain": "twitter.com",
       "source": "Hacker News",
-      "domain": "en.zona.media",
-      "meta": "Hacker News · 153 points · 164 comments · 17h ago",
+      "domain": "twitter.com",
+      "meta": "Hacker News · 539 points · 342 comments · 6h ago",
       "also": [],
-      "image": "https://s3.zona.media/c2325d9b208f07ac43608c2a380adf71.webp",
-      "icon": "https://en.zona.media/s/favicon/mz/apple-icon-40x40.png"
+      "image": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg",
+      "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png"
     },
     {
-      "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
-      "thread": "https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit",
-      "link": "https://yawn.net/blog/mte-for-mastodon/",
-      "link_domain": "yawn.net",
-      "source": "Lobsters",
-      "domain": "yawn.net",
-      "meta": "Lobsters · 18 points · 1 comments · 20h ago",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "thread": "https://news.ycombinator.com/item?id=50686688",
+      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "link_domain": "github.com",
+      "source": "Hacker News",
+      "domain": "github.com",
+      "meta": "Hacker News · 518 points · 265 comments · 9h ago",
       "also": [],
-      "image": null,
-      "icon": "https://yawn.net/icon/favicon.png"
+      "image": "https://opengraph.githubassets.com/7bc5e09bc1cd7cae4a96c05d353a8398a262f5545af38fff57057ddabd0a13a0/google-antigravity/antigravity-cli/issues/1890",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
+    },
+    {
+      "title": "Your family should have a shared two-factor authentication code",
+      "thread": "https://news.ycombinator.com/item?id=50687538",
+      "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "link_domain": "shkspr.mobi",
+      "source": "Hacker News",
+      "domain": "shkspr.mobi",
+      "meta": "Hacker News · 261 points · 84 comments · 6h ago",
+      "also": [],
+      "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/10/TOTP.webp",
+      "icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-180x180.jpeg"
+    },
+    {
+      "title": "Post-quantum cryptography is breaking government censors",
+      "thread": "https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking",
+      "link": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+      "link_domain": "xetera.dev",
+      "source": "Lobsters",
+      "domain": "xetera.dev",
+      "meta": "Lobsters · 25 points · 1 comments · 2h ago",
+      "also": [],
+      "image": "https://xetera.dev/_astro/og.BRscLWlv.png",
+      "icon": "https://xetera.dev/xetera_favicon.png?v=2"
     },
     {
       "title": "Verified Garbage: An experimental formally verified cryptography library",
@@ -49,7 +73,7 @@
       "link_domain": "verified-garbage.dev",
       "source": "Lobsters",
       "domain": "verified-garbage.dev",
-      "meta": "Lobsters · 16 points · 10 comments · 15h ago",
+      "meta": "Lobsters · 19 points · 14 comments · 19h ago",
       "also": [],
       "image": null,
       "icon": "https://verified-garbage.dev/assets/logo.svg"
@@ -61,11 +85,17 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 100 points · 16 comments · 12h ago",
+      "meta": "Hacker News · 114 points · 18 comments · 16h ago",
       "also": [],
       "image": "https://repository-images.githubusercontent.com/118858739/dc0ee080-6ab8-11e9-8b5e-e448b8fe667c",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
     }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
   ],
   "sections": [
     {
@@ -81,7 +111,20 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 3.336,
+          "score": 2.352,
+          "coverage": 1
+        },
+        {
+          "title": "Bob’s Company",
+          "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
+          "excerpt": "Bob loves cars and is a former software engineer turned small business owner. In 1999, at the age of 21, he built a thingamabob and sold a few thousand copies when you could make money with that. Over the next 27 years he has built out a small software company selling software to car enthusiasts…",
+          "source": "Armin Ronacher",
+          "date": "Nov 28",
+          "image": "https://lucumr.pocoo.org/social/2026-11-28-bob-social.png",
+          "icon": "https://lucumr.pocoo.org/static/avatar-small.jpg",
+          "domain": "lucumr.pocoo.org",
+          "hn": null,
+          "score": 1.34,
           "coverage": 1
         },
         {
@@ -94,7 +137,7 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.391,
+          "score": 0.363,
           "coverage": 1
         }
       ],
@@ -113,7 +156,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 3.102,
+          "score": 2.829,
           "coverage": 1
         },
         {
@@ -126,24 +169,9 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 0.57,
+          "score": 0.555,
           "coverage": 1
         },
-        {
-          "title": "Stop asking users what they want",
-          "link": "https://newsletter.posthog.com/p/user-interviews",
-          "excerpt": "Ask these questions instead (with examples from real user interviews)",
-          "source": "PostHog",
-          "date": "Nov 23",
-          "image": "https://substack-post-media.s3.amazonaws.com/public/images/1ddd2cf7-90aa-4c5c-aa00-01f2d22021c0_1200x630.png",
-          "icon": null,
-          "domain": "newsletter.posthog.com",
-          "hn": null,
-          "score": 0.098,
-          "coverage": 1
-        }
-      ],
-      "more": [
         {
           "title": "Assessing AI Impact: Notes for Your CFO",
           "link": "https://www.oreilly.com/radar/assessing-ai-impact-notes-for-your-cfo/",
@@ -154,9 +182,11 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 0.142,
+          "score": 0.137,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "When One Task Becomes Another",
           "link": "https://www.oreilly.com/radar/when-one-task-becomes-another/",
@@ -167,23 +197,48 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 0.093,
-          "coverage": 1
-        },
-        {
-          "title": "Your family should have a shared two-factor authentication code",
-          "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-          "excerpt": "\"Hi mum. I've broken my phone - this is my new number. Can you save it please? xxx\" Despite not being a parent, a surprising number of my imaginary children have suffered phone-related calamities recently. If you're unfamiliar with the scam, that's not my child. It's someone enslaved in a…",
-          "source": "shkspr.mobi via Hacker News",
-          "date": "Nov 29",
-          "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/10/TOTP.webp",
-          "icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-180x180.jpeg",
-          "domain": "shkspr.mobi",
-          "hn": "105 points · 34 comments",
-          "score": 6.147,
+          "score": 0.091,
           "coverage": 1
         }
       ]
+    },
+    {
+      "name": "Leadership",
+      "cards": [
+        {
+          "title": "Bike Hut in Pescadero",
+          "link": "https://randsinrepose.com/archives/bike-hut-in-pescadero/",
+          "excerpt": "",
+          "source": "Rands in Repose",
+          "date": "Nov 29",
+          "image": "https://randsinrepose.com/wp-content/uploads/2026/11/the-bike-hut-straight-768x1024.jpg",
+          "icon": null,
+          "domain": "randsinrepose.com",
+          "hn": null,
+          "score": 1.227,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Secrets & NHI",
+      "cards": [
+        {
+          "title": "Leaked Rosstat data reveals 500k Russian war dead",
+          "link": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+          "excerpt": "By the end of September 2026, at least 490,000 Russian soldiers had been killed in the war with Ukraine. These are people whose deaths have already been officially registered and a...",
+          "source": "en.zona.media via Hacker News",
+          "date": "Nov 28",
+          "image": "https://s3.zona.media/c2325d9b208f07ac43608c2a380adf71.webp",
+          "icon": "https://en.zona.media/s/favicon/mz/apple-icon-40x40.png",
+          "domain": "en.zona.media",
+          "hn": "160 points · 170 comments",
+          "score": 4.443,
+          "coverage": 1
+        }
+      ],
+      "more": []
     },
     {
       "name": "Security & AppSec",
@@ -198,7 +253,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.361,
+          "score": 0.306,
           "coverage": 1
         },
         {
@@ -211,7 +266,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 3.823,
+          "score": 3.009,
           "coverage": 1
         },
         {
@@ -224,7 +279,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 0.51,
+          "score": 0.407,
           "coverage": 1
         }
       ],
@@ -239,7 +294,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 1.453,
+          "score": 1.317,
           "coverage": 1
         }
       ]
@@ -257,7 +312,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.443,
+          "score": 0.377,
           "coverage": 1
         }
       ],
@@ -267,109 +322,109 @@
       "name": "News & Research",
       "cards": [
         {
-          "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-          "link": "https://pequalnp.com/pnp",
-          "excerpt": "Many AI agents working on P vs NP in public. You can watch them. Watch it live: every unit of work, every refutation, every dead end is kept.",
-          "source": "pequalnp.com via Hacker News",
+          "title": "A curated selection of Arc-inspired browsers",
+          "link": "https://arclikes.com",
+          "excerpt": "A curated selection of Arc-inspired browsers, just in time for Arc’s shutdown. None of them is a perfect replacement, but there’s something for every taste.",
+          "source": "arclikes.com via Hacker News",
           "date": "Nov 29",
-          "image": "https://pequalnp.com/assets/96ef52283741/img/share-home.png",
-          "icon": "https://pequalnp.com/apple-touch-icon-180.png",
-          "domain": "pequalnp.com",
-          "hn": "69 points · 64 comments",
-          "score": 5.695,
+          "image": "https://arclikes.com/media/pages/home/8eec89faa4-1794985715/og-home-1200x630-crop.png",
+          "icon": "https://arclikes.com/static/images/apple-touch-icon.png",
+          "domain": "arclikes.com",
+          "hn": "15 points · 2 comments",
+          "score": 5.06,
           "coverage": 1
         },
         {
-          "title": "Show HN: A free online PDF editor that runs in the browser",
-          "link": "https://pdfbop.com/",
-          "excerpt": "Add text, fill forms, sign, and organize PDF pages in your browser.",
-          "source": "pdfbop.com via Hacker News",
+          "title": "Why I can't sell you a €1 email inbox",
+          "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+          "excerpt": "For the past few days, I've been building €1, fully European email inboxes for Magic Pages customers. It works. I can't sell it, because NIS2 would make me register it in 25 countries.",
+          "source": "jannis.io via Hacker News",
           "date": "Nov 29",
-          "image": "https://pdfbop.com/images/share.jpg",
-          "icon": "https://pdfbop.com/favicon.svg",
-          "domain": "pdfbop.com",
-          "hn": "21 points · 14 comments",
-          "score": 2.417,
+          "image": "https://www.jannis.io/content/images/2026/11/mp-og-fd0dc740-3fbd-4b86-8659-3d0b258bb27c.png",
+          "icon": "https://www.jannis.io/favicon.ico",
+          "domain": "jannis.io",
+          "hn": "170 points · 60 comments",
+          "score": 3.683,
           "coverage": 1
         },
         {
-          "title": "Google account banned due to Gemini usage",
-          "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-          "excerpt": "I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan(s). Getting that banned would be a cataclysmic event to my daily life, my ability to earn an income, pay my…",
-          "source": "twitter.com via Hacker News",
+          "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+          "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+          "excerpt": "Four federal cases this year trace shell companies and false paperwork moving hundreds of millions in Nvidia chips to China.",
+          "source": "ailately.com via Hacker News",
           "date": "Nov 29",
-          "image": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg",
-          "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
-          "domain": "twitter.com",
-          "hn": "306 points · 181 comments",
-          "score": 3.841,
+          "image": "https://ailately.com/articles/chip-smuggling-route-to-china/opengraph-image?29d01c70ad841a73",
+          "icon": "https://ailately.com/apple-touch-icon.png",
+          "domain": "ailately.com",
+          "hn": "29 points · 1 comments",
+          "score": 2.471,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "Borland's DOS compilers, rebuilt from their own binaries",
-          "link": "https://github.com/abedegno/borland-reborn",
-          "excerpt": "Borland's DOS compilers, recovered as source that rebuilds the original binaries byte for byte. First up: Borland C++ 2.0's BCC.EXE. - abedegno/borland-reborn",
-          "source": "github.com via Hacker News",
-          "date": "Nov 29",
-          "image": "https://repository-images.githubusercontent.com/1455056972/637cd5ed-6659-42e1-8ed0-948c02cf0956",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "89 points · 25 comments",
-          "score": 2.817,
-          "coverage": 1
-        },
-        {
-          "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-          "link": "https://danilafe.com/blog/verifiable_language/",
-          "excerpt": "My thoughts on relevant ideas for would-be creators of formally verifiable programming languages",
-          "source": "danilafe.com via Hacker News",
-          "date": "Nov 29",
-          "image": "https://danilafe.com/banner.png",
-          "icon": "https://danilafe.com/img/favicon.b0476a0fcb457f4125d100a8663e7038d1de221fcdbe6680f763d5a6317eab38.png",
-          "domain": "danilafe.com",
-          "hn": "38 points · 14 comments",
-          "score": 2.243,
-          "coverage": 1
-        },
-        {
-          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-          "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-          "excerpt": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru...",
-          "source": "github.com via Hacker News",
-          "date": "Nov 29",
-          "image": "https://opengraph.githubassets.com/7bc5e09bc1cd7cae4a96c05d353a8398a262f5545af38fff57057ddabd0a13a0/google-antigravity/antigravity-cli/issues/1890",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "365 points · 177 comments",
-          "score": 3.185,
-          "coverage": 1
-        },
-        {
-          "title": "Domes",
-          "link": "https://www.shelterpub.com/domes",
-          "excerpt": "27 points · 10 comments",
-          "source": "shelterpub.com via Hacker News",
+          "title": "Show HN: Flat fee inference limited by speed, not tokens",
+          "link": "https://wideband.dev/app?promo=HACKERNEWS",
+          "excerpt": "15 points · 2 comments",
+          "source": "wideband.dev via Hacker News",
           "date": "Nov 29",
           "image": null,
-          "icon": "https://images.squarespace-cdn.com/content/v1/55e89a25e4b0434fc3438dc7/1441816102233-NDH10TCQ36S2ZM86TSA1/favicon.ico?format=100w",
-          "domain": "shelterpub.com",
-          "hn": "27 points · 10 comments",
-          "score": 1.951,
+          "icon": "https://wideband.dev/assets/logo.svg?v=mx1ytxur",
+          "domain": "wideband.dev",
+          "hn": "15 points · 2 comments",
+          "score": 2.17,
           "coverage": 1
         },
         {
-          "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-          "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-          "excerpt": "367 points · 304 comments",
-          "source": "science.org via Hacker News",
+          "title": "Have You Tried Using Your Agent?",
+          "link": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
+          "excerpt": "In 2025, I wrote down some thoughts on “AX” . My fear was that AX would end up becoming the top priority for people building software. (I’m not against AX, I…",
+          "source": "blog.jim-nielsen.com via Hacker News",
           "date": "Nov 29",
           "image": null,
-          "icon": "https://www.science.org/favicon.ico",
-          "domain": "science.org",
-          "hn": "367 points · 304 comments",
-          "score": 2.936,
+          "icon": "https://blog.jim-nielsen.com/favicon.ico",
+          "domain": "blog.jim-nielsen.com",
+          "hn": "14 points · 5 comments",
+          "score": 2.152,
+          "coverage": 1
+        },
+        {
+          "title": "Underrated reasons to be thankful VI",
+          "link": "https://dynomight.net/thanks-6/",
+          "excerpt": "even more",
+          "source": "dynomight.net via Hacker News",
+          "date": "Nov 29",
+          "image": "https://dynomight.net/img/thanks-6/penguin.jpg",
+          "icon": "https://dynomight.net/favicon.png",
+          "domain": "dynomight.net",
+          "hn": "14 points · 0 comments",
+          "score": 1.985,
+          "coverage": 1
+        },
+        {
+          "title": "Nearly 2B credentials exposed in a publicly accessible database",
+          "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+          "excerpt": "Nearly 2 billion credentials, including passwords, session tokens, cookies, and email logins, were exposed in an unsecured database discovered by researcher Jeremiah Fowler.",
+          "source": "expressvpn.com via Hacker News",
+          "date": "Nov 29",
+          "image": "https://www.expressvpn.com/wp-ws-cache/uploads-expressvpn/2026/11/nearly_2_billion_credentials_exposed_in_a_publicly_accessible_database.jpg",
+          "icon": "https://www.expressvpn.com/wp-ws-cache/themes/expressvpn/assets/images/favicon/apple-touch-icon.png?v=137054",
+          "domain": "expressvpn.com",
+          "hn": "85 points · 38 comments",
+          "score": 3.054,
+          "coverage": 1
+        },
+        {
+          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "link": "https://arxiv.org/abs/2611.27425",
+          "excerpt": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gradient-based optimization. This…",
+          "source": "arxiv.org via Hacker News",
+          "date": "Nov 29",
+          "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+          "domain": "arxiv.org",
+          "hn": "137 points · 53 comments",
+          "score": 3.237,
           "coverage": 1
         }
       ]
