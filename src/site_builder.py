@@ -104,12 +104,16 @@ def _hn_line(article: Dict) -> Optional[str]:
     return f"{points} points · {comments} comments"
 
 
-def _summary(summary: str, description: Optional[str], hn_line: Optional[str]) -> str:
+def _summary(summary: str, description: Optional[str], hn_line: Optional[str], title: Optional[str] = None) -> str:
     """Excerpt text: Hacker News boilerplate becomes the page description, else the points line;
-    WordPress's "The post … appeared first on …" footer is dropped."""
+    WordPress's "The post … appeared first on …" footer is dropped. The footer repeats the article `title`,
+    so it is cut exactly when the title is known; the pattern covers the rest."""
     if HN_BOILERPLATE.search(summary or ""):
         return excerpt(description or hn_line or "")
-    return excerpt(FEED_FOOTER.sub("", summary or "") or description or "")
+    text = summary or ""
+    footer = text.rfind(f"The post {title.strip()} appeared first on") if title and title.strip() else -1
+    text = text[:footer].rstrip() if footer >= 0 else FEED_FOOTER.sub("", text)
+    return excerpt(text or description or "")
 
 
 def anchor_id(topic: str) -> str:
@@ -126,7 +130,7 @@ def _item(a: Dict) -> Dict:
     return {
         "title": a.get("title") or "Untitled",
         "link": safe_link(a.get("link", "")),
-        "excerpt": _summary(a.get("summary", ""), a.get("og_description"), hn_line),
+        "excerpt": _summary(a.get("summary", ""), a.get("og_description"), hn_line, a.get("title")),
         "source": display_source(a),
         "date": a["published"].strftime("%b %d") if a.get("published") else None,
         "image": safe_image(a.get("image")),
@@ -174,7 +178,7 @@ def _lead(story, feed: Dict[str, List[Dict]]) -> Dict:
     return {
         "title": story.title or "Untitled",
         "link": safe_link(story.link),
-        "excerpt": _summary(story.summary, story.description, None),
+        "excerpt": _summary(story.summary, story.description, None, story.title),
         "source": display_source({"source": story.source, "link": story.link, "feed": story.feed}),
         "date": story.published.strftime("%b %d") if story.published else None,
         "image": safe_image(story.image),

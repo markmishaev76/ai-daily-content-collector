@@ -41,6 +41,9 @@ def _validate(snap, label: str, day: str) -> Dict:
         raise bad("lead must be null or an object with a title")
     if not _items_ok(snap.get("pulse")):
         raise bad("pulse must be a list of items with titles")
+    always = snap.get("always", [])
+    if not isinstance(always, list) or not all(isinstance(n, str) for n in always):
+        raise bad("always must be a list of section names")
     sections = snap.get("sections")
     if not isinstance(sections, list):
         raise bad("sections must be a list")

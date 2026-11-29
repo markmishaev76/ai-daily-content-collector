@@ -92,3 +92,12 @@ def test_archive_rejects_a_file_named_with_an_impossible_date(tmp_path):
 
     with pytest.raises(ValueError, match="briefs/2026-02-30.json: not a real date"):
         briefs.archive(d, TODAY)
+
+
+@pytest.mark.parametrize("always", [3, "Topic", ["Topic", 1]])
+def test_rejects_a_snapshot_whose_always_is_not_a_list_of_names(tmp_path, always):
+    d = tmp_path / "briefs"
+    write(d, "2026-10-25", dict(snap(), always=always))
+
+    with pytest.raises(ValueError, match="briefs/2026-10-25.json.*always must be a list of section names"):
+        briefs.load(d, TODAY)
