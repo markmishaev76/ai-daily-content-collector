@@ -41,6 +41,12 @@
   "icon": null,
   "image": null
  },
+ "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf": {
+  "description": null,
+  "fetched": "2026-11-29",
+  "icon": null,
+  "image": null
+ },
  "http://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/": {
   "description": "A next-amino-acid test on little-studied proteins finds that the latest Claude models were trained on protein sequences at scale. Other frontier models show no sign of it.",
   "fetched": "2026-11-18",
@@ -416,6 +422,12 @@
  "https://arxiv.org/abs/2608.25820": {
   "description": "Open-source implementations of the fifth generation (5G) Radio Access Network (RAN), such as OpenAirInterface (OAI) and srsRAN, have become increasingly relevant for industry and academic research, rapid prototyping, and low-cost private 5G deployments. The state of the art presents different evaluation scenarios for both platforms; however, these are often limited to individual testbed evaluations, end-to-end studies, or partial comparisons between them. In particular, there is a lack of evaluations considering different Software-Defined Radios (SDRs), RAN configurations, user applications, and numbers of real UEs. To address this gap, this paper presents a comparative evaluation of OAI and srsRAN. The study includes a qualitative assessment of supported features and deployment flexibility, followed by a quantitative performance analysis covering radio resource control setup procedures, compliance with theoretical data rates, and real application workloads with diverse quality of service requirements. Specifically, we consider Video on Demand (VoD) for data rate evaluation, Live Streaming (LS) and Cloud Gaming (CG) as latency-sensitive applications. These workloads provide a comprehensive view of each platform capability.",
   "fetched": "2026-11-03",
+  "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+  "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+ },
+ "https://arxiv.org/abs/2609.37693": {
+  "description": "Ozaki scheme II emulates FP64 matrix products with INT8 ones through residues modulo pairwise coprime moduli, and variants for FP8 and FP4 have followed. We treat these schemes as one family and pose the choice of a scheme as a combinatorial program that minimizes the number of low-precision GEMMs. Given, for each modulus, a finite set of ways to compute products modulo it from low-precision GEMMs, we find the choice of moduli and ways with the fewest GEMMs, for any format, accumulator and inner dimension, and derive lower bounds on the GEMM count over the whole family. Applied to the formats of current GPUs, the method gives the first FP6 schemes, an FP8 scheme with fewer GEMMs than any previous one, and an FP4 scheme that the bounds show needs the fewest GEMMs of any scheme in the family whose moduli lie in a stated range. Implemented on three Blackwell GPUs, the INT8, FP8 and FP4 schemes run faster than native FP64, up to 83x on B300.",
+  "fetched": "2026-11-29",
   "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
  },
@@ -2212,6 +2224,12 @@
   "fetched": "2026-11-15",
   "icon": "https://github.githubassets.com/favicons/favicon.svg",
   "image": "https://opengraph.githubassets.com/2d7c5f74561f3510fead70c1a64318fb84783c8886fe2a0842dc598949778722/paul-nameless/agweb"
+ },
+ "https://github.com/petabyt/clanker-rkqemu": {
+  "description": "Rockchip RK3588 platform implemented in Qemu. Contribute to petabyt/clanker-rkqemu development by creating an account on GitHub.",
+  "fetched": "2026-11-29",
+  "icon": "https://github.githubassets.com/favicons/favicon.svg",
+  "image": "https://opengraph.githubassets.com/b671d5a6dec0a76a4d8d96c8b71d4a8f52a112684a35c37c24bc4920988dc985/petabyt/clanker-rkqemu"
  },
  "https://github.com/phpclaw-php/phpclaw-monorepo": {
   "description": "Open-source AI agent framework for PHP. Tools, memory, security guards and a ReAct loop built in. Works with Laravel, Symfony, WordPress, Drupal, Magento, Joomla, OpenCart, PrestaShop. Any LLM prov...",
@@ -9556,6 +9574,12 @@
   "fetched": "2026-11-10",
   "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
   "image": "https://www.securityweek.com/wp-content/uploads/2026/11/SSH.webp"
+ },
+ "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/": {
+  "description": "Hackers infiltrated the Air Force’s cloud computing system, but the breach did not impact any mission critical or classified systems.",
+  "fetched": "2026-11-29",
+  "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+  "image": "https://www.securityweek.com/wp-content/uploads/2024/03/Pentagon.jpeg"
  },
  "https://www.securityweek.com/hackers-probe-newly-disclosed-flaws-in-copeland-refrigeration-controllers/": {
   "description": "Vulncheck disclosed 14 vulnerabilities affecting Copeland XWEB EVO controllers, including two that threat actors quickly targeted.",
