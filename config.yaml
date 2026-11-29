@@ -174,7 +174,8 @@ topics:
     always_show: true
     sources:
       # People who write about software factories and agent-run delivery a few times a month: a week's window,
-      # listed first (see AI-Assisted Engineering).
+      # listed first (see AI-Assisted Engineering). No general product newsletters: their off-topic posts fill
+      # the section on quiet days.
       - type: "rss"
         url: "https://ghuntley.com/rss/"
         name: "Geoffrey Huntley"
@@ -190,10 +191,6 @@ topics:
       - type: "rss"
         url: "https://registerspill.thorstenball.com/feed"
         name: "Register Spill"
-        hours_back: 168
-      - type: "rss"
-        url: "https://newsletter.posthog.com/feed"
-        name: "PostHog"
         hours_back: 168
       - type: "rss"
         url: "https://www.oreilly.com/radar/feed/index.xml"
@@ -221,7 +218,7 @@ topics:
       - type: "rss"
         url: "https://hnrss.org/newest?q=%22harness+engineering%22+OR+%22agentic+engineering%22+OR+%22spec-driven+development%22"
       - type: "rss"
-        url: "https://hnrss.org/newest?q=%22AI-native%22+%28SDLC+OR+engineering+OR+development%29"
+        url: "https://hnrss.org/newest?q=%22AI-native+SDLC%22+OR+%22AI-native+engineering%22+OR+%22AI-native+development%22"
 
   - name: "Leadership"
     category: "Leadership"

@@ -248,7 +248,8 @@ def test_always_show_section_renders_empty_with_link_to_last_brief(tmp_path):
 def test_always_show_section_on_past_page_links_to_the_brief_before(tmp_path):
     sections = [{"name": "Other", "cards": [item("Past other")], "more": []}]
     build(tmp_path, feed={"Topic": [article("Today card")], "Other": [article("Other card")]},
-          briefs={"2026-10-21": past(sections=sections), "2026-10-19": past("2026-10-19")}, always_show=["Topic"])
+          briefs={"2026-10-21": dict(past(sections=sections), always=["Topic"]), "2026-10-19": past("2026-10-19")},
+          always_show=["Topic"])
     html = page(tmp_path, "2026-10-21")
 
     section = html[html.index('id="topic"'):html.index("</section>", html.index('id="topic"'))]
@@ -282,6 +283,29 @@ def test_sitemap_lists_every_page_and_robots_points_to_it(tmp_path):
         assert f"<loc>https://thedailybrief.dev/{path}</loc>" in sitemap
     assert "404" not in sitemap and ".xml" not in sitemap.split("?>", 1)[1].replace("sitemaps.org", "")
     assert "Sitemap: https://thedailybrief.dev/sitemap.xml" in (tmp_path / "robots.txt").read_text()
+
+
+def test_sitemap_lists_one_address_for_today_and_the_latest_week(tmp_path):
+    week = {"week": "2026-W42", "start": "2026-10-12", "end": "2026-10-18", "preview": False, "days": [], "top": []}
+    build(tmp_path, briefs={"2026-10-21": past()}, weeks={"2026-W42": week})
+
+    sitemap = (tmp_path / "sitemap.xml").read_text()
+    assert "<loc>https://thedailybrief.dev/brief/2026-10-22/</loc>" not in sitemap
+    assert "<loc>https://thedailybrief.dev/week/</loc>" not in sitemap
+    assert "<loc>https://thedailybrief.dev/week/2026-W42/</loc>" in sitemap
+    assert (tmp_path / "brief" / "2026-10-22" / "index.html").exists() and (tmp_path / "week" / "index.html").exists()
+
+
+def test_section_made_always_on_later_is_not_shown_empty_on_older_days(tmp_path):
+    sections = [{"name": "Other", "cards": [item("Past other")], "more": []}]
+    snap = build(tmp_path, feed={"Topic": [], "Other": [article("Other card")]},
+                 briefs={"2026-10-21": past(sections=sections)},
+                 archive={"2026-09-30": dict(past("2026-09-30", sections=sections), always=["Gone"])},
+                 always_show=["Topic"])
+
+    assert snap["always"] == ["Topic"] and 'id="topic"' in page(tmp_path)
+    assert 'id="topic"' not in page(tmp_path, "2026-10-21")
+    assert 'id="topic"' not in page(tmp_path, "2026-09-30") and 'id="gone"' not in page(tmp_path, "2026-09-30")
 
 
 def test_page_titles_name_the_site(tmp_path):

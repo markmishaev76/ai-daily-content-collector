@@ -205,7 +205,8 @@ def main(out_dir: Path = Path("public"), config: dict = None, aggregator=None,
     videos = _fetch_learn(config, now, learn_settings["max_age_days"], collect_learn) if learn_settings else None
     radar = _fetch_events(config, now, collect_events) if events_settings else None
     _warn_unused_takes(takes, past_briefs, lead, now)
-    today_brief = site_builder.brief_snapshot(feed, lead, pulse_items, now, take=takes.get(now.date().isoformat()))
+    today_brief = site_builder.brief_snapshot(feed, lead, pulse_items, now, take=takes.get(now.date().isoformat()),
+                                              always=always_show)
     saved_weeks, preview = _weeks(config, now, {**past_briefs, now.date().isoformat(): today_brief}, saved_weeks,
                                   weeks_dir)
     site_builder.build(feed, posts, about_html, out_dir, now, story=lead, pulse=pulse_items,

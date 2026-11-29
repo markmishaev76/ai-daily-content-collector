@@ -606,3 +606,5 @@ def test_summary_drops_the_wordpress_feed_footer():
     assert site_builder._summary(text, None, None) == "Agents found a flaw."
     assert site_builder._summary("The post X appeared first on Y.", "Page description", None) == "Page description"
     assert site_builder._summary("The post office appeared closed.", None, None) == "The post office appeared closed."
+    kept = "The post-exploitation toolkit is being abused by ransomware crews."
+    assert site_builder._summary(kept + " The post Crews abuse toolkit appeared first on SecurityWeek.", None, None) == kept

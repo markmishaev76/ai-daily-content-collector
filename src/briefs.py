@@ -55,6 +55,10 @@ def _read(directory: Path, day: str) -> Dict:
     path = directory / f"{day}.json"
     label = f"{directory.name}/{path.name}"
     try:
+        date.fromisoformat(day)
+    except ValueError as e:
+        raise ValueError(f"{label}: not a real date") from e
+    try:
         snap = json.loads(path.read_text())
     except json.JSONDecodeError as e:
         raise ValueError(f"{label}: not valid JSON ({e})") from e

@@ -84,3 +84,11 @@ def test_archive_rejects_a_malformed_snapshot(tmp_path):
 
     with pytest.raises(ValueError, match="briefs/2026-10-01.json"):
         briefs.archive(d, TODAY)
+
+
+def test_archive_rejects_a_file_named_with_an_impossible_date(tmp_path):
+    d = tmp_path / "briefs"
+    write(d, "2026-02-30", snap("2026-02-30"))
+
+    with pytest.raises(ValueError, match="briefs/2026-02-30.json: not a real date"):
+        briefs.archive(d, TODAY)
