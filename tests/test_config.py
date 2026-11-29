@@ -197,12 +197,13 @@ def test_week_window_only_on_blog_feeds_in_always_show_sections():
 def test_factories_section_feeds():
     feeds = sources("AI-Native SDLC & Software Factories")
     by_name = {s.get("name"): s for s in feeds}
-    for name in ("Geoffrey Huntley", "Steve Yegge", "Dan Shapiro", "Register Spill", "PostHog", "O'Reilly Radar",
+    for name in ("Geoffrey Huntley", "Steve Yegge", "Dan Shapiro", "Register Spill", "O'Reilly Radar",
                  "OpenAI Engineering"):
         assert by_name[name]["hours_back"] == 168, name
     for name in ("Tessl", "Amp", "Thoughtworks", "The New Stack"):
         assert "hours_back" not in by_name[name], name
-    assert sum("hnrss.org" in s["url"] for s in feeds) == 3
+    hn = [s["url"] for s in feeds if "hnrss.org" in s["url"]]
+    assert len(hn) == 5 and not any("+OR+" in u or "%28" in u for u in hn)
     assert not any(".substack.com" in s["url"] for s in feeds)
     urls = [s["url"] for t in load()["topics"] for s in t["sources"]]
     assert all(urls.count(s["url"]) == 1 for s in feeds)

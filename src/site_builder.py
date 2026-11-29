@@ -93,7 +93,8 @@ def display_source(article: Dict) -> str:
 
 
 # WordPress feeds end each summary with this line.
-FEED_FOOTER = re.compile(r"\s*The post\b.{1,300}?\bappeared first on\b.{1,100}$", re.S)
+# Starts at the last "The post" so a sentence like "The post-exploitation toolkit…" is kept.
+FEED_FOOTER = re.compile(r"\s*The post\b(?:(?!The post\b).){1,300}?\bappeared first on\b.{1,100}$", re.S)
 
 
 def _hn_line(article: Dict) -> Optional[str]:
@@ -103,12 +104,16 @@ def _hn_line(article: Dict) -> Optional[str]:
     return f"{points} points · {comments} comments"
 
 
-def _summary(summary: str, description: Optional[str], hn_line: Optional[str]) -> str:
+def _summary(summary: str, description: Optional[str], hn_line: Optional[str], title: Optional[str] = None) -> str:
     """Excerpt text: Hacker News boilerplate becomes the page description, else the points line;
-    WordPress's "The post … appeared first on …" footer is dropped."""
+    WordPress's "The post … appeared first on …" footer is dropped. The footer repeats the article `title`,
+    so it is cut exactly when the title is known; the pattern covers the rest."""
     if HN_BOILERPLATE.search(summary or ""):
         return excerpt(description or hn_line or "")
-    return excerpt(FEED_FOOTER.sub("", summary or "") or description or "")
+    text = summary or ""
+    footer = text.rfind(f"The post {title.strip()} appeared first on") if title and title.strip() else -1
+    text = text[:footer].rstrip() if footer >= 0 else FEED_FOOTER.sub("", text)
+    return excerpt(text or description or "")
 
 
 def anchor_id(topic: str) -> str:
@@ -125,7 +130,7 @@ def _item(a: Dict) -> Dict:
     return {
         "title": a.get("title") or "Untitled",
         "link": safe_link(a.get("link", "")),
-        "excerpt": _summary(a.get("summary", ""), a.get("og_description"), hn_line),
+        "excerpt": _summary(a.get("summary", ""), a.get("og_description"), hn_line, a.get("title")),
         "source": display_source(a),
         "date": a["published"].strftime("%b %d") if a.get("published") else None,
         "image": safe_image(a.get("image")),
@@ -173,7 +178,7 @@ def _lead(story, feed: Dict[str, List[Dict]]) -> Dict:
     return {
         "title": story.title or "Untitled",
         "link": safe_link(story.link),
-        "excerpt": _summary(story.summary, story.description, None),
+        "excerpt": _summary(story.summary, story.description, None, story.title),
         "source": display_source({"source": story.source, "link": story.link, "feed": story.feed}),
         "date": story.published.strftime("%b %d") if story.published else None,
         "image": safe_image(story.image),
@@ -297,9 +302,10 @@ def _magazine(feed: Dict[str, List[Dict]], story=None) -> Dict:
 
 
 def brief_snapshot(feed: Dict[str, List[Dict]], story, pulse: Optional[List[Dict]], now: datetime,
-                   take: Optional[str] = None) -> Dict:
+                   take: Optional[str] = None, always: Iterable[str] = ()) -> Dict:
     """Today's brief as plain JSON data: the lead, The Pulse and each section's cards and headline rows, with
-    links and images already validated. Colors and anchors are not stored; they come from config at render time."""
+    links and images already validated. Colors and anchors are not stored; they come from config at render time.
+    `always` records the day's always-on sections, so a section added later is not shown empty on this day."""
     magazine = _magazine(feed, story)
     lead = {k: v for k, v in magazine["lead"].items() if k != "color"} if magazine["lead"] else None
     if lead and take:
@@ -312,7 +318,7 @@ def brief_snapshot(feed: Dict[str, List[Dict]], story, pulse: Optional[List[Dict
         for item in section["cards"] + section["more"]:
             if (item.get("link") or "") in signals:
                 item["score"], item["coverage"] = signals[item["link"]]
-    return {"date": now.date().isoformat(), "lead": lead, "pulse": _pulse(pulse, now),
+    return {"date": now.date().isoformat(), "lead": lead, "pulse": _pulse(pulse, now), "always": list(always),
             "sections": [{"name": s["name"], "cards": s["cards"], "more": s["more"]} for s in magazine["sections"]]}
 
 
@@ -333,7 +339,8 @@ def _clean(item: Dict, links=("link",), images=("image", "icon")) -> Dict:
 def _brief_page(snap: Dict, names: List[str], take: Optional[str] = None, always: Iterable[str] = (),
                 empty_link: Optional[Dict] = None) -> Dict:
     """Template context for a snapshot; sections renamed since it was saved get a neutral color. `take`
-    (from takes.yaml) wins over the take saved in the snapshot."""
+    (from takes.yaml) wins over the take saved in the snapshot. An `always` section is added empty only when
+    the snapshot lists it as always-on that day; snapshots saved before that list existed get none."""
     def color(name: str, missing: str) -> str:
         return PALETTE[names.index(name) % len(PALETTE)] if name in names else missing
 
@@ -341,8 +348,9 @@ def _brief_page(snap: Dict, names: List[str], take: Optional[str] = None, always
                  "cards": [_clean(i) for i in s["cards"]], "more": [_clean(i) for i in s["more"]]}
                 for s in snap["sections"]]
     present = {s["name"] for s in sections}
+    that_day = {n for n in snap.get("always") or [] if isinstance(n, str)}
     sections += [{"name": n, "id": anchor_id(n), "color": color(n, NEUTRAL_COLOR), "cards": [], "more": [],
-                  "empty": empty_link or {}} for n in always if n not in present]
+                  "empty": empty_link or {}} for n in always if n in that_day and n not in present]
     sections.sort(key=lambda s: names.index(s["name"]) if s["name"] in names else len(names))
     lead = None
     if snap.get("lead"):
@@ -560,16 +568,17 @@ def build(feed: Dict[str, List[Dict]], posts: List[Dict], about_html: str,
 
     listed = []
 
-    def write(rel: str, template: str, **ctx) -> None:
+    def write(rel: str, template: str, sitemap: bool = True, **ctx) -> None:
         path = out_dir / rel
         path.parent.mkdir(parents=True, exist_ok=True)
         page_url = SITE_URL + rel.removesuffix("index.html")
-        if rel.endswith("index.html"):
+        if sitemap and rel.endswith("index.html"):
             listed.append(page_url)
         path.write_text(env.get_template(template).render(**{**common, "page_url": page_url, **ctx}))
 
-    names, today, takes = list(feed), now.date(), takes or {}
-    snap = today_brief or brief_snapshot(feed, story, pulse, now, take=takes.get(now.date().isoformat()))
+    names, today, takes, always_show = list(feed), now.date(), takes or {}, list(always_show)
+    snap = today_brief or brief_snapshot(feed, story, pulse, now, take=takes.get(now.date().isoformat()),
+                                         always=always_show)
     saved_weeks = dict(sorted((weeks or {}).items()))
     latest_week = week_store.latest(saved_weeks, week_preview)
     window = {d.isoformat() for d in brief_store.window(today)}
@@ -601,7 +610,8 @@ def build(feed: Dict[str, List[Dict]], posts: List[Dict], about_html: str,
     for iso, page in sorted(pages.items()):
         day, root = date.fromisoformat(iso), "../../"
         label = f"Brief · {day:%A, %B %d, %Y}"
-        write(f"brief/{iso}/index.html", "index.html", root=root, page="feed", heading=label, title_prefix=label,
+        write(f"brief/{iso}/index.html", "index.html", sitemap=day != today, root=root, page="feed", heading=label,
+              title_prefix=label,
               days=_days(today, available, day, root), pager=_pager(today, available, day, root),
               is_today=day == today, pulse_color=PULSE_COLOR, writing=[], **brief_context(iso, root),
               learn_teaser=[], learn_color=LEARN_COLOR, week_link=latest_week is not None)
@@ -610,7 +620,9 @@ def build(feed: Dict[str, List[Dict]], posts: List[Dict], about_html: str,
     for wid, week in saved_weeks.items():
         write(f"week/{wid}/index.html", "week.html", root="../../", page="week", **_week_page(week, names, "../", ids))
     if latest_week is not None:
-        write("week/index.html", "week.html", root="../", page="week", **_week_page(latest_week, names, "", ids))
+        # /week/ repeats the newest saved week (or shows the preview), so it stays out of the sitemap
+        write("week/index.html", "week.html", sitemap=False, root="../", page="week",
+              **_week_page(latest_week, names, "", ids))
     if radar is not None:
         ics_url = SITE_URL + "events/cfps.ics"
         write("events/index.html", "events.html", root="../", page="events", events=radar, events_color=EVENTS_COLOR,
