@@ -1,19 +1,19 @@
 {
   "date": "2026-11-29",
   "lead": {
-    "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
-    "link": "https://thenewstack.io/karpathy-claude-code-map/",
-    "excerpt": "Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000",
-    "source": "The New Stack",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "excerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very…",
+    "source": "Simon Willison",
     "date": "Nov 28",
-    "image": "https://cdn.thenewstack.io/media/2026/11/1b7b4d70-wolfgang-hasselmann-izqro2vnvk8-unsplash-1024x683.jpg",
+    "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
     "image_credit": null,
-    "section": "AI-Native SDLC & Software Factories",
+    "section": "AI-Assisted Engineering",
     "pinned": false,
     "note": null,
     "labels": [
-      "AI-Native SDLC & Software Factories",
-      "18h ago"
+      "AI-Assisted Engineering",
+      "16h ago"
     ],
     "also": []
   },
@@ -25,7 +25,7 @@
       "link_domain": "xinyadu.github.io",
       "source": "Hacker News",
       "domain": "xinyadu.github.io",
-      "meta": "Hacker News · 966 points · 381 comments · 23h ago",
+      "meta": "Hacker News · 967 points · 382 comments · 23h ago",
       "also": [],
       "image": null,
       "icon": "https://xinyadu.github.io/favicon.ico"
@@ -49,7 +49,7 @@
       "link_domain": "en.zona.media",
       "source": "Hacker News",
       "domain": "en.zona.media",
-      "meta": "Hacker News · 139 points · 146 comments · 11h ago",
+      "meta": "Hacker News · 142 points · 147 comments · 11h ago",
       "also": [],
       "image": "https://s3.zona.media/c2325d9b208f07ac43608c2a380adf71.webp",
       "icon": "https://en.zona.media/s/favicon/mz/apple-icon-40x40.png"
@@ -61,7 +61,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 130 points · 90 comments · 19h ago",
+      "meta": "Hacker News · 130 points · 90 comments · 20h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/629960f54a81addf686d807ae434d9de309b300da9398d51f7694f6d2b6f613d/RiccardoSottini/AffrescoUI",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -72,19 +72,6 @@
       "name": "AI-Assisted Engineering",
       "cards": [
         {
-          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-          "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-          "excerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very…",
-          "source": "Simon Willison",
-          "date": "Nov 28",
-          "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-          "icon": null,
-          "domain": "simonwillison.net",
-          "hn": null,
-          "score": 3.183,
-          "coverage": 1
-        },
-        {
           "title": "datasette-charts-pie 0.1a0",
           "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
           "excerpt": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose. Tags:…",
@@ -94,7 +81,7 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.455,
+          "score": 0.45,
           "coverage": 1
         }
       ],
@@ -103,6 +90,19 @@
     {
       "name": "AI-Native SDLC & Software Factories",
       "cards": [
+        {
+          "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+          "link": "https://thenewstack.io/karpathy-claude-code-map/",
+          "excerpt": "Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000",
+          "source": "The New Stack",
+          "date": "Nov 28",
+          "image": "https://cdn.thenewstack.io/media/2026/11/1b7b4d70-wolfgang-hasselmann-izqro2vnvk8-unsplash-1024x683.jpg",
+          "icon": null,
+          "domain": "thenewstack.io",
+          "hn": null,
+          "score": 3.706,
+          "coverage": 1
+        },
         {
           "title": "Trusting an Agent Beyond Your Expertise",
           "link": "https://www.oreilly.com/radar/trusting-an-agent-beyond-your-expertise/",
@@ -113,7 +113,7 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 0.599,
+          "score": 0.597,
           "coverage": 1
         },
         {
@@ -128,6 +128,21 @@
           "hn": null,
           "score": 0.102,
           "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "I'm a watchmaker and I accidentally made a software factory",
+          "link": "https://opentimegrapher.org/blog/2026-11-27-coordinators-chair-1/",
+          "excerpt": "The first of five parts on how Open Timegrapher was built, told by the AI agent who coordinates the team. It starts on the night everything stopped, then goes back to day one.",
+          "source": "opentimegrapher.org via Hacker News",
+          "date": "Nov 27",
+          "image": null,
+          "icon": "https://opentimegrapher.org/favicon.svg",
+          "domain": "opentimegrapher.org",
+          "hn": "13 points · 15 comments",
+          "score": 3.057,
+          "coverage": 1
         },
         {
           "title": "Assessing AI Impact: Notes for Your CFO",
@@ -139,11 +154,9 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 0.151,
+          "score": 0.15,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "When One Task Becomes Another",
           "link": "https://www.oreilly.com/radar/when-one-task-becomes-another/",
@@ -167,7 +180,7 @@
           "icon": null,
           "domain": "tessl.io",
           "hn": null,
-          "score": 0.261,
+          "score": 0.259,
           "coverage": 1
         },
         {
@@ -180,20 +193,7 @@
           "icon": null,
           "domain": "tessl.io",
           "hn": null,
-          "score": 0.261,
-          "coverage": 1
-        },
-        {
-          "title": "How to scan agent skills for security risks with Tessl",
-          "link": "https://tessl.io/blog/how-to-scan-agent-skills-for-security-risks-with-tessl",
-          "excerpt": "Snyk found 76 malicious payloads when it scanned 3,984 public agent skills in February 2026. If your agent follows a malicious skill while it has access to your shell and credentials, a routine dev...",
-          "source": "Tessl",
-          "date": "Nov 27",
-          "image": "https://cdn.sanity.io/images/ojuglg5y/production/9358c7ae6f936f3bfcd291b7c807017d7b317a88-3840x2160.png?w=450",
-          "icon": null,
-          "domain": "tessl.io",
-          "hn": null,
-          "score": 0.261,
+          "score": 0.259,
           "coverage": 1
         }
       ]
@@ -211,7 +211,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.532,
+          "score": 0.517,
           "coverage": 1
         },
         {
@@ -224,7 +224,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 1.783,
+          "score": 1.758,
           "coverage": 1
         }
       ],
@@ -243,7 +243,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.647,
+          "score": 0.629,
           "coverage": 1
         }
       ],
@@ -261,8 +261,8 @@
           "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
           "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
           "domain": "arxiv.org",
-          "hn": "60 points · 17 comments",
-          "score": 2.712,
+          "hn": "63 points · 21 comments",
+          "score": 2.686,
           "coverage": 1
         },
         {
@@ -274,8 +274,8 @@
           "image": "https://opengraph.githubassets.com/b671d5a6dec0a76a4d8d96c8b71d4a8f52a112684a35c37c24bc4920988dc985/petabyt/clanker-rkqemu",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "30 points · 8 comments",
-          "score": 2.058,
+          "hn": "31 points · 9 comments",
+          "score": 2.034,
           "coverage": 1
         },
         {
@@ -287,23 +287,36 @@
           "image": "https://repository-images.githubusercontent.com/118858739/dc0ee080-6ab8-11e9-8b5e-e448b8fe667c",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "45 points · 7 comments",
-          "score": 2.061,
+          "hn": "47 points · 7 comments",
+          "score": 2.032,
           "coverage": 1
         }
       ],
       "more": [
         {
+          "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+          "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+          "excerpt": "17 points · 3 comments",
+          "source": "science.org via Hacker News",
+          "date": "Nov 29",
+          "image": null,
+          "icon": "https://www.science.org/favicon.ico",
+          "domain": "science.org",
+          "hn": "17 points · 3 comments",
+          "score": 2.211,
+          "coverage": 1
+        },
+        {
           "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
           "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-          "excerpt": "51 points · 15 comments",
+          "excerpt": "51 points · 16 comments",
           "source": "johngustafson.net via Hacker News",
           "date": "Nov 29",
           "image": null,
           "icon": null,
           "domain": "johngustafson.net",
-          "hn": "51 points · 15 comments",
-          "score": 2.43,
+          "hn": "51 points · 16 comments",
+          "score": 2.379,
           "coverage": 1
         },
         {
@@ -315,8 +328,8 @@
           "image": "https://www.attentionshoppers.net/assets/og.png",
           "icon": "https://www.attentionshoppers.net/assets/favicon.svg",
           "domain": "attentionshoppers.net",
-          "hn": "291 points · 74 comments",
-          "score": 2.709,
+          "hn": "295 points · 76 comments",
+          "score": 2.661,
           "coverage": 1
         },
         {
@@ -328,8 +341,8 @@
           "image": "https://adamgreenough.net/media/blog/covers/wordpress-php-versions-elephant-social.jpg",
           "icon": "https://adamgreenough.net/apple-touch-icon.png",
           "domain": "adamgreenough.net",
-          "hn": "115 points · 40 comments",
-          "score": 2.231,
+          "hn": "119 points · 41 comments",
+          "score": 2.2,
           "coverage": 1
         },
         {
@@ -341,21 +354,8 @@
           "image": null,
           "icon": "https://cirg.org/favicon.ico",
           "domain": "cirg.org",
-          "hn": "68 points · 32 comments",
-          "score": 2.058,
-          "coverage": 1
-        },
-        {
-          "title": "Lua as a Query Language",
-          "link": "https://remy.wang/blog/lua-ql.html",
-          "excerpt": "74 points · 17 comments",
-          "source": "remy.wang via Hacker News",
-          "date": "Nov 29",
-          "image": null,
-          "icon": "https://remy.wang/favicon.ico",
-          "domain": "remy.wang",
-          "hn": "74 points · 17 comments",
-          "score": 1.927,
+          "hn": "73 points · 34 comments",
+          "score": 2.044,
           "coverage": 1
         }
       ]
