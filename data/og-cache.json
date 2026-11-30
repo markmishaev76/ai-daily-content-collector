@@ -473,6 +473,12 @@
   "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
  },
+ "https://arxiv.org/abs/2611.33896": {
+  "description": "Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model parameters by adjusting the number of loops. This property has been used for self-speculative decoding, taking shallow loops as fast drafters and deep loops as verifiers, which is effective since drafting still uses full parameters. In this paper, we show that shallow loops can be also predictive of several future tokens and leverage this to drastically accelerate the inference of looped language models. To that end, we present Floodgates, a simple self-speculative decoding method that appends a block of mask tokens as a suffix and learns via low-rank adaptation to draft these tokens in parallel. Across seven models, five benchmarks, a range of batch sizes, and both greedy and sampled decoding, Floodgates is the fastest lossless decoding method in most cases, attaining up to 7.5x acceleration. Through analysis, we show that this speedup is enabled by all-depth training of looped models, with the shallow drafter's ability to leverage full-depth computation by conditioning on deep prefix cache evaluated during verification.",
+  "fetched": "2026-11-30",
+  "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+  "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+ },
  "https://arxiv.org/abs/2611.34924": {
   "description": "We propose a background independent quantization of vacuum general relativity on four dimensional Lorentzian spacetimes. Starting from first order gravity, we solve the gravitational constraints on intersecting null cones of a bulk subregion and obtain the reduced phase space at finite $G_N$. We promote its canonical Poisson brackets to commutation relations and use deformations of the reduced action to define an algebra of observables. Equipped with this, we use Gaussian wavefunctions of canonical pairs to construct a nonperturbative Hilbert space representation, for which this algebra generates a type I factor. By composing amplitudes between states prepared on null cones, we then obtain a Lorentzian path integral in which each sum over intermediate states converges absolutely. As a check, we compute the amplitude for graviton pair creation and annihilation on a null cone nonperturbatively in $G_N$ and find a finite closed form expression, even though expanding first in $G_N$ yields a logarithmic divergence. We next use diffeomorphism invariance of the path integral to show that a macroscopic causal diamond with a given maximum size has a finite dimensional Hilbert space. From the Lorentzian trace we obtain the Bekenstein Hawking entropy for marginally trapped surfaces and calculate its logarithmic correction for large Schwarzschild black holes, recovering at one loop the coefficient Sen obtained through Euclidean methods. We end by deriving the semiclassical Einstein equations to one loop as the low energy limit of this theory.",
   "fetched": "2026-11-26",
@@ -2464,6 +2470,12 @@
   "fetched": "2026-11-03",
   "icon": "https://hackertimes.ca/favicon.svg",
   "image": null
+ },
+ "https://health.clevelandclinic.org/ozempic-babies": {
+  "description": "Ozempic and other GLP-1 agonists can boost fertility. An Ob/Gyn explains why and what you need to know.",
+  "fetched": "2026-11-30",
+  "icon": "https://my.clevelandclinic.org/assets/imgs/touch-icon-iphone.png",
+  "image": "https://assets.clevelandclinic.org/transform/LargeFeatureImage/a23c6b88-48f1-45f8-a640-0939de0581e2/holding-pregnancy-stick-1214650159"
  },
  "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits": {
   "description": null,
@@ -5201,6 +5213,12 @@
   "icon": "https://sreweekly.com/wp-content/uploads/2015/12/cropped-sreweekly-logo-axes-180x180.png",
   "image": null
  },
+ "https://sreweekly.com/sre-weekly-issue-545/": {
+  "description": null,
+  "fetched": "2026-11-30",
+  "icon": "https://sreweekly.com/wp-content/uploads/2015/12/cropped-sreweekly-logo-axes-180x180.png",
+  "image": null
+ },
  "https://ssg.dev/passkey-blues/": {
   "description": "Passkeys are actually great: no more remembering passwords, no more phishing. Logins are just a click or press now, and maybe a biometric scan added to that. They aren't without their problems though.",
   "fetched": "2026-11-28",
@@ -5830,6 +5848,12 @@
   "fetched": "2026-11-22",
   "icon": null,
   "image": null
+ },
+ "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/": {
+  "description": "Rumours that AI labs have cracked RSA-2048 encryption are unverified. No breakthroughs confirmed. Financial systems remain secure, say cryptographers.",
+  "fetched": "2026-11-30",
+  "icon": "https://tickernews.co/wp-content/uploads/2024/03/cropped-TICKER-SQUARE-LOGO-copy-1-1024x1024-1-180x180.jpg",
+  "image": "https://tickernews.co/wp-content/uploads/2026/11/bank-encryption-thumb.jpg"
  },
  "https://tis-100.wincon.dev/": {
   "description": "16 LLMs took on TIS-100's community leaderboard and found 133 new frontier points on 18 of 55 puzzles, including 3 outright cycle records.",
@@ -10366,6 +10390,12 @@
   "fetched": "2026-11-10",
   "icon": "https://www.ultorg.com/images/ultorg_icon_illum_180.png",
   "image": "https://www.ultorg.com/images/og_image_white.png"
+ },
+ "https://www.umr.io/blog/charlie-munger-harvard-speech": {
+  "description": "invert everything. instead of asking what you want, ask yourself what you do not want",
+  "fetched": "2026-11-30",
+  "icon": "https://www.umr.io/static/favicons/apple-touch-icon.png",
+  "image": "https://www.umr.io/static/images/avatar.png"
  },
  "https://www.upi.com/Top_News/US/2026/11/25/jury-convicts-Huawei/3151795587204/": {
   "description": "A federal jury in New York City has convicted Chinese tech giant Huawei and three of its subsidiaries on a range of charges, from conspiring to steal U.S. trade secrets to violating U.S. sanctions on Iran.&nbsp;",
