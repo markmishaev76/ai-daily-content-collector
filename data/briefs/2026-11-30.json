@@ -13,7 +13,7 @@
     "note": null,
     "labels": [
       "AI-Assisted Engineering",
-      "4h ago"
+      "6h ago"
     ],
     "also": []
   },
@@ -25,7 +25,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 618 points · 299 comments · 17h ago",
+      "meta": "Hacker News · 622 points · 303 comments · 19h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/7bc5e09bc1cd7cae4a96c05d353a8398a262f5545af38fff57057ddabd0a13a0/google-antigravity/antigravity-cli/issues/1890",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -37,7 +37,7 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 563 points · 365 comments · 14h ago",
+      "meta": "Hacker News · 568 points · 365 comments · 16h ago",
       "also": [],
       "image": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg",
       "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png"
@@ -49,7 +49,7 @@
       "link_domain": "xetera.dev",
       "source": "Lobsters",
       "domain": "xetera.dev",
-      "meta": "Lobsters · 79 points · 2 comments · 10h ago",
+      "meta": "Lobsters · 83 points · 3 comments · 12h ago",
       "also": [],
       "image": "https://xetera.dev/_astro/og.BRscLWlv.png",
       "icon": "https://xetera.dev/xetera_favicon.png?v=2"
@@ -61,7 +61,7 @@
       "link_domain": "shkspr.mobi",
       "source": "Hacker News",
       "domain": "shkspr.mobi",
-      "meta": "Hacker News · 361 points · 124 comments · 15h ago",
+      "meta": "Hacker News · 367 points · 129 comments · 17h ago",
       "also": [],
       "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/10/TOTP.webp",
       "icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-180x180.jpeg"
@@ -73,7 +73,7 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 303 points · 255 comments · 8h ago",
+      "meta": "Hacker News · 364 points · 313 comments · 10h ago",
       "also": [],
       "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&name=large",
       "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png"
@@ -85,7 +85,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 285 points · 179 comments · 6h ago",
+      "meta": "Hacker News · 287 points · 185 comments · 8h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/b46a07705b26996b08e4cacc84882c83e5c14aaec1d1392dc6f8c293fb583460/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -111,7 +111,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 1.021,
+          "score": 0.917,
           "coverage": 1
         }
       ],
@@ -130,7 +130,39 @@
           "icon": null,
           "domain": "mcsweeneys.net",
           "hn": null,
-          "score": 0.84,
+          "score": 0.756,
+          "coverage": 1
+        },
+        {
+          "title": "State of Fashion 2027: Designing the next wave of growth",
+          "link": "https://www.mckinsey.com/industries/retail/our-insights/state-of-fashion",
+          "excerpt": "In a low-growth 2027, there are still emerging demand pockets, from hot spot US cities to Gen Z's small splurges, while AI makes it cheaper than ever for new brands to compete.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Nov 30",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 0.829,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+          "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+          "excerpt": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) SSH implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out…",
+          "source": "The Hacker News",
+          "date": "Nov 30",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.584,
           "coverage": 1
         }
       ],
@@ -149,7 +181,7 @@
           "icon": "https://sreweekly.com/wp-content/uploads/2015/12/cropped-sreweekly-logo-axes-180x180.png",
           "domain": "sreweekly.com",
           "hn": null,
-          "score": 0.717,
+          "score": 0.619,
           "coverage": 1
         }
       ],
@@ -167,12 +199,12 @@
           "image": "https://www.umr.io/static/images/avatar.png",
           "icon": "https://www.umr.io/static/favicons/apple-touch-icon.png",
           "domain": "umr.io",
-          "hn": "21 points · 3 comments",
-          "score": 2.201,
+          "hn": "49 points · 8 comments",
+          "score": 2.342,
           "coverage": 1
         },
         {
-          "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+          "title": "Looped Models are Fast Multi-Token Predictors",
           "link": "https://arxiv.org/abs/2611.33896",
           "excerpt": "Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model parameters by adjusting the number of loops. This property has been used for self-speculative decoding, taking shallow loops as fast drafters and deep loops as verifiers, which is…",
           "source": "arxiv.org via Hacker News",
@@ -180,8 +212,8 @@
           "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
           "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
           "domain": "arxiv.org",
-          "hn": "40 points · 4 comments",
-          "score": 2.437,
+          "hn": "80 points · 13 comments",
+          "score": 2.497,
           "coverage": 1
         },
         {
@@ -193,23 +225,23 @@
           "image": "https://cdn.videocardz.com/1/2026/02/NVIDIA-JENSEN-BLACKWELL.jpg",
           "icon": "https://videocardz.com/apple-touch-icon.png?x45898",
           "domain": "videocardz.com",
-          "hn": "77 points · 36 comments",
-          "score": 2.884,
+          "hn": "127 points · 65 comments",
+          "score": 2.793,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "Rumours about AI lab cracking RSA-2048",
-          "link": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
-          "excerpt": "Rumours that AI labs have cracked RSA-2048 encryption are unverified. No breakthroughs confirmed. Financial systems remain secure, say cryptographers.",
-          "source": "tickernews.co via Hacker News",
+          "title": "Sudoku's Hidden Rule",
+          "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+          "excerpt": "The sudoku folk are not one without controversy. There is an unstated rule that can push us to the solution of a puzzle without necessarily only using the stated basic sudoku rules. Some find the use of an unstated rule a bit distasteful or at least against the spirit of the solve. Given I am just…",
+          "source": "cyrusjavan.com via Hacker News",
           "date": "Nov 30",
-          "image": "https://tickernews.co/wp-content/uploads/2026/11/bank-encryption-thumb.jpg",
-          "icon": "https://tickernews.co/wp-content/uploads/2024/03/cropped-TICKER-SQUARE-LOGO-copy-1-1024x1024-1-180x180.jpg",
-          "domain": "tickernews.co",
-          "hn": "10 points · 5 comments",
-          "score": 1.761,
+          "image": null,
+          "icon": "https://cyrusjavan.com/favicon.ico",
+          "domain": "cyrusjavan.com",
+          "hn": "81 points · 35 comments",
+          "score": 3.089,
           "coverage": 1
         },
         {
@@ -221,8 +253,8 @@
           "image": "https://assets.clevelandclinic.org/transform/LargeFeatureImage/a23c6b88-48f1-45f8-a640-0939de0581e2/holding-pregnancy-stick-1214650159",
           "icon": "https://my.clevelandclinic.org/assets/imgs/touch-icon-iphone.png",
           "domain": "health.clevelandclinic.org",
-          "hn": "27 points · 5 comments",
-          "score": 2.073,
+          "hn": "97 points · 50 comments",
+          "score": 2.499,
           "coverage": 1
         },
         {
@@ -234,8 +266,8 @@
           "image": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75",
           "icon": "https://www.joshuawolk.com/apple-icon.png?2d1d00a468c20e11",
           "domain": "joshuawolk.com",
-          "hn": "208 points · 97 comments",
-          "score": 3.146,
+          "hn": "257 points · 111 comments",
+          "score": 2.887,
           "coverage": 1
         },
         {
@@ -247,8 +279,8 @@
           "image": "https://cdn.gingerbeardman.com/images/posts/porting-old-llamasoft-games-to-ios.png",
           "icon": "https://cdn.gingerbeardman.com/apple-touch-icon.png",
           "domain": "blog.gingerbeardman.com",
-          "hn": "21 points · 5 comments",
-          "score": 1.966,
+          "hn": "27 points · 7 comments",
+          "score": 1.866,
           "coverage": 1
         },
         {
@@ -260,8 +292,8 @@
           "image": "https://bioengineer.org/wp-content/uploads/2026/11/stackrss-featured-28282.png",
           "icon": "https://bioengineer.org/wp-content/uploads/2019/09/cropped-bioengineering-180x180.png",
           "domain": "bioengineer.org",
-          "hn": "60 points · 16 comments",
-          "score": 2.471,
+          "hn": "70 points · 19 comments",
+          "score": 2.272,
           "coverage": 1
         }
       ]
