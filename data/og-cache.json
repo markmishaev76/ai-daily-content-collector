@@ -647,6 +647,12 @@
   "icon": "https://blog.cloudflare.com/favicon.ico",
   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M6426V7J1FR4KZEYMQP555R0.01M6426VZJHB2XCKTQ39W2S71Z.png"
  },
+ "https://blog.cloudflare.com/open-clairic/": {
+  "description": "Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. Weâre doing an open-weight release for both extraction models.",
+  "fetched": "2026-12-01",
+  "icon": "https://blog.cloudflare.com/favicon.ico",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7R8FT40SDKKF94QYB97GJJT.01M7R8FTRTG1FSS3A675QSEWY2.png"
+ },
  "https://blog.cloudflare.com/pq-is-still-safe/": {
   "description": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
   "fetched": "2026-12-01",
@@ -938,6 +944,12 @@
  "https://cirg.org/": {
   "description": "The CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances.",
   "fetched": "2026-11-29",
+  "icon": null,
+  "image": null
+ },
+ "https://cirg.org/statements/1/": {
+  "description": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography.",
+  "fetched": "2026-12-01",
   "icon": null,
   "image": null
  },
@@ -5414,6 +5426,12 @@
  "https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/": {
   "description": "At We Are Developers, Ryan talks with Daytona CEO and cofounder Ivan Burazin about agent sandboxes and Blackbox AI CTO and cofounder Richard Risk about encrypted inference.",
   "fetched": "2026-11-27",
+  "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+  "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
+ },
+ "https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/": {
+  "description": "Recorded at WeAreDevelopers, Ryan chats with Momentic’s Jeff An, Qodo’s Itamar Friedman, and Zerops’ Francesco Ciulla about building custom software factories to verify code you didn’t write, why fighting AI-generated bugs and code decay actually requires more AI, and whether models can ever develop true intuition and taste.",
+  "fetched": "2026-12-01",
   "icon": "https://stackoverflow.blog/apple-touch-icon.png",
   "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
  },
