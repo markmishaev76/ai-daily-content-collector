@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-02",
+  "lead": {
+    "title": "Warren Buffett has died",
+    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "excerpt": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+    "source": "cnbc.com via Hacker News",
+    "date": "Dec 01",
+    "image": "https://image.cnbcfm.com/api/v1/image/104864179-20150331-0014-1180.jpg?v=1784647282&w=1920&h=1080",
+    "image_credit": null,
+    "section": "News & Research",
+    "pinned": false,
+    "note": null,
+    "labels": [
+      "News & Research",
+      "3h ago"
+    ],
+    "also": []
+  },
+  "pulse": [
+    {
+      "title": "The Big List of Slop",
+      "thread": "https://lobste.rs/s/5kmyma/big_list_slop",
+      "link": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
+      "link_domain": "ohadravid.github.io",
+      "source": "Lobsters",
+      "domain": "ohadravid.github.io",
+      "meta": "Lobsters · 88 points · 19 comments · 10h ago",
+      "also": [],
+      "image": "https://ohadravid.github.io/2026-11-list-of-slop/spongebob-garbage-ai.webp",
+      "icon": "https://ohadravid.github.io/favicon.ico"
+    },
+    {
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "thread": "https://news.ycombinator.com/item?id=50716345",
+      "link": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "link_domain": "weli.dev",
+      "source": "Hacker News",
+      "domain": "weli.dev",
+      "meta": "Hacker News · 441 points · 327 comments · 10h ago",
+      "also": [],
+      "image": "https://weli.dev/images/social_card_bg_hu_656ba5a49c23f352.webp",
+      "icon": "https://weli.dev/images/favicon.png"
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "thread": "https://news.ycombinator.com/item?id=50717029",
+      "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "link_domain": "requesty.ai",
+      "source": "Hacker News",
+      "domain": "requesty.ai",
+      "meta": "Hacker News · 335 points · 147 comments · 9h ago",
+      "also": [],
+      "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
+      "icon": "https://www.requesty.ai/apple-icon.png?apple-icon.029vcb1qzjzj9.png"
+    },
+    {
+      "title": "age and post-quantum cryptography",
+      "thread": "https://lobste.rs/s/r3jksp/age_post_quantum_cryptography",
+      "link": "https://age-encryption.org/pq-warning",
+      "link_domain": "age-encryption.org",
+      "source": "Lobsters",
+      "domain": "age-encryption.org",
+      "meta": "Lobsters · 47 points · 2 comments · 11h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://age-encryption.org/favicon.ico"
+    },
+    {
+      "title": "Clairic and Clairic-flash are now open-weight",
+      "thread": "https://news.ycombinator.com/item?id=50710269",
+      "link": "https://blog.cloudflare.com/open-clairic/",
+      "link_domain": "blog.cloudflare.com",
+      "source": "Hacker News",
+      "domain": "blog.cloudflare.com",
+      "meta": "Hacker News · 303 points · 61 comments · 22h ago",
+      "also": [],
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7R8FT40SDKKF94QYB97GJJT.01M7R8FTRTG1FSS3A675QSEWY2.png",
+      "icon": "https://blog.cloudflare.com/favicon.ico"
+    },
+    {
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "thread": "https://news.ycombinator.com/item?id=50713966",
+      "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "link_domain": "lkml.iu.edu",
+      "source": "Hacker News",
+      "domain": "lkml.iu.edu",
+      "meta": "Hacker News · 216 points · 183 comments · 13h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://lkml.iu.edu/favicon.ico"
+    },
+    {
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "thread": "https://news.ycombinator.com/item?id=50713581",
+      "link": "https://draftmux.raine.dev/",
+      "link_domain": "draftmux.raine.dev",
+      "source": "Hacker News",
+      "domain": "draftmux.raine.dev",
+      "meta": "Hacker News · 199 points · 93 comments · 14h ago",
+      "also": [],
+      "image": "https://draftmux.raine.dev/img/social.png",
+      "icon": "https://draftmux.raine.dev/img/favicon.png"
+    }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
+  ],
+  "sections": [
+    {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "What Counts as an Algorithmic Secret in LLM Research?",
+          "link": "https://sebastianraschka.com/blog/2026/algorithmic-secrets-in-llm-research.html",
+          "excerpt": "My take on Dario Amodei's call to protect algorithmic secrets and how frontier LLMs benefit from publicly shared research.",
+          "source": "Sebastian Raschka",
+          "date": "Dec 01",
+          "image": "https://sebastianraschka.com/images/blog/2026/algorithmic-secrets-in-llm-research/chinese-llm-methods-us-adoption.png",
+          "icon": "https://sebastianraschka.com/images/favicons/favicon-32x32.png",
+          "domain": "sebastianraschka.com",
+          "hn": null,
+          "score": 0.637,
+          "coverage": 1
+        },
+        {
+          "title": "datasette 1.0a46",
+          "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+          "excerpt": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format…",
+          "source": "Simon Willison",
+          "date": "Dec 01",
+          "image": "https://static.simonwillison.net/static/2026-12-01/CleanShot%202026-12-01%20at%204.48.18%20PM.png",
+          "icon": null,
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.962,
+          "coverage": 1
+        },
+        {
+          "title": "datasette 1.0a45",
+          "link": "https://simonwillison.net/2026/Dec/1/datasette/",
+          "excerpt": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature. Here's what it looks like on a table:…",
+          "source": "Simon Willison",
+          "date": "Dec 01",
+          "image": "https://docs.datasette.io/en/latest/_images/many-to-many-table.webp",
+          "icon": null,
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.379,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+          "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+          "excerpt": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be…",
+          "source": "Simon Willison",
+          "date": "Dec 01",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.02,
+          "coverage": 1
+        },
+        {
+          "title": "ty 1.0",
+          "link": "https://simonwillison.net/2026/Dec/1/ty/",
+          "excerpt": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x…",
+          "source": "Simon Willison",
+          "date": "Dec 01",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.888,
+          "coverage": 1
+        },
+        {
+          "title": "AT Protocol: The Spaces Public Beta is Now Live",
+          "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+          "excerpt": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for…",
+          "source": "Simon Willison",
+          "date": "Dec 01",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.833,
+          "coverage": 1
+        },
+        {
+          "title": "Quoting Josh Dunsterville",
+          "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+          "excerpt": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville, responding to Cursor is now Grok Build Tags: grok,…",
+          "source": "Simon Willison",
+          "date": "Dec 01",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.657,
+          "coverage": 1
+        },
+        {
+          "title": "Your AI speed has no direction",
+          "link": "https://leaddev.com/technical-direction/your-ai-speed-has-no-direction?utm_source=leaddev&utm_medium=RSS",
+          "excerpt": "Only 6% can prove AI’s ROI.",
+          "source": "LeadDev",
+          "date": "Dec 01",
+          "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/08/clock-wheel-fin.jpg",
+          "icon": null,
+          "domain": "leaddev.com",
+          "hn": null,
+          "score": 0.477,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "AI Agents & Agent Security",
+      "cards": [
+        {
+          "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+          "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+          "excerpt": "December 1, 2026 — Amazon, the open frontier lab?",
+          "source": "Latent Space",
+          "date": "Dec 02",
+          "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/dd73d675-6a10-4c04-a1b1-e7c6fe6dcfda/image.png?t=1796169532",
+          "icon": null,
+          "domain": "latent.space",
+          "hn": null,
+          "score": 1.067,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "Stop Malicious Dependencies Before they Execute: Evo Dependency Firewall is Launching to Open Preview",
+          "link": "https://snyk.io/blog/evo-dependency-firewall-open-preview/",
+          "excerpt": "Protect developers, AI coding agents, and build environments from malicious open source packages with real-time threat intelligence and install-time policy enforcement.",
+          "source": "Blog RSS Feed | Snyk",
+          "date": "Dec 01",
+          "image": "https://res.cloudinary.com/snyk/image/upload/v1671633728/wordpress-sync/feature-5FoCS4.jpg",
+          "icon": null,
+          "domain": "snyk.io",
+          "hn": null,
+          "score": 1.874,
+          "coverage": 1
+        },
+        {
+          "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+          "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+          "excerpt": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New…",
+          "source": "The Hacker News",
+          "date": "Dec 01",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 3.966,
+          "coverage": 2
+        },
+        {
+          "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+          "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+          "excerpt": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on…",
+          "source": "The Hacker News",
+          "date": "Dec 01",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ8Gqcc-LJKQiuJzZ0y2tjBe9-S3iARnuDjopG63cfJniLMOvn0fBJiy9g4lkDvEhFXvTHHmrzIIM_jd6lfNV4Bo8pnD6o_TYPdrioKdsXxb1raPl36nwRbdWbliVmxsTjlCW-qF-hXcokJs0xv6BV2QdsgzXJ9Ep_jDVYPJ4mVn7Um1h48yu8kxz7qF0D/s1600/wp-rocket.png",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.227,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "easyDNS Data Breach Impacts Customer Information",
+          "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+          "excerpt": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes.",
+          "source": "SecurityWeek",
+          "date": "Dec 01",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Underminr-DNS-vulnerability.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 2.059,
+          "coverage": 1
+        },
+        {
+          "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+          "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+          "excerpt": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks.",
+          "source": "SecurityWeek",
+          "date": "Dec 01",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/09/AI_Jailbreak-LLM.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.292,
+          "coverage": 1
+        },
+        {
+          "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+          "link": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+          "excerpt": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign.",
+          "source": "SecurityWeek",
+          "date": "Dec 01",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/07/Encryption-Chaos-Theory.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.29,
+          "coverage": 1
+        },
+        {
+          "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+          "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+          "excerpt": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials.",
+          "source": "SecurityWeek",
+          "date": "Dec 01",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/12/React.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.269,
+          "coverage": 1
+        },
+        {
+          "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+          "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+          "excerpt": "The Office of the Chief Information Officer said the activity was detected over the past several weeks.",
+          "source": "SecurityWeek",
+          "date": "Dec 01",
+          "image": "https://www.securityweek.com/wp-content/uploads/2024/10/Canada.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.268,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Platform, Cloud & Reliability",
+      "cards": [
+        {
+          "title": "AWS is making a higher standard of security possible",
+          "link": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+          "excerpt": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.",
+          "source": "AWS News Blog",
+          "date": "Dec 01",
+          "image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/11/27/higher-standard.png",
+          "icon": "https://a0.awsstatic.com/main/images/site/touch-icon-iphone-114-smile.png",
+          "domain": "aws.amazon.com",
+          "hn": null,
+          "score": 2.088,
+          "coverage": 1
+        },
+        {
+          "title": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes",
+          "link": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Hugging Face has released a reproducible recipe and open LoRA adapters that train a frozen base model, with reinforcement learning, inside the coding agent it will actually run in. By Daniel Dominguez",
+          "source": "InfoQ",
+          "date": "Dec 01",
+          "image": "https://res.infoq.com/news/2026/12/huggingface-harness-adapters/en/headerimage/generatedHeaderImage-1796073209548.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 1.609,
+          "coverage": 1
+        },
+        {
+          "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
+          "link": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
+          "excerpt": "You can now build an end-to-end retrieval-augmented generation and document analytics pipeline over complex PDFs and documents in BigQuery using standard SQL. By combining layout-aware document parsing and chunking, background vector maintenance in autonomous embedding tables, and natural-language…",
+          "source": "Cloud Blog",
+          "date": "Dec 01",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-2500x2500.jpg",
+          "icon": "https://www.gstatic.com/cgc/supercloud_favicon.ico",
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 1.779,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Announcing the general availability of AWS Assurance",
+          "link": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/",
+          "excerpt": "Compliance teams are being asked to do more than ever. The number of regulatory frameworks they must satisfy keeps growing: SOC 2, PCI DSS, NIST 800-53, and increasingly AI-specific custom frameworks. Meanwhile, the infrastructure they must assess changes by the minute. Cloud environments are…",
+          "source": "AWS Security Blog",
+          "date": "Dec 01",
+          "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/01/Rudra-Mitra.png",
+          "icon": null,
+          "domain": "aws.amazon.com",
+          "hn": null,
+          "score": 0.576,
+          "coverage": 1
+        },
+        {
+          "title": "Announcing Docker VMM GA",
+          "link": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
+          "excerpt": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.",
+          "source": "Docker",
+          "date": "Dec 01",
+          "image": "https://www.docker.com/app/uploads/2026/12/Screenshot-2026-12-01-at-16.37.13.png",
+          "icon": null,
+          "domain": "docker.com",
+          "hn": null,
+          "score": 0.375,
+          "coverage": 1
+        },
+        {
+          "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+          "link": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+          "excerpt": "I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time. That distinction made me interested in…",
+          "source": "Kubernetes Blog",
+          "date": "Dec 01",
+          "image": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/psi-utilization-vs-pressure.svg",
+          "icon": null,
+          "domain": "kubernetes.io",
+          "hn": null,
+          "score": 0.56,
+          "coverage": 1
+        },
+        {
+          "title": "Add vertical rightsizing to HPA-scaled Kubernetes workloads",
+          "link": "https://www.datadoghq.com/blog/vertical-rightsizing/",
+          "excerpt": "Rightsize Kubernetes workloads with HPA-compatible vertical scaling, recommended configurations, and stepped scale-down with health checks.",
+          "source": "Datadog | The Monitor blog",
+          "date": "Dec 01",
+          "image": "https://web-assets.dd-static.net/42588/1795443330-vertical-rightsizing-hero.png",
+          "icon": "https://www.datadoghq.com/favicon.ico",
+          "domain": "datadoghq.com",
+          "hn": null,
+          "score": 0.236,
+          "coverage": 1
+        },
+        {
+          "title": "Open sourcing PG Proxy: How we proxy 4 trillion queries a month",
+          "link": "https://www.datadoghq.com/blog/open-source-pg-proxy/",
+          "excerpt": "Use PG Proxy to pool PostgreSQL connections, coordinate routing, and integrate database access with your platform’s identity and telemetry systems.",
+          "source": "Datadog | The Monitor blog",
+          "date": "Dec 01",
+          "image": "https://web-assets.dd-static.net/42588/1796074403-pg-proxy-feature-announcement-hero.png",
+          "icon": "https://www.datadoghq.com/favicon.ico",
+          "domain": "datadoghq.com",
+          "hn": null,
+          "score": 0.236,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "News & Research",
+      "cards": [
+        {
+          "title": "Unnatural Maths",
+          "link": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+          "excerpt": "One summer in the 1930s, the English mathematician G.H. Hardy had reached the end of a visit to his friend Harald Bohr...",
+          "source": "lrb.co.uk via Hacker News",
+          "date": "Dec 01",
+          "image": "https://www.lrb.co.uk/storage/social_image/lrb_assets/icons/lrb-blog-social.jpg",
+          "icon": "https://www.lrb.co.uk/assets/icons/apple-touch-icon.png",
+          "domain": "lrb.co.uk",
+          "hn": "63 points · 30 comments",
+          "score": 3.098,
+          "coverage": 1
+        },
+        {
+          "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+          "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+          "excerpt": "Researchers from UC San Diego and McGill University have identified new microbial signatures for inflammatory bowel disease; thousands of video gamers helped them do it.",
+          "source": "today.ucsd.edu via Hacker News",
+          "date": "Dec 01",
+          "image": "https://today.ucsd.edu/teaser_uploads/_social/iStock-Gorodenkoff-videogames-teaser-1200x628.png",
+          "icon": "https://today.ucsd.edu/favicon.ico",
+          "domain": "today.ucsd.edu",
+          "hn": "136 points · 37 comments",
+          "score": 3.387,
+          "coverage": 1
+        },
+        {
+          "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+          "link": "https://spectrum.ieee.org/sram-memory-z2ram",
+          "excerpt": "Startup Nagare Labs believes the new memory technology is suited for data centers and robotics",
+          "source": "spectrum.ieee.org via Hacker News",
+          "date": "Dec 01",
+          "image": "https://spectrum.ieee.org/media-library/startup-claims-sram-memory-speeds-at-5x-the-density.jpg?id=68654814&width=1200&height=600&coordinates=0%2C245%2C0%2C588",
+          "icon": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy8yNjU5NjY0OS9vcmlnaW4ucG5nIiwiZXhwaXJlc19hdCI6MTg0ODgxODUwNn0.1LlzHtxZSVXyzapxWjeSrRIRu5qo3CeB8FaWpd2tl_o/img.png?width=192&height=192",
+          "domain": "spectrum.ieee.org",
+          "hn": "73 points · 16 comments",
+          "score": 2.985,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "GTA 6 and the weaponization of copyright",
+          "link": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+          "excerpt": "Rockstar's mass DMCA takedowns expose a deeper problem with copyright enforcement, GitHub, and the freedom to develop independent software.",
+          "source": "blog.dera.page via Hacker News",
+          "date": "Dec 01",
+          "image": null,
+          "icon": "https://blog.dera.page/apple-touch-icon.png",
+          "domain": "blog.dera.page",
+          "hn": "208 points · 169 comments",
+          "score": 3.911,
+          "coverage": 1
+        },
+        {
+          "title": "ATProto's private data protocol is now in beta",
+          "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+          "excerpt": "The biggest expansion of the AT Protocol since inception is now ready for a new generation of apps.",
+          "source": "atproto.com via Hacker News",
+          "date": "Dec 01",
+          "image": "https://atproto.com/-/blog/the-spaces-public-beta-is-now-live/opengraph-image.png?fb7dad7b61209b4b",
+          "icon": "https://atproto.com/favicon.ico",
+          "domain": "atproto.com",
+          "hn": "232 points · 99 comments",
+          "score": 3.453,
+          "coverage": 1
+        },
+        {
+          "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+          "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+          "excerpt": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.",
+          "source": "quantamagazine.org via Hacker News",
+          "date": "Dec 01",
+          "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Social.webp",
+          "icon": "https://www.quantamagazine.org/wp-content/themes/quanta2024/frontend/images/apple-touch-icon.png",
+          "domain": "quantamagazine.org",
+          "hn": "82 points · 35 comments",
+          "score": 2.76,
+          "coverage": 1
+        },
+        {
+          "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+          "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+          "excerpt": "The FAA head flagged a tech issue without committing to a better process.",
+          "source": "Ars Technica",
+          "date": "Dec 01",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Bryan-Bedford-FAA-500x500.jpg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.59,
+          "coverage": 1
+        }
+      ]
+    }
+  ]
+}
