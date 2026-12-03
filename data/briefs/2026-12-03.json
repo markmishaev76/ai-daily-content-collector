@@ -1,0 +1,966 @@
+{
+  "date": "2026-12-03",
+  "lead": {
+    "title": "XAA, ID-JAG, and EMA Explained",
+    "link": "https://aembit.io/blog/xaa-id-jag-and-ema-explained/",
+    "excerpt": "12 min readWhen a new AI agent connects to a company’s tool, someone must decide whether to allow it. With standard MCP authorization, employees must access the consent screen separately for every connection, which is cumbersome: if your project has a dozen or more MCPs, you’ll end up having to…",
+    "source": "Aembit",
+    "date": "Dec 02",
+    "image": "https://aembit.io/wp-content/uploads/2026/12/image-3-1024x726.png",
+    "image_credit": null,
+    "section": "Secrets & NHI",
+    "pinned": false,
+    "note": null,
+    "labels": [
+      "Secrets & NHI",
+      "3h ago"
+    ],
+    "also": []
+  },
+  "pulse": [
+    {
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
+      "thread": "https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post",
+      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "link_domain": "nsa.gov",
+      "source": "Lobsters",
+      "domain": "nsa.gov",
+      "meta": "Lobsters · 82 points · 48 comments · 8h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://www.nsa.gov/favicon.ico"
+    },
+    {
+      "title": "Objections to \"AI\"",
+      "thread": "https://news.ycombinator.com/item?id=50729515",
+      "link": "https://eugenrochko.com/robots",
+      "link_domain": "eugenrochko.com",
+      "source": "Hacker News",
+      "domain": "eugenrochko.com",
+      "meta": "Hacker News · 466 points · 679 comments · 9h ago",
+      "also": [],
+      "image": "https://eugenrochko.com/opengraph-image.jpeg?opengraph-image.07v9rr12zowjj.jpeg",
+      "icon": "https://eugenrochko.com/favicon.ico?favicon.3f9k8_xhzgo68.ico"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "thread": "https://news.ycombinator.com/item?id=50724017",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "link_domain": "simonwillison.net",
+      "source": "Hacker News",
+      "domain": "simonwillison.net",
+      "meta": "Hacker News · 444 points · 196 comments · 22h ago",
+      "also": [],
+      "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+      "icon": "https://simonwillison.net/favicon.ico"
+    },
+    {
+      "title": "The bitter lesson ate your AI factory",
+      "thread": "https://news.ycombinator.com/item?id=50727922",
+      "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "link_domain": "zmievsa.org",
+      "source": "Hacker News",
+      "domain": "zmievsa.org",
+      "meta": "Hacker News · 336 points · 264 comments · 12h ago",
+      "also": [],
+      "image": "https://zmievsa.org/static/social-card.png?v=a51d6c5a9c0070f0",
+      "icon": "https://zmievsa.org/static/favicon.png?v=a51d6c5a9c0070f0"
+    },
+    {
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "thread": "https://news.ycombinator.com/item?id=50723511",
+      "link": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "link_domain": "shubs.io",
+      "source": "Hacker News",
+      "domain": "shubs.io",
+      "meta": "Hacker News · 327 points · 250 comments · 23h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://shubs.io/content/images/size/w256h256/2025/01/android-chrome-512x512.png"
+    },
+    {
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "thread": "https://news.ycombinator.com/item?id=50729675",
+      "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "link_domain": "gamemaker.io",
+      "source": "Hacker News",
+      "domain": "gamemaker.io",
+      "meta": "Hacker News · 195 points · 202 comments · 9h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://gamemaker.io/next/images/icons/apple-touch-icon.png"
+    },
+    {
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "thread": "https://news.ycombinator.com/item?id=50733552",
+      "link": "https://8e9f.github.io/amber_eye/",
+      "link_domain": "8e9f.github.io",
+      "source": "Hacker News",
+      "domain": "8e9f.github.io",
+      "meta": "Hacker News · 166 points · 81 comments · 5h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://8e9f.github.io/favicon.ico"
+    },
+    {
+      "title": "AI 'prepping' for the medium term",
+      "thread": "https://news.ycombinator.com/item?id=50730923",
+      "link": "https://anil.recoil.org/notes/ai-prepping",
+      "link_domain": "anil.recoil.org",
+      "source": "Hacker News",
+      "domain": "anil.recoil.org",
+      "meta": "Hacker News · 145 points · 175 comments · 8h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://anil.recoil.org/favicon.ico"
+    },
+    {
+      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+      "thread": "https://news.ycombinator.com/item?id=50731700",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "link_domain": "npr.org",
+      "source": "Hacker News",
+      "domain": "npr.org",
+      "meta": "Hacker News · 133 points · 114 comments · 7h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://www.npr.org/favicon.ico"
+    },
+    {
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "thread": "https://news.ycombinator.com/item?id=50732125",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "link_domain": "blog.google",
+      "source": "Hacker News",
+      "domain": "blog.google",
+      "meta": "Hacker News · 120 points · 21 comments · 7h ago",
+      "also": [],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+      "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
+    }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
+  ],
+  "sections": [
+    {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "We figured out how to measure agent effectiveness",
+          "link": "https://newsletter.getdx.com/p/we-figured-out-how-to-measure-agent",
+          "excerpt": "A new way to measure the quality of context AI agents work with, and the friction poor context creates.",
+          "source": "DX",
+          "date": "Dec 02",
+          "image": "https://substack-post-media.s3.amazonaws.com/public/images/4544b774-ddb5-42a3-af34-0a9af0221c68_2400x1260.png",
+          "icon": null,
+          "domain": "newsletter.getdx.com",
+          "hn": null,
+          "score": 3.201,
+          "coverage": 1
+        },
+        {
+          "title": "How Ramp builds with AI",
+          "link": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+          "excerpt": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+          "source": "The Pragmatic Engineer",
+          "date": "Dec 02",
+          "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png",
+          "icon": null,
+          "domain": "newsletter.pragmaticengineer.com",
+          "hn": null,
+          "score": 3.674,
+          "coverage": 1
+        },
+        {
+          "title": "How do you build securely when AI is writing more of the code?",
+          "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+          "excerpt": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.",
+          "source": "GitHub AI & ML",
+          "date": "Dec 02",
+          "image": "https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/image-1.png",
+          "icon": null,
+          "domain": "blog.github.com",
+          "hn": null,
+          "score": 0.799,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Amazon Ergo 1.1T Architecture Notes",
+          "link": "https://sebastianraschka.com/blog/2026/amazon-ergo-1-1t-architecture-notes.html",
+          "excerpt": "A quick note on Amazon Ergo's open-weight release, benchmark ranking, and architecture, including sliding-window attention and squared ReLU experts.",
+          "source": "Sebastian Raschka",
+          "date": "Dec 02",
+          "image": "https://sebastianraschka.com/images/blog/2026/amazon-ergo-1-1t-architecture-notes/amazon-ergo-architecture-and-benchmarks.webp",
+          "icon": "https://sebastianraschka.com/images/favicons/favicon-32x32.png",
+          "domain": "sebastianraschka.com",
+          "hn": null,
+          "score": 0.68,
+          "coverage": 1
+        },
+        {
+          "title": "Benchmaxxing: When Benchmark Scores Stop Tracking Capability",
+          "link": "https://s46486.pcdn.co/blog/what-is-benchmaxxing/",
+          "excerpt": "Run a model against the same benchmark often enough and its score will climb. The climb can be misleading, because a team that keeps tuning against one test improves the model’s fit to that test faster than it actually improves the model. When success means finishing a few percentage points ahead…",
+          "source": "Snorkel AI",
+          "date": "Dec 02",
+          "image": "https://s46486.pcdn.co/wp-content/uploads/2026/09/02-scaled.png",
+          "icon": null,
+          "domain": "s46486.pcdn.co",
+          "hn": null,
+          "score": 0.739,
+          "coverage": 1
+        },
+        {
+          "title": "Datasette Charts: Datasette Advent Day 2",
+          "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+          "excerpt": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts,…",
+          "source": "Simon Willison",
+          "date": "Dec 02",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.147,
+          "coverage": 1
+        },
+        {
+          "title": "datasette 1.0a47",
+          "link": "https://simonwillison.net/2026/Dec/2/datasette/",
+          "excerpt": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046. You can now re-arrange the order in which columns are shown on the table in a way that mixes the…",
+          "source": "Simon Willison",
+          "date": "Dec 02",
+          "image": "https://static.simonwillison.net/static/2026/column-drag-drop.webp",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.879,
+          "coverage": 1
+        },
+        {
+          "title": "Nobody tells engineering to slow down",
+          "link": "https://leaddev.com/velocity/nobody-tells-engineering-to-slow-down?utm_source=leaddev&utm_medium=RSS",
+          "excerpt": "The question that made everyone laugh.",
+          "source": "LeadDev",
+          "date": "Dec 02",
+          "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/07/velocity-02.jpg",
+          "icon": null,
+          "domain": "leaddev.com",
+          "hn": null,
+          "score": 0.513,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "AI Agents & Agent Security",
+      "cards": [
+        {
+          "title": "The 7 Best Software Factories: Features and Tradeoffs",
+          "link": "https://www.daytona.io/dotfiles/the-7-best-software-factories-features-and-tradeoffs",
+          "excerpt": "A practical comparison of seven software factories: how each turns issues into pull requests, where each falls short, and how to choose.",
+          "source": "Daytona",
+          "date": "Dec 02",
+          "image": "https://www.datocms-assets.com/103916/1796209048-the-7-best-software-factories-dark.png?auto=compress%2Cformat&fit=crop&h=1260&w=2520",
+          "icon": "https://www.daytona.io/apple-touch-icon.png",
+          "domain": "daytona.io",
+          "hn": null,
+          "score": 3.251,
+          "coverage": 1
+        },
+        {
+          "title": "The demand for frontier intelligence",
+          "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+          "source": "OpenAI News",
+          "date": "Dec 02",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+          "domain": "openai.com",
+          "hn": null,
+          "score": 1.134,
+          "coverage": 1
+        },
+        {
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "link": "https://openai.com/business/customer-stories/leave-a-nest",
+          "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+          "source": "OpenAI News",
+          "date": "Dec 02",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
+          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+          "domain": "openai.com",
+          "hn": null,
+          "score": 1.134,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+          "source": "OpenAI News",
+          "date": "Dec 02",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
+          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+          "domain": "openai.com",
+          "hn": null,
+          "score": 0.529,
+          "coverage": 1
+        },
+        {
+          "title": "Bringing dots to more people in ChatGPT",
+          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "excerpt": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+          "source": "OpenAI News",
+          "date": "Dec 02",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
+          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+          "domain": "openai.com",
+          "hn": null,
+          "score": 0.513,
+          "coverage": 1
+        },
+        {
+          "title": "Location Detection Using Quantum Mechanics",
+          "link": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
+          "excerpt": "Totally impractical, but interesting: Here’s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn’t a phishing scam. You and a trusted second party are the “verifiers,” whereas whoever made the…",
+          "source": "Schneier on Security",
+          "date": "Dec 02",
+          "image": null,
+          "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
+          "domain": "schneier.com",
+          "hn": null,
+          "score": 0.613,
+          "coverage": 1
+        },
+        {
+          "title": "Agents in the SOC: Data You Own, Verdicts You Can Inspect, Limits You Set",
+          "link": "https://www.sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set/",
+          "excerpt": "Discover three questions SecOps teams must ask before trusting an autonomous SOC platform: data visibility, verdict justification, and response limits.",
+          "source": "SentinelOne",
+          "date": "Dec 02",
+          "image": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt02e4b7e9e1ff59c2/6b1062a2512379e954e2bfe2/Blog_DataYouOwn_1680x520_(1).jpg",
+          "icon": null,
+          "domain": "sentinelone.com",
+          "hn": null,
+          "score": 0.841,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "AI-Native SDLC & Software Factories",
+      "cards": [
+        {
+          "title": "Human-in-the-loop is not enough: Securing AI-native systems",
+          "link": "https://www.thoughtworks.com/insights/blog/technology-strategy/human-in-the-loop-is-not-enough-securing-ai-native-systems",
+          "excerpt": "Human-in-the-loop is not enough: Securing AI-native systems",
+          "source": "Thoughtworks",
+          "date": "Dec 02",
+          "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/abstract/insights/blog/abs_blogs_054.jpg",
+          "icon": null,
+          "domain": "thoughtworks.com",
+          "hn": null,
+          "score": 3.138,
+          "coverage": 1
+        },
+        {
+          "title": "Build an LLM Wiki from First Principles",
+          "link": "https://www.oreilly.com/radar/build-an-llm-wiki-from-first-principles/",
+          "excerpt": "The following article was originally published on the Decoding AI Magazine site and is being republished here with the author’s permission. When I was researching harness engineering I asked Claude Code to compare seven large repos: Claude Code’s leaked source, OpenCode, Pi, and a bunch more.…",
+          "source": "O'Reilly Radar",
+          "date": "Dec 02",
+          "image": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Build-an-LLM-Wiki-from-first-pricipals-image-provided-by-author-160x160.png",
+          "icon": null,
+          "domain": "oreilly.com",
+          "hn": null,
+          "score": 4.202,
+          "coverage": 1
+        },
+        {
+          "title": "Threads HTTP API",
+          "link": "https://ampcode.com/news/thread-creation-api",
+          "excerpt": "You can now create Amp orb threads, read agent responses, and post follow-up messages through the HTTP API. This makes it easy for any automated system to delegate work to Amp: Investigate alerts. An error tracker or paging webhook starts a thread for each critical alert. Fix CI failures. When CI…",
+          "source": "Amp",
+          "date": "Dec 02",
+          "image": "https://static.ampcode.com/news/thread-creation-api-service-account-token-light.avif",
+          "icon": null,
+          "domain": "ampcode.com",
+          "hn": null,
+          "score": 1.712,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Beyond the Book: Mapping Experiences, Third Edition",
+          "link": "https://www.oreilly.com/radar/beyond-the-book-mapping-experiences-third-edition/",
+          "excerpt": "Customer journey maps give teams a shared view of problems they need to solve, and Jim Kalbach wrote the book on planning, creating, and using them. Mapping Experiences has just been rereleased in an updated third edition, so Jim sat down with host Vicki Reyzelman on Beyond the Book to talk about…",
+          "source": "O'Reilly Radar",
+          "date": "Dec 02",
+          "image": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/USE_THIS_beyond-the-book-radar-1600x840-copy-160x160.png",
+          "icon": null,
+          "domain": "oreilly.com",
+          "hn": null,
+          "score": 0.777,
+          "coverage": 1
+        },
+        {
+          "title": "Build an agent that opens a PR whenever your docs drift",
+          "link": "https://tessl.io/blog/build-an-agent-that-opens-a-pr-whenever-your-docs-drift",
+          "excerpt": "TL;DR: In Part 1, you built a check: a test and a Tessl verifier that run on every change to a CLI's docs. In this post, you'll write the loop itself: a skill that compares the docs with the code,...",
+          "source": "Tessl",
+          "date": "Dec 02",
+          "image": "https://cdn.sanity.io/images/ojuglg5y/production/f01de85524b9749aaed2935eb76fa0781bc2c90a-3840x2160.png?w=450",
+          "icon": null,
+          "domain": "tessl.io",
+          "hn": null,
+          "score": 0.632,
+          "coverage": 1
+        },
+        {
+          "title": "Anthropic's cryptography papers: Separating the breakthrough from the panic",
+          "link": "https://www.thoughtworks.com/insights/blog/security/anthropic-cryptography-papers-breakthrough-panic",
+          "excerpt": "Anthropic's cryptography papers: Separating the breakthrough from the panic",
+          "source": "Thoughtworks",
+          "date": "Dec 02",
+          "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/abstract/insights/blog/abs_blogs_038.jpg",
+          "icon": null,
+          "domain": "thoughtworks.com",
+          "hn": null,
+          "score": 0.411,
+          "coverage": 1
+        },
+        {
+          "title": "When will the best model stop being the best?",
+          "link": "https://www.thoughtworks.com/insights/blog/generative-ai/when-will-the-best-model-stop-being-the-best-",
+          "excerpt": "When will the best model stop being the best?",
+          "source": "Thoughtworks",
+          "date": "Dec 02",
+          "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/abstract/insights/blog/abs_blogs_049.jpg",
+          "icon": null,
+          "domain": "thoughtworks.com",
+          "hn": null,
+          "score": 0.411,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Leadership",
+      "cards": [
+        {
+          "title": "AWS re:Invent, Structural Security, Containing Agents",
+          "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+          "excerpt": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+          "source": "Stratechery by Ben Thompson",
+          "date": "Dec 02",
+          "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9zdHJhdGVjaGVyeS5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMThcLzAzXC9jcm9wcGVkLWFuZHJvaWQtY2hyb21lLTUxMng1MTItMS5wbmc_Zml0PTUxMiUyQzUxMiZzc2w9MSIsInR4dCI6IlN0cmF0ZWNoZXJ5IGJ5IEJlbiBUaG9tcHNvbiIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxODgwNDM0MTV9.5VWck4PcKPWCTPe_HVznn3n3xsgn-G0b3d2OeiNNC7cMQ",
+          "icon": "https://i0.wp.com/stratechery.com/wp-content/uploads/2018/03/cropped-android-chrome-512x512-1.png?fit=180%2C180&ssl=1",
+          "domain": "stratechery.com",
+          "hn": null,
+          "score": 2.937,
+          "coverage": 1
+        },
+        {
+          "title": "The Quiver",
+          "link": "https://randsinrepose.com/archives/the-quiver/",
+          "excerpt": "For me, by far, the hardest part of writing a book is not the writing, but the process of editing, organizing, and other production tasks. As a human who is vastly more interested in getting lost in the poetry, I’ve heavily relied on others to do what I consider to be the boring work. Two… more",
+          "source": "Rands in Repose",
+          "date": "Dec 02",
+          "image": "https://randsinrepose.com/wp-content/uploads/2026/12/the-quiver-managing-humans-fifth-edition-1024x574.png",
+          "icon": null,
+          "domain": "randsinrepose.com",
+          "hn": null,
+          "score": 1.034,
+          "coverage": 1
+        },
+        {
+          "title": "A Riveting Full-Length Movie About… the Weather",
+          "link": "https://www.youtube.com/watch?v=zdM4tdLQBg0",
+          "excerpt": "Speaking of weather. I saw and quickly ignored this trailer for the movie Pressure. They led with Brendan Fraser as Ike, which made no sense to me. Much later, on a plane, I hit play and was quickly immersed in an angle on D-Day I’d never considered… the weather. Two things to know about this…",
+          "source": "Rands in Repose",
+          "date": "Dec 02",
+          "image": "https://randsinrepose.com/wp-content/uploads/2026/12/link-card-pressure-official-trailer-hd-only-in-theaters-may-29-1024x576.jpg",
+          "icon": null,
+          "domain": "youtube.com",
+          "hn": null,
+          "score": 0.748,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "The AI value gap: Adoption everywhere, value still emerging",
+          "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging",
+          "excerpt": "AI adoption is widespread, but its impact has yet to appear in most companies’ earnings. Closing that gap requires more than deploying new technology: organizations need to rethink how they operate to convert AI investments into measurable, lasting value.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 02",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 2.053,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Agent Identity & Authorization",
+      "cards": [
+        {
+          "title": "How Confidential Agents can help you achieve continuous compliance",
+          "link": "https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/",
+          "excerpt": "Agents can help turn compliance regulation reviews and background checks into operational reality. They can help slash auditing costs and accelerate time-to-market, but they also introduce a security paradox: How do you trust an agent with sensitive data without exposing it to the host…",
+          "source": "Security & Identity",
+          "date": "Dec 02",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Security__Identity.max-2500x2500.jpg",
+          "icon": "https://www.gstatic.com/cgc/supercloud_favicon.ico",
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 6.519,
+          "coverage": 1
+        },
+        {
+          "title": "Choosing the Right Auth0 Plan for Production Security",
+          "link": "https://auth0.com/blog/selecting-right-auth0-plan-for-production-security/",
+          "excerpt": "Why teams move to the Auth0 Essentials or Professional tiers for observability, threat protection, and AI agent security, not just more monthly active users.",
+          "source": "Auth0 Blog",
+          "date": "Dec 02",
+          "image": "https://images.ctfassets.net/23aumh6u8s0i/1a2DytePGpyI6pL2oJrIB9/b13aeac9e31c5a9cca287db09ff0ca8c/ProductionSecurity.png",
+          "icon": null,
+          "domain": "auth0.com",
+          "hn": null,
+          "score": 3.518,
+          "coverage": 1
+        },
+        {
+          "title": "Cerbos named in the Example Technologies of Authorization Management Platforms in the Gartner® Reference Architecture Brief: Customer Identity and Access Management",
+          "link": "https://cerbos.dev/blog/cerbos-authorization-management-platform-in-gartner-reference-architecture-brief-ciam",
+          "excerpt": "Cerbos is named in the Example Technologies of Authorization Management Platforms in the Gartner Reference Architecture Brief: Customer Identity and Access Management. How B2B CIAM gives each customer its own roles and permissions, how AI agent authorization keeps agents within the user’s…",
+          "source": "Cerbos",
+          "date": "Dec 02",
+          "image": "https://stylish-appliance-1c1cc1c30d.media.strapiapp.com/Cerbos_named_in_the_Example_Technologies_of_Authorization_Management_Platforms_in_the_Gartner_Reference_Architecture_Brief_Customer_Identity_and_Access_Management_1_3ed9eb5b9f.png",
+          "icon": null,
+          "domain": "cerbos.dev",
+          "hn": null,
+          "score": 3.099,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Why Workato wraps agents in deterministic workflows",
+          "link": "https://workos.com/blog/workato-deterministic-workflows-for-agents",
+          "excerpt": "Chris Miller of Workato on model routing, token cost accounting, MCP tools built around intent, and scoping a shared connection down per agent workflow.",
+          "source": "WorkOS Blog",
+          "date": "Dec 02",
+          "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/6b0f60aed980a391a5f48900_workato-deterministic-workflows-for-agents-og.webp",
+          "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
+          "domain": "workos.com",
+          "hn": null,
+          "score": 2.226,
+          "coverage": 1
+        },
+        {
+          "title": "How to add authentication to a Remix SaaS app",
+          "link": "https://workos.com/blog/how-to-add-authentication-to-a-remix-saas-app",
+          "excerpt": "Add auth to a Remix or React Router SaaS app with WorkOS AuthKit: sessions, protected routes, organizations, enterprise SSO, and SCIM.",
+          "source": "WorkOS Blog",
+          "date": "Dec 02",
+          "image": "https://images.workoscdn.com/images/a02454e6-6b2d-4774-bd2c-d631136e5b6a.png?auto=format&fit=clip&q=80",
+          "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
+          "domain": "workos.com",
+          "hn": null,
+          "score": 1.642,
+          "coverage": 1
+        },
+        {
+          "title": "Semgrep's Jayson DeLancey on security at the pace of AI",
+          "link": "https://workos.com/blog/semgrep-jayson-delancey-security-at-ai-speed",
+          "excerpt": "Semgrep's Jayson DeLancey on AI-speed vulnerability floods, why code scanning is infrastructure rather than a prompt, and paved roads for internal app builders.",
+          "source": "WorkOS Blog",
+          "date": "Dec 02",
+          "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/6b0fbe9b24489382770f45d7_semgrep-jayson-delancey-security-at-ai-speed-og.webp",
+          "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
+          "domain": "workos.com",
+          "hn": null,
+          "score": 0.403,
+          "coverage": 1
+        },
+        {
+          "title": "Redis built an agent memory stack and ran straight into the identity problem",
+          "link": "https://workos.com/blog/redis-simba-khadder-agent-memory-identity",
+          "excerpt": "Simba Khadder, GM of AI at Redis, on the Iris toolkit, hierarchical agent memory, per-vertical evals, and why agent authorization still has no standard.",
+          "source": "WorkOS Blog",
+          "date": "Dec 02",
+          "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/6b0fbd0b3d6516eb238bc5b0_redis-simba-khadder-agent-memory-identity-og.webp",
+          "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
+          "domain": "workos.com",
+          "hn": null,
+          "score": 0.402,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Secrets & NHI",
+      "cards": [
+        {
+          "title": "Compromised Credentials: How to Find Them Across Your Developer Fleet Before Attackers Do",
+          "link": "https://blog.gitguardian.com/compromised-credentials/",
+          "excerpt": "Compromised credentials usually start as exposed secrets sitting in plaintext on developer laptops. Here is how to tell exposed, leaked, and compromised apart, why each security tool sees only a slice, and how to find and rotate those credentials across your fleet.",
+          "source": "GitGuardian",
+          "date": "Dec 02",
+          "image": "https://storage.ghost.io/c/42/5d/425d266f-cf99-406e-9436-597a19bed011/content/images/2026/12/compromised-credentials-thumbnail-pink-blue.png",
+          "icon": null,
+          "domain": "blog.gitguardian.com",
+          "hn": null,
+          "score": 4.09,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+          "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+          "excerpt": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 02",
+          "image": "https://www.bleepstatic.com/content/posts/2026/12/02/token-security-ai-agents.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 3.147,
+          "coverage": 1
+        },
+        {
+          "title": "CISA Just Warned About Agentic Offensive Frameworks: Here's What It Takes To Run One Safely",
+          "link": "https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/",
+          "excerpt": "CISA warns that attackers are using agentic offensive frameworks to move faster. Learn what it takes to run AI pentests safely, from enforcing scope to validating findings.",
+          "source": "Blog RSS Feed | Snyk",
+          "date": "Dec 02",
+          "image": "https://res.cloudinary.com/snyk/image/upload/v1671633728/wordpress-sync/feature-5FoCS2.jpg",
+          "icon": null,
+          "domain": "snyk.io",
+          "hn": null,
+          "score": 1.506,
+          "coverage": 1
+        },
+        {
+          "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
+          "link": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+          "excerpt": "And seven other orgs likely fell victim to similar attacks, too",
+          "source": "The Register",
+          "date": "Dec 02",
+          "image": "https://image.theregister.com/?imageId=5298454&width=800",
+          "icon": null,
+          "domain": "theregister.com",
+          "hn": null,
+          "score": 3.506,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "pCloud confirms hackers accessed encrypted password vaults",
+          "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+          "excerpt": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 02",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/pcloud.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 2.331,
+          "coverage": 1
+        },
+        {
+          "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
+          "link": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
+          "excerpt": "Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected",
+          "source": "The Register",
+          "date": "Dec 02",
+          "image": "https://image.theregister.com/?imageId=261212&width=800",
+          "icon": null,
+          "domain": "theregister.com",
+          "hn": null,
+          "score": 2.95,
+          "coverage": 1
+        },
+        {
+          "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+          "link": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+          "excerpt": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results.",
+          "source": "SecurityWeek",
+          "date": "Dec 02",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-3.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 1.859,
+          "coverage": 1
+        },
+        {
+          "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+          "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+          "excerpt": "The startup provides a unified platform that secures AI agents across enterprise environments.",
+          "source": "SecurityWeek",
+          "date": "Dec 02",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-1.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 1.836,
+          "coverage": 1
+        },
+        {
+          "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+          "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+          "excerpt": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is…",
+          "source": "The Hacker News",
+          "date": "Dec 02",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOuINx8DBAPgljEtajAfTd2sqi4pPs1zNoWjkL8KvUMekZfVPmv7xexDerY8tkjlbjgWg__jCmbKmFa3EIp5_LeZRQaM-g8xYku5SGVlU4HDV9hVxw3oxcD_tBQAZ3B-OiQamyCTygz1w2EH6MG2qobe6hP_Kru6Wbyey6CseYoZd1UGfSE0SJIUljVUE/s1600/android-patch.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.342,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Platform, Cloud & Reliability",
+      "cards": [
+        {
+          "title": "agento11y: open source safety and observability for local coding agents, by Grafana Labs",
+          "link": "https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs/",
+          "excerpt": "If there was an incident at your company where an agent leaked credentials or took down production, could you immediately confirm the agent wasn’t yours?Could you verify which projects your agent touched, which commands they ran, which tools, skills, or MCP servers they reached for, and what it…",
+          "source": "Grafana Labs blog on Grafana Labs",
+          "date": "Dec 02",
+          "image": "https://a-us.storyblok.com/f/1022730/1280x720/e20d2da8d2/agent011y-oss-meta.png/m/1200x630/filters:format(jpeg):quality(80)/",
+          "icon": "https://grafana.com/favicon.ico?67f0da79a12facce",
+          "domain": "grafana.com",
+          "hn": null,
+          "score": 5.084,
+          "coverage": 1
+        },
+        {
+          "title": "e2e: Runs Agent Test Steps Through Your Own Claude Code or Codex Login over ACP",
+          "link": "https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "e2e, the open-source agentic testing framework formerly called TesterArmy, released version 0.23. It lets developers run agent-driven test steps through existing Claude Code or Codex subscriptions via the Agent Client Protocol. The release also adds BrowserStack real-device support, an e2e doctor…",
+          "source": "InfoQ",
+          "date": "Dec 02",
+          "image": "https://res.infoq.com/news/2026/12/e2e-agent-tests/en/headerimage/generatedHeaderImage-1796216550846.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 4.399,
+          "coverage": 1
+        },
+        {
+          "title": "Announcing Conversational Analytics for Bigtable and Firestore",
+          "link": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
+          "excerpt": "Modern AI workflows demand instant access to operational data. Earlier this year, Google Cloud announced Conversational Analytics in Google Data Cloud, bringing autonomous data agents and natural language exploration to AlloyDB for PostgreSQL, BigQuery, Cloud SQL (MySQL and PostgreSQL), Looker,…",
+          "source": "Cloud Blog",
+          "date": "Dec 02",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_vTGj8me.max-1000x1000.png",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 4.146,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
+          "link": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Cloudflare has published Kitesurf, its Rust-and-WebAssembly browser engine for AI agents, on GitHub under Apache 2.0, three months after promising to. The engine speaks the Chrome DevTools Protocol, runs locally with Wrangler, and deploys to a Workers Paid plan with no authentication of its own.…",
+          "source": "InfoQ",
+          "date": "Dec 02",
+          "image": "https://res.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/en/headerimage/generatedHeaderImage-1795686850225.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 2.788,
+          "coverage": 1
+        },
+        {
+          "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
+          "link": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
+          "excerpt": "At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud…",
+          "source": "Cloud Blog",
+          "date": "Dec 02",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/b1.max-1000x1000.jpg",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 2.6,
+          "coverage": 1
+        },
+        {
+          "title": "AWS helps agents do more with your data",
+          "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+          "excerpt": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.",
+          "source": "AWS News Blog",
+          "date": "Dec 02",
+          "image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/12/02/Blog.png",
+          "icon": "https://a0.awsstatic.com/main/images/site/touch-icon-iphone-114-smile.png",
+          "domain": "aws.amazon.com",
+          "hn": null,
+          "score": 2.537,
+          "coverage": 1
+        },
+        {
+          "title": "How Google Cloud partners build live Gemini demos in under 15 minutes",
+          "link": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/",
+          "excerpt": "Technology evaluations are changing. With the speed at which AI can deliver working prototypes, sellers that demonstrate real results to customers earlier in the sales cycle have an advantage. The open-source demo generator for Gemini helps our partners deliver this, automating custom Google Cloud…",
+          "source": "Cloud Blog",
+          "date": "Dec 02",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Partners.max-2500x2500.jpg",
+          "icon": "https://www.gstatic.com/cgc/supercloud_favicon.ico",
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 2.303,
+          "coverage": 1
+        },
+        {
+          "title": "Lessons Learned from Migrating Unit Tests from XCTest to Swift Testing",
+          "link": "https://www.infoq.com/news/2026/12/xctest-swift-testing-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Depop migrated approximately 10,000 unit tests from XCTest to Swift Testing with partial assistance of coding agents, modernizing its testing infrastructure and substantially reducing CI runtime. By Sergio De Simone",
+          "source": "InfoQ",
+          "date": "Dec 02",
+          "image": "https://res.infoq.com/news/2026/12/xctest-swift-testing-migration/en/headerimage/jetbrains-junie-agent-1796206686447.jpeg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 1.762,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "News & Research",
+      "cards": [
+        {
+          "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+          "link": "https://www.anthropic.com/research/wellbeing-ai-use",
+          "excerpt": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+          "source": "Anthropic Research",
+          "date": "Dec 02",
+          "image": "https://assets.claude.com/88a06e9ee9e95995aae05ded4557170f752e69de.jpg",
+          "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+          "domain": "anthropic.com",
+          "hn": null,
+          "score": 0.308,
+          "coverage": 1
+        },
+        {
+          "title": "After a year of tinkering, my factory is finally running smoothly",
+          "link": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+          "excerpt": "I've been working with software factories every day since I launched Gas Town on January 1st. It was arguably the first software factory in the world. I'm on my sixth factory now, having burned down the previous five. I've spent over half a trillion tokens. And even now there's a lot left to figure…",
+          "source": "twitter.com via Hacker News",
+          "date": "Dec 02",
+          "image": "https://pbs.twimg.com/profile_images/1978335584331632640/ypKkHeVF_400x400.jpg",
+          "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
+          "domain": "twitter.com",
+          "hn": "43 points · 70 comments",
+          "score": 3.742,
+          "coverage": 1
+        },
+        {
+          "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+          "link": "https://therightsmonster.org/",
+          "excerpt": "Reading view of The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood, by Erik Hoel and Anthony Aguirre. Working paper, version 1.0, November 2026.",
+          "source": "therightsmonster.org via Hacker News",
+          "date": "Dec 02",
+          "image": "https://therightsmonster.org/og-image?v=01M8A3P50RMFW6GG2SF73FRT29.01M8A3P5XVQTCF0W8MWQ2F5VAK.png",
+          "icon": "https://therightsmonster.org/_emdash/api/media/file/01M89Y1KPCF8G1MYJPVD2X46MS.01M89Y1N8T3ZQPX212D6YX10HF.png",
+          "domain": "therightsmonster.org",
+          "hn": "32 points · 32 comments",
+          "score": 3.155,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "excerpt": "370 points · 86 comments",
+          "source": "lists.zx2c4.com via Hacker News",
+          "date": "Dec 02",
+          "image": null,
+          "icon": "https://lists.zx2c4.com/favicon.ico",
+          "domain": "lists.zx2c4.com",
+          "hn": "370 points · 86 comments",
+          "score": 4.548,
+          "coverage": 1
+        },
+        {
+          "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+          "link": "https://guitarist.tools",
+          "excerpt": "Free, open-source guitar practice studio with local song track extraction, smart metronome, Guitar Pro-style tab authoring, and Neural Amp Modeling rigs.",
+          "source": "guitarist.tools via Hacker News",
+          "date": "Dec 02",
+          "image": "https://guitarist.tools/screenshots/songs-dark.webp",
+          "icon": "https://guitarist.tools/icon-180.png",
+          "domain": "guitarist.tools",
+          "hn": "59 points · 26 comments",
+          "score": 3.281,
+          "coverage": 1
+        },
+        {
+          "title": "The Uberization of Software",
+          "link": "https://lsrx.net/blog/the-uberization-of-software",
+          "excerpt": "When Uber arrived, total rides exploded while taxi medallion owners and drivers got crushed. AI software factories are running the same economics on software engineering.",
+          "source": "lsrx.net via Hacker News",
+          "date": "Dec 02",
+          "image": "https://lsrx.net/blog/the-uberization-of-software/opengraph-image/the-uberization-of-software?b13c3e6637595ddb",
+          "icon": "https://lsrx.net/favicon.ico",
+          "domain": "lsrx.net",
+          "hn": "31 points · 15 comments",
+          "score": 2.876,
+          "coverage": 1
+        },
+        {
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "excerpt": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
+          "source": "dwarkesh.com via Hacker News",
+          "date": "Dec 02",
+          "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
+          "icon": "https://substackcdn.com/image/fetch/$s_!Dxm3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F2ba3bcc4-643d-4197-98f2-e7439f9ae2d1%2Fapple-touch-icon-57x57.png",
+          "domain": "dwarkesh.com",
+          "hn": "463 points · 301 comments",
+          "score": 4.598,
+          "coverage": 1
+        },
+        {
+          "title": "OpenSSH Post-Quantum Cryptography",
+          "link": "https://www.openssh.org/pq.html",
+          "excerpt": "OpenSSH post quantum cryptography",
+          "source": "openssh.org via Hacker News",
+          "date": "Dec 02",
+          "image": null,
+          "icon": "https://www.openssh.org/favicon.ico",
+          "domain": "openssh.org",
+          "hn": "168 points · 14 comments",
+          "score": 3.54,
+          "coverage": 1
+        }
+      ]
+    }
+  ]
+}
