@@ -1,21 +1,31 @@
 {
   "date": "2026-12-04",
   "lead": {
-    "title": "RevenueBench: An open benchmark for AI agents on revenue work",
-    "link": "https://s46486.pcdn.co/blog/revenuebench-an-open-benchmark-for-ai-agents-on-revenue-work/",
-    "excerpt": "RevenueBench is a public benchmark of how well frontier models perform real revenue work, from forecast cleanup to deal review. Revenue work covers the jobs that move a deal from first contact through renewal, such as preparing for discovery, scoping and pricing a deal, forecasting the quarter,…",
-    "source": "Snorkel AI",
+    "title": "Accelerating the adoption of post-quantum cryptography",
+    "link": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/",
+    "excerpt": "Amazon joined with other leading technology companies to voice support for new guidance from the National Security Agency (NSA) urging companies to adopt post-quantum cryptography (PQC). AWS has been preparing for this transition for more than a decade, and we were among the first companies to…",
+    "source": "AWS Security Blog",
     "date": "Dec 03",
-    "image": "https://s46486.pcdn.co/wp-content/uploads/2026/12/revenuebench-cover-v6.png",
+    "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2024/12/05/main-2841.png",
     "image_credit": null,
-    "section": "AI-Assisted Engineering",
+    "section": "AI Agents & Agent Security",
     "pinned": false,
     "note": null,
     "labels": [
-      "AI-Assisted Engineering",
-      "6h ago"
+      "3 sources",
+      "AI Agents & Agent Security",
+      "under 1h ago"
     ],
-    "also": []
+    "also": [
+      {
+        "name": "schneier.com",
+        "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+      },
+      {
+        "name": "cloud.google.com",
+        "link": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/"
+      }
+    ]
   },
   "pulse": [
     {
@@ -25,7 +35,7 @@
       "link_domain": "blog.cloudflare.com",
       "source": "Hacker News",
       "domain": "blog.cloudflare.com",
-      "meta": "Hacker News · 773 points · 411 comments · 14h ago",
+      "meta": "Hacker News · 784 points · 415 comments · 15h ago",
       "also": [],
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
       "icon": "https://blog.cloudflare.com/favicon.ico"
@@ -37,34 +47,10 @@
       "link_domain": "ai-killchain.airwars.org",
       "source": "Hacker News",
       "domain": "ai-killchain.airwars.org",
-      "meta": "Hacker News · 534 points · 414 comments · 18h ago",
+      "meta": "Hacker News · 536 points · 417 comments · 19h ago",
       "also": [],
       "image": "https://ai-killchain.airwars.org/images/small-og-image.png",
       "icon": "https://ai-killchain.airwars.org/images/favicon-dark.png"
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "thread": "https://news.ycombinator.com/item?id=50740554",
-      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-      "link_domain": "openai.com",
-      "source": "Hacker News",
-      "domain": "openai.com",
-      "meta": "Hacker News · 464 points · 428 comments · 23h ago",
-      "also": [],
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
-      "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
-    },
-    {
-      "title": "Agent harnesses need their eBPF",
-      "thread": "https://news.ycombinator.com/item?id=50740535",
-      "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-      "link_domain": "ut-infraai.github.io",
-      "source": "Hacker News",
-      "domain": "ut-infraai.github.io",
-      "meta": "Hacker News · 284 points · 83 comments · 23h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://ut-infraai.github.io/assets/images/favicon.svg"
     },
     {
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
@@ -73,7 +59,7 @@
       "link_domain": "eastsidewatch.com",
       "source": "Hacker News",
       "domain": "eastsidewatch.com",
-      "meta": "Hacker News · 231 points · 223 comments · 6h ago",
+      "meta": "Hacker News · 234 points · 226 comments · 7h ago",
       "also": [],
       "image": null,
       "icon": "https://eastsidewatch.com/favicon.svg"
@@ -85,7 +71,7 @@
       "link_domain": "lr0.org",
       "source": "Lobsters",
       "domain": "lr0.org",
-      "meta": "Lobsters · 21 points · 4 comments · 8h ago",
+      "meta": "Lobsters · 23 points · 4 comments · 9h ago",
       "also": [],
       "image": null,
       "icon": "https://lr0.org/favicon.svg"
@@ -97,10 +83,22 @@
       "link_domain": "finance.yahoo.com",
       "source": "Hacker News",
       "domain": "finance.yahoo.com",
-      "meta": "Hacker News · 108 points · 93 comments · 9h ago",
+      "meta": "Hacker News · 109 points · 93 comments · 10h ago",
       "also": [],
       "image": "https://s.yimg.com/lo/mysterio/api/bd22ce00c6a6c4040798007ff6b9cdd7bd78771842d96ad1243c8c5ef6f1bb2a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2026-02%2F5a1de930-028d-11f1-af1f-146963aafdc6",
       "icon": "https://s.yimg.com/cv/apiv2/default/finance/favicon-180x180.png"
+    },
+    {
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "thread": "https://news.ycombinator.com/item?id=50751730",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "link_domain": "bleepingcomputer.com",
+      "source": "Hacker News",
+      "domain": "bleepingcomputer.com",
+      "meta": "Hacker News · 100 points · 46 comments · 7h ago",
+      "also": [],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Linux.jpg",
+      "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png"
     }
   ],
   "always": [
@@ -114,6 +112,19 @@
       "name": "AI-Assisted Engineering",
       "cards": [
         {
+          "title": "RevenueBench: An open benchmark for AI agents on revenue work",
+          "link": "https://s46486.pcdn.co/blog/revenuebench-an-open-benchmark-for-ai-agents-on-revenue-work/",
+          "excerpt": "RevenueBench is a public benchmark of how well frontier models perform real revenue work, from forecast cleanup to deal review. Revenue work covers the jobs that move a deal from first contact through renewal, such as preparing for discovery, scoping and pricing a deal, forecasting the quarter,…",
+          "source": "Snorkel AI",
+          "date": "Dec 03",
+          "image": "https://s46486.pcdn.co/wp-content/uploads/2026/12/revenuebench-cover-v6.png",
+          "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
+          "domain": "s46486.pcdn.co",
+          "hn": null,
+          "score": 6.155,
+          "coverage": 1
+        },
+        {
           "title": "Post-IDE For Humans",
           "link": "https://newsletter.kentbeck.com/p/post-ide-for-humans",
           "excerpt": "Read more",
@@ -123,7 +134,7 @@
           "icon": "https://substackcdn.com/icons/substack/apple-touch-icon.png",
           "domain": "newsletter.kentbeck.com",
           "hn": null,
-          "score": 0.653,
+          "score": 0.628,
           "coverage": 1
         },
         {
@@ -136,9 +147,11 @@
           "icon": "https://sebastianraschka.com/images/favicons/favicon-32x32.png",
           "domain": "sebastianraschka.com",
           "hn": null,
-          "score": 0.604,
+          "score": 0.582,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Paperena: Steering AI Scientists Toward Valid, Trustworthy Research",
           "link": "https://snorkel.ai/blog/paperena-steering-ai-scientists-toward-valid-and-trustworthy-research/",
@@ -149,11 +162,9 @@
           "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
           "domain": "snorkel.ai",
           "hn": null,
-          "score": 0.387,
+          "score": 0.378,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
           "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
@@ -164,7 +175,7 @@
           "icon": null,
           "domain": "research.google",
           "hn": null,
-          "score": 0.653,
+          "score": 0.628,
           "coverage": 1
         },
         {
@@ -177,7 +188,7 @@
           "icon": null,
           "domain": "newsletter.pragmaticengineer.com",
           "hn": null,
-          "score": 0.658,
+          "score": 0.633,
           "coverage": 1
         },
         {
@@ -190,7 +201,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.945,
+          "score": 0.893,
           "coverage": 1
         },
         {
@@ -203,7 +214,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.715,
+          "score": 0.685,
           "coverage": 1
         }
       ]
@@ -221,7 +232,7 @@
           "icon": "https://cdn.metabase.com/images/apple-touch-icon.png",
           "domain": "metabase.com",
           "hn": "11 points · 0 comments",
-          "score": 5.444,
+          "score": 5.24,
           "coverage": 1
         },
         {
@@ -234,7 +245,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.551,
+          "score": 0.534,
           "coverage": 1
         },
         {
@@ -247,7 +258,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.595,
+          "score": 0.575,
           "coverage": 1
         }
       ],
@@ -262,7 +273,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.48,
+          "score": 0.467,
           "coverage": 1
         },
         {
@@ -275,8 +286,8 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 2.799,
-          "coverage": 2
+          "score": 15.469,
+          "coverage": 3
         },
         {
           "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
@@ -288,7 +299,7 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 0.443,
+          "score": 0.429,
           "coverage": 1
         },
         {
@@ -301,7 +312,7 @@
           "icon": null,
           "domain": "sentinelone.com",
           "hn": null,
-          "score": 0.724,
+          "score": 0.687,
           "coverage": 1
         }
       ]
@@ -319,7 +330,7 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 0.549,
+          "score": 0.532,
           "coverage": 1
         },
         {
@@ -332,7 +343,7 @@
           "icon": null,
           "domain": "tessl.io",
           "hn": null,
-          "score": 0.547,
+          "score": 0.53,
           "coverage": 1
         },
         {
@@ -345,7 +356,7 @@
           "icon": null,
           "domain": "ampcode.com",
           "hn": null,
-          "score": 0.382,
+          "score": 0.374,
           "coverage": 1
         }
       ],
@@ -360,7 +371,7 @@
           "icon": null,
           "domain": "ampcode.com",
           "hn": null,
-          "score": 0.382,
+          "score": 0.374,
           "coverage": 1
         }
       ]
@@ -378,7 +389,7 @@
           "icon": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/size/w256h256/2024/06/The-Pragmatic-Engineer-Blog-Publication-Icon--Logo-.png",
           "domain": "blog.pragmaticengineer.com",
           "hn": null,
-          "score": 0.701,
+          "score": 0.673,
           "coverage": 1
         },
         {
@@ -391,7 +402,7 @@
           "icon": null,
           "domain": "youtube.com",
           "hn": null,
-          "score": 0.712,
+          "score": 0.683,
           "coverage": 1
         },
         {
@@ -404,7 +415,7 @@
           "icon": null,
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 0.68,
+          "score": 0.654,
           "coverage": 1
         }
       ],
@@ -419,7 +430,7 @@
           "icon": null,
           "domain": "stratechery.com",
           "hn": null,
-          "score": 0.531,
+          "score": 0.515,
           "coverage": 1
         },
         {
@@ -432,7 +443,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.382,
+          "score": 0.374,
           "coverage": 1
         },
         {
@@ -445,7 +456,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.382,
+          "score": 0.374,
           "coverage": 1
         },
         {
@@ -458,7 +469,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.382,
+          "score": 0.374,
           "coverage": 1
         }
       ]
@@ -476,7 +487,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 3.392,
+          "score": 3.318,
           "coverage": 1
         },
         {
@@ -489,9 +500,24 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 2.57,
+          "score": 2.514,
           "coverage": 1
         },
+        {
+          "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+          "link": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+          "excerpt": "On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need…",
+          "source": "Security & Identity",
+          "date": "Dec 04",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Moving_to_post-quantum_cryptography__hero.max-600x600.jpg",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 15.469,
+          "coverage": 3
+        }
+      ],
+      "more": [
         {
           "title": "OIDF responds to Australia’s CDR FAPI 2.0 consultation",
           "link": "https://openid.net/oidf-responds-to-australias-cdr-fapi-2-0-consultation/",
@@ -502,11 +528,9 @@
           "icon": "https://openid.net/wp-content/uploads/2022/11/favicon_23-300x300.jpg",
           "domain": "openid.net",
           "hn": null,
-          "score": 0.82,
+          "score": 0.782,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "OpenID for Identity Assurance published as an ISO/IEC standard",
           "link": "https://openid.net/openid-for-identity-assurance-published-as-an-iso-iec-standard/",
@@ -517,7 +541,7 @@
           "icon": "https://openid.net/wp-content/uploads/2022/11/favicon_23-300x300.jpg",
           "domain": "openid.net",
           "hn": null,
-          "score": 0.517,
+          "score": 0.502,
           "coverage": 1
         },
         {
@@ -530,7 +554,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.605,
+          "score": 0.58,
           "coverage": 1
         },
         {
@@ -543,7 +567,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.587,
+          "score": 0.563,
           "coverage": 1
         },
         {
@@ -556,20 +580,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.587,
-          "coverage": 1
-        },
-        {
-          "title": "Update on Post-Quantum Cryptography Support in Teleport",
-          "link": "https://goteleport.com/blog/post-quantum-cryptography-support/",
-          "excerpt": "Teleport is aware of recent NSA guidance and joint statements from frontier AI labs encouraging accelerated transition to post-quantum cryptography.",
-          "source": "The Teleport Blog",
-          "date": "Dec 03",
-          "image": "https://goteleport.com/blog/static/og-image.png",
-          "icon": "https://goteleport.com/blog/static/apple.png",
-          "domain": "goteleport.com",
-          "hn": null,
-          "score": 0.306,
+          "score": 0.563,
           "coverage": 1
         }
       ]
@@ -587,7 +598,7 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 3.95,
+          "score": 3.805,
           "coverage": 1
         },
         {
@@ -600,7 +611,7 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 0.612,
+          "score": 0.585,
           "coverage": 1
         }
       ],
@@ -619,7 +630,7 @@
           "icon": "https://www.chainguard.dev/favicon.ico",
           "domain": "chainguard.dev",
           "hn": null,
-          "score": 2.338,
+          "score": 2.287,
           "coverage": 1
         },
         {
@@ -632,7 +643,7 @@
           "icon": "https://nixos.org/apple-touch-icon.png",
           "domain": "nixos.org",
           "hn": null,
-          "score": 2.69,
+          "score": 2.616,
           "coverage": 1
         }
       ],
@@ -651,7 +662,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.345,
+          "score": 3.217,
           "coverage": 1
         },
         {
@@ -664,7 +675,7 @@
           "icon": null,
           "domain": "theregister.com",
           "hn": null,
-          "score": 2.852,
+          "score": 2.745,
           "coverage": 1
         },
         {
@@ -677,7 +688,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 2.216,
+          "score": 2.143,
           "coverage": 1
         }
       ],
@@ -692,7 +703,7 @@
           "icon": "https://checkmarx.com/wp-content/uploads/2026/06/favicon_spring-300x300.webp",
           "domain": "checkmarx.com",
           "hn": null,
-          "score": 1.705,
+          "score": 1.644,
           "coverage": 1
         },
         {
@@ -705,7 +716,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 1.812,
+          "score": 1.735,
           "coverage": 2
         },
         {
@@ -718,7 +729,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.335,
+          "score": 0.322,
           "coverage": 1
         },
         {
@@ -731,7 +742,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.335,
+          "score": 0.322,
           "coverage": 1
         },
         {
@@ -744,7 +755,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.33,
+          "score": 0.317,
           "coverage": 1
         }
       ]
@@ -762,7 +773,7 @@
           "icon": null,
           "domain": "about.gitlab.com",
           "hn": null,
-          "score": 3.297,
+          "score": 3.225,
           "coverage": 1
         },
         {
@@ -775,7 +786,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 3.489,
+          "score": 3.356,
           "coverage": 1
         },
         {
@@ -788,7 +799,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 3.478,
+          "score": 3.335,
           "coverage": 1
         }
       ],
@@ -803,7 +814,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 2.718,
+          "score": 2.629,
           "coverage": 1
         },
         {
@@ -816,7 +827,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 2.025,
+          "score": 1.948,
           "coverage": 1
         },
         {
@@ -829,7 +840,7 @@
           "icon": "https://www.datadoghq.com/favicon.ico",
           "domain": "datadoghq.com",
           "hn": null,
-          "score": 1.147,
+          "score": 1.122,
           "coverage": 1
         },
         {
@@ -872,8 +883,8 @@
           "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
           "icon": "https://drawsolve.com/apple-touch-icon.png",
           "domain": "drawsolve.com",
-          "hn": "147 points · 93 comments",
-          "score": 4.36,
+          "hn": "209 points · 134 comments",
+          "score": 4.34,
           "coverage": 1
         },
         {
@@ -886,7 +897,7 @@
           "icon": null,
           "domain": "theverge.com",
           "hn": null,
-          "score": 2.817,
+          "score": 2.67,
           "coverage": 1
         },
         {
@@ -899,7 +910,7 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 0.287,
+          "score": 0.281,
           "coverage": 1
         }
       ],
@@ -913,8 +924,8 @@
           "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
-          "hn": "109 points · 17 comments",
-          "score": 4.295,
+          "hn": "230 points · 44 comments",
+          "score": 4.577,
           "coverage": 1
         },
         {
@@ -926,8 +937,8 @@
           "image": null,
           "icon": "https://ctlogs.dev/apple-touch-icon.png?v=tiles",
           "domain": "ctlogs.dev",
-          "hn": "11 points · 0 comments",
-          "score": 2.294,
+          "hn": "16 points · 0 comments",
+          "score": 2.391,
           "coverage": 1
         },
         {
@@ -939,8 +950,8 @@
           "image": null,
           "icon": "https://www.latacora.com/images/favicon.png",
           "domain": "latacora.com",
-          "hn": "13 points · 9 comments",
-          "score": 2.653,
+          "hn": "19 points · 9 comments",
+          "score": 2.651,
           "coverage": 1
         },
         {
@@ -952,21 +963,21 @@
           "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
           "icon": "https://claude.com/icon.png",
           "domain": "claude.com",
-          "hn": "70 points · 98 comments",
-          "score": 3.961,
+          "hn": "87 points · 107 comments",
+          "score": 3.83,
           "coverage": 1
         },
         {
           "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
           "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-          "excerpt": "116 points · 325 comments",
+          "excerpt": "131 points · 393 comments",
           "source": "politico.com via Hacker News",
           "date": "Dec 03",
           "image": null,
           "icon": "https://www.politico.com/favicon.ico",
           "domain": "politico.com",
-          "hn": "116 points · 325 comments",
-          "score": 4.256,
+          "hn": "131 points · 393 comments",
+          "score": 4.136,
           "coverage": 1
         }
       ]
