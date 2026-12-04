@@ -1,68 +1,82 @@
 {
   "date": "2026-12-04",
   "lead": {
-    "title": "Accelerating the adoption of post-quantum cryptography",
-    "link": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/",
-    "excerpt": "Amazon joined with other leading technology companies to voice support for new guidance from the National Security Agency (NSA) urging companies to adopt post-quantum cryptography (PQC). AWS has been preparing for this transition for more than a decade, and we were among the first companies to…",
-    "source": "AWS Security Blog",
-    "date": "Dec 03",
-    "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2024/12/05/main-2841.png",
+    "title": "AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder",
+    "link": "https://thenewstack.io/aws-strands-stash-context/",
+    "excerpt": "An AI agent might need just a handful of lines from a document or database to complete a task, yet",
+    "source": "The New Stack",
+    "date": "Dec 04",
+    "image": "https://cdn.thenewstack.io/media/2026/12/cd75125c-bekeen-co-gbthzioybp8-unsplash-1024x768.png",
     "image_credit": null,
-    "section": "AI Agents & Agent Security",
+    "section": "AI-Native SDLC & Software Factories",
     "pinned": false,
     "note": null,
     "labels": [
-      "3 sources",
-      "AI Agents & Agent Security",
-      "6h ago"
+      "AI-Native SDLC & Software Factories",
+      "5h ago"
     ],
-    "also": [
-      {
-        "name": "schneier.com",
-        "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
-      },
-      {
-        "name": "cloud.google.com",
-        "link": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/"
-      }
-    ]
+    "also": []
   },
   "pulse": [
     {
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "thread": "https://news.ycombinator.com/item?id=50744609",
-      "link": "https://blog.cloudflare.com/project-quantum-leap/",
-      "link_domain": "blog.cloudflare.com",
+      "title": "I quit big tech to build with AI",
+      "thread": "https://news.ycombinator.com/item?id=50754860",
+      "link": "https://drawsolve.com/blog/building-with-ai",
+      "link_domain": "drawsolve.com",
       "source": "Hacker News",
-      "domain": "blog.cloudflare.com",
-      "meta": "Hacker News · 801 points · 418 comments · 17h ago",
+      "domain": "drawsolve.com",
+      "meta": "Hacker News · 764 points · 392 comments · 15h ago",
       "also": [],
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
-      "icon": "https://blog.cloudflare.com/favicon.ico"
+      "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
+      "icon": "https://drawsolve.com/apple-touch-icon.png"
     },
     {
-      "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "thread": "https://news.ycombinator.com/item?id=50742477",
-      "link": "https://ai-killchain.airwars.org",
-      "link_domain": "ai-killchain.airwars.org",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "thread": "https://news.ycombinator.com/item?id=50756365",
+      "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "link_domain": "futurism.com",
       "source": "Hacker News",
-      "domain": "ai-killchain.airwars.org",
-      "meta": "Hacker News · 538 points · 422 comments · 21h ago",
+      "domain": "futurism.com",
+      "meta": "Hacker News · 325 points · 293 comments · 12h ago",
       "also": [],
-      "image": "https://ai-killchain.airwars.org/images/small-og-image.png",
-      "icon": "https://ai-killchain.airwars.org/images/favicon-dark.png"
+      "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
+      "icon": "https://futurism.com/wp-content/uploads/2025/09/favicon.png?quality=85&w=180"
     },
     {
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "thread": "https://news.ycombinator.com/item?id=50752383",
-      "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "link_domain": "eastsidewatch.com",
+      "title": "Intellectual Debt After Generative AI",
+      "thread": "https://news.ycombinator.com/item?id=50757517",
+      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "link_domain": "noemamag.com",
       "source": "Hacker News",
-      "domain": "eastsidewatch.com",
-      "meta": "Hacker News · 241 points · 226 comments · 9h ago",
+      "domain": "noemamag.com",
+      "meta": "Hacker News · 312 points · 264 comments · 8h ago",
+      "also": [],
+      "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+      "icon": "https://www.noemamag.com/wp-content/uploads/2020/06/cropped-ms-icon-310x310-1-180x180.png"
+    },
+    {
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "thread": "https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key",
+      "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "link_domain": "blog.hboeck.de",
+      "source": "Lobsters",
+      "domain": "blog.hboeck.de",
+      "meta": "Lobsters · 43 points · 6 comments · 17h ago",
       "also": [],
       "image": null,
-      "icon": "https://eastsidewatch.com/favicon.svg"
+      "icon": "https://blog.hboeck.de/bicon.svg"
+    },
+    {
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "thread": "https://news.ycombinator.com/item?id=50759957",
+      "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "link_domain": "melurna.com",
+      "source": "Hacker News",
+      "domain": "melurna.com",
+      "meta": "Hacker News · 262 points · 81 comments · 3h ago",
+      "also": [],
+      "image": "https://www.melurna.com/cms/wp-content/uploads/2026/12/data-exposure-before-submission.webp",
+      "icon": "https://www.melurna.com/favicon.ico"
     },
     {
       "title": "An interactive reading of the leaked Windows XP source code",
@@ -71,10 +85,22 @@
       "link_domain": "lr0.org",
       "source": "Lobsters",
       "domain": "lr0.org",
-      "meta": "Lobsters · 24 points · 4 comments · 11h ago",
+      "meta": "Lobsters · 39 points · 9 comments · 21h ago",
       "also": [],
       "image": null,
       "icon": "https://lr0.org/favicon.svg"
+    },
+    {
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "thread": "https://news.ycombinator.com/item?id=50752383",
+      "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "link_domain": "eastsidewatch.com",
+      "source": "Hacker News",
+      "domain": "eastsidewatch.com",
+      "meta": "Hacker News · 254 points · 234 comments · 19h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://eastsidewatch.com/favicon.svg"
     },
     {
       "title": "Personal Finance in Claude",
@@ -83,22 +109,22 @@
       "link_domain": "claude.com",
       "source": "Hacker News",
       "domain": "claude.com",
-      "meta": "Hacker News · 127 points · 132 comments · 5h ago",
+      "meta": "Hacker News · 195 points · 192 comments · 15h ago",
       "also": [],
       "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
       "icon": "https://claude.com/icon.png"
     },
     {
-      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-      "thread": "https://news.ycombinator.com/item?id=50749819",
-      "link": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-      "link_domain": "finance.yahoo.com",
+      "title": "Honeypots that hack the hacking agent back",
+      "thread": "https://news.ycombinator.com/item?id=50752625",
+      "link": "https://github.com/NebuSec/ArtexPot",
+      "link_domain": "github.com",
       "source": "Hacker News",
-      "domain": "finance.yahoo.com",
-      "meta": "Hacker News · 110 points · 93 comments · 12h ago",
+      "domain": "github.com",
+      "meta": "Hacker News · 138 points · 40 comments · 18h ago",
       "also": [],
-      "image": "https://s.yimg.com/lo/mysterio/api/bd22ce00c6a6c4040798007ff6b9cdd7bd78771842d96ad1243c8c5ef6f1bb2a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2026-02%2F5a1de930-028d-11f1-af1f-146963aafdc6",
-      "icon": "https://s.yimg.com/cv/apiv2/default/finance/favicon-180x180.png"
+      "image": "https://opengraph.githubassets.com/d507c4a7f2af3ac9570adc0e11fbc8b5fa15a740258e55ecfeef564aa4a33ad9/NebuSec/ArtexPot",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
     },
     {
       "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
@@ -107,7 +133,7 @@
       "link_domain": "bleepingcomputer.com",
       "source": "Hacker News",
       "domain": "bleepingcomputer.com",
-      "meta": "Hacker News · 104 points · 48 comments · 9h ago",
+      "meta": "Hacker News · 114 points · 54 comments · 20h ago",
       "also": [],
       "image": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Linux.jpg",
       "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png"
@@ -133,7 +159,7 @@
           "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
           "domain": "s46486.pcdn.co",
           "hn": null,
-          "score": 5.586,
+          "score": 3.796,
           "coverage": 1
         },
         {
@@ -146,20 +172,20 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 9.173,
+          "score": 5.599,
           "coverage": 1
         },
         {
-          "title": "Post-IDE For Humans",
-          "link": "https://newsletter.kentbeck.com/p/post-ide-for-humans",
-          "excerpt": "Read more",
+          "title": "Human Needs >> Genie Needs",
+          "link": "https://newsletter.kentbeck.com/p/human-needs-genie-needs",
+          "excerpt": "A what-if",
           "source": "Kent Beck",
-          "date": "Dec 03",
-          "image": "https://substackcdn.com/image/fetch/$s_!glPN!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Ftidyfirst.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D1077263058%26version%3D9",
-          "icon": "https://substackcdn.com/icons/substack/apple-touch-icon.png",
+          "date": "Dec 04",
+          "image": "https://substackcdn.com/image/fetch/$s_!twlN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22bdfc6a-5a08-490d-b452-125dd2051b64_938x483.jpeg",
+          "icon": null,
           "domain": "newsletter.kentbeck.com",
           "hn": null,
-          "score": 0.577,
+          "score": 1.022,
           "coverage": 1
         }
       ],
@@ -174,7 +200,33 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 5.566,
+          "score": 3.619,
+          "coverage": 1
+        },
+        {
+          "title": "Post-IDE For Humans",
+          "link": "https://newsletter.kentbeck.com/p/post-ide-for-humans",
+          "excerpt": "Read more",
+          "source": "Kent Beck",
+          "date": "Dec 03",
+          "image": "https://substackcdn.com/image/fetch/$s_!glPN!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Ftidyfirst.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D1077263058%26version%3D9",
+          "icon": "https://substackcdn.com/icons/substack/apple-touch-icon.png",
+          "domain": "newsletter.kentbeck.com",
+          "hn": null,
+          "score": 0.41,
+          "coverage": 1
+        },
+        {
+          "title": "Good morning, Qwen4! What a week!",
+          "link": "https://sebastianraschka.com/blog/2026/good-morning-qwen4.html",
+          "excerpt": "Qwen4-35B-A3B combines Gated DeltaNet with Qwen Sparse Attention. In my DGX Spark test, it generated tokens 4.8x as fast as Qwen3.8-27B.",
+          "source": "Sebastian Raschka",
+          "date": "Dec 04",
+          "image": "https://sebastianraschka.com/images/blog/2026/good-morning-qwen4/qwen4-architecture-and-benchmarks.webp",
+          "icon": "https://sebastianraschka.com/images/favicons/favicon-32x32.png",
+          "domain": "sebastianraschka.com",
+          "hn": null,
+          "score": 1.141,
           "coverage": 1
         },
         {
@@ -187,7 +239,7 @@
           "icon": "https://sebastianraschka.com/images/favicons/favicon-32x32.png",
           "domain": "sebastianraschka.com",
           "hn": null,
-          "score": 0.539,
+          "score": 0.39,
           "coverage": 1
         },
         {
@@ -200,33 +252,7 @@
           "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
           "domain": "snorkel.ai",
           "hn": null,
-          "score": 0.359,
-          "coverage": 1
-        },
-        {
-          "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-          "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-          "excerpt": "Generative AI",
-          "source": "Google Research",
-          "date": "Dec 03",
-          "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png",
-          "icon": null,
-          "domain": "research.google",
-          "hn": null,
-          "score": 0.578,
-          "coverage": 1
-        },
-        {
-          "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
-          "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
-          "excerpt": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
-          "source": "The Pragmatic Engineer",
-          "date": "Dec 03",
-          "image": "https://substackcdn.com/image/fetch/$s_!LTaV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54ffc450-435d-46ab-b037-491aa96b2864_1084x394.png",
-          "icon": null,
-          "domain": "newsletter.pragmaticengineer.com",
-          "hn": null,
-          "score": 0.582,
+          "score": 0.286,
           "coverage": 1
         }
       ]
@@ -234,19 +260,6 @@
     {
       "name": "AI Agents & Agent Security",
       "cards": [
-        {
-          "title": "Rebuilding the Metabase MCP server: lessons for MCP tool design",
-          "link": "https://www.metabase.com/blog/mcp-tool-design-lessons",
-          "excerpt": "Building an MCP server? Learn from our rebuild of the Metabase MCP server: fewer tools, edits instead of rewrites, and errors that tell the model how to fix them.",
-          "source": "metabase.com via Hacker News",
-          "date": "Dec 03",
-          "image": "https://cdn.metabase.com/images/mcp-server-v2.webp",
-          "icon": "https://cdn.metabase.com/images/apple-touch-icon.png",
-          "domain": "metabase.com",
-          "hn": "11 points · 0 comments",
-          "score": 4.828,
-          "coverage": 1
-        },
         {
           "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
           "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
@@ -257,7 +270,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 4.503,
+          "score": 2.549,
           "coverage": 1
         },
         {
@@ -270,7 +283,20 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.867,
+          "score": 0.499,
+          "coverage": 1
+        },
+        {
+          "title": "Expanding AI access for California’s public servants",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "source": "OpenAI News",
+          "date": "Dec 04",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+          "domain": "openai.com",
+          "hn": null,
+          "score": 1.217,
           "coverage": 1
         }
       ],
@@ -285,7 +311,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.498,
+          "score": 0.372,
           "coverage": 1
         },
         {
@@ -298,7 +324,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.534,
+          "score": 0.391,
           "coverage": 1
         },
         {
@@ -311,7 +337,20 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.44,
+          "score": 0.338,
+          "coverage": 1
+        },
+        {
+          "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+          "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+          "excerpt": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: “SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals…",
+          "source": "Schneier on Security",
+          "date": "Dec 04",
+          "image": null,
+          "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
+          "domain": "schneier.com",
+          "hn": null,
+          "score": 0.737,
           "coverage": 1
         },
         {
@@ -324,27 +363,27 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 10.719,
+          "score": 6.864,
           "coverage": 3
-        },
-        {
-          "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
-          "link": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
-          "excerpt": "We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government’s position has essentially been that it would neither confirm nor deny whether it issued Apple with a Technical Capability Notice (TCN). These are secret orders issued under Section 253…",
-          "source": "Schneier on Security",
-          "date": "Dec 03",
-          "image": null,
-          "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
-          "domain": "schneier.com",
-          "hn": null,
-          "score": 0.4,
-          "coverage": 1
         }
       ]
     },
     {
       "name": "AI-Native SDLC & Software Factories",
       "cards": [
+        {
+          "title": "Matching a Frontier Model at 7% of the Inference Cost",
+          "link": "https://www.oreilly.com/radar/matching-a-frontier-model-at-7-of-the-inference-cost/",
+          "excerpt": "On Sierra’s τ³-Banking benchmark, we matched GPT-6.1 Sol’s task success rate at 7% of its inference cost at our low-budget setting. At our medium-budget setting, we matched Astra’s score at 16% of the cost. At our highest-budget setting, we beat GPT-6 Astra’s score by 27% at one third of the cost.…",
+          "source": "O'Reilly Radar",
+          "date": "Dec 04",
+          "image": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Making-a-frontier-model-at-7-percent-of-the-inference-cost-160x160.png",
+          "icon": null,
+          "domain": "oreilly.com",
+          "hn": null,
+          "score": 0.914,
+          "coverage": 1
+        },
         {
           "title": "The Scaffolding Under the Speed",
           "link": "https://www.oreilly.com/radar/the-scaffolding-under-the-speed/",
@@ -355,7 +394,7 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 0.497,
+          "score": 0.371,
           "coverage": 1
         },
         {
@@ -368,9 +407,11 @@
           "icon": null,
           "domain": "tessl.io",
           "hn": null,
-          "score": 0.495,
+          "score": 0.37,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Hot-Swappable Orbs",
           "link": "https://ampcode.com/news/orb-cleanup",
@@ -381,11 +422,9 @@
           "icon": null,
           "domain": "ampcode.com",
           "hn": null,
-          "score": 0.356,
+          "score": 0.287,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Web Use in Orbs",
           "link": "https://ampcode.com/news/web-use-in-orbs",
@@ -396,7 +435,33 @@
           "icon": null,
           "domain": "ampcode.com",
           "hn": null,
-          "score": 0.356,
+          "score": 0.287,
+          "coverage": 1
+        },
+        {
+          "title": "From XConf organizer to AI speaker: Shaping technology that matters",
+          "link": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/i-used-to-organize-xconf-then-i-took-the-stage-to-talk-about-ai",
+          "excerpt": "From XConf organizer to AI speaker: Shaping technology that matters",
+          "source": "Thoughtworks",
+          "date": "Dec 04",
+          "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/abstract/insights/blog/abs_blogs_054.jpg",
+          "icon": null,
+          "domain": "thoughtworks.com",
+          "hn": null,
+          "score": 0.53,
+          "coverage": 1
+        },
+        {
+          "title": "From Ecuador to India: Katherine's journey as a TWU trainer",
+          "link": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/from-ecuador-to-india-katherines-journey-as-a-twu-trainer",
+          "excerpt": "From Ecuador to India: Katherine's journey as a TWU trainer",
+          "source": "Thoughtworks",
+          "date": "Dec 04",
+          "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/abstract/insights/blog/abs_blogs_038.jpg",
+          "icon": null,
+          "domain": "thoughtworks.com",
+          "hn": null,
+          "score": 0.53,
           "coverage": 1
         }
       ]
@@ -414,7 +479,20 @@
           "icon": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/size/w256h256/2024/06/The-Pragmatic-Engineer-Blog-Publication-Icon--Logo-.png",
           "domain": "blog.pragmaticengineer.com",
           "hn": null,
-          "score": 0.618,
+          "score": 0.435,
+          "coverage": 1
+        },
+        {
+          "title": "No! Pablo Julio!",
+          "link": "https://randsinrepose.com/archives/no-pablo-julio/",
+          "excerpt": "True GTA6 story — I was looking for cars to steal for Randy in Capri. Opened a garage, and there was a sweet ride AS WELL as a cute little French Bulldog whom I will call Pablo Julio. His barking loudly, but was quickly handled by treats and praise. He wandered off happy. Back to… more",
+          "source": "Rands in Repose",
+          "date": "Dec 04",
+          "image": "https://randsinrepose.com/wp-content/uploads/2026/12/gta6-french-bulldog-1024x512.jpg",
+          "icon": null,
+          "domain": "randsinrepose.com",
+          "hn": null,
+          "score": 1.211,
           "coverage": 1
         },
         {
@@ -427,9 +505,11 @@
           "icon": null,
           "domain": "youtube.com",
           "hn": null,
-          "score": 0.626,
+          "score": 0.439,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "The Destiny Conclusion",
           "link": "https://randsinrepose.com/archives/the-destiny-conclusion/",
@@ -440,11 +520,22 @@
           "icon": null,
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 0.602,
+          "score": 0.427,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
+        {
+          "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+          "link": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+          "excerpt": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+          "source": "Stratechery by Ben Thompson",
+          "date": "Dec 04",
+          "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/20261203_sharptech-303-JM-Edit_14_28_50_05-scaled.jpeg?fit=1200%2C675&ssl=1",
+          "icon": "https://i0.wp.com/stratechery.com/wp-content/uploads/2018/03/cropped-android-chrome-512x512-1.png?fit=180%2C180&ssl=1",
+          "domain": "stratechery.com",
+          "hn": null,
+          "score": 0.896,
+          "coverage": 1
+        },
         {
           "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
           "link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
@@ -455,46 +546,33 @@
           "icon": null,
           "domain": "stratechery.com",
           "hn": null,
-          "score": 0.482,
+          "score": 0.363,
           "coverage": 1
         },
         {
-          "title": "Not too big or too small: The Goldilocks level for rewiring government",
-          "link": "https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government",
-          "excerpt": "The key to scaling government digital transformations may lie in choosing the right unit of change: end-to-end domains rather than individual use cases or entire agencies.",
+          "title": "Heeding the call to serve: An interview with Doug Beck",
+          "link": "https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck",
+          "excerpt": "The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s fundamental questions, and how collaboration can shape America’s future.",
           "source": "McKinsey Insights & Publications",
-          "date": "Dec 03",
+          "date": "Dec 04",
           "image": null,
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.356,
+          "score": 0.53,
           "coverage": 1
         },
         {
-          "title": "AI is changing the way consumers shop. Are CMOs ready?",
-          "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
-          "excerpt": "The era of campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing functions have rebuilt their work to keep pace. Five capabilities can help CMOs close the gap.",
+          "title": "Author Talks: Why broken hierarchies are so hard to fix",
+          "link": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-why-broken-hierarchies-are-so-hard-to-fix",
+          "excerpt": "Hierarchies can help organizations thrive—or leave employees competing for power and recognition. Stanford professor Nir Halevy explores what separates healthy hierarchies from harmful ones.",
           "source": "McKinsey Insights & Publications",
-          "date": "Dec 03",
+          "date": "Dec 04",
           "image": null,
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.356,
-          "coverage": 1
-        },
-        {
-          "title": "Insurance’s moonshot: Automated, end-to-end claims processing",
-          "link": "https://www.mckinsey.com/industries/financial-services/our-insights/insurances-moonshot-automated-end-to-end-claims-processing",
-          "excerpt": "Assured CEO and Cofounder Justin Lewis-Weber weighs in on how AI could move the efficient frontier in claims and achieve a goal long thought to be impossible.",
-          "source": "McKinsey Insights & Publications",
-          "date": "Dec 03",
-          "image": null,
-          "icon": "https://www.mckinsey.com/favicon.ico",
-          "domain": "mckinsey.com",
-          "hn": null,
-          "score": 0.356,
+          "score": 0.53,
           "coverage": 1
         }
       ]
@@ -512,7 +590,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 3.16,
+          "score": 2.543,
           "coverage": 1
         },
         {
@@ -525,7 +603,35 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 2.394,
+          "score": 1.927,
+          "coverage": 1
+        },
+        {
+          "title": "Sentry burned its CMS down and handed marketing a coding agent",
+          "link": "https://workos.com/blog/sentry-burned-its-cms-down",
+          "excerpt": "Sentry's VP of Marketing on deleting the CMS, shipping internal tools without engineers, and why coding agents now decide which products developers adopt.",
+          "source": "WorkOS Blog",
+          "date": "Dec 03",
+          "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/6b11fe8d195d284c01cbba13_sentry-burned-its-cms-down-og.webp",
+          "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
+          "domain": "workos.com",
+          "hn": null,
+          "score": 3.207,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Itamar Friedman on reviewing work packages instead of pull requests",
+          "link": "https://workos.com/blog/itamar-friedman-qodo-software-factory-reinvent-2026",
+          "excerpt": "Qodo's Itamar Friedman on agent-first code review, why the pull request stops being the review unit, and what an L4 software factory needs before lights-on.",
+          "source": "WorkOS Blog",
+          "date": "Dec 03",
+          "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/6b11ee59229d31f067c18ec5_itamar-friedman-qodo-software-factory-reinvent-2026-og.webp",
+          "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
+          "domain": "workos.com",
+          "hn": null,
+          "score": 2.488,
           "coverage": 1
         },
         {
@@ -538,11 +644,9 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 10.719,
+          "score": 6.864,
           "coverage": 3
-        }
-      ],
-      "more": [
+        },
         {
           "title": "OIDF responds to Australia’s CDR FAPI 2.0 consultation",
           "link": "https://openid.net/oidf-responds-to-australias-cdr-fapi-2-0-consultation/",
@@ -553,7 +657,7 @@
           "icon": "https://openid.net/wp-content/uploads/2022/11/favicon_23-300x300.jpg",
           "domain": "openid.net",
           "hn": null,
-          "score": 0.708,
+          "score": 0.478,
           "coverage": 1
         },
         {
@@ -566,46 +670,20 @@
           "icon": "https://openid.net/wp-content/uploads/2022/11/favicon_23-300x300.jpg",
           "domain": "openid.net",
           "hn": null,
-          "score": 0.47,
+          "score": 0.356,
           "coverage": 1
         },
         {
-          "title": "Digital native is not AI native",
-          "link": "https://workos.com/blog/digital-native-is-not-ai-native",
-          "excerpt": "Supabase's Brad Gyger on agent-written support tickets, the non-developer builder, and why a 15-minute pairing session beats a half-hour discovery call.",
+          "title": "At Resolve AI, the agents are on call and the engineers are not",
+          "link": "https://workos.com/blog/resolve-ai-agents-on-call-mayank-agarwal",
+          "excerpt": "Mayank Agarwal of Resolve AI on agents taking the page, a flat engineering org with more agents than people, and why delegating production needs real identity.",
           "source": "WorkOS Blog",
           "date": "Dec 03",
-          "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/6b11c1caa324749d6eecc42e_digital-native-is-not-ai-native-og.webp",
+          "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/6b11fc2050e17d3fda640c20_resolve-ai-agents-on-call-mayank-agarwal-og.webp",
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.528,
-          "coverage": 1
-        },
-        {
-          "title": "A bot built Cognition's Android app in 44 days",
-          "link": "https://workos.com/blog/cognition-jeff-wang-agents-reinvent-2026",
-          "excerpt": "Jeff Wang of Cognition on always-on agents, org charts of bots, token budgets, and why enterprise agent adoption stalls on access reviews, not model quality.",
-          "source": "WorkOS Blog",
-          "date": "Dec 03",
-          "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/6b11b916aaa759d5cf46ea73_cognition-jeff-wang-agents-reinvent-2026-og.webp",
-          "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
-          "domain": "workos.com",
-          "hn": null,
-          "score": 0.514,
-          "coverage": 1
-        },
-        {
-          "title": "Cost is why they sign, sovereignty is why they keep",
-          "link": "https://workos.com/blog/cast-ai-laurent-gil-reinvent-2026",
-          "excerpt": "Cast AI's Laurent Gil on routing 95% of coding tokens to open-weight models, sandboxed agents, and measuring engineers by how long they can walk away.",
-          "source": "WorkOS Blog",
-          "date": "Dec 03",
-          "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/6b10cc30d7cac3c09a3883c3_cast-ai-laurent-gil-reinvent-2026-og.webp",
-          "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
-          "domain": "workos.com",
-          "hn": null,
-          "score": 0.514,
+          "score": 0.417,
           "coverage": 1
         }
       ]
@@ -623,7 +701,20 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 3.513,
+          "score": 2.525,
+          "coverage": 1
+        },
+        {
+          "title": "The Accidental AI Insider Threat: How Helpful Agents Create Risk",
+          "link": "https://blog.gitguardian.com/ai-insider-threat/",
+          "excerpt": "Insider threat definitions from CISA, NIST, and CERT turn on access, not intent. AI agents now hold that access. Here is how agents map to accidental, negligent, and collusive insider threats, and how sandboxes, deterministic hooks, and credential hygiene contain them.",
+          "source": "GitGuardian",
+          "date": "Dec 04",
+          "image": "https://storage.ghost.io/c/42/5d/425d266f-cf99-406e-9436-597a19bed011/content/images/2026/12/ai-insider-threat-thumbnail-blue-v3.png",
+          "icon": null,
+          "domain": "blog.gitguardian.com",
+          "hn": null,
+          "score": 5.495,
           "coverage": 1
         },
         {
@@ -636,7 +727,7 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 0.533,
+          "score": 0.367,
           "coverage": 1
         }
       ],
@@ -655,7 +746,7 @@
           "icon": "https://www.chainguard.dev/favicon.ico",
           "domain": "chainguard.dev",
           "hn": null,
-          "score": 2.178,
+          "score": 1.753,
           "coverage": 1
         },
         {
@@ -668,7 +759,7 @@
           "icon": "https://nixos.org/apple-touch-icon.png",
           "domain": "nixos.org",
           "hn": null,
-          "score": 2.463,
+          "score": 1.895,
           "coverage": 1
         }
       ],
@@ -678,42 +769,42 @@
       "name": "Security & AppSec",
       "cards": [
         {
-          "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-          "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-          "excerpt": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and…",
+          "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+          "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+          "excerpt": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million.",
+          "source": "SecurityWeek",
+          "date": "Dec 04",
+          "image": "https://www.securityweek.com/wp-content/uploads/2023/10/F5-Vulnerability.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 3.935,
+          "coverage": 1
+        },
+        {
+          "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+          "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+          "excerpt": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the…",
           "source": "The Hacker News",
-          "date": "Dec 03",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPXboQzgJndDBASR9_y_dpp9gVyWZ4H8SymCSkjDVfuS0Oflz5YRkEjrqNewUTt6_K6qNlrFrxxhosUaMCwz_s2wEp4VViPAyyPpi5mjYouV_0YaHGBwRGux7RtUn5hnflQ3hkDKOCZn4odU6fWKdtgFh1PRLi2dgMSwLuOpx4NcJwQZQzZQ3wsQ1Uxwk/s1600/mcp-ai.png",
+          "date": "Dec 04",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg",
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 2.959,
+          "score": 3.617,
           "coverage": 1
         },
         {
-          "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
-          "link": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
-          "excerpt": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real",
-          "source": "The Register",
-          "date": "Dec 03",
-          "image": "https://image.theregister.com/?imageId=5270164&width=800",
-          "icon": null,
-          "domain": "theregister.com",
-          "hn": null,
-          "score": 2.53,
-          "coverage": 1
-        },
-        {
-          "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-          "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-          "excerpt": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+          "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+          "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+          "excerpt": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
           "source": "BleepingComputer",
-          "date": "Dec 03",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/10/19/Microsoft__Copilot.jpg",
+          "date": "Dec 04",
+          "image": "https://www.bleepstatic.com/content/posts/2026/12/03/gendigital-can-you-hack-this.jpg",
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 1.993,
+          "score": 3.05,
           "coverage": 1
         }
       ],
@@ -728,59 +819,59 @@
           "icon": "https://checkmarx.com/wp-content/uploads/2026/06/favicon_spring-300x300.webp",
           "domain": "checkmarx.com",
           "hn": null,
-          "score": 1.521,
+          "score": 1.1,
           "coverage": 1
         },
         {
-          "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-          "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-          "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog,…",
+          "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+          "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+          "excerpt": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned…",
           "source": "The Hacker News",
           "date": "Dec 04",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png",
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.522,
+          "score": 0.442,
           "coverage": 1
         },
         {
-          "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-          "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-          "excerpt": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or…",
+          "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+          "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+          "excerpt": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite…",
           "source": "The Hacker News",
-          "date": "Dec 03",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyzkqit10wnjIYN9r2jj3RvuNP8d3isRXMgr9nPD-ZHV4W_5vCTzlNQkaQsAhR06lHw_YlmKeO0KqY0oGn7DHRFMRo-6CHfN5W__7a-SvOr-c5lvNoRphlpAEyIgqcy3Ba29CZbhwMa5KtaMEDqhd0KmKqb_yITC88XTz5cXPoA8c-l07zKmZ1HXw2_ds/s1600/linux-hack.jpg",
+          "date": "Dec 04",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg",
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 1.583,
-          "coverage": 2
-        },
-        {
-          "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-          "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-          "excerpt": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding…",
-          "source": "The Hacker News",
-          "date": "Dec 03",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhtVfNUl91zB3QEu8A2vK-bLtDmIVSYtumiIGKH2HmMY4albxVGbd4rOYpZ7BTpFHpIylel6YUHN-DcSLJlrLD9a6_LdKPm6qYZ-FbMAGLHJcbeAGli2vE3apXn1xIh5FGtWWyTdNLL3sHLWRsUGnNmykfNnH4mQW2MYJ0DD3PUKBLySs4SugiNAGUBKBX/s1600/threatsday-dec.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 0.296,
+          "score": 0.416,
           "coverage": 1
         },
         {
-          "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-          "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-          "excerpt": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the…",
+          "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+          "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+          "excerpt": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will…",
           "source": "The Hacker News",
-          "date": "Dec 03",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg",
+          "date": "Dec 04",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg",
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.295,
+          "score": 0.392,
+          "coverage": 1
+        },
+        {
+          "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+          "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+          "excerpt": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five…",
+          "source": "The Hacker News",
+          "date": "Dec 04",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.345,
           "coverage": 1
         }
       ]
@@ -798,7 +889,7 @@
           "icon": null,
           "domain": "about.gitlab.com",
           "hn": null,
-          "score": 3.071,
+          "score": 2.472,
           "coverage": 1
         },
         {
@@ -811,7 +902,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 3.088,
+          "score": 2.195,
           "coverage": 1
         },
         {
@@ -824,7 +915,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 3.049,
+          "score": 2.122,
           "coverage": 1
         }
       ],
@@ -839,33 +930,46 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 2.448,
+          "score": 1.812,
           "coverage": 1
         },
         {
-          "title": "How state health agencies can tackle complex workflows with Gemini",
-          "link": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
-          "excerpt": "Walk into any state capital today, and you will hear buzz about what’s possible in the agentic era. Leaders are hearing about new tools, many of which are narrow, single-purpose tools like point solutions for clinical utilization reviews, bespoke contract redlining tools, and specific software for…",
-          "source": "Cloud Blog",
-          "date": "Dec 03",
-          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GettyImages-2187408426.max-600x600.jpg",
+          "title": "CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development",
+          "link": "https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "CircleCI is expanding its Smarter Testing capabilities to help engineering teams reduce CI/CD pipeline times and compute costs as AI coding agents increase the volume of code being produced. By Craig Risi",
+          "source": "InfoQ",
+          "date": "Dec 04",
+          "image": "https://res.infoq.com/news/2026/12/circleci-ai-testing/en/headerimage/generatedHeaderImage-1795533154450.jpg",
           "icon": null,
-          "domain": "cloud.google.com",
+          "domain": "infoq.com",
           "hn": null,
-          "score": 1.792,
+          "score": 4.214,
           "coverage": 1
         },
         {
-          "title": "What we learned by watching Luna and Opus play RollerCoaster Tycoon",
-          "link": "https://www.datadoghq.com/blog/coding-agents-luna-and-opus-play-rollercoaster-tycoon/",
-          "excerpt": "We ran an experiment observing how Luna and Opus approached maximizing RollerCoaster Tycoon game scores. Learn more about what the game showed us about how coding agents reason through quantitative challenges.",
-          "source": "Datadog | The Monitor blog",
-          "date": "Dec 03",
-          "image": "https://web-assets.dd-static.net/42588/1796316441-00-hero_resized.jpg",
-          "icon": "https://www.datadoghq.com/favicon.ico",
-          "domain": "datadoghq.com",
+          "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
+          "link": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent. By Daniel Dominguez",
+          "source": "InfoQ",
+          "date": "Dec 04",
+          "image": "https://res.infoq.com/news/2026/12/aws-greenlight-agents/en/headerimage/generatedHeaderImage-1796312480405.jpg",
+          "icon": null,
+          "domain": "infoq.com",
           "hn": null,
-          "score": 1.069,
+          "score": 3.717,
+          "coverage": 1
+        },
+        {
+          "title": "How to deploy AI Gateway for Duo Agent Platform with Amazon Bedrock",
+          "link": "https://about.gitlab.com/blog/deploy-ai-gateway-duo-agent-platform/",
+          "excerpt": "Organizations choose to self-host GitLab Duo capabilities to give teams an AI adoption path without needing to send model requests or inference to infrastructure they do not control. Running models through Amazon Bedrock lets them use approved AWS-hosted models while maintaining control over their…",
+          "source": "GitLab",
+          "date": "Dec 04",
+          "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1796305062/ke3315cfxk0oopokrvq9.png",
+          "icon": null,
+          "domain": "about.gitlab.com",
+          "hn": null,
+          "score": 2.451,
           "coverage": 1
         },
         {
@@ -880,19 +984,6 @@
           "hn": null,
           "score": 1.411,
           "coverage": 1
-        },
-        {
-          "title": "Bringing Google Antigravity to Your Eclipse IDE!",
-          "link": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-          "excerpt": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like the Compare editor and terminal command buffers to support Java, C/C++, and cloud…",
-          "source": "Google Developers Blog",
-          "date": null,
-          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/antigravity-eclipse-hero-light-di.2e16d0ba.fill-1200x600.png",
-          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
-          "domain": "developers.googleblog.com",
-          "hn": null,
-          "score": 1.411,
-          "coverage": 1
         }
       ]
     },
@@ -900,31 +991,46 @@
       "name": "News & Research",
       "cards": [
         {
-          "title": "I quit big tech to build with AI",
-          "link": "https://drawsolve.com/blog/building-with-ai",
-          "excerpt": "I Quit My Big Tech Job to Build with AI. Here's What I Learned.",
-          "source": "drawsolve.com via Hacker News",
+          "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+          "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "excerpt": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in…",
+          "source": "IEEE Spectrum",
           "date": "Dec 04",
-          "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
-          "icon": "https://drawsolve.com/apple-touch-icon.png",
-          "domain": "drawsolve.com",
-          "hn": "334 points · 194 comments",
-          "score": 4.084,
+          "image": "https://spectrum.ieee.org/media-library/photo-of-giant-ads-for-anthropic-loom-over-people-sitting-on-steps-outside-in-times-square.jpg?id=68770548&width=980",
+          "icon": null,
+          "domain": "spectrum.ieee.org",
+          "hn": null,
+          "score": 5.278,
           "coverage": 1
         },
         {
-          "title": "Silicon Valley, is this your king?",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-          "excerpt": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate…",
+          "title": "The biggest obstacle to runaway AI is paying for compute",
+          "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+          "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+          "source": "TechCrunch",
+          "date": "Dec 04",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800",
+          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+          "domain": "techcrunch.com",
+          "hn": null,
+          "score": 3.315,
+          "coverage": 1
+        },
+        {
+          "title": "Valve’s canceled indie showcase has left some developers scrambling",
+          "link": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+          "excerpt": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game store. \"Next Fest has…",
           "source": "The Verge",
-          "date": "Dec 03",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "date": "Dec 04",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_b932bafa13abb017ca4f82191ab5e56e0377e078.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
           "icon": null,
           "domain": "theverge.com",
           "hn": null,
-          "score": 2.386,
+          "score": 3.315,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Looking back on the 2026 midterms",
           "link": "https://www.anthropic.com/research/2026-midterms",
@@ -935,74 +1041,59 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 0.267,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
-          "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-          "excerpt": "Memtest86+ v9.10 adds support for NUMA on multi-socket / multi-node servers (up to 2x faster!). This release also supports Memory Controller Information on many more older CPUs (pre-Zen and Intel f...",
-          "source": "github.com via Hacker News",
-          "date": "Dec 04",
-          "image": "https://opengraph.githubassets.com/890a644b8b2ac66f28014567bb7bee90729d667631eab4156a1215d473dc0f31/memtest86plus/memtest86plus/releases/tag/v9.10",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "49 points · 0 comments",
-          "score": 3.374,
+          "score": 0.215,
           "coverage": 1
         },
         {
-          "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-          "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-          "excerpt": "OpenAI is struggling to hit a recent fundraising target even after lowering it, as investors continue to be skeptical about its spending.",
-          "source": "futurism.com via Hacker News",
+          "title": "Wax: A User-Friendly Syntax for WebAssembly",
+          "link": "https://tarides.com/blog/2026-11-26-wax/",
+          "excerpt": "Wax is a Rust-like syntax for WebAssembly, with an OCaml toolchain that converts between Wax, WAT and binary Wasm in every direction.",
+          "source": "tarides.com via Hacker News",
           "date": "Dec 04",
-          "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
-          "icon": "https://futurism.com/wp-content/uploads/2025/09/favicon.png?quality=85&w=180",
-          "domain": "futurism.com",
-          "hn": "53 points · 38 comments",
-          "score": 3.8,
+          "image": "https://tarides.com/blog/images/rosetta_stone-1360w.webp",
+          "icon": "https://tarides.com/images/favicon-1360w~e9OkAUVRjaSg5qqtqsW12w.webp",
+          "domain": "tarides.com",
+          "hn": "17 points · 2 comments",
+          "score": 2.859,
           "coverage": 1
         },
         {
-          "title": "Qwen4-35B-A3B",
-          "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "excerpt": "Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face.",
-          "source": "huggingface.co via Hacker News",
+          "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+          "link": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+          "excerpt": "The richest 0.01% of Americans, now about 26,000 people, now hold their largest share of wealth in American history. My @morningjoe-msnow.bsky.social Chart",
+          "source": "bsky.app via Hacker News",
           "date": "Dec 04",
-          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
-          "icon": "https://huggingface.co/favicon.ico",
-          "domain": "huggingface.co",
-          "hn": "417 points · 81 comments",
-          "score": 4.374,
+          "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2siuzncztvvgr47k7e7esvim/bafkreifqcyimfysr6wuctobxgy7onyeoii5adsyhy2f556yeoogsnb6u7y",
+          "icon": "https://web-cdn.bsky.app/static/apple-touch-icon.png",
+          "domain": "bsky.app",
+          "hn": "163 points · 80 comments",
+          "score": 4.557,
           "coverage": 1
         },
         {
-          "title": "Am I a developer or just a good Googler? (2013)",
-          "link": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
-          "excerpt": "I got a very earnest and well-phrased email from a young person overseas ...",
-          "source": "hanselman.com via Hacker News",
-          "date": "Dec 04",
-          "image": "https://www.hanselman.com/blog/content/binary/Windows-Live-Writer/Am-I-really-a-developer-or-just-a-good-g_E2E7/swim_41dc9701-1270-4b74-8f4b-1ad1ed1fc795.jpg",
-          "icon": "https://images.hanselman.com/main/apple-touch-icon.png",
-          "domain": "hanselman.com",
-          "hn": "27 points · 10 comments",
-          "score": 2.695,
-          "coverage": 1
-        },
-        {
-          "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
-          "link": "https://ctlogs.dev/",
-          "excerpt": "Search billions of TLS certificates from every public Certificate Transparency log — by domain, organization, serial or SHA-256. Free JSON API.",
-          "source": "ctlogs.dev via Hacker News",
+          "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "excerpt": "87 points · 58 comments",
+          "source": "theguardian.com via Hacker News",
           "date": "Dec 04",
           "image": null,
-          "icon": "https://ctlogs.dev/apple-touch-icon.png?v=tiles",
-          "domain": "ctlogs.dev",
-          "hn": "24 points · 0 comments",
-          "score": 2.335,
+          "icon": "https://www.theguardian.com/favicon.ico",
+          "domain": "theguardian.com",
+          "hn": "87 points · 58 comments",
+          "score": 3.965,
+          "coverage": 1
+        },
+        {
+          "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+          "excerpt": "296 points · 130 comments",
+          "source": "reddit.com via Hacker News",
+          "date": "Dec 04",
+          "image": null,
+          "icon": "https://www.reddit.com/favicon.ico",
+          "domain": "reddit.com",
+          "hn": "296 points · 130 comments",
+          "score": 4.618,
           "coverage": 1
         }
       ]
