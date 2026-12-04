@@ -14,7 +14,7 @@
     "labels": [
       "3 sources",
       "AI Agents & Agent Security",
-      "5h ago"
+      "6h ago"
     ],
     "also": [
       {
@@ -35,7 +35,7 @@
       "link_domain": "blog.cloudflare.com",
       "source": "Hacker News",
       "domain": "blog.cloudflare.com",
-      "meta": "Hacker News · 798 points · 416 comments · 17h ago",
+      "meta": "Hacker News · 801 points · 418 comments · 17h ago",
       "also": [],
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
       "icon": "https://blog.cloudflare.com/favicon.ico"
@@ -47,10 +47,22 @@
       "link_domain": "ai-killchain.airwars.org",
       "source": "Hacker News",
       "domain": "ai-killchain.airwars.org",
-      "meta": "Hacker News · 538 points · 421 comments · 21h ago",
+      "meta": "Hacker News · 538 points · 422 comments · 21h ago",
       "also": [],
       "image": "https://ai-killchain.airwars.org/images/small-og-image.png",
       "icon": "https://ai-killchain.airwars.org/images/favicon-dark.png"
+    },
+    {
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "thread": "https://news.ycombinator.com/item?id=50752383",
+      "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "link_domain": "eastsidewatch.com",
+      "source": "Hacker News",
+      "domain": "eastsidewatch.com",
+      "meta": "Hacker News · 241 points · 226 comments · 9h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://eastsidewatch.com/favicon.svg"
     },
     {
       "title": "An interactive reading of the leaked Windows XP source code",
@@ -59,7 +71,7 @@
       "link_domain": "lr0.org",
       "source": "Lobsters",
       "domain": "lr0.org",
-      "meta": "Lobsters · 24 points · 4 comments · 10h ago",
+      "meta": "Lobsters · 24 points · 4 comments · 11h ago",
       "also": [],
       "image": null,
       "icon": "https://lr0.org/favicon.svg"
@@ -71,7 +83,7 @@
       "link_domain": "claude.com",
       "source": "Hacker News",
       "domain": "claude.com",
-      "meta": "Hacker News · 119 points · 131 comments · 5h ago",
+      "meta": "Hacker News · 127 points · 132 comments · 5h ago",
       "also": [],
       "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
       "icon": "https://claude.com/icon.png"
@@ -83,7 +95,7 @@
       "link_domain": "finance.yahoo.com",
       "source": "Hacker News",
       "domain": "finance.yahoo.com",
-      "meta": "Hacker News · 110 points · 93 comments · 11h ago",
+      "meta": "Hacker News · 110 points · 93 comments · 12h ago",
       "also": [],
       "image": "https://s.yimg.com/lo/mysterio/api/bd22ce00c6a6c4040798007ff6b9cdd7bd78771842d96ad1243c8c5ef6f1bb2a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2026-02%2F5a1de930-028d-11f1-af1f-146963aafdc6",
       "icon": "https://s.yimg.com/cv/apiv2/default/finance/favicon-180x180.png"
@@ -95,7 +107,7 @@
       "link_domain": "bleepingcomputer.com",
       "source": "Hacker News",
       "domain": "bleepingcomputer.com",
-      "meta": "Hacker News · 102 points · 48 comments · 9h ago",
+      "meta": "Hacker News · 104 points · 48 comments · 9h ago",
       "also": [],
       "image": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Linux.jpg",
       "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png"
@@ -121,7 +133,20 @@
           "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
           "domain": "s46486.pcdn.co",
           "hn": null,
-          "score": 5.731,
+          "score": 5.586,
+          "coverage": 1
+        },
+        {
+          "title": "Escaping the \"large language molasses\" of the agentic web",
+          "link": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
+          "excerpt": "Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge, and device requires more than just GPUs; and why we need to design agentic experiences that don't trap…",
+          "source": "Stack Overflow Blog",
+          "date": "Dec 04",
+          "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format",
+          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+          "domain": "stackoverflow.blog",
+          "hn": null,
+          "score": 9.173,
           "coverage": 1
         },
         {
@@ -134,7 +159,22 @@
           "icon": "https://substackcdn.com/icons/substack/apple-touch-icon.png",
           "domain": "newsletter.kentbeck.com",
           "hn": null,
-          "score": 0.59,
+          "score": 0.577,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Making an AI agent cite a source for every claim",
+          "link": "https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/",
+          "excerpt": "Founded in 2008, Stack Overflow’s public platform is used by nearly everyone who codes to learn, share their knowledge, collaborate, and build their careers.",
+          "source": "Stack Overflow Blog",
+          "date": "Dec 03",
+          "image": null,
+          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+          "domain": "stackoverflow.blog",
+          "hn": null,
+          "score": 5.566,
           "coverage": 1
         },
         {
@@ -147,11 +187,9 @@
           "icon": "https://sebastianraschka.com/images/favicons/favicon-32x32.png",
           "domain": "sebastianraschka.com",
           "hn": null,
-          "score": 0.55,
+          "score": 0.539,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Paperena: Steering AI Scientists Toward Valid, Trustworthy Research",
           "link": "https://snorkel.ai/blog/paperena-steering-ai-scientists-toward-valid-and-trustworthy-research/",
@@ -162,7 +200,7 @@
           "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
           "domain": "snorkel.ai",
           "hn": null,
-          "score": 0.364,
+          "score": 0.359,
           "coverage": 1
         },
         {
@@ -175,7 +213,7 @@
           "icon": null,
           "domain": "research.google",
           "hn": null,
-          "score": 0.591,
+          "score": 0.578,
           "coverage": 1
         },
         {
@@ -188,33 +226,7 @@
           "icon": null,
           "domain": "newsletter.pragmaticengineer.com",
           "hn": null,
-          "score": 0.595,
-          "coverage": 1
-        },
-        {
-          "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-          "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-          "excerpt": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table…",
-          "source": "Simon Willison",
-          "date": "Dec 03",
-          "image": "https://img.youtube.com/vi/i3dfR7xm3iI/maxresdefault.jpg",
-          "icon": "https://simonwillison.net/favicon.ico",
-          "domain": "simonwillison.net",
-          "hn": null,
-          "score": 0.82,
-          "coverage": 1
-        },
-        {
-          "title": "datasette-graphql 3.1a0",
-          "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-          "excerpt": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token.…",
-          "source": "Simon Willison",
-          "date": "Dec 03",
-          "image": null,
-          "icon": "https://simonwillison.net/favicon.ico",
-          "domain": "simonwillison.net",
-          "hn": null,
-          "score": 0.641,
+          "score": 0.582,
           "coverage": 1
         }
       ]
@@ -232,7 +244,7 @@
           "icon": "https://cdn.metabase.com/images/apple-touch-icon.png",
           "domain": "metabase.com",
           "hn": "11 points · 0 comments",
-          "score": 4.934,
+          "score": 4.828,
           "coverage": 1
         },
         {
@@ -245,7 +257,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 4.697,
+          "score": 4.503,
           "coverage": 1
         },
         {
@@ -258,7 +270,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.903,
+          "score": 0.867,
           "coverage": 1
         }
       ],
@@ -273,7 +285,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.507,
+          "score": 0.498,
           "coverage": 1
         },
         {
@@ -286,7 +298,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.544,
+          "score": 0.534,
           "coverage": 1
         },
         {
@@ -299,7 +311,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.447,
+          "score": 0.44,
           "coverage": 1
         },
         {
@@ -312,7 +324,7 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 11.053,
+          "score": 10.719,
           "coverage": 3
         },
         {
@@ -325,7 +337,7 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 0.408,
+          "score": 0.4,
           "coverage": 1
         }
       ]
@@ -343,7 +355,7 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 0.506,
+          "score": 0.497,
           "coverage": 1
         },
         {
@@ -356,7 +368,7 @@
           "icon": null,
           "domain": "tessl.io",
           "hn": null,
-          "score": 0.504,
+          "score": 0.495,
           "coverage": 1
         },
         {
@@ -369,7 +381,7 @@
           "icon": null,
           "domain": "ampcode.com",
           "hn": null,
-          "score": 0.361,
+          "score": 0.356,
           "coverage": 1
         }
       ],
@@ -384,7 +396,7 @@
           "icon": null,
           "domain": "ampcode.com",
           "hn": null,
-          "score": 0.361,
+          "score": 0.356,
           "coverage": 1
         }
       ]
@@ -402,7 +414,7 @@
           "icon": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/size/w256h256/2024/06/The-Pragmatic-Engineer-Blog-Publication-Icon--Logo-.png",
           "domain": "blog.pragmaticengineer.com",
           "hn": null,
-          "score": 0.632,
+          "score": 0.618,
           "coverage": 1
         },
         {
@@ -415,7 +427,7 @@
           "icon": null,
           "domain": "youtube.com",
           "hn": null,
-          "score": 0.641,
+          "score": 0.626,
           "coverage": 1
         },
         {
@@ -428,7 +440,7 @@
           "icon": null,
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 0.615,
+          "score": 0.602,
           "coverage": 1
         }
       ],
@@ -443,7 +455,7 @@
           "icon": null,
           "domain": "stratechery.com",
           "hn": null,
-          "score": 0.491,
+          "score": 0.482,
           "coverage": 1
         },
         {
@@ -456,7 +468,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.361,
+          "score": 0.356,
           "coverage": 1
         },
         {
@@ -469,7 +481,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.361,
+          "score": 0.356,
           "coverage": 1
         },
         {
@@ -482,7 +494,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.361,
+          "score": 0.356,
           "coverage": 1
         }
       ]
@@ -500,7 +512,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 3.202,
+          "score": 3.16,
           "coverage": 1
         },
         {
@@ -513,7 +525,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 2.426,
+          "score": 2.394,
           "coverage": 1
         },
         {
@@ -526,7 +538,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 11.053,
+          "score": 10.719,
           "coverage": 3
         }
       ],
@@ -541,7 +553,7 @@
           "icon": "https://openid.net/wp-content/uploads/2022/11/favicon_23-300x300.jpg",
           "domain": "openid.net",
           "hn": null,
-          "score": 0.727,
+          "score": 0.708,
           "coverage": 1
         },
         {
@@ -554,7 +566,7 @@
           "icon": "https://openid.net/wp-content/uploads/2022/11/favicon_23-300x300.jpg",
           "domain": "openid.net",
           "hn": null,
-          "score": 0.478,
+          "score": 0.47,
           "coverage": 1
         },
         {
@@ -567,7 +579,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.542,
+          "score": 0.528,
           "coverage": 1
         },
         {
@@ -580,7 +592,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.527,
+          "score": 0.514,
           "coverage": 1
         },
         {
@@ -593,7 +605,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.527,
+          "score": 0.514,
           "coverage": 1
         }
       ]
@@ -611,7 +623,7 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 3.589,
+          "score": 3.513,
           "coverage": 1
         },
         {
@@ -624,51 +636,11 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 0.547,
-          "coverage": 1
-        },
-        {
-          "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-          "link": "https://github.com/giovantenne/nixorium",
-          "excerpt": "Manages a multi-PC NixOS lab, optimized for network installation (Netboot) with no internet access and a master PC acting as the local controller. - giovantenne/nixorium",
-          "source": "github.com via Hacker News",
-          "date": "Dec 03",
-          "image": "https://opengraph.githubassets.com/69e2ca3061ad79b5694f2565c16018a4a25037738ff4628150dc0928f58669dd/giovantenne/nixorium",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "135 points · 51 comments",
-          "score": 2.919,
+          "score": 0.533,
           "coverage": 1
         }
       ],
-      "more": [
-        {
-          "title": "Redmond WA Police secretly implemented AI mass surveillance",
-          "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-          "excerpt": "Secretive implementation of the AXON FUSUS real time surveillance center.",
-          "source": "eastsidewatch.com via Hacker News",
-          "date": "Dec 03",
-          "image": null,
-          "icon": "https://eastsidewatch.com/favicon.svg",
-          "domain": "eastsidewatch.com",
-          "hn": "239 points · 226 comments",
-          "score": 4.463,
-          "coverage": 1
-        },
-        {
-          "title": "Leaked: The secret Chat Control 2.0 mandate EU govts are pushing [pdf]",
-          "link": "https://www.patrick-breyer.de/wp-content/uploads/2026/12/wk16388.en26.pdf",
-          "excerpt": "43 points · 1 comments",
-          "source": "patrick-breyer.de via Hacker News",
-          "date": "Dec 03",
-          "image": null,
-          "icon": "https://www.patrick-breyer.de/favicon.ico",
-          "domain": "patrick-breyer.de",
-          "hn": "43 points · 1 comments",
-          "score": 3.913,
-          "coverage": 1
-        }
-      ]
+      "more": []
     },
     {
       "name": "Supply Chain & Builds",
@@ -683,7 +655,7 @@
           "icon": "https://www.chainguard.dev/favicon.ico",
           "domain": "chainguard.dev",
           "hn": null,
-          "score": 2.207,
+          "score": 2.178,
           "coverage": 1
         },
         {
@@ -696,7 +668,7 @@
           "icon": "https://nixos.org/apple-touch-icon.png",
           "domain": "nixos.org",
           "hn": null,
-          "score": 2.503,
+          "score": 2.463,
           "coverage": 1
         }
       ],
@@ -715,7 +687,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.026,
+          "score": 2.959,
           "coverage": 1
         },
         {
@@ -728,7 +700,7 @@
           "icon": null,
           "domain": "theregister.com",
           "hn": null,
-          "score": 2.586,
+          "score": 2.53,
           "coverage": 1
         },
         {
@@ -741,7 +713,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 2.032,
+          "score": 1.993,
           "coverage": 1
         }
       ],
@@ -756,7 +728,7 @@
           "icon": "https://checkmarx.com/wp-content/uploads/2026/06/favicon_spring-300x300.webp",
           "domain": "checkmarx.com",
           "hn": null,
-          "score": 1.553,
+          "score": 1.521,
           "coverage": 1
         },
         {
@@ -769,7 +741,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.544,
+          "score": 0.522,
           "coverage": 1
         },
         {
@@ -782,7 +754,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 1.622,
+          "score": 1.583,
           "coverage": 2
         },
         {
@@ -795,7 +767,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.303,
+          "score": 0.296,
           "coverage": 1
         },
         {
@@ -808,7 +780,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.302,
+          "score": 0.295,
           "coverage": 1
         }
       ]
@@ -826,7 +798,7 @@
           "icon": null,
           "domain": "about.gitlab.com",
           "hn": null,
-          "score": 3.112,
+          "score": 3.071,
           "coverage": 1
         },
         {
@@ -839,7 +811,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 3.157,
+          "score": 3.088,
           "coverage": 1
         },
         {
@@ -852,7 +824,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 3.122,
+          "score": 3.049,
           "coverage": 1
         }
       ],
@@ -867,7 +839,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 2.496,
+          "score": 2.448,
           "coverage": 1
         },
         {
@@ -880,7 +852,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 1.832,
+          "score": 1.792,
           "coverage": 1
         },
         {
@@ -893,7 +865,7 @@
           "icon": "https://www.datadoghq.com/favicon.ico",
           "domain": "datadoghq.com",
           "hn": null,
-          "score": 1.083,
+          "score": 1.069,
           "coverage": 1
         },
         {
@@ -936,8 +908,8 @@
           "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
           "icon": "https://drawsolve.com/apple-touch-icon.png",
           "domain": "drawsolve.com",
-          "hn": "315 points · 186 comments",
-          "score": 4.187,
+          "hn": "334 points · 194 comments",
+          "score": 4.084,
           "coverage": 1
         },
         {
@@ -950,7 +922,7 @@
           "icon": null,
           "domain": "theverge.com",
           "hn": null,
-          "score": 2.458,
+          "score": 2.386,
           "coverage": 1
         },
         {
@@ -963,7 +935,7 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 0.271,
+          "score": 0.267,
           "coverage": 1
         }
       ],
@@ -977,8 +949,8 @@
           "image": "https://opengraph.githubassets.com/890a644b8b2ac66f28014567bb7bee90729d667631eab4156a1215d473dc0f31/memtest86plus/memtest86plus/releases/tag/v9.10",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "36 points · 0 comments",
-          "score": 3.288,
+          "hn": "49 points · 0 comments",
+          "score": 3.374,
           "coverage": 1
         },
         {
@@ -990,8 +962,8 @@
           "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
           "icon": "https://futurism.com/wp-content/uploads/2025/09/favicon.png?quality=85&w=180",
           "domain": "futurism.com",
-          "hn": "26 points · 13 comments",
-          "score": 3.334,
+          "hn": "53 points · 38 comments",
+          "score": 3.8,
           "coverage": 1
         },
         {
@@ -1003,8 +975,8 @@
           "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
-          "hn": "376 points · 75 comments",
-          "score": 4.466,
+          "hn": "417 points · 81 comments",
+          "score": 4.374,
           "coverage": 1
         },
         {
@@ -1016,8 +988,8 @@
           "image": "https://www.hanselman.com/blog/content/binary/Windows-Live-Writer/Am-I-really-a-developer-or-just-a-good-g_E2E7/swim_41dc9701-1270-4b74-8f4b-1ad1ed1fc795.jpg",
           "icon": "https://images.hanselman.com/main/apple-touch-icon.png",
           "domain": "hanselman.com",
-          "hn": "22 points · 7 comments",
-          "score": 2.639,
+          "hn": "27 points · 10 comments",
+          "score": 2.695,
           "coverage": 1
         },
         {
@@ -1029,8 +1001,8 @@
           "image": null,
           "icon": "https://ctlogs.dev/apple-touch-icon.png?v=tiles",
           "domain": "ctlogs.dev",
-          "hn": "23 points · 0 comments",
-          "score": 2.388,
+          "hn": "24 points · 0 comments",
+          "score": 2.335,
           "coverage": 1
         }
       ]
