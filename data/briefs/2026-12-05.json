@@ -1,25 +1,37 @@
 {
   "date": "2026-12-05",
   "lead": {
-    "title": "GitLab named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing",
-    "link": "https://about.gitlab.com/blog/gitlab-gartner-mq-ast-2026/",
-    "excerpt": "For the first time, Gartner has named GitLab a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing. GitLab was evaluated for Ability to Execute and Completeness of Vision.Download the report.This recognition follows GitLab's placement as a Leader in the 2026 Gartner® Magic…",
-    "source": "GitLab",
+    "title": "Docker and the move to post-quantum cryptography",
+    "link": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+    "excerpt": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We agree with the direction, and we are speeding up our own work.",
+    "source": "Docker",
     "date": "Dec 04",
-    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1796399889/lzgyz77ze8jfvtz1jbm0.png",
-    "image_credit": null,
-    "section": "Security & AppSec",
+    "image": "https://image.theregister.com/?imageId=262682&width=800",
+    "image_credit": "The Register",
+    "section": "Agent Identity & Authorization",
     "pinned": false,
     "note": null,
     "labels": [
-      "2 sources",
-      "Security & AppSec",
-      "13h ago"
+      "5 sources",
+      "Agent Identity & Authorization",
+      "4h ago"
     ],
     "also": [
       {
-        "name": "checkmarx.com",
-        "link": "https://checkmarx.com/blog/checkmarx-named-leader-8th-time-2026-gartner-magic-quadrant-ast/"
+        "name": "workos.com",
+        "link": "https://workos.com/blog/workos-and-the-move-to-post-quantum-cryptography"
+      },
+      {
+        "name": "chainguard.dev",
+        "link": "https://www.chainguard.dev/unchained/what-this-weeks-post-quantum-cryptography-news-means-and-what-to-do-next"
+      },
+      {
+        "name": "theregister.com",
+        "link": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463"
+      },
+      {
+        "name": "blog.cr.yp.to",
+        "link": "https://blog.cr.yp.to/20220805-nsa.html"
       }
     ]
   },
@@ -31,10 +43,22 @@
       "link_domain": "an.dywa.ng",
       "source": "Hacker News",
       "domain": "an.dywa.ng",
-      "meta": "Hacker News · 843 points · 586 comments · 14h ago",
+      "meta": "Hacker News · 901 points · 619 comments · 18h ago",
       "also": [],
       "image": null,
       "icon": "https://an.dywa.ng/favicon.png"
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "thread": "https://news.ycombinator.com/item?id=50768834",
+      "link": "https://echo.ls/dots-cwc/",
+      "link_domain": "echo.ls",
+      "source": "Hacker News",
+      "domain": "echo.ls",
+      "meta": "Hacker News · 611 points · 287 comments · 10h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://echo.ls/favicon.svg"
     },
     {
       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
@@ -43,22 +67,10 @@
       "link_domain": "reddit.com",
       "source": "Hacker News",
       "domain": "reddit.com",
-      "meta": "Hacker News · 584 points · 325 comments · 16h ago",
+      "meta": "Hacker News · 602 points · 337 comments · 21h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reddit.com/favicon.ico"
-    },
-    {
-      "title": "Intellectual Debt After Generative AI",
-      "thread": "https://news.ycombinator.com/item?id=50757517",
-      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "link_domain": "noemamag.com",
-      "source": "Hacker News",
-      "domain": "noemamag.com",
-      "meta": "Hacker News · 536 points · 371 comments · 22h ago",
-      "also": [],
-      "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-      "icon": "https://www.noemamag.com/wp-content/uploads/2020/06/cropped-ms-icon-310x310-1-180x180.png"
     },
     {
       "title": "Post-Quantum GitHub SSH",
@@ -67,7 +79,7 @@
       "link_domain": "bauer.codes",
       "source": "Lobsters",
       "domain": "bauer.codes",
-      "meta": "Lobsters · 65 points · 13 comments · 9h ago",
+      "meta": "Lobsters · 80 points · 16 comments · 14h ago",
       "also": [],
       "image": null,
       "icon": "https://bauer.codes/favicon.ico"
@@ -79,7 +91,7 @@
       "link_domain": "spectrum.ieee.org",
       "source": "Hacker News",
       "domain": "spectrum.ieee.org",
-      "meta": "Hacker News · 338 points · 191 comments · 12h ago",
+      "meta": "Hacker News · 370 points · 217 comments · 16h ago",
       "also": [],
       "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
       "icon": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy8yNjU5NjY0OS9vcmlnaW4ucG5nIiwiZXhwaXJlc19hdCI6MTg0ODgxODUwNn0.1LlzHtxZSVXyzapxWjeSrRIRu5qo3CeB8FaWpd2tl_o/img.png?width=192&height=192"
@@ -91,10 +103,22 @@
       "link_domain": "theguardian.com",
       "source": "Hacker News",
       "domain": "theguardian.com",
-      "meta": "Hacker News · 257 points · 147 comments · 16h ago",
+      "meta": "Hacker News · 262 points · 148 comments · 20h ago",
       "also": [],
       "image": null,
       "icon": "https://www.theguardian.com/favicon.ico"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "thread": "https://news.ycombinator.com/item?id=50769342",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "link_domain": "github.com",
+      "source": "Hacker News",
+      "domain": "github.com",
+      "meta": "Hacker News · 201 points · 124 comments · 8h ago",
+      "also": [],
+      "image": "https://opengraph.githubassets.com/b9146c5ab212857018e494c7d57e3f1c0b2c366ac5513d753d6d6f04aa140725/openai/math",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
     },
     {
       "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
@@ -103,7 +127,7 @@
       "link_domain": "newscientist.com",
       "source": "Hacker News",
       "domain": "newscientist.com",
-      "meta": "Hacker News · 138 points · 18 comments · 8h ago",
+      "meta": "Hacker News · 195 points · 33 comments · 12h ago",
       "also": [],
       "image": null,
       "icon": "https://www.newscientist.com/favicon.ico"
@@ -115,7 +139,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 114 points · 43 comments · 10h ago",
+      "meta": "Hacker News · 120 points · 46 comments · 15h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/7571ada0f1cd3e7687649515d8f61b199771122cb25acf4a504a1a1cbaa0cd0a/needlestack/lest-c64",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -132,6 +156,19 @@
       "name": "AI-Assisted Engineering",
       "cards": [
         {
+          "title": "BAIR at NeurIPS 2026",
+          "link": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+          "excerpt": "The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral…",
+          "source": "BAIR",
+          "date": "Dec 04",
+          "image": "https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg",
+          "icon": null,
+          "domain": "bair.berkeley.edu",
+          "hn": null,
+          "score": 4.326,
+          "coverage": 1
+        },
+        {
           "title": "RevenueBench: An open benchmark for AI agents on revenue work",
           "link": "https://snorkel.ai/blog/revenuebench-an-open-benchmark-for-ai-agents-on-revenue-work/",
           "excerpt": "RevenueBench is a public benchmark of how well frontier models perform real revenue work, from forecast cleanup to deal review. Revenue work covers the jobs that move a deal from first contact through renewal, such as preparing for discovery, scoping and pricing a deal, forecasting the quarter,…",
@@ -141,7 +178,61 @@
           "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
           "domain": "snorkel.ai",
           "hn": null,
-          "score": 2.65,
+          "score": 2.405,
+          "coverage": 1
+        },
+        {
+          "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+          "link": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+          "excerpt": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato…",
+          "source": "BAIR",
+          "date": "Dec 02",
+          "image": "https://bair.berkeley.edu/static/blog/peel/pipeline.png",
+          "icon": null,
+          "domain": "bair.berkeley.edu",
+          "hn": null,
+          "score": 1.111,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+          "link": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+          "excerpt": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to…",
+          "source": "BAIR",
+          "date": "Dec 03",
+          "image": "https://bair.berkeley.edu/static/blog/fcs2/task-square.png",
+          "icon": null,
+          "domain": "bair.berkeley.edu",
+          "hn": null,
+          "score": 0.719,
+          "coverage": 1
+        },
+        {
+          "title": "Fantastic ML Discoveries and Where to Find Them",
+          "link": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+          "excerpt": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest,…",
+          "source": "BAIR",
+          "date": "Dec 05",
+          "image": "https://bair.berkeley.edu/static/blog/fantasticml/overview.png",
+          "icon": null,
+          "domain": "bair.berkeley.edu",
+          "hn": null,
+          "score": 5.239,
+          "coverage": 1
+        },
+        {
+          "title": "November sponsors-only newsletter",
+          "link": "https://simonwillison.net/2026/Dec/4/november/",
+          "excerpt": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for…",
+          "source": "Simon Willison",
+          "date": "Dec 04",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 2.578,
           "coverage": 1
         },
         {
@@ -154,7 +245,7 @@
           "icon": "https://s49867.pcdn.co/wp-content/uploads/2026/11/cropped-Favicon-180x180.png",
           "domain": "research.snorkel.ai",
           "hn": null,
-          "score": 0.605,
+          "score": 0.506,
           "coverage": 1
         },
         {
@@ -167,74 +258,7 @@
           "icon": null,
           "domain": "research.google",
           "hn": null,
-          "score": 0.553,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "November sponsors-only newsletter",
-          "link": "https://simonwillison.net/2026/Dec/4/november/",
-          "excerpt": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for…",
-          "source": "Simon Willison",
-          "date": "Dec 04",
-          "image": null,
-          "icon": "https://simonwillison.net/favicon.ico",
-          "domain": "simonwillison.net",
-          "hn": null,
-          "score": 3.091,
-          "coverage": 1
-        },
-        {
-          "title": "How AI is changing software delivery with Atlassian’s Head of Teamwork Lab",
-          "link": "https://newsletter.getdx.com/p/how-ai-is-changing-software-delivery",
-          "excerpt": "Atlassian’s Molly Sands explains what data from 500+ engineering organizations reveals about AI coding costs, growing review queues, and where teams can put the time they save to better use.",
-          "source": "DX",
-          "date": "Dec 04",
-          "image": "https://substackcdn.com/image/fetch/$s_!2o--!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd6acf50-8ca0-4694-9bee-9fbbe2b76f3c_2560x1440.png",
-          "icon": "https://substackcdn.com/image/fetch/$s_!6g5W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6135d637-27c9-4440-ba74-f9747a16267f%2Fapple-touch-icon-57x57.png",
-          "domain": "newsletter.getdx.com",
-          "hn": null,
-          "score": 0.556,
-          "coverage": 1
-        },
-        {
-          "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-          "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
-          "excerpt": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python 3.11, and plenty…",
-          "source": "Simon Willison",
-          "date": "Dec 04",
-          "image": null,
-          "icon": "https://simonwillison.net/favicon.ico",
-          "domain": "simonwillison.net",
-          "hn": null,
-          "score": 0.791,
-          "coverage": 1
-        },
-        {
-          "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-          "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-          "excerpt": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's useful. Also…",
-          "source": "Simon Willison",
-          "date": "Dec 04",
-          "image": "https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg",
-          "icon": "https://simonwillison.net/favicon.ico",
-          "domain": "simonwillison.net",
-          "hn": null,
-          "score": 0.777,
-          "coverage": 1
-        },
-        {
-          "title": "Ash: a leading Physical AI model built for the edge",
-          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "excerpt": "A Blog post by Multiverse Computing on Hugging Face",
-          "source": "Hugging Face",
-          "date": "Dec 04",
-          "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
-          "icon": "https://huggingface.co/favicon.ico",
-          "domain": "huggingface.co",
-          "hn": null,
-          "score": 0.541,
+          "score": 0.47,
           "coverage": 1
         }
       ]
@@ -252,7 +276,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 2.356,
+          "score": 2.123,
           "coverage": 1
         },
         {
@@ -265,7 +289,7 @@
           "icon": null,
           "domain": "sentinelone.com",
           "hn": null,
-          "score": 2.542,
+          "score": 2.125,
           "coverage": 1
         },
         {
@@ -278,7 +302,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.789,
+          "score": 0.605,
           "coverage": 1
         }
       ],
@@ -293,7 +317,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.538,
+          "score": 0.446,
           "coverage": 1
         },
         {
@@ -306,7 +330,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.506,
+          "score": 0.424,
           "coverage": 1
         },
         {
@@ -319,7 +343,7 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 0.598,
+          "score": 0.486,
           "coverage": 1
         },
         {
@@ -332,7 +356,7 @@
           "icon": null,
           "domain": "paloaltonetworks.com",
           "hn": null,
-          "score": 0.239,
+          "score": 0.219,
           "coverage": 1
         }
       ]
@@ -350,7 +374,7 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 2.693,
+          "score": 2.274,
           "coverage": 1
         },
         {
@@ -363,7 +387,7 @@
           "icon": null,
           "domain": "thoughtworks.com",
           "hn": null,
-          "score": 0.285,
+          "score": 0.257,
           "coverage": 1
         },
         {
@@ -376,7 +400,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.516,
+          "score": 0.43,
           "coverage": 1
         }
       ],
@@ -391,7 +415,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.44,
+          "score": 0.376,
           "coverage": 1
         }
       ]
@@ -409,7 +433,7 @@
           "icon": null,
           "domain": "stratechery.com",
           "hn": null,
-          "score": 0.622,
+          "score": 0.522,
           "coverage": 1
         },
         {
@@ -422,7 +446,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.356,
+          "score": 0.321,
           "coverage": 1
         },
         {
@@ -435,7 +459,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.356,
+          "score": 0.321,
           "coverage": 1
         }
       ],
@@ -454,8 +478,8 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 2.502,
-          "coverage": 2
+          "score": 17.031,
+          "coverage": 5
         },
         {
           "title": "Agent authorization is becoming an observability problem",
@@ -467,7 +491,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.279,
+          "score": 0.251,
           "coverage": 1
         }
       ],
@@ -486,7 +510,7 @@
           "icon": null,
           "domain": "openssf.org",
           "hn": null,
-          "score": 0.698,
+          "score": 0.574,
           "coverage": 1
         },
         {
@@ -499,8 +523,8 @@
           "icon": "https://www.chainguard.dev/favicon.ico",
           "domain": "chainguard.dev",
           "hn": null,
-          "score": 0.285,
-          "coverage": 1
+          "score": 17.031,
+          "coverage": 5
         }
       ],
       "more": []
@@ -508,6 +532,19 @@
     {
       "name": "Security & AppSec",
       "cards": [
+        {
+          "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+          "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+          "excerpt": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on…",
+          "source": "The Hacker News",
+          "date": "Dec 05",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.535,
+          "coverage": 1
+        },
         {
           "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
           "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
@@ -518,7 +555,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.734,
+          "score": 0.533,
           "coverage": 1
         },
         {
@@ -531,9 +568,11 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.348,
+          "score": 0.295,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
           "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
@@ -544,11 +583,9 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.152,
+          "score": 2.747,
           "coverage": 2
-        }
-      ],
-      "more": [
+        },
         {
           "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
           "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
@@ -559,7 +596,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.335,
+          "score": 0.286,
           "coverage": 1
         },
         {
@@ -572,7 +609,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.313,
+          "score": 0.269,
           "coverage": 1
         },
         {
@@ -585,7 +622,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 2.081,
+          "score": 1.805,
           "coverage": 1
         },
         {
@@ -598,21 +635,8 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 2.063,
+          "score": 1.791,
           "coverage": 1
-        },
-        {
-          "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-          "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-          "excerpt": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it.",
-          "source": "SecurityWeek",
-          "date": "Dec 04",
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/08/Jetbrains.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 4.342,
-          "coverage": 2
         }
       ]
     },
@@ -629,8 +653,21 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 4.865,
+          "score": 4.106,
           "coverage": 1
+        },
+        {
+          "title": "GitLab named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing",
+          "link": "https://about.gitlab.com/blog/gitlab-gartner-mq-ast-2026/",
+          "excerpt": "For the first time, Gartner has named GitLab a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing. GitLab was evaluated for Ability to Execute and Completeness of Vision.Download the report.This recognition follows GitLab's placement as a Leader in the 2026 Gartner® Magic…",
+          "source": "GitLab",
+          "date": "Dec 04",
+          "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1796399889/lzgyz77ze8jfvtz1jbm0.png",
+          "icon": null,
+          "domain": "about.gitlab.com",
+          "hn": null,
+          "score": 5.922,
+          "coverage": 2
         },
         {
           "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
@@ -642,9 +679,11 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 4.577,
+          "score": 3.837,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "A guide to improve your brand safety",
           "link": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
@@ -655,11 +694,9 @@
           "icon": "https://www.gstatic.com/cgc/supercloud_favicon.ico",
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 2.631,
+          "score": 2.221,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
           "link": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
@@ -670,7 +707,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 2.509,
+          "score": 2.118,
           "coverage": 1
         },
         {
@@ -683,7 +720,7 @@
           "icon": "https://www.datadoghq.com/favicon.ico",
           "domain": "datadoghq.com",
           "hn": null,
-          "score": 1.206,
+          "score": 1.087,
           "coverage": 1
         },
         {
@@ -696,7 +733,7 @@
           "icon": null,
           "domain": "pulumi.com",
           "hn": null,
-          "score": 1.206,
+          "score": 1.087,
           "coverage": 1
         },
         {
@@ -709,7 +746,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 1.843,
+          "score": 1.578,
           "coverage": 1
         }
       ]
@@ -727,7 +764,74 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 0.267,
+          "score": 0.241,
+          "coverage": 1
+        },
+        {
+          "title": "Google Play Integrity locks out alternative operating systems",
+          "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+          "excerpt": "In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully turned down in January 2025.",
+          "source": "consumerrights.wiki via Hacker News",
+          "date": "Dec 05",
+          "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+          "icon": "https://consumerrights.wiki/images/favicon-96x96.png",
+          "domain": "consumerrights.wiki",
+          "hn": "225 points · 64 comments",
+          "score": 4.009,
+          "coverage": 1
+        },
+        {
+          "title": "Pipedream Cybersecurity Incident",
+          "link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+          "excerpt": "We have contacted all customers with affected credentials. Pipedream connectors remain disabled.",
+          "source": "status.perplexity.com via Hacker News",
+          "date": "Dec 05",
+          "image": "https://status.perplexity.com/og-image.png",
+          "icon": "https://status.perplexity.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fincident-io-status-page-logos%2F01JH8DQNV4Y3Z9K59FEJ4JSACH%2Fperplexity%2Ff1dhbwqw.png&w=96&q=100",
+          "domain": "status.perplexity.com",
+          "hn": "24 points · 3 comments",
+          "score": 2.401,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "California to require businesses to provide customers with human support",
+          "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+          "excerpt": "24 points · 1 comments",
+          "source": "calmatters.digitaldemocracy.org via Hacker News",
+          "date": "Dec 05",
+          "image": null,
+          "icon": "https://calmatters.digitaldemocracy.org/favicon.ico",
+          "domain": "calmatters.digitaldemocracy.org",
+          "hn": "24 points · 1 comments",
+          "score": 2.724,
+          "coverage": 1
+        },
+        {
+          "title": "NSA, NIST, and post-quantum cryptography",
+          "link": "https://blog.cr.yp.to/20220805-nsa.html",
+          "excerpt": "94 points · 10 comments",
+          "source": "blog.cr.yp.to via Hacker News",
+          "date": "Dec 05",
+          "image": null,
+          "icon": "https://blog.cr.yp.to/favicon.ico",
+          "domain": "blog.cr.yp.to",
+          "hn": "94 points · 10 comments",
+          "score": 17.031,
+          "coverage": 5
+        },
+        {
+          "title": "FreeHand",
+          "link": "https://microsoft.github.io/FreeHand/",
+          "excerpt": "A shell, its own memory, and a meter. Better, cheaper, and faster on frontier models: the Bitter Lesson comes to agent harnesses.",
+          "source": "microsoft.github.io via Hacker News",
+          "date": "Dec 05",
+          "image": "https://microsoft.github.io/FreeHand/social-preview.png",
+          "icon": "https://microsoft.github.io/FreeHand/apple-touch-icon.png",
+          "domain": "microsoft.github.io",
+          "hn": "57 points · 29 comments",
+          "score": 3.024,
           "coverage": 1
         },
         {
@@ -739,88 +843,21 @@
           "image": "https://bspicesim.com/assets/img/og-home.png",
           "icon": "https://bspicesim.com/assets/icons/apple-touch-icon.png?v=d07fdb53cc",
           "domain": "bspicesim.com",
-          "hn": "10 points · 1 comments",
-          "score": 2.451,
+          "hn": "117 points · 34 comments",
+          "score": 3.231,
           "coverage": 1
         },
         {
-          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-          "excerpt": "Contribute to openai/math development by creating an account on GitHub.",
-          "source": "github.com via Hacker News",
-          "date": "Dec 05",
-          "image": "https://opengraph.githubassets.com/b9146c5ab212857018e494c7d57e3f1c0b2c366ac5513d753d6d6f04aa140725/openai/math",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "144 points · 79 comments",
-          "score": 3.809,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
           "title": "What broke when I enabled PQC for Git and SSH",
           "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-          "excerpt": "23 points · 1 comments",
+          "excerpt": "118 points · 48 comments",
           "source": "nordlenord.github.io via Hacker News",
           "date": "Dec 05",
           "image": null,
           "icon": "https://nordlenord.github.io/favicon.ico",
           "domain": "nordlenord.github.io",
-          "hn": "23 points · 1 comments",
-          "score": 2.938,
-          "coverage": 1
-        },
-        {
-          "title": "Tinybrowser: A browser running directly in the browser",
-          "link": "https://tinybrowser.ericc.ch/",
-          "excerpt": "A headless web browser for AI agents and automated tools in a single ~19 MB Rust binary.",
-          "source": "tinybrowser.ericc.ch via Hacker News",
-          "date": "Dec 05",
-          "image": "https://tinybrowser.ericc.ch/og.png",
-          "icon": "https://tinybrowser.ericc.ch/favicon.ico",
-          "domain": "tinybrowser.ericc.ch",
-          "hn": "76 points · 38 comments",
-          "score": 3.372,
-          "coverage": 1
-        },
-        {
-          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-          "link": "https://andonlabs.com/evals/mmm-bench",
-          "excerpt": "Introducing MMM-Bench, a benchmark where AIs come up with their own business ideas and compete to make the most profit in the real world.",
-          "source": "andonlabs.com via Hacker News",
-          "date": "Dec 05",
-          "image": "https://andonlabs.com/mmm_bench_og.webp",
-          "icon": "https://andonlabs.com/apple-touch-icon.png",
-          "domain": "andonlabs.com",
-          "hn": "47 points · 33 comments",
-          "score": 3.016,
-          "coverage": 1
-        },
-        {
-          "title": "My OpenAI Dot made a discovery without me asking",
-          "link": "https://echo.ls/dots-cwc/",
-          "excerpt": "Notes on mathematics and puzzles.",
-          "source": "echo.ls via Hacker News",
-          "date": "Dec 05",
-          "image": null,
-          "icon": "https://echo.ls/favicon.svg",
-          "domain": "echo.ls",
-          "hn": "409 points · 166 comments",
-          "score": 4.043,
-          "coverage": 1
-        },
-        {
-          "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-          "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-          "excerpt": "Probably the strongest evidence that there exists an expensive break of 256-bit elliptic curves arrived yesterday, Google announced that root and intermediate CA certificates (read: \"long-lived\") t...",
-          "source": "sethmlarson.dev via Hacker News",
-          "date": "Dec 04",
-          "image": "https://github.com/sethmlarson.png",
-          "icon": "https://sethmlarson.dev/static/favicon.ico",
-          "domain": "sethmlarson.dev",
-          "hn": "204 points · 82 comments",
-          "score": 3.264,
+          "hn": "118 points · 48 comments",
+          "score": 3.23,
           "coverage": 1
         }
       ]
