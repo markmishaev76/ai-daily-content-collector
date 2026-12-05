@@ -1,53 +1,23 @@
 {
   "date": "2026-12-05",
   "lead": {
-    "title": "Docker and the move to post-quantum cryptography",
-    "link": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
-    "excerpt": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We agree with the direction, and we are speeding up our own work.",
-    "source": "Docker",
-    "date": "Dec 04",
-    "image": "https://image.theregister.com/?imageId=262682&width=800",
-    "image_credit": "The Register",
-    "section": "Agent Identity & Authorization",
+    "title": "Fragments: December  5",
+    "link": "https://martinfowler.com/fragments/2026-12-05.html",
+    "excerpt": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently…",
+    "source": "Martin Fowler",
+    "date": "Dec 05",
+    "image": "https://martinfowler.com/fragments/fragments-thumb.png",
+    "image_credit": null,
+    "section": "AI-Assisted Engineering",
     "pinned": false,
     "note": null,
     "labels": [
-      "5 sources",
-      "Agent Identity & Authorization",
-      "7h ago"
+      "AI-Assisted Engineering",
+      "1h ago"
     ],
-    "also": [
-      {
-        "name": "workos.com",
-        "link": "https://workos.com/blog/workos-and-the-move-to-post-quantum-cryptography"
-      },
-      {
-        "name": "chainguard.dev",
-        "link": "https://www.chainguard.dev/unchained/what-this-weeks-post-quantum-cryptography-news-means-and-what-to-do-next"
-      },
-      {
-        "name": "theregister.com",
-        "link": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463"
-      },
-      {
-        "name": "blog.cr.yp.to",
-        "link": "https://blog.cr.yp.to/20220805-nsa.html"
-      }
-    ]
+    "also": []
   },
   "pulse": [
-    {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "thread": "https://news.ycombinator.com/item?id=50762585",
-      "link": "https://an.dywa.ng/ecc.html",
-      "link_domain": "an.dywa.ng",
-      "source": "Hacker News",
-      "domain": "an.dywa.ng",
-      "meta": "Hacker News · 935 points · 633 comments · 21h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://an.dywa.ng/favicon.png"
-    },
     {
       "title": "My OpenAI Dot made a discovery without me asking",
       "thread": "https://news.ycombinator.com/item?id=50768834",
@@ -55,7 +25,7 @@
       "link_domain": "echo.ls",
       "source": "Hacker News",
       "domain": "echo.ls",
-      "meta": "Hacker News · 681 points · 334 comments · 13h ago",
+      "meta": "Hacker News · 751 points · 376 comments · 15h ago",
       "also": [],
       "image": null,
       "icon": "https://echo.ls/favicon.svg"
@@ -67,7 +37,7 @@
       "link_domain": "bauer.codes",
       "source": "Lobsters",
       "domain": "bauer.codes",
-      "meta": "Lobsters · 86 points · 20 comments · 17h ago",
+      "meta": "Lobsters · 93 points · 21 comments · 19h ago",
       "also": [],
       "image": null,
       "icon": "https://bauer.codes/favicon.ico"
@@ -79,22 +49,10 @@
       "link_domain": "spectrum.ieee.org",
       "source": "Hacker News",
       "domain": "spectrum.ieee.org",
-      "meta": "Hacker News · 377 points · 223 comments · 19h ago",
+      "meta": "Hacker News · 392 points · 229 comments · 22h ago",
       "also": [],
       "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
       "icon": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy8yNjU5NjY0OS9vcmlnaW4ucG5nIiwiZXhwaXJlc19hdCI6MTg0ODgxODUwNn0.1LlzHtxZSVXyzapxWjeSrRIRu5qo3CeB8FaWpd2tl_o/img.png?width=192&height=192"
-    },
-    {
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "thread": "https://news.ycombinator.com/item?id=50760716",
-      "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "link_domain": "theguardian.com",
-      "source": "Hacker News",
-      "domain": "theguardian.com",
-      "meta": "Hacker News · 263 points · 148 comments · 23h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://www.theguardian.com/favicon.ico"
     },
     {
       "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
@@ -103,7 +61,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 220 points · 142 comments · 11h ago",
+      "meta": "Hacker News · 240 points · 148 comments · 14h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/b9146c5ab212857018e494c7d57e3f1c0b2c366ac5513d753d6d6f04aa140725/openai/math",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -115,10 +73,27 @@
       "link_domain": "newscientist.com",
       "source": "Hacker News",
       "domain": "newscientist.com",
-      "meta": "Hacker News · 214 points · 45 comments · 15h ago",
+      "meta": "Hacker News · 235 points · 49 comments · 18h ago",
       "also": [],
       "image": null,
       "icon": "https://www.newscientist.com/favicon.ico"
+    },
+    {
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "thread": "https://news.ycombinator.com/item?id=50772179",
+      "link": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "link_domain": "blog.euhe.eu",
+      "source": "Hacker News",
+      "domain": "blog.euhe.eu",
+      "meta": "Hacker News · 170 points · 88 comments · 5h ago",
+      "also": [
+        {
+          "source": "Lobsters",
+          "thread": "https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with"
+        }
+      ],
+      "image": null,
+      "icon": "https://blog.euhe.eu/favicon.svg"
     },
     {
       "title": "C64 3D first person game written in assembly by an LLM",
@@ -127,7 +102,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 124 points · 49 comments · 18h ago",
+      "meta": "Hacker News · 124 points · 50 comments · 20h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/7571ada0f1cd3e7687649515d8f61b199771122cb25acf4a504a1a1cbaa0cd0a/needlestack/lest-c64",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -153,7 +128,7 @@
           "icon": null,
           "domain": "bair.berkeley.edu",
           "hn": null,
-          "score": 4.009,
+          "score": 3.753,
           "coverage": 1
         },
         {
@@ -166,7 +141,7 @@
           "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
           "domain": "snorkel.ai",
           "hn": null,
-          "score": 2.271,
+          "score": 2.158,
           "coverage": 1
         },
         {
@@ -179,7 +154,7 @@
           "icon": null,
           "domain": "bair.berkeley.edu",
           "hn": null,
-          "score": 1.074,
+          "score": 1.041,
           "coverage": 1
         }
       ],
@@ -194,7 +169,7 @@
           "icon": null,
           "domain": "bair.berkeley.edu",
           "hn": null,
-          "score": 0.686,
+          "score": 0.658,
           "coverage": 1
         },
         {
@@ -207,7 +182,7 @@
           "icon": null,
           "domain": "bair.berkeley.edu",
           "hn": null,
-          "score": 4.304,
+          "score": 3.691,
           "coverage": 1
         },
         {
@@ -220,7 +195,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 2.329,
+          "score": 2.137,
           "coverage": 1
         },
         {
@@ -233,20 +208,7 @@
           "icon": "https://s49867.pcdn.co/wp-content/uploads/2026/11/cropped-Favicon-180x180.png",
           "domain": "research.snorkel.ai",
           "hn": null,
-          "score": 0.458,
-          "coverage": 1
-        },
-        {
-          "title": "Commitment tuning: Training reasoning models without annotated rationales",
-          "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-          "excerpt": "General Science",
-          "source": "Google Research",
-          "date": "Dec 04",
-          "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/CommitmentTuning1_Continuum.png",
-          "icon": null,
-          "domain": "research.google",
-          "hn": null,
-          "score": 0.428,
+          "score": 0.421,
           "coverage": 1
         }
       ]
@@ -264,7 +226,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 1.995,
+          "score": 1.89,
           "coverage": 1
         },
         {
@@ -277,7 +239,7 @@
           "icon": null,
           "domain": "sentinelone.com",
           "hn": null,
-          "score": 1.921,
+          "score": 1.764,
           "coverage": 1
         },
         {
@@ -290,7 +252,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.526,
+          "score": 0.469,
           "coverage": 1
         }
       ],
@@ -305,7 +267,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.401,
+          "score": 0.367,
           "coverage": 1
         },
         {
@@ -318,7 +280,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.383,
+          "score": 0.352,
           "coverage": 1
         },
         {
@@ -331,20 +293,7 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 0.434,
-          "coverage": 1
-        },
-        {
-          "title": "Securing Critical National Infrastructure in the Age of Hybrid Warfare",
-          "link": "https://www.paloaltonetworks.com/blog/2026/12/securing-critical-national-infrastructure-in-the-age-of-hybrid-warfare/",
-          "excerpt": "In modern hybrid warfare, cyber adversaries are launching attacks and disrupting critical national infrastructure, vital public services, and placing heightened pressure on democratic institutions. Following the recent NATO Cyber Defence Conference in …",
-          "source": "Palo Alto Networks Blog",
-          "date": "Dec 03",
-          "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/Hybrid_Warfare_Cybersecurity-scaled.jpeg",
-          "icon": null,
-          "domain": "paloaltonetworks.com",
-          "hn": null,
-          "score": 0.208,
+          "score": 0.394,
           "coverage": 1
         }
       ]
@@ -362,7 +311,7 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 2.067,
+          "score": 1.905,
           "coverage": 1
         },
         {
@@ -375,9 +324,24 @@
           "icon": null,
           "domain": "thoughtworks.com",
           "hn": null,
-          "score": 0.241,
+          "score": 0.229,
           "coverage": 1
         },
+        {
+          "title": "Why are we still fighting agents over code review?",
+          "link": "https://thenewstack.io/review-decisions-not-diffs/",
+          "excerpt": "Engineers are fighting a turf war with agents, and most of us are defending the wrong territory. The part of",
+          "source": "The New Stack",
+          "date": "Dec 05",
+          "image": "https://cdn.thenewstack.io/media/2026/12/ee9cf8d0-patrycja-jadach-avyepwvp5c8-unsplash-1024x683.jpg",
+          "icon": null,
+          "domain": "thenewstack.io",
+          "hn": null,
+          "score": 0.999,
+          "coverage": 1
+        }
+      ],
+      "more": [
         {
           "title": "AI-driven development: How resilience and speed go hand-in-hand",
           "link": "https://thenewstack.io/ai-development-speed-resilience/",
@@ -388,11 +352,9 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.388,
+          "score": 0.356,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Harvard studied 445 million work events. AI sped up coding, but not shipping.",
           "link": "https://thenewstack.io/ai-coding-delivery-gap/",
@@ -403,7 +365,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.344,
+          "score": 0.318,
           "coverage": 1
         }
       ]
@@ -421,7 +383,7 @@
           "icon": null,
           "domain": "stratechery.com",
           "hn": null,
-          "score": 0.473,
+          "score": 0.435,
           "coverage": 1
         },
         {
@@ -434,7 +396,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.302,
+          "score": 0.286,
           "coverage": 1
         },
         {
@@ -447,7 +409,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.302,
+          "score": 0.286,
           "coverage": 1
         }
       ],
@@ -466,8 +428,8 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 14.715,
-          "coverage": 5
+          "score": 1.745,
+          "coverage": 2
         },
         {
           "title": "Agent authorization is becoming an observability problem",
@@ -479,7 +441,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.237,
+          "score": 0.224,
           "coverage": 1
         }
       ],
@@ -498,7 +460,7 @@
           "icon": null,
           "domain": "openssf.org",
           "hn": null,
-          "score": 0.515,
+          "score": 0.47,
           "coverage": 1
         },
         {
@@ -511,8 +473,8 @@
           "icon": "https://www.chainguard.dev/favicon.ico",
           "domain": "chainguard.dev",
           "hn": null,
-          "score": 14.715,
-          "coverage": 5
+          "score": 0.229,
+          "coverage": 1
         }
       ],
       "more": []
@@ -530,7 +492,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.623,
+          "score": 0.522,
           "coverage": 1
         },
         {
@@ -543,7 +505,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.073,
+          "score": 2.583,
           "coverage": 2
         },
         {
@@ -556,7 +518,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.454,
+          "score": 0.399,
           "coverage": 1
         }
       ],
@@ -571,7 +533,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.453,
+          "score": 0.397,
           "coverage": 1
         },
         {
@@ -584,7 +546,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.269,
+          "score": 0.248,
           "coverage": 1
         },
         {
@@ -597,7 +559,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.261,
+          "score": 0.241,
           "coverage": 1
         },
         {
@@ -610,7 +572,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.247,
+          "score": 0.23,
           "coverage": 1
         },
         {
@@ -623,7 +585,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 1.663,
+          "score": 1.549,
           "coverage": 1
         }
       ]
@@ -641,7 +603,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 3.732,
+          "score": 3.44,
           "coverage": 1
         },
         {
@@ -654,7 +616,7 @@
           "icon": null,
           "domain": "about.gitlab.com",
           "hn": null,
-          "score": 5.382,
+          "score": 4.96,
           "coverage": 2
         },
         {
@@ -667,7 +629,7 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 3.476,
+          "score": 3.195,
           "coverage": 1
         }
       ],
@@ -682,7 +644,7 @@
           "icon": "https://www.gstatic.com/cgc/supercloud_favicon.ico",
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 2.018,
+          "score": 1.86,
           "coverage": 1
         },
         {
@@ -695,7 +657,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 1.925,
+          "score": 1.774,
           "coverage": 1
         },
         {
@@ -708,7 +670,7 @@
           "icon": "https://www.datadoghq.com/favicon.ico",
           "domain": "datadoghq.com",
           "hn": null,
-          "score": 1.021,
+          "score": 0.967,
           "coverage": 1
         },
         {
@@ -721,7 +683,7 @@
           "icon": null,
           "domain": "pulumi.com",
           "hn": null,
-          "score": 1.021,
+          "score": 0.967,
           "coverage": 1
         },
         {
@@ -734,7 +696,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 1.444,
+          "score": 1.338,
           "coverage": 1
         }
       ]
@@ -742,6 +704,19 @@
     {
       "name": "News & Research",
       "cards": [
+        {
+          "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+          "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+          "excerpt": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+          "source": "TechCrunch",
+          "date": "Dec 05",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675",
+          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+          "domain": "techcrunch.com",
+          "hn": null,
+          "score": 5.389,
+          "coverage": 1
+        },
         {
           "title": "Measuring model capabilities for pacing the frontier",
           "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
@@ -752,101 +727,88 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 0.226,
+          "score": 0.214,
           "coverage": 1
         },
         {
-          "title": "Why not rewrite ESLint in Rust?",
-          "link": "https://github.com/eslint/eslint/discussions/21626",
-          "excerpt": "I’ve been asked this question multiple times over the last couple of years, which is natural considering Rust-based alternatives keep popping up. Unfortunately, most people who ask haven’t thought ...",
-          "source": "github.com via Hacker News",
+          "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+          "excerpt": "The primary target of the attack, which the government publicly disclosed on Monday, was an online trade portal called NEXCOL operated by Global Affairs Canada.",
+          "source": "ctvnews.ca via Hacker News",
           "date": "Dec 05",
-          "image": "https://opengraph.githubassets.com/0eccd2f8b8c8bbcba5f6e3f9c2dd080d94c2c5bee7a842579aaf79143e73cf48/eslint/eslint/discussions/21626",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "10 points · 1 comments",
-          "score": 2.615,
-          "coverage": 1
-        },
-        {
-          "title": "Attention Costs $100k",
-          "link": "https://tornikeo.com/your-attention-costs-100k/",
-          "excerpt": "How AI startups buy viral launches on X through agencies like Doomers AI, with screenshots of the launches, Hacker News threads, and published pricing.",
-          "source": "tornikeo.com via Hacker News",
-          "date": "Dec 05",
-          "image": "https://tornikeo.com/assets/media/your-attention-costs-100k/share-card.png",
-          "icon": "https://tornikeo.com/assets/favicon/apple-touch-icon.png",
-          "domain": "tornikeo.com",
-          "hn": "333 points · 149 comments",
-          "score": 4.607,
+          "image": "https://www.ctvnews.ca/resizer/v2/MN454NP3MNHH5MWXKCKEVUVDIY.png?smart=true&auth=99d510411de01a6151292b025839a9557a1549596549156264380e14620449ec&width=1200&height=630",
+          "icon": "https://www.ctvnews.ca/pf/resources/images/ctvnews/favicon.ico?d=241",
+          "domain": "ctvnews.ca",
+          "hn": "15 points · 3 comments",
+          "score": 2.859,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
-          "link": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
-          "excerpt": "25 points · 28 comments",
+          "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
+          "link": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
+          "excerpt": "10 points · 1 comments",
+          "source": "undeadly.org via Hacker News",
+          "date": "Dec 05",
+          "image": null,
+          "icon": "https://www.undeadly.org/favicon.ico",
+          "domain": "undeadly.org",
+          "hn": "10 points · 1 comments",
+          "score": 2.539,
+          "coverage": 1
+        },
+        {
+          "title": "Pond – A Linux Operating System",
+          "link": "https://www.butterfly.so/pond",
+          "excerpt": "Pond is a lightweight, beautiful Linux operating system.",
+          "source": "butterfly.so via Hacker News",
+          "date": "Dec 05",
+          "image": "https://www.butterfly.so/pond/assets/opengraph-image-v3.png",
+          "icon": "https://www.butterfly.so/favicon.ico?favicon.967fcc2b.ico",
+          "domain": "butterfly.so",
+          "hn": "17 points · 6 comments",
+          "score": 2.942,
+          "coverage": 1
+        },
+        {
+          "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+          "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+          "excerpt": "34 points · 0 comments",
+          "source": "cell.com via Hacker News",
+          "date": "Dec 05",
+          "image": null,
+          "icon": "https://www.cell.com/favicon.ico",
+          "domain": "cell.com",
+          "hn": "34 points · 0 comments",
+          "score": 3.091,
+          "coverage": 1
+        },
+        {
+          "title": "Claude refuses to share information on Dario Amodei's wife",
+          "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+          "excerpt": "89 points · 44 comments",
           "source": "reddit.com via Hacker News",
           "date": "Dec 05",
           "image": null,
           "icon": "https://www.reddit.com/favicon.ico",
           "domain": "reddit.com",
-          "hn": "25 points · 28 comments",
-          "score": 3.444,
+          "hn": "89 points · 44 comments",
+          "score": 3.912,
           "coverage": 1
         },
         {
-          "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-          "link": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-          "excerpt": "I bought a Telstra 5G Modem 2 on BazoÅ¡. It arrived logged in to a stranger's Tailscale network as an exit node with access to my LAN, renamed with my surname the day I first asked about it. And that wasn't the only thing wrong with its firmware.",
-          "source": "blog.euhe.eu via Hacker News",
+          "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+          "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+          "excerpt": "YubiKeys, TPMs, phone secure elements and HSMs all lean on cryptography that is suddenly under a lot of scrutiny. I built the strongest case that hardware keys are in trouble, tried to break it, and ended up with an audit list.",
+          "source": "vpetersson.com via Hacker News",
           "date": "Dec 05",
-          "image": null,
-          "icon": "https://blog.euhe.eu/favicon.svg",
-          "domain": "blog.euhe.eu",
-          "hn": "119 points · 45 comments",
-          "score": 3.901,
+          "image": "https://vpetersson.com/assets/images/site/talk.webp",
+          "icon": "https://vpetersson.com/apple-touch-icon.png",
+          "domain": "vpetersson.com",
+          "hn": "11 points · 2 comments",
+          "score": 2.341,
           "coverage": 1
-        },
-        {
-          "title": "California to require businesses to provide customers with human support",
-          "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-          "excerpt": "188 points · 102 comments",
-          "source": "calmatters.digitaldemocracy.org via Hacker News",
-          "date": "Dec 05",
-          "image": null,
-          "icon": "https://calmatters.digitaldemocracy.org/favicon.ico",
-          "domain": "calmatters.digitaldemocracy.org",
-          "hn": "188 points · 102 comments",
-          "score": 3.624,
-          "coverage": 1
-        },
-        {
-          "title": "Google Play Integrity locks out alternative operating systems",
-          "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-          "excerpt": "In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully turned down in January 2025.",
-          "source": "consumerrights.wiki via Hacker News",
-          "date": "Dec 05",
-          "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
-          "icon": "https://consumerrights.wiki/images/favicon-96x96.png",
-          "domain": "consumerrights.wiki",
-          "hn": "392 points · 157 comments",
-          "score": 3.715,
-          "coverage": 1
-        },
-        {
-          "title": "NSA, NIST, and post-quantum cryptography",
-          "link": "https://blog.cr.yp.to/20220805-nsa.html",
-          "excerpt": "138 points · 18 comments",
-          "source": "blog.cr.yp.to via Hacker News",
-          "date": "Dec 05",
-          "image": null,
-          "icon": "https://blog.cr.yp.to/favicon.ico",
-          "domain": "blog.cr.yp.to",
-          "hn": "138 points · 18 comments",
-          "score": 14.715,
-          "coverage": 5
         }
       ]
     }
