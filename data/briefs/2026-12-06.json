@@ -14,7 +14,7 @@
     "labels": [
       "7 sources",
       "News & Research",
-      "5h ago"
+      "7h ago"
     ],
     "also": [
       {
@@ -51,7 +51,7 @@
       "link_domain": "blog.euhe.eu",
       "source": "Lobsters",
       "domain": "blog.euhe.eu",
-      "meta": "Lobsters · 74 points · 20 comments · 12h ago",
+      "meta": "Lobsters · 75 points · 23 comments · 14h ago",
       "also": [
         {
           "source": "Hacker News",
@@ -68,7 +68,7 @@
       "link_domain": "mistral.ai",
       "source": "Hacker News",
       "domain": "mistral.ai",
-      "meta": "Hacker News · 329 points · 119 comments · 10h ago",
+      "meta": "Hacker News · 348 points · 122 comments · 12h ago",
       "also": [],
       "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
       "icon": "https://mistral.ai/favicon.ico"
@@ -80,7 +80,7 @@
       "link_domain": "lesswrong.com",
       "source": "Hacker News",
       "domain": "lesswrong.com",
-      "meta": "Hacker News · 281 points · 186 comments · 5h ago",
+      "meta": "Hacker News · 320 points · 219 comments · 7h ago",
       "also": [],
       "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
       "icon": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1497915096/favicon_lncumn.ico"
@@ -92,7 +92,7 @@
       "link_domain": "00f.net",
       "source": "Lobsters",
       "domain": "00f.net",
-      "meta": "Lobsters · 27 points · 3 comments · 4h ago",
+      "meta": "Lobsters · 33 points · 6 comments · 6h ago",
       "also": [],
       "image": "https://00f.net/favicon.ico",
       "icon": "https://00f.net/favicon.ico"
@@ -104,7 +104,7 @@
       "link_domain": "dreamstation.systems",
       "source": "Hacker News",
       "domain": "dreamstation.systems",
-      "meta": "Hacker News · 177 points · 28 comments · 6h ago",
+      "meta": "Hacker News · 188 points · 31 comments · 8h ago",
       "also": [],
       "image": null,
       "icon": "https://dreamstation.systems/apple-touch-icon.png"
@@ -116,7 +116,7 @@
       "link_domain": "latinamericanpost.com",
       "source": "Hacker News",
       "domain": "latinamericanpost.com",
-      "meta": "Hacker News · 160 points · 52 comments · 4h ago",
+      "meta": "Hacker News · 173 points · 66 comments · 6h ago",
       "also": [],
       "image": null,
       "icon": "https://latinamericanpost.com/favicon.ico"
@@ -128,7 +128,7 @@
       "link_domain": "reddit.com",
       "source": "Hacker News",
       "domain": "reddit.com",
-      "meta": "Hacker News · 155 points · 82 comments · 12h ago",
+      "meta": "Hacker News · 155 points · 82 comments · 14h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reddit.com/favicon.ico"
@@ -140,10 +140,22 @@
       "link_domain": "journals.sagepub.com",
       "source": "Hacker News",
       "domain": "journals.sagepub.com",
-      "meta": "Hacker News · 113 points · 45 comments · 11h ago",
+      "meta": "Hacker News · 127 points · 49 comments · 13h ago",
       "also": [],
       "image": null,
       "icon": "https://journals.sagepub.com/favicon.ico"
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "thread": "https://news.ycombinator.com/item?id=50773105",
+      "link": "https://github.com/openai/mcpfs",
+      "link_domain": "github.com",
+      "source": "Hacker News",
+      "domain": "github.com",
+      "meta": "Hacker News · 121 points · 58 comments · 15h ago",
+      "also": [],
+      "image": "https://opengraph.githubassets.com/838afb3b8b45828c18cac248ee52ed3bb8e99d3b7f76f4c1138447068373eee1/openai/mcpfs",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
     }
   ],
   "always": [
@@ -157,6 +169,19 @@
       "name": "AI-Assisted Engineering",
       "cards": [
         {
+          "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
+          "link": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+          "excerpt": "In this post we present a possible explanation for why OpenAI’s perplexity data shows a pronounced trend break, whilst some capability metrics like ECI (Epoch Capability Index) and MCI (METR Capability Index) do not. In short, we think that models also differ in their ability to effectively use…",
+          "source": "METR",
+          "date": "Dec 05",
+          "image": "https://metr.org/assets/images/possible-explanation-for-trend-break-discrepancies/effective-log-ppl-headline-headline-combined-title.webp",
+          "icon": null,
+          "domain": "metr.org",
+          "hn": null,
+          "score": 3.428,
+          "coverage": 1
+        },
+        {
           "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
           "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
           "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette…",
@@ -166,7 +191,7 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 1.018,
+          "score": 0.892,
           "coverage": 1
         },
         {
@@ -179,9 +204,11 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.967,
+          "score": 0.853,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Quoting Joint statement from OpenAI and Anthropic",
           "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
@@ -192,11 +219,9 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 13.327,
+          "score": 11.975,
           "coverage": 7
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Quoting Lawrence Lessig",
           "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
@@ -207,29 +232,10 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.452,
+          "score": 0.425,
           "coverage": 1
         }
       ]
-    },
-    {
-      "name": "AI Agents & Agent Security",
-      "cards": [
-        {
-          "title": "OpenAI mcpfs: MCP Filesystem Tools",
-          "link": "https://github.com/openai/mcpfs",
-          "excerpt": "MCP Filesystem Tools. Contribute to openai/mcpfs development by creating an account on GitHub.",
-          "source": "github.com via Hacker News",
-          "date": "Dec 05",
-          "image": "https://opengraph.githubassets.com/838afb3b8b45828c18cac248ee52ed3bb8e99d3b7f76f4c1138447068373eee1/openai/mcpfs",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "116 points · 57 comments",
-          "score": 5.737,
-          "coverage": 1
-        }
-      ],
-      "more": []
     },
     {
       "name": "AI-Native SDLC & Software Factories",
@@ -244,7 +250,26 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.582,
+          "score": 0.531,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Secrets & NHI",
+      "cards": [
+        {
+          "title": "Secret Elliptic Curveballs",
+          "link": "https://www.netmeister.org/blog/curveballs.html",
+          "excerpt": "Wanna know a secret? Yeah, me, too. But I'm not cool enough to know, so I spread rumors instead, like everybody else.",
+          "source": "netmeister.org via Hacker News",
+          "date": "Dec 05",
+          "image": "https://www.netmeister.org/blog/images/curveball.png",
+          "icon": "https://www.netmeister.org/favicon.ico",
+          "domain": "netmeister.org",
+          "hn": "43 points · 9 comments",
+          "score": 3.788,
           "coverage": 1
         }
       ],
@@ -263,7 +288,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 13.327,
+          "score": 11.975,
           "coverage": 7
         },
         {
@@ -276,7 +301,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.436,
+          "score": 0.398,
           "coverage": 1
         },
         {
@@ -289,7 +314,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.466,
+          "score": 0.423,
           "coverage": 1
         }
       ],
@@ -304,7 +329,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 1.165,
+          "score": 1.124,
           "coverage": 1
         },
         {
@@ -317,7 +342,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 3.591,
+          "score": 3.223,
           "coverage": 1
         },
         {
@@ -330,7 +355,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 13.327,
+          "score": 11.975,
           "coverage": 7
         },
         {
@@ -343,7 +368,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 2.737,
+          "score": 2.518,
           "coverage": 1
         },
         {
@@ -356,7 +381,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 0.376,
+          "score": 0.347,
           "coverage": 1
         }
       ]
@@ -374,7 +399,7 @@
           "icon": "https://www.gstatic.com/cgc/supercloud_favicon.ico",
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 0.998,
+          "score": 0.955,
           "coverage": 1
         },
         {
@@ -387,7 +412,7 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 1.401,
+          "score": 1.334,
           "coverage": 1
         },
         {
@@ -400,7 +425,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 0.2,
+          "score": 0.191,
           "coverage": 1
         }
       ],
@@ -415,7 +440,7 @@
           "icon": "https://www.cncf.io/wp-content/themes/cncf-twenty-two/images/apple-touch-icon.png",
           "domain": "cncf.io",
           "hn": null,
-          "score": 0.181,
+          "score": 0.174,
           "coverage": 1
         },
         {
@@ -428,46 +453,46 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.345,
+          "score": 0.32,
           "coverage": 1
         },
         {
-          "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
-          "link": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approaches, QuePaxa allows nodes to make progress despite leader failures, potentially reducing delays caused by leader election and…",
-          "source": "InfoQ",
-          "date": "Dec 05",
-          "image": "https://res.infoq.com/news/2026/12/quepaxa-consensus-algorithm/en/headerimage/generatedHeaderImage-1794930446597.jpg",
-          "icon": null,
-          "domain": "infoq.com",
+          "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
+          "link": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+          "excerpt": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.",
+          "source": "Google Developers Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_image_1600x900.2e16d0ba.fill-1200x600.png",
+          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+          "domain": "developers.googleblog.com",
           "hn": null,
-          "score": 0.278,
+          "score": 2.48,
           "coverage": 1
         },
         {
-          "title": "Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers",
-          "link": "https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "Firefox 159, released 27 October 2026, enables CSS scroll-driven animations by default. The feature is now supported in all major browsers and has reached Baseline. It ties animations to scroll position or element visibility without JavaScript. Firefox requires a non-zero animation-duration, and…",
-          "source": "InfoQ",
-          "date": "Dec 04",
-          "image": "https://res.infoq.com/news/2026/12/firefox-159-scroll-animations/en/headerimage/generatedHeaderImage-1796381098592.jpg",
-          "icon": null,
-          "domain": "infoq.com",
+          "title": "Check what your AI agents do before they do it, with Semantic governance policies",
+          "link": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
+          "excerpt": "Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, the policy engine checks each action against user intent and plain-language rules to prevent unauthorized data sharing and prompt…",
+          "source": "Google Developers Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_2.2e16d0ba.fill-1200x600.png",
+          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+          "domain": "developers.googleblog.com",
           "hn": null,
-          "score": 0.194,
+          "score": 2.294,
           "coverage": 1
         },
         {
-          "title": "Presentation: The Hidden Power of Boring Problems",
-          "link": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "Yinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how senior engineers and architects can leverage innovation tokens, resist hype-driven rewrites, and invest in durable problem layers - like state…",
-          "source": "InfoQ",
-          "date": "Dec 04",
-          "image": "https://res.infoq.com/presentations/engineering-career-compounding-fundamentals/en/mediumimage/yinka-omole-medium-1793800767217.jpg",
-          "icon": null,
-          "domain": "infoq.com",
+          "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
+          "link": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
+          "excerpt": "When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These include authenticating users or workloads via Google Identity or Workforce/Workload Identity Federation, managing third-party 3-legged…",
+          "source": "Google Developers Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta-image-1600x900.2e16d0ba.fill-1200x600.png",
+          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+          "domain": "developers.googleblog.com",
           "hn": null,
-          "score": 0.167,
+          "score": 1.835,
           "coverage": 1
         }
       ]
@@ -485,8 +510,62 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 13.327,
+          "score": 11.975,
           "coverage": 7
+        },
+        {
+          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "excerpt": "A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.",
+          "source": "hazyresearch.stanford.edu via Hacker News",
+          "date": "Dec 06",
+          "image": "https://hazyresearch.stanford.edu/hazy-logo.png",
+          "icon": "https://hazyresearch.stanford.edu/favicon.ico",
+          "domain": "hazyresearch.stanford.edu",
+          "hn": "12 points · 0 comments",
+          "score": 2.441,
+          "coverage": 1
+        },
+        {
+          "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+          "link": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+          "excerpt": "26 points · 22 comments",
+          "source": "nsf.gov via Hacker News",
+          "date": "Dec 06",
+          "image": "https://www.nsf.gov/themes/custom/nsf_theme/logo-200x200.png",
+          "icon": "https://www.nsf.gov/themes/custom/nsf_theme/favicons/favicon-32x32.png",
+          "domain": "nsf.gov",
+          "hn": "26 points · 22 comments",
+          "score": 3.411,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+          "excerpt": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other",
+          "source": "esa.int via Hacker News",
+          "date": "Dec 06",
+          "image": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg",
+          "icon": "https://www.esa.int/assets/images/favicon.ico",
+          "domain": "esa.int",
+          "hn": "15 points · 0 comments",
+          "score": 2.544,
+          "coverage": 1
+        },
+        {
+          "title": "Open Music Theory",
+          "link": "https://viva.pressbooks.pub/openmusictheory/",
+          "excerpt": "Open Music Theory is a natively-online open educational resource intended to serve as the primary text and workbook for undergraduate music theory curricula.",
+          "source": "viva.pressbooks.pub via Hacker News",
+          "date": "Dec 06",
+          "image": "https://viva.pressbooks.pub/app/uploads/sites/12/2021/07/OMT-cover-lower-res-1.png",
+          "icon": "https://viva.pressbooks.pub/favicon.ico",
+          "domain": "viva.pressbooks.pub",
+          "hn": "43 points · 9 comments",
+          "score": 3.36,
+          "coverage": 1
         },
         {
           "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
@@ -497,25 +576,10 @@
           "image": "https://opengraph.githubassets.com/b34567c0c77913bee281917707715dafb4eae060f8539265374a7762438e925d/ActionRetro/nugget-linux",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "28 points · 1 comments",
-          "score": 3.083,
+          "hn": "76 points · 20 comments",
+          "score": 3.44,
           "coverage": 1
         },
-        {
-          "title": "Why did DoorDash Win (2025)?",
-          "link": "https://www.danhock.co/p/why-did-doordash-win",
-          "excerpt": "Three stories, all of which are true.",
-          "source": "danhock.co via Hacker News",
-          "date": "Dec 06",
-          "image": "https://substackcdn.com/image/fetch/$s_!SXcR!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F03c56d62-3e9a-44c9-b79b-36a9adf0a790_1400x1000.png",
-          "icon": "https://substackcdn.com/image/fetch/$s_!SBy9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbf4b983c-9ab2-4051-b2a3-5d76ced8325d%2Fapple-touch-icon-57x57.png",
-          "domain": "danhock.co",
-          "hn": "10 points · 0 comments",
-          "score": 2.299,
-          "coverage": 1
-        }
-      ],
-      "more": [
         {
           "title": "The bitter lesson for agent memory",
           "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
@@ -525,60 +589,21 @@
           "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
           "icon": "https://hatchery.build/profile.png?v=4",
           "domain": "hatchery.build",
-          "hn": "92 points · 25 comments",
-          "score": 3.944,
+          "hn": "160 points · 50 comments",
+          "score": 3.813,
           "coverage": 1
         },
         {
-          "title": "Secret Elliptic Curveballs",
-          "link": "https://www.netmeister.org/blog/curveballs.html",
-          "excerpt": "Wanna know a secret? Yeah, me, too. But I'm not cool enough to know, so I spread rumors instead, like everybody else.",
-          "source": "netmeister.org via Hacker News",
-          "date": "Dec 05",
-          "image": "https://www.netmeister.org/blog/images/curveball.png",
-          "icon": "https://www.netmeister.org/favicon.ico",
-          "domain": "netmeister.org",
-          "hn": "24 points · 1 comments",
+          "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "link": "https://ghollbeck.github.io/claude-coke-blog/",
+          "excerpt": "What happens when an AI agent told to make money starts losing it? Three experiments follow the risk from a supply chain to a simulated checkout.",
+          "source": "ghollbeck.github.io via Hacker News",
+          "date": "Dec 06",
+          "image": "https://ghollbeck.github.io/claude-coke-blog/assets/social-preview.jpg?v=2",
+          "icon": "https://ghollbeck.github.io/favicon.ico",
+          "domain": "ghollbeck.github.io",
+          "hn": "23 points · 14 comments",
           "score": 2.744,
-          "coverage": 1
-        },
-        {
-          "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
-          "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-          "excerpt": "When a business user gives a language model a lawful, clear work order -- drafting negotiated payment terms, writing an HR policy, or updating an internal…",
-          "source": "roboticscenter.ai via Hacker News",
-          "date": "Dec 05",
-          "image": "https://www.roboticscenter.ai/assets/og/home.png",
-          "icon": "https://www.roboticscenter.ai/apple-touch-icon.png",
-          "domain": "roboticscenter.ai",
-          "hn": "30 points · 19 comments",
-          "score": 2.984,
-          "coverage": 1
-        },
-        {
-          "title": "RSS Still Works",
-          "link": "https://toolbox.rss.here.now/",
-          "excerpt": "A living directory of RSS readers, feed generators, monitoring tools, directories, and standards.",
-          "source": "toolbox.rss.here.now via Hacker News",
-          "date": "Dec 05",
-          "image": "https://here.now/og/proud-hollow-p79v.jpg",
-          "icon": "https://toolbox.rss.here.now/favicon.ico",
-          "domain": "toolbox.rss.here.now",
-          "hn": "245 points · 84 comments",
-          "score": 3.971,
-          "coverage": 1
-        },
-        {
-          "title": "Royal Society Publishing Photography Competition Finalists 2026",
-          "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
-          "excerpt": "2026 finalists for the Royal Society Publishing Photography Competition.",
-          "source": "royalsociety.org via Hacker News",
-          "date": "Dec 05",
-          "image": "https://royalsociety.org/-/media/journals/photo-competition/2026/overall-winner-2026.jpg",
-          "icon": "https://royalsociety.org/assets/icons/apple-touch-icon.png",
-          "domain": "royalsociety.org",
-          "hn": "48 points · 3 comments",
-          "score": 2.853,
           "coverage": 1
         }
       ]
