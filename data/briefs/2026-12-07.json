@@ -1,21 +1,28 @@
 {
   "date": "2026-12-07",
   "lead": {
-    "title": "Reproducible Builds in November 2026",
-    "link": "https://reproducible-builds.org/reports/2026-11/",
-    "excerpt": "Welcome to the November 2026 report from the Reproducible Builds project! In our reports, we try to outline the most important things that we have been up to over the past month. As a quick recap about what problem our project intends to solve, whilst anyone may inspect the source code of free…",
-    "source": "reproducible-builds.org",
-    "date": "Dec 06",
-    "image": null,
+    "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+    "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+    "excerpt": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.",
+    "source": "SecurityWeek",
+    "date": "Dec 07",
+    "image": "https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg",
     "image_credit": null,
-    "section": "Supply Chain & Builds",
+    "section": "Security & AppSec",
     "pinned": false,
     "note": null,
     "labels": [
-      "Supply Chain & Builds",
-      "10h ago"
+      "2 sources",
+      "CVE-2026-139934",
+      "Security & AppSec",
+      "under 1h ago"
     ],
-    "also": []
+    "also": [
+      {
+        "name": "bleepingcomputer.com",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+      }
+    ]
   },
   "pulse": [
     {
@@ -25,22 +32,10 @@
       "link_domain": "gist.github.com",
       "source": "Hacker News",
       "domain": "gist.github.com",
-      "meta": "Hacker News · 876 points · 297 comments · 16h ago",
+      "meta": "Hacker News · 990 points · 319 comments · 22h ago",
       "also": [],
       "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
-    },
-    {
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-      "thread": "https://news.ycombinator.com/item?id=50784182",
-      "link": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "link_domain": "twitter.com",
-      "source": "Hacker News",
-      "domain": "twitter.com",
-      "meta": "Hacker News · 344 points · 195 comments · 15h ago",
-      "also": [],
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&name=large",
-      "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png"
     },
     {
       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
@@ -49,7 +44,7 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 284 points · 80 comments · 7h ago",
+      "meta": "Hacker News · 458 points · 125 comments · 12h ago",
       "also": [],
       "image": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&name=large",
       "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png"
@@ -61,22 +56,22 @@
       "link_domain": "reuters.com",
       "source": "Hacker News",
       "domain": "reuters.com",
-      "meta": "Hacker News · 252 points · 249 comments · 9h ago",
+      "meta": "Hacker News · 350 points · 349 comments · 15h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reuters.com/favicon.ico"
     },
     {
-      "title": "How we sped up Forester by 10x",
-      "thread": "https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x",
-      "link": "https://www.forester-notes.org/K9UX/",
-      "link_domain": "forester-notes.org",
-      "source": "Lobsters",
-      "domain": "forester-notes.org",
-      "meta": "Lobsters · 21 points · 5 comments · 19h ago",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "thread": "https://news.ycombinator.com/item?id=50784182",
+      "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "link_domain": "twitter.com",
+      "source": "Hacker News",
+      "domain": "twitter.com",
+      "meta": "Hacker News · 350 points · 198 comments · 20h ago",
       "also": [],
-      "image": "https://www.forester-notes.org/og-image.png",
-      "icon": "https://www.forester-notes.org/apple-touch-icon.png"
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&name=large",
+      "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png"
     },
     {
       "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
@@ -85,10 +80,34 @@
       "link_domain": "carette.xyz",
       "source": "Lobsters",
       "domain": "carette.xyz",
-      "meta": "Lobsters · 21 points · 5 comments · 18h ago",
+      "meta": "Lobsters · 21 points · 7 comments · 23h ago",
       "also": [],
       "image": null,
       "icon": "https://carette.xyz/favicons/apple-touch-icon.png"
+    },
+    {
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "thread": "https://news.ycombinator.com/item?id=50790538",
+      "link": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "link_domain": "cnas.org",
+      "source": "Hacker News",
+      "domain": "cnas.org",
+      "meta": "Hacker News · 107 points · 89 comments · 8h ago",
+      "also": [],
+      "image": "https://s3.us-east-1.amazonaws.com/files.cnas.org/_1200x630_crop_center-center_82_none/GettyImages-2244624767_web.jpg?mtime=1793388452",
+      "icon": "https://www.cnas.org/apple-touch-icon.png"
+    },
+    {
+      "title": "Learnings from running an LLM honeypot network",
+      "thread": "https://news.ycombinator.com/item?id=50787125",
+      "link": "https://vectoral.com/blog/llm-honeypot-network",
+      "link_domain": "vectoral.com",
+      "source": "Hacker News",
+      "domain": "vectoral.com",
+      "meta": "Hacker News · 106 points · 19 comments · 15h ago",
+      "also": [],
+      "image": "https://cdn.sanity.io/images/s4bbaney/production/d1d71bff82891b61a48d5b61fa62a2acbe4ce7a3-2000x800.png?w=1200&h=630&fit=crop&auto=format",
+      "icon": "https://vectoral.com/favicon.svg"
     },
     {
       "title": "StudyBolt – Every AI study tool combined into one platform",
@@ -97,7 +116,7 @@
       "link_domain": "studybolt.ai",
       "source": "Hacker News",
       "domain": "studybolt.ai",
-      "meta": "Hacker News · 102 points · 0 comments · 9h ago",
+      "meta": "Hacker News · 103 points · 0 comments · 14h ago",
       "also": [],
       "image": "https://studybolt.ai/brand/og-image.jpg",
       "icon": "https://studybolt.ai/brand/app-icon-180.png?v=6"
@@ -123,20 +142,7 @@
           "icon": "https://cursor.com/marketing-static/apple-touch-icon-light.png",
           "domain": "cursor.com",
           "hn": null,
-          "score": 3.316,
-          "coverage": 1
-        },
-        {
-          "title": "LLM UI Smells & How to Avoid Them",
-          "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-          "excerpt": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.…",
-          "source": "Simon Willison",
-          "date": "Dec 07",
-          "image": null,
-          "icon": "https://simonwillison.net/favicon.ico",
-          "domain": "simonwillison.net",
-          "hn": null,
-          "score": 1.147,
+          "score": 2.544,
           "coverage": 1
         },
         {
@@ -149,11 +155,51 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.705,
+          "score": 0.555,
+          "coverage": 1
+        },
+        {
+          "title": "Software engineering must learn from mathematics",
+          "link": "https://leaddev.com/ai/software-engineering-must-learn-from-mathematics?utm_source=leaddev&utm_medium=RSS",
+          "excerpt": "Mathematics found the AI bottleneck first.",
+          "source": "LeadDev",
+          "date": "Dec 07",
+          "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/next/2024/04/Radar-4-1280-x-853-px.png",
+          "icon": null,
+          "domain": "leaddev.com",
+          "hn": null,
+          "score": 1.131,
           "coverage": 1
         }
       ],
-      "more": []
+      "more": [
+        {
+          "title": "LLM UI Smells & How to Avoid Them",
+          "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+          "excerpt": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.…",
+          "source": "Simon Willison",
+          "date": "Dec 07",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.798,
+          "coverage": 1
+        },
+        {
+          "title": "You’re measuring the wrong velocity",
+          "link": "https://leaddev.com/velocity/youre-measuring-the-wrong-velocity?utm_source=leaddev&utm_medium=RSS",
+          "excerpt": "Faster shipping isn’t business value.",
+          "source": "LeadDev",
+          "date": "Dec 07",
+          "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2026/10/Metrics_still_dont_earn_trust_shifted_v2.png",
+          "icon": null,
+          "domain": "leaddev.com",
+          "hn": null,
+          "score": 0.954,
+          "coverage": 1
+        }
+      ]
     },
     {
       "name": "AI Agents & Agent Security",
@@ -168,20 +214,26 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.742,
+          "score": 0.583,
           "coverage": 1
-        },
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "AI-Native SDLC & Software Factories",
+      "cards": [
         {
-          "title": "Hisense smart TVs fingerprint what you watch every 2.7 seconds",
-          "link": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
-          "excerpt": "It only needs a few seconds of audio to figure out what's on your screen.",
-          "source": "tomshardware.com via Hacker News",
-          "date": "Dec 07",
-          "image": "https://cdn.mos.cms.futurecdn.net/MfcKVimCD9VZGjFeH5mwYN-1920-80.png",
-          "icon": "https://vanilla.futurecdn.net/tomshardware/1839695/apple-touch-icon.png",
-          "domain": "tomshardware.com",
-          "hn": "10 points · 2 comments",
-          "score": 4.263,
+          "title": "Pentagon Orders Software Factories Cut Off from Internet",
+          "link": "https://unbiasedheadlines.com/article/department-of-war-orders-software-factories-isolated-from-internet-senior",
+          "excerpt": "Senior Defense officials say a new tasking order, or TASKORD, sent over the classified SIPRNet network orders the department's DevSecOps environments cut off from the internet effective immediately, citing an active campaign against software supply chains. The Department of War has not publicly…",
+          "source": "unbiasedheadlines.com via Hacker News",
+          "date": "Dec 06",
+          "image": "https://unbiasedheadlines.com/images/articles/department-of-war-orders-software-factories-isolated-from-internet-senior-v2.jpg",
+          "icon": "https://unbiasedheadlines.com/icons/icon-192.png",
+          "domain": "unbiasedheadlines.com",
+          "hn": "13 points · 3 comments",
+          "score": 3.453,
           "coverage": 1
         }
       ],
@@ -200,20 +252,58 @@
           "icon": null,
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 0.921,
+          "score": 0.689,
           "coverage": 1
         },
         {
-          "title": "Where trailblazer meets tradition: Figen Ulgen at Daiichi Life Group",
-          "link": "https://www.mckinsey.com/industries/financial-services/our-insights/where-trailblazer-meets-tradition-figen-ulgen-at-daiichi-life-group",
-          "excerpt": "Daiichi’s group chief data and AI officer talks about trading speed for stewardship, protecting lifetime employment in the age of AI, and why success by 2030 means no one will notice the AI at all.",
-          "source": "McKinsey Insights & Publications",
+          "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+          "link": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+          "excerpt": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
+          "source": "Stratechery by Ben Thompson",
           "date": "Dec 07",
-          "image": null,
-          "icon": "https://www.mckinsey.com/favicon.ico",
-          "domain": "mckinsey.com",
+          "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9zdHJhdGVjaGVyeS5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMThcLzAzXC9jcm9wcGVkLWFuZHJvaWQtY2hyb21lLTUxMng1MTItMS5wbmc_Zml0PTUxMiUyQzUxMiZzc2w9MSIsInR4dCI6IlN0cmF0ZWNoZXJ5IGJ5IEJlbiBUaG9tcHNvbiIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxODgwNDM0MTV9.5VWck4PcKPWCTPe_HVznn3n3xsgn-G0b3d2OeiNNC7cMQ",
+          "icon": "https://i0.wp.com/stratechery.com/wp-content/uploads/2018/03/cropped-android-chrome-512x512-1.png?fit=180%2C180&ssl=1",
+          "domain": "stratechery.com",
           "hn": null,
-          "score": 0.828,
+          "score": 1.19,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Agent Identity & Authorization",
+      "cards": [
+        {
+          "title": "Cerbos named a Sample Vendor for the Context Gate in the Gartner® How to Architect AI Agent Authorization",
+          "link": "https://cerbos.dev/blog/cerbos-sample-vendor-gartner-how-to-architect-ai-agent-authorization",
+          "excerpt": "Cerbos has been named a Sample Vendor for the Context Gate in the Gartner® How to Architect AI Agent Authorization. How AI agent access control keeps what an agent retrieves within the permissions of the person it acts for, with one policy and one audit trail.",
+          "source": "Cerbos",
+          "date": "Dec 07",
+          "image": "https://stylish-appliance-1c1cc1c30d.media.strapiapp.com/Cerbos_named_a_Sample_Vendor_for_the_Context_Gate_in_the_Gartner_How_to_Architect_AI_Agent_Authorization_21ee2ca831.png",
+          "icon": null,
+          "domain": "cerbos.dev",
+          "hn": null,
+          "score": 7.047,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Supply Chain & Builds",
+      "cards": [
+        {
+          "title": "Reproducible Builds in November 2026",
+          "link": "https://reproducible-builds.org/reports/2026-11/",
+          "excerpt": "Welcome to the November 2026 report from the Reproducible Builds project! In our reports, we try to outline the most important things that we have been up to over the past month. As a quick recap about what problem our project intends to solve, whilst anyone may inspect the source code of free…",
+          "source": "reproducible-builds.org",
+          "date": "Dec 06",
+          "image": null,
+          "icon": "https://reproducible-builds.org/assets/images/favicon.png",
+          "domain": "reproducible-builds.org",
+          "hn": null,
+          "score": 4.824,
           "coverage": 1
         }
       ],
@@ -223,57 +313,96 @@
       "name": "Security & AppSec",
       "cards": [
         {
-          "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-          "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-          "excerpt": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 06",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/artexpot.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
+          "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+          "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+          "excerpt": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri…",
+          "source": "The Hacker News",
+          "date": "Dec 07",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghuJ3_xcf3JYVrqvVeZqgForrAV6X3qySPWBEL3Co1WYf1WlVqkqjddhLZGiao2QJxMgHVtKyoRpckZfXDGB2Yo3j8u0PXmJ5eKQ71CnGbmW7L0UA5E_wq6o06ByIbAHkU0ikGZIJSCWsSnTQ8O8xUNxR7DJw6_uTJ0DXtp1Mm4MfoGC-b9e5sW_EJbhBm/s1600/badnews.png",
+          "icon": null,
+          "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.436,
+          "score": 0.595,
           "coverage": 1
         },
         {
-          "title": "Liberty Mutual investigates data breach after hackers email customers",
-          "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-          "excerpt": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 06",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/liberty-header.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
+          "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+          "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+          "excerpt": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other…",
+          "source": "The Hacker News",
+          "date": "Dec 07",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
           "hn": null,
-          "score": 2.988,
-          "coverage": 1
+          "score": 6.559,
+          "coverage": 2
         },
         {
-          "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-          "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-          "excerpt": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 06",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/principal.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
+          "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+          "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+          "excerpt": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper…",
+          "source": "The Hacker News",
+          "date": "Dec 07",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png",
+          "icon": null,
+          "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.383,
+          "score": 0.503,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "FBI urges automated defenses against AI-powered cyberattacks",
-          "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-          "excerpt": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+          "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+          "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+          "excerpt": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.",
+          "source": "SecurityWeek",
+          "date": "Dec 07",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/10/cyberattack-vulnerability-exploited.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.705,
+          "coverage": 1
+        },
+        {
+          "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+          "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+          "excerpt": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256.",
+          "source": "SecurityWeek",
+          "date": "Dec 07",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/encryption-cryptography.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.642,
+          "coverage": 1
+        },
+        {
+          "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+          "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+          "excerpt": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.",
+          "source": "SecurityWeek",
+          "date": "Dec 07",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Exchange.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 3.989,
+          "coverage": 1
+        },
+        {
+          "title": "NRG Energy discloses data breach exposing customer information",
+          "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+          "excerpt": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
           "source": "BleepingComputer",
-          "date": "Dec 06",
-          "image": "https://www.bleepstatic.com/content/hl-images/2025/10/23/AI-2.jpg",
+          "date": "Dec 07",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/nrg--energy-headpic.jpg",
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 0.364,
+          "score": 5.123,
           "coverage": 1
         }
       ]
@@ -281,6 +410,19 @@
     {
       "name": "Platform, Cloud & Reliability",
       "cards": [
+        {
+          "title": "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes",
+          "link": "https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "In this podcast episode, Ariadne Conill and Kavitha Daula from Edera detail how object capability-based bounded authority (OCAP) simplifies isolation by attaching authority directly to transferable capability objects rather than granting broad ambient permissions. For AI agentic workloads, this…",
+          "source": "InfoQ",
+          "date": "Dec 07",
+          "image": "https://res.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/en/smallimage/infoq-podcast-500-1796289215065.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 7.426,
+          "coverage": 1
+        },
         {
           "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
           "link": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -291,7 +433,35 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 3.438,
+          "score": 2.751,
+          "coverage": 1
+        },
+        {
+          "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+          "link": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Google released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces instead of text. It adds bidirectional function calls, mixed component catalogs, and built-in accessibility. Renderers exist for React, Angular, Lit, Flutter and SwiftUI. Critics raise security…",
+          "source": "InfoQ",
+          "date": "Dec 07",
+          "image": "https://res.infoq.com/news/2026/12/google-a2ui-1/en/headerimage/generatedHeaderImage-1796402454925.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 6.181,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+          "link": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback to any of the last 50 deployments, while…",
+          "source": "InfoQ",
+          "date": "Dec 07",
+          "image": "https://res.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/en/headerimage/generatedHeaderImage-1796558753343.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 2.856,
           "coverage": 1
         },
         {
@@ -304,7 +474,20 @@
           "icon": "https://sreweekly.com/wp-content/uploads/2015/12/cropped-sreweekly-logo-axes-180x180.png",
           "domain": "sreweekly.com",
           "hn": null,
-          "score": 0.685,
+          "score": 0.483,
+          "coverage": 1
+        },
+        {
+          "title": "Getting Heard When Reporting Bugs to Make an Impact",
+          "link": "https://www.infoq.com/news/2026/12/reporting-bugs-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "A glucose app switched between mmol/L and mg/dL without showing the unit. The bug was closed as \"works as designed\", and a user then collapsed. A tester's bug is an opinion; works as designed is a fact. A suggestion is putting things in writing and replacing severity scores with \"what's the worst…",
+          "source": "InfoQ",
+          "date": "Dec 07",
+          "image": "https://res.infoq.com/news/2026/12/reporting-bugs-impact/en/headerimage/header-1796381991430.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.672,
           "coverage": 1
         },
         {
@@ -317,11 +500,10 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.376,
+          "score": 0.306,
           "coverage": 1
         }
-      ],
-      "more": []
+      ]
     },
     {
       "name": "News & Research",
@@ -336,7 +518,7 @@
           "icon": null,
           "domain": "theverge.com",
           "hn": null,
-          "score": 2.568,
+          "score": 2.071,
           "coverage": 1
         },
         {
@@ -349,7 +531,61 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 2.263,
+          "score": 1.794,
+          "coverage": 1
+        },
+        {
+          "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+          "link": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+          "excerpt": "Maxwell optimised DeepSeek-V4.1-Flash serving for NVIDIA B200s. On AgentX it is the fastest known B200 serving, ahead of every comparable published GB300 setup.",
+          "source": "doubleai.com via Hacker News",
+          "date": "Dec 07",
+          "image": "https://www.doubleai.com/api/media/file/gb300-on-b200-share.jpg",
+          "icon": "https://www.doubleai.com/apple-icon.png?apple-icon.335aw1sydyj3y.png",
+          "domain": "doubleai.com",
+          "hn": "23 points · 0 comments",
+          "score": 2.08,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+          "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+          "excerpt": "31 points · 3 comments",
+          "source": "vitalik.eth.limo via Hacker News",
+          "date": "Dec 07",
+          "image": null,
+          "icon": "https://vitalik.eth.limo/favicon.ico",
+          "domain": "vitalik.eth.limo",
+          "hn": "31 points · 3 comments",
+          "score": 2.093,
+          "coverage": 1
+        },
+        {
+          "title": "Quantifying the Mathocalypse",
+          "link": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
+          "excerpt": "A blog focused on protecting humanity against biological threats and exploring the offense/defense balance of the physical world.",
+          "source": "defensesindepth.bio via Hacker News",
+          "date": "Dec 07",
+          "image": "https://defensesindepth.bio/assets/img/08-social-preview.png",
+          "icon": "https://defensesindepth.bio/assets/img/favicon.png",
+          "domain": "defensesindepth.bio",
+          "hn": "23 points · 13 comments",
+          "score": 1.95,
+          "coverage": 1
+        },
+        {
+          "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+          "link": "https://chetaslua.github.io/pelican-ride/",
+          "excerpt": "525 points · 110 comments",
+          "source": "chetaslua.github.io via Hacker News",
+          "date": "Dec 07",
+          "image": null,
+          "icon": "https://chetaslua.github.io/favicon.ico",
+          "domain": "chetaslua.github.io",
+          "hn": "525 points · 110 comments",
+          "score": 2.892,
           "coverage": 1
         },
         {
@@ -361,36 +597,8 @@
           "image": "https://opengraph.githubassets.com/3aaf91ec2d30716006ee14e81b2420c4bb5a8c5470727170f504d71d1fe9690b/FreeCAD/FreeCAD/releases/tag/26.3",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "55 points · 9 comments",
-          "score": 5.222,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-          "link": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
-          "excerpt": "85 points · 20 comments",
-          "source": "inc.com via Hacker News",
-          "date": "Dec 07",
-          "image": null,
-          "icon": "https://www.inc.com/favicon.ico",
-          "domain": "inc.com",
-          "hn": "85 points · 20 comments",
-          "score": 3.06,
-          "coverage": 1
-        },
-        {
-          "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-          "link": "https://chetaslua.github.io/pelican-ride/",
-          "excerpt": "256 points · 51 comments",
-          "source": "chetaslua.github.io via Hacker News",
-          "date": "Dec 07",
-          "image": null,
-          "icon": "https://chetaslua.github.io/favicon.ico",
-          "domain": "chetaslua.github.io",
-          "hn": "256 points · 51 comments",
-          "score": 3.593,
+          "hn": "165 points · 98 comments",
+          "score": 4.349,
           "coverage": 1
         },
         {
@@ -402,34 +610,8 @@
           "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/us8svn52bvebflcsfy5f",
           "icon": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1497915096/favicon_lncumn.ico",
           "domain": "lesswrong.com",
-          "hn": "94 points · 54 comments",
-          "score": 3.113,
-          "coverage": 1
-        },
-        {
-          "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-          "link": "https://www.cnas.org/publications/reports/sovereign-agents",
-          "excerpt": "The Pathway to Irreversible Loss of Control",
-          "source": "cnas.org via Hacker News",
-          "date": "Dec 07",
-          "image": "https://s3.us-east-1.amazonaws.com/files.cnas.org/_1200x630_crop_center-center_82_none/GettyImages-2244624767_web.jpg?mtime=1793388452",
-          "icon": "https://www.cnas.org/apple-touch-icon.png",
-          "domain": "cnas.org",
-          "hn": "67 points · 46 comments",
-          "score": 2.939,
-          "coverage": 1
-        },
-        {
-          "title": "The Proof in the Code",
-          "link": "https://www.quantabooks.org/books/the-proof-in-the-code/",
-          "excerpt": "The inside story of Lean, a computer program that answers the age-old question: How do you know if something is true?",
-          "source": "quantabooks.org via Hacker News",
-          "date": "Dec 07",
-          "image": "https://www.quantabooks.org/wp-content/uploads/2025/12/TheProofInTheCode_3DBookshotSpine.jpg",
-          "icon": "https://www.quantabooks.org/wp-content/themes/quantabooks/frontend/images/favicon.png",
-          "domain": "quantabooks.org",
-          "hn": "17 points · 0 comments",
-          "score": 1.818,
+          "hn": "169 points · 122 comments",
+          "score": 2.534,
           "coverage": 1
         }
       ]
