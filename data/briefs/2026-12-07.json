@@ -13,7 +13,7 @@
     "note": null,
     "labels": [
       "Supply Chain & Builds",
-      "8h ago"
+      "10h ago"
     ],
     "also": []
   },
@@ -25,7 +25,7 @@
       "link_domain": "gist.github.com",
       "source": "Hacker News",
       "domain": "gist.github.com",
-      "meta": "Hacker News · 826 points · 291 comments · 14h ago",
+      "meta": "Hacker News · 876 points · 297 comments · 16h ago",
       "also": [],
       "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -37,7 +37,7 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 340 points · 194 comments · 13h ago",
+      "meta": "Hacker News · 344 points · 195 comments · 15h ago",
       "also": [],
       "image": "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&name=large",
       "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png"
@@ -49,7 +49,7 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 223 points · 57 comments · 5h ago",
+      "meta": "Hacker News · 284 points · 80 comments · 7h ago",
       "also": [],
       "image": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&name=large",
       "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png"
@@ -61,7 +61,7 @@
       "link_domain": "reuters.com",
       "source": "Hacker News",
       "domain": "reuters.com",
-      "meta": "Hacker News · 210 points · 194 comments · 7h ago",
+      "meta": "Hacker News · 252 points · 249 comments · 9h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reuters.com/favicon.ico"
@@ -73,7 +73,7 @@
       "link_domain": "forester-notes.org",
       "source": "Lobsters",
       "domain": "forester-notes.org",
-      "meta": "Lobsters · 20 points · 5 comments · 17h ago",
+      "meta": "Lobsters · 21 points · 5 comments · 19h ago",
       "also": [],
       "image": "https://www.forester-notes.org/og-image.png",
       "icon": "https://www.forester-notes.org/apple-touch-icon.png"
@@ -85,7 +85,7 @@
       "link_domain": "carette.xyz",
       "source": "Lobsters",
       "domain": "carette.xyz",
-      "meta": "Lobsters · 19 points · 4 comments · 16h ago",
+      "meta": "Lobsters · 21 points · 5 comments · 18h ago",
       "also": [],
       "image": null,
       "icon": "https://carette.xyz/favicons/apple-touch-icon.png"
@@ -97,7 +97,7 @@
       "link_domain": "studybolt.ai",
       "source": "Hacker News",
       "domain": "studybolt.ai",
-      "meta": "Hacker News · 102 points · 0 comments · 7h ago",
+      "meta": "Hacker News · 102 points · 0 comments · 9h ago",
       "also": [],
       "image": "https://studybolt.ai/brand/og-image.jpg",
       "icon": "https://studybolt.ai/brand/app-icon-180.png?v=6"
@@ -123,7 +123,20 @@
           "icon": "https://cursor.com/marketing-static/apple-touch-icon-light.png",
           "domain": "cursor.com",
           "hn": null,
-          "score": 3.728,
+          "score": 3.316,
+          "coverage": 1
+        },
+        {
+          "title": "LLM UI Smells & How to Avoid Them",
+          "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+          "excerpt": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.…",
+          "source": "Simon Willison",
+          "date": "Dec 07",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.147,
           "coverage": 1
         },
         {
@@ -136,7 +149,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.781,
+          "score": 0.705,
           "coverage": 1
         }
       ],
@@ -155,26 +168,20 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.823,
+          "score": 0.742,
           "coverage": 1
-        }
-      ],
-      "more": []
-    },
-    {
-      "name": "AI-Native SDLC & Software Factories",
-      "cards": [
+        },
         {
-          "title": "Pentagon Orders Software Factories Cut Off from Internet",
-          "link": "https://unbiasedheadlines.com/article/department-of-war-orders-software-factories-isolated-from-internet-senior",
-          "excerpt": "Senior Defense officials say a new tasking order, or TASKORD, sent over the classified SIPRNet network orders the department's DevSecOps environments cut off from the internet effective immediately, citing an active campaign against software supply chains. The Department of War has not publicly…",
-          "source": "unbiasedheadlines.com via Hacker News",
-          "date": "Dec 06",
-          "image": "https://unbiasedheadlines.com/images/articles/department-of-war-orders-software-factories-isolated-from-internet-senior-v2.jpg",
-          "icon": "https://unbiasedheadlines.com/icons/icon-192.png",
-          "domain": "unbiasedheadlines.com",
-          "hn": "13 points · 3 comments",
-          "score": 4.419,
+          "title": "Hisense smart TVs fingerprint what you watch every 2.7 seconds",
+          "link": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
+          "excerpt": "It only needs a few seconds of audio to figure out what's on your screen.",
+          "source": "tomshardware.com via Hacker News",
+          "date": "Dec 07",
+          "image": "https://cdn.mos.cms.futurecdn.net/MfcKVimCD9VZGjFeH5mwYN-1920-80.png",
+          "icon": "https://vanilla.futurecdn.net/tomshardware/1839695/apple-touch-icon.png",
+          "domain": "tomshardware.com",
+          "hn": "10 points · 2 comments",
+          "score": 4.263,
           "coverage": 1
         }
       ],
@@ -193,7 +200,7 @@
           "icon": null,
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 1.05,
+          "score": 0.921,
           "coverage": 1
         },
         {
@@ -206,7 +213,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.931,
+          "score": 0.828,
           "coverage": 1
         }
       ],
@@ -225,7 +232,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 0.483,
+          "score": 0.436,
           "coverage": 1
         },
         {
@@ -238,7 +245,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 3.301,
+          "score": 2.988,
           "coverage": 1
         },
         {
@@ -251,7 +258,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 0.419,
+          "score": 0.383,
           "coverage": 1
         }
       ],
@@ -266,7 +273,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 0.396,
+          "score": 0.364,
           "coverage": 1
         }
       ]
@@ -284,7 +291,20 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 3.782,
+          "score": 3.438,
+          "coverage": 1
+        },
+        {
+          "title": "SRE Weekly Issue #546",
+          "link": "https://sreweekly.com/sre-weekly-issue-546/",
+          "excerpt": "View on sreweekly.com A message from our sponsor, JAMS Software: Atlassian ends Opsgenie support on April 5, 2027. Run JAMS Incident Management next to Opsgenie and confirm every page lands before you switch: voice, SMS, push, email, Slack, and Teams escalation until someone acknowledges every…",
+          "source": "SRE WEEKLY",
+          "date": "Dec 07",
+          "image": null,
+          "icon": "https://sreweekly.com/wp-content/uploads/2015/12/cropped-sreweekly-logo-axes-180x180.png",
+          "domain": "sreweekly.com",
+          "hn": null,
+          "score": 0.685,
           "coverage": 1
         },
         {
@@ -297,7 +317,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.41,
+          "score": 0.376,
           "coverage": 1
         }
       ],
@@ -316,7 +336,7 @@
           "icon": null,
           "domain": "theverge.com",
           "hn": null,
-          "score": 2.813,
+          "score": 2.568,
           "coverage": 1
         },
         {
@@ -329,7 +349,48 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 2.5,
+          "score": 2.263,
+          "coverage": 1
+        },
+        {
+          "title": "FreeCAD 26.3 released, moving to three releases a year",
+          "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+          "excerpt": "🎉 FreeCAD 26.3 is out! This is the first release on our new schedule of three releases per year with calendar-based version numbers, so 26.3 follows 1.1: nothing was skipped and nothing was renamed...",
+          "source": "github.com via Hacker News",
+          "date": "Dec 07",
+          "image": "https://opengraph.githubassets.com/3aaf91ec2d30716006ee14e81b2420c4bb5a8c5470727170f504d71d1fe9690b/FreeCAD/FreeCAD/releases/tag/26.3",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "55 points · 9 comments",
+          "score": 5.222,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+          "link": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+          "excerpt": "85 points · 20 comments",
+          "source": "inc.com via Hacker News",
+          "date": "Dec 07",
+          "image": null,
+          "icon": "https://www.inc.com/favicon.ico",
+          "domain": "inc.com",
+          "hn": "85 points · 20 comments",
+          "score": 3.06,
+          "coverage": 1
+        },
+        {
+          "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+          "link": "https://chetaslua.github.io/pelican-ride/",
+          "excerpt": "256 points · 51 comments",
+          "source": "chetaslua.github.io via Hacker News",
+          "date": "Dec 07",
+          "image": null,
+          "icon": "https://chetaslua.github.io/favicon.ico",
+          "domain": "chetaslua.github.io",
+          "hn": "256 points · 51 comments",
+          "score": 3.593,
           "coverage": 1
         },
         {
@@ -341,23 +402,8 @@
           "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/us8svn52bvebflcsfy5f",
           "icon": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1497915096/favicon_lncumn.ico",
           "domain": "lesswrong.com",
-          "hn": "20 points · 0 comments",
-          "score": 2.378,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-          "link": "https://chetaslua.github.io/pelican-ride/",
-          "excerpt": "14 points · 1 comments",
-          "source": "chetaslua.github.io via Hacker News",
-          "date": "Dec 07",
-          "image": null,
-          "icon": "https://chetaslua.github.io/favicon.ico",
-          "domain": "chetaslua.github.io",
-          "hn": "14 points · 1 comments",
-          "score": 2.273,
+          "hn": "94 points · 54 comments",
+          "score": 3.113,
           "coverage": 1
         },
         {
@@ -369,47 +415,21 @@
           "image": "https://s3.us-east-1.amazonaws.com/files.cnas.org/_1200x630_crop_center-center_82_none/GettyImages-2244624767_web.jpg?mtime=1793388452",
           "icon": "https://www.cnas.org/apple-touch-icon.png",
           "domain": "cnas.org",
-          "hn": "28 points · 7 comments",
-          "score": 2.683,
+          "hn": "67 points · 46 comments",
+          "score": 2.939,
           "coverage": 1
         },
         {
-          "title": "Anonymous Lean proof of resolution of singularities",
-          "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-          "excerpt": "162 points · 58 comments",
-          "source": "math.ias.edu via Hacker News",
+          "title": "The Proof in the Code",
+          "link": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+          "excerpt": "The inside story of Lean, a computer program that answers the age-old question: How do you know if something is true?",
+          "source": "quantabooks.org via Hacker News",
           "date": "Dec 07",
-          "image": null,
-          "icon": "https://www.math.ias.edu/favicon.ico",
-          "domain": "math.ias.edu",
-          "hn": "162 points · 58 comments",
-          "score": 3.48,
-          "coverage": 1
-        },
-        {
-          "title": "\"ARR\" Stands for \"Fraud\"",
-          "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
-          "excerpt": "We can choose not to do this.",
-          "source": "maddo.xxx via Hacker News",
-          "date": "Dec 06",
-          "image": "https://maddo.xxx/assets/portrait-800.jpg",
-          "icon": "https://maddo.xxx/assets/favicon.png",
-          "domain": "maddo.xxx",
-          "hn": "103 points · 52 comments",
-          "score": 2.837,
-          "coverage": 1
-        },
-        {
-          "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
-          "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
-          "excerpt": "The break-in affects hundreds of companies, with major banks and retailers saying millions of customer records have been compromised.",
-          "source": "unseen-japan.com via Hacker News",
-          "date": "Dec 06",
-          "image": "https://media.unseen-japan.com/wp-content/uploads/2026/11/pixta_76612209_M.jpg",
-          "icon": "https://media.unseen-japan.com/wp-content/uploads/2020/01/cropped-unseen-japan-avatar-site-logo-180x180.jpg",
-          "domain": "unseen-japan.com",
-          "hn": "49 points · 9 comments",
-          "score": 2.258,
+          "image": "https://www.quantabooks.org/wp-content/uploads/2025/12/TheProofInTheCode_3DBookshotSpine.jpg",
+          "icon": "https://www.quantabooks.org/wp-content/themes/quantabooks/frontend/images/favicon.png",
+          "domain": "quantabooks.org",
+          "hn": "17 points · 0 comments",
+          "score": 1.818,
           "coverage": 1
         }
       ]
