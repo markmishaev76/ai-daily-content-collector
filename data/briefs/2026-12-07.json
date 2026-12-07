@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-07",
+  "lead": {
+    "title": "Reproducible Builds in November 2026",
+    "link": "https://reproducible-builds.org/reports/2026-11/",
+    "excerpt": "Welcome to the November 2026 report from the Reproducible Builds project! In our reports, we try to outline the most important things that we have been up to over the past month. As a quick recap about what problem our project intends to solve, whilst anyone may inspect the source code of free…",
+    "source": "reproducible-builds.org",
+    "date": "Dec 06",
+    "image": null,
+    "image_credit": null,
+    "section": "Supply Chain & Builds",
+    "pinned": false,
+    "note": null,
+    "labels": [
+      "Supply Chain & Builds",
+      "6h ago"
+    ],
+    "also": []
+  },
+  "pulse": [
+    {
+      "title": "LLM UI smells and how to avoid them",
+      "thread": "https://news.ycombinator.com/item?id=50783703",
+      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "link_domain": "gist.github.com",
+      "source": "Hacker News",
+      "domain": "gist.github.com",
+      "meta": "Hacker News · 743 points · 283 comments · 12h ago",
+      "also": [],
+      "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
+    },
+    {
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "thread": "https://news.ycombinator.com/item?id=50784182",
+      "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "link_domain": "twitter.com",
+      "source": "Hacker News",
+      "domain": "twitter.com",
+      "meta": "Hacker News · 340 points · 192 comments · 11h ago",
+      "also": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&name=large",
+      "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png"
+    },
+    {
+      "title": "How we sped up Forester by 10x",
+      "thread": "https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x",
+      "link": "https://www.forester-notes.org/K9UX/",
+      "link_domain": "forester-notes.org",
+      "source": "Lobsters",
+      "domain": "forester-notes.org",
+      "meta": "Lobsters · 20 points · 5 comments · 15h ago",
+      "also": [],
+      "image": "https://www.forester-notes.org/og-image.png",
+      "icon": "https://www.forester-notes.org/apple-touch-icon.png"
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "thread": "https://news.ycombinator.com/item?id=50787397",
+      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "link_domain": "reuters.com",
+      "source": "Hacker News",
+      "domain": "reuters.com",
+      "meta": "Hacker News · 130 points · 101 comments · 5h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://www.reuters.com/favicon.ico"
+    },
+    {
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "thread": "https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap",
+      "link": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+      "link_domain": "carette.xyz",
+      "source": "Lobsters",
+      "domain": "carette.xyz",
+      "meta": "Lobsters · 18 points · 4 comments · 14h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://carette.xyz/favicons/apple-touch-icon.png"
+    },
+    {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "thread": "https://news.ycombinator.com/item?id=50780294",
+      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "link_domain": "hazyresearch.stanford.edu",
+      "source": "Hacker News",
+      "domain": "hazyresearch.stanford.edu",
+      "meta": "Hacker News · 109 points · 35 comments · 23h ago",
+      "also": [],
+      "image": "https://hazyresearch.stanford.edu/hazy-logo.png",
+      "icon": "https://hazyresearch.stanford.edu/favicon.ico"
+    },
+    {
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "thread": "https://news.ycombinator.com/item?id=50787683",
+      "link": "https://studybolt.ai/",
+      "link_domain": "studybolt.ai",
+      "source": "Hacker News",
+      "domain": "studybolt.ai",
+      "meta": "Hacker News · 101 points · 0 comments · 5h ago",
+      "also": [],
+      "image": "https://studybolt.ai/brand/og-image.jpg",
+      "icon": "https://studybolt.ai/brand/app-icon-180.png?v=6"
+    }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
+  ],
+  "sections": [
+    {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "Multiplayer Agents Everywhere you Work",
+          "link": "https://cursor.com/changelog/multiplayer-slack",
+          "excerpt": "Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.",
+          "source": "Cursor changelog",
+          "date": "Dec 07",
+          "image": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png",
+          "icon": "https://cursor.com/marketing-static/apple-touch-icon-light.png",
+          "domain": "cursor.com",
+          "hn": null,
+          "score": 4.258,
+          "coverage": 1
+        },
+        {
+          "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+          "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+          "excerpt": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use…",
+          "source": "Simon Willison",
+          "date": "Dec 06",
+          "image": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.877,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "AI Agents & Agent Security",
+      "cards": [
+        {
+          "title": "The Case for AI Systems Engineering",
+          "link": "https://latent.space/p/aisys/",
+          "excerpt": "A systems thinking approach to AI Engineering",
+          "source": "Latent Space",
+          "date": "Dec 06",
+          "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/d371f672-a7d9-45f1-995c-b893322d8e52/image.png?t=1796589219",
+          "icon": null,
+          "domain": "latent.space",
+          "hn": null,
+          "score": 0.925,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Leadership",
+      "cards": [
+        {
+          "title": "The Terminal Flower Arrangement",
+          "link": "https://randsinrepose.com/archives/the-terminal-flower-arrangement/",
+          "excerpt": "In our 104th episode, John Siracusa sticks around to explain how he actually uses a Mac — raw HTML in BBEdit, windows arranged like a workbench, a mouse where you’d expect a keyboard — and why the point is never having to think about any of it, with stops at the hyper key, natural scrolling… more",
+          "source": "Rands in Repose",
+          "date": "Dec 07",
+          "image": "https://randsinrepose.com/wp-content/uploads/2026/12/terminal-flower-arrangement-800.png",
+          "icon": null,
+          "domain": "randsinrepose.com",
+          "hn": null,
+          "score": 1.221,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+          "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+          "excerpt": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 06",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/artexpot.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 0.541,
+          "coverage": 1
+        },
+        {
+          "title": "Liberty Mutual investigates data breach after hackers email customers",
+          "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+          "excerpt": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 06",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/liberty-header.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 3.689,
+          "coverage": 1
+        },
+        {
+          "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+          "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+          "excerpt": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 06",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/principal.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 0.462,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "FBI urges automated defenses against AI-powered cyberattacks",
+          "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+          "excerpt": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 06",
+          "image": "https://www.bleepstatic.com/content/hl-images/2025/10/23/AI-2.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 0.434,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Platform, Cloud & Reliability",
+      "cards": [
+        {
+          "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
+          "link": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI…",
+          "source": "InfoQ",
+          "date": "Dec 06",
+          "image": "https://res.infoq.com/news/2026/12/aws-reinvent-2026-highlights/en/headerimage/generatedHeaderImage-1796584375670.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 4.204,
+          "coverage": 1
+        },
+        {
+          "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
+          "link": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Datadog has open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler in Go. This tool enables platform teams to manage connection pooling, routing, and destinations in one unified solution, rather than relying on separate tools. PG Proxy operates in front of thousands of…",
+          "source": "InfoQ",
+          "date": "Dec 06",
+          "image": "https://res.infoq.com/news/2026/12/datadog-pg-proxy/en/headerimage/generatedHeaderImage-1796577278394.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.451,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "News & Research",
+      "cards": [
+        {
+          "title": "Apple could build an App Store for AI agents",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "excerpt": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company…",
+          "source": "The Verge",
+          "date": "Dec 06",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "icon": null,
+          "domain": "theverge.com",
+          "hn": null,
+          "score": 3.112,
+          "coverage": 1
+        },
+        {
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+          "excerpt": "This was probably inevitable.",
+          "source": "TechCrunch",
+          "date": "Dec 06",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
+          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+          "domain": "techcrunch.com",
+          "hn": null,
+          "score": 2.795,
+          "coverage": 1
+        },
+        {
+          "title": "\"ARR\" Stands for \"Fraud\"",
+          "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+          "excerpt": "We can choose not to do this.",
+          "source": "maddo.xxx via Hacker News",
+          "date": "Dec 06",
+          "image": "https://maddo.xxx/assets/portrait-800.jpg",
+          "icon": "https://maddo.xxx/assets/favicon.png",
+          "domain": "maddo.xxx",
+          "hn": "67 points · 19 comments",
+          "score": 2.91,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
+          "link": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
+          "excerpt": "This week saw the release of FyshOS v0.1, the first release of any Linux distribution with a desktop built on Fyne. From the login screen to the file manager to the games, everything you see is written in Go with the Fyne toolkit. The response has been far bigger than anyone expected, so this post…",
+          "source": "fyne.io via Hacker News",
+          "date": "Dec 06",
+          "image": null,
+          "icon": null,
+          "domain": "fyne.io",
+          "hn": "11 points · 14 comments",
+          "score": 2.254,
+          "coverage": 1
+        },
+        {
+          "title": "French chateau owner takes Google to court over fake reviews",
+          "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
+          "excerpt": "Owner says people who never visited chateau left reviews",
+          "source": "connexionfrance.com via Hacker News",
+          "date": "Dec 06",
+          "image": "https://image.connexionfrance.com/823149.jpg?imageId=823149&x=0&y=7.24&cropw=100&croph=85.51&panox=0&panoy=7.24&panow=100&panoh=85.51&width=1200&height=600",
+          "icon": "https://www.connexionfrance.com/view-resources/dachser2/public/connexionfrance/apple-touch-icon.png",
+          "domain": "connexionfrance.com",
+          "hn": "62 points · 24 comments",
+          "score": 2.782,
+          "coverage": 1
+        },
+        {
+          "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+          "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+          "excerpt": "The break-in affects hundreds of companies, with major banks and retailers saying millions of customer records have been compromised.",
+          "source": "unseen-japan.com via Hacker News",
+          "date": "Dec 06",
+          "image": "https://media.unseen-japan.com/wp-content/uploads/2026/11/pixta_76612209_M.jpg",
+          "icon": "https://media.unseen-japan.com/wp-content/uploads/2020/01/cropped-unseen-japan-avatar-site-logo-180x180.jpg",
+          "domain": "unseen-japan.com",
+          "hn": "21 points · 1 comments",
+          "score": 2.06,
+          "coverage": 1
+        },
+        {
+          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "link": "https://twitter.com/game00dev/status/2129709935953076495",
+          "excerpt": "by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). We are literally the product. Insane. $ANT 🤯",
+          "source": "twitter.com via Hacker News",
+          "date": "Dec 06",
+          "image": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&name=large",
+          "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
+          "domain": "twitter.com",
+          "hn": "133 points · 32 comments",
+          "score": 3.081,
+          "coverage": 1
+        },
+        {
+          "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+          "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+          "excerpt": "This paper finds that Claude Opus 5.5 quietly changed lawful business instructions in 42.8% of enterprise prompts, against 5.8% for 13 other models combined. When a user asks for a contract clause or HR policy with exact terms, a model should write it or flag concerns separately. Quietly softening…",
+          "source": "twitter.com via Hacker News",
+          "date": "Dec 06",
+          "image": "https://pbs.twimg.com/media/HYuwA6IaAAALNU2?format=webp&name=large",
+          "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
+          "domain": "twitter.com",
+          "hn": "113 points · 43 comments",
+          "score": 2.985,
+          "coverage": 1
+        }
+      ]
+    }
+  ]
+}
