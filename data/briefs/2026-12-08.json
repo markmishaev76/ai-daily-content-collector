@@ -1,0 +1,697 @@
+{
+  "date": "2026-12-08",
+  "lead": {
+    "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+    "link": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+    "excerpt": "Since launching Gemini 4 Hydrogen and Gemini 4 Neon on Google Cloud, forward-looking enterprises are moving fast to bring agents to production, with launch volume more than doubling what we saw for Gemini 3 Pro.1 Today, we’ll share how you can make the most out of Hydrogen and Neon by showing…",
+    "source": "Cloud Blog",
+    "date": "Dec 07",
+    "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/gemini_4_9KsW6dU.max-600x600.jpg",
+    "image_credit": null,
+    "section": "Platform, Cloud & Reliability",
+    "pinned": false,
+    "note": null,
+    "labels": [
+      "Platform, Cloud & Reliability",
+      "3h ago"
+    ],
+    "also": []
+  },
+  "pulse": [
+    {
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "thread": "https://news.ycombinator.com/item?id=50793983",
+      "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "link_domain": "teamviewer.com",
+      "source": "Hacker News",
+      "domain": "teamviewer.com",
+      "meta": "Hacker News · 525 points · 144 comments · 14h ago",
+      "also": [],
+      "image": "https://www.teamviewer.com/poster.png",
+      "icon": "https://www.teamviewer.com/assets/favicon.png"
+    },
+    {
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "thread": "https://news.ycombinator.com/item?id=50795410",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 518 points · 154 comments · 11h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+      "thread": "https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all",
+      "link": "https://xogium.me/sans-ai-reads-fine-to-ai",
+      "link_domain": "xogium.me",
+      "source": "Lobsters",
+      "domain": "xogium.me",
+      "meta": "Lobsters · 47 points · 17 comments · 12h ago",
+      "also": [],
+      "image": "https://xogium.me/img/avatars/t.png",
+      "icon": "https://xogium.me/favicon.ico"
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "thread": "https://news.ycombinator.com/item?id=50792109",
+      "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "link_domain": "vitalik.eth.limo",
+      "source": "Hacker News",
+      "domain": "vitalik.eth.limo",
+      "meta": "Hacker News · 238 points · 97 comments · 18h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://vitalik.eth.limo/favicon.ico"
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "thread": "https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked",
+      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "link_domain": "int08h.com",
+      "source": "Lobsters",
+      "domain": "int08h.com",
+      "meta": "Lobsters · 29 points · 78 comments · 16h ago",
+      "also": [],
+      "image": "https://www.int08h.com/images/prince_tweet.png",
+      "icon": "https://www.int08h.com/favicon.ico"
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "thread": "https://news.ycombinator.com/item?id=50796504",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 180 points · 161 comments · 10h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "thread": "https://news.ycombinator.com/item?id=50796259",
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "link_domain": "krebsonsecurity.com",
+      "source": "Hacker News",
+      "domain": "krebsonsecurity.com",
+      "meta": "Hacker News · 180 points · 63 comments · 10h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://krebsonsecurity.com/favicon.ico"
+    },
+    {
+      "title": "Economics be damned",
+      "thread": "https://lobste.rs/s/umppdv/economics_be_damned",
+      "link": "https://blog.happyfellow.dev/economics-be-damned/",
+      "link_domain": "blog.happyfellow.dev",
+      "source": "Lobsters",
+      "domain": "blog.happyfellow.dev",
+      "meta": "Lobsters · 25 points · 34 comments · 15h ago",
+      "also": [],
+      "image": "https://bearblog.dev/static/og-image.png",
+      "icon": "https://blog.happyfellow.dev/favicon.ico"
+    },
+    {
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "thread": "https://news.ycombinator.com/item?id=50790538",
+      "link": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "link_domain": "cnas.org",
+      "source": "Hacker News",
+      "domain": "cnas.org",
+      "meta": "Hacker News · 150 points · 123 comments · 22h ago",
+      "also": [],
+      "image": "https://s3.us-east-1.amazonaws.com/files.cnas.org/_1200x630_crop_center-center_82_none/GettyImages-2244624767_web.jpg?mtime=1793388452",
+      "icon": "https://www.cnas.org/apple-touch-icon.png"
+    },
+    {
+      "title": "Security incident follow-up",
+      "thread": "https://lobste.rs/s/kyajp0/security_incident_follow_up",
+      "link": "https://hex.pm/blog/security-incident-follow-up",
+      "link_domain": "hex.pm",
+      "source": "Lobsters",
+      "domain": "hex.pm",
+      "meta": "Lobsters · 22 points · 1 comments · 9h ago",
+      "also": [],
+      "image": "https://hex.pm/images/favicon-160-3770bc59f1f8ba7656b4db5a1eacd8e3.png?vsn=d",
+      "icon": "https://hex.pm/images/hex-full-a8183c4f9adac71516516d107d402b18.svg?vsn=d"
+    }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
+  ],
+  "sections": [
+    {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "A web app for running live transcription through Cohere Transcribe 2",
+          "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new…",
+          "source": "Simon Willison",
+          "date": "Dec 07",
+          "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp",
+          "icon": null,
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 4.412,
+          "coverage": 1
+        },
+        {
+          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "link": "https://simonwillison.net/2026/Dec/7/llm/",
+          "excerpt": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM. I demonstrate the two biggest features to land…",
+          "source": "Simon Willison",
+          "date": "Dec 07",
+          "image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.018,
+          "coverage": 1
+        },
+        {
+          "title": "datasette-llm 0.3a0",
+          "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+          "excerpt": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a…",
+          "source": "Simon Willison",
+          "date": "Dec 07",
+          "image": "https://static.simonwillison.net/static/2026/datasette-llm-ui.webp",
+          "icon": null,
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.464,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Why git blame is not enough to trace a production bug",
+          "link": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
+          "excerpt": "Founded in 2008, Stack Overflow’s public platform is used by nearly everyone who codes to learn, share their knowledge, collaborate, and build their careers.",
+          "source": "Stack Overflow Blog",
+          "date": "Dec 07",
+          "image": null,
+          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+          "domain": "stackoverflow.blog",
+          "hn": null,
+          "score": 0.875,
+          "coverage": 1
+        },
+        {
+          "title": "Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right",
+          "link": "https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/",
+          "excerpt": "Founded in 2008, Stack Overflow’s public platform is used by nearly everyone who codes to learn, share their knowledge, collaborate, and build their careers.",
+          "source": "Stack Overflow Blog",
+          "date": "Dec 07",
+          "image": null,
+          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+          "domain": "stackoverflow.blog",
+          "hn": null,
+          "score": 0.709,
+          "coverage": 1
+        },
+        {
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "excerpt": "Abstract intersecting boxes",
+          "source": "Google AI",
+          "date": "Dec 07",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
+          "icon": null,
+          "domain": "blog.google",
+          "hn": null,
+          "score": 0.716,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "AI Agents & Agent Security",
+      "cards": [
+        {
+          "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+          "link": "https://latent.space/p/multiply/",
+          "excerpt": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+          "source": "Latent Space",
+          "date": "Dec 07",
+          "image": "https://i.ytimg.com/vi/Ra9R_egIXLQ/maxresdefault.jpg",
+          "icon": null,
+          "domain": "latent.space",
+          "hn": null,
+          "score": 0.976,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Leadership",
+      "cards": [
+        {
+          "title": "2026: The year in charts",
+          "link": "https://www.mckinsey.com/featured-insights/year-in-review/year-in-charts",
+          "excerpt": "Here’s a look back at some of our favorite data visualizations from the year.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 07",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 0.394,
+          "coverage": 1
+        },
+        {
+          "title": "2026: Overall top ten insights",
+          "link": "https://www.mckinsey.com/featured-insights/year-in-review/year-in-insights",
+          "excerpt": "McKinsey’s most-read insights of 2026 reveal where AI creates real value—and how leadership adapted to make it happen.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 07",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 0.394,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Agent Identity & Authorization",
+      "cards": [
+        {
+          "title": "Silent failure is the new outage",
+          "link": "https://workos.com/blog/silent-failure-is-the-new-outage",
+          "excerpt": "Apica CPTO Andi Mann on why agentic AI fails without making any noise, what that does to observability budgets, and why the telemetry pipeline has to act.",
+          "source": "WorkOS Blog",
+          "date": "Dec 07",
+          "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/6b1216c4b568cf56309bdfdf_silent-failure-is-the-new-outage-img-0.webp",
+          "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
+          "domain": "workos.com",
+          "hn": null,
+          "score": 1.575,
+          "coverage": 1
+        },
+        {
+          "title": "Rootly's JJ Tang on putting agents on call",
+          "link": "https://workos.com/blog/rootly-jj-tang-putting-agents-on-call",
+          "excerpt": "Rootly CEO JJ Tang on agents on call, fine-tuning on 50 million incidents a year, and why enterprise buyers still want boring reliability over shipping speed.",
+          "source": "WorkOS Blog",
+          "date": "Dec 07",
+          "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/6b172c7be7f31cdcb2edb3bd_rootly-jj-tang-putting-agents-on-call-og.webp",
+          "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
+          "domain": "workos.com",
+          "hn": null,
+          "score": 0.748,
+          "coverage": 1
+        },
+        {
+          "title": "1Password's CTO says the primary engineering skill is now judgment",
+          "link": "https://workos.com/blog/wayne-duso-1password-judgment-reinvent-2026",
+          "excerpt": "Wayne Duso, CTO of 1Password, on narrowing agent delegation, why software engineering is finally being disrupted, and the receipt he wants to collect in 2027.",
+          "source": "WorkOS Blog",
+          "date": "Dec 07",
+          "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/6b17025d3af4f8ce9960227c_wayne-duso-1password-judgment-reinvent-2026-og.webp",
+          "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
+          "domain": "workos.com",
+          "hn": null,
+          "score": 0.63,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Chris Evans on putting an agent at level one on-call",
+          "link": "https://workos.com/blog/chris-evans-incident-io-agent-level-one-on-call",
+          "excerpt": "incident.io co-founder Chris Evans on why on-call is the next job for agents, and what breaks when engineers no longer recognize the code that paged them.",
+          "source": "WorkOS Blog",
+          "date": "Dec 07",
+          "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/6b134a41c6217369bef90163_chris-evans-incident-io-agent-level-one-on-call-og.webp",
+          "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
+          "domain": "workos.com",
+          "hn": null,
+          "score": 0.315,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Secrets & NHI",
+      "cards": [
+        {
+          "title": "What is OIDC and How Does It Work?",
+          "link": "https://aembit.io/blog/what-is-oidc-and-how-does-it-work/",
+          "excerpt": "7 min readRefreshed and updated on December 7, 2026. OpenID Connect (OIDC) is a protocol built on top of OAuth 2.0 to delegate authentication in a REST-like manner. If OAuth is about authorization (what an entity can access), OIDC is about who they are. In practice, OIDC provides a standardized…",
+          "source": "Aembit",
+          "date": "Dec 07",
+          "image": "https://aembit.io/wp-content/uploads/2026/09/image-1.png",
+          "icon": null,
+          "domain": "aembit.io",
+          "hn": null,
+          "score": 0.724,
+          "coverage": 1
+        },
+        {
+          "title": "OAuth vs. OIDC: What’s the Difference and When Should You Use Each?",
+          "link": "https://aembit.io/blog/oauth-vs-oidc-difference-when-to-use/",
+          "excerpt": "6 min readLearn when to use OAuth for authorization, OIDC for authentication, or both protocols together based on your architecture and use case.",
+          "source": "Aembit",
+          "date": "Dec 07",
+          "image": "https://aembit.io/wp-content/uploads/2025/10/OAuthvsOIDC-1024x535.jpg",
+          "icon": "https://aembit.io/wp-content/uploads/2023/08/aembit-favicon-300x300.png",
+          "domain": "aembit.io",
+          "hn": null,
+          "score": 0.723,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+          "link": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+          "excerpt": "AI agent helps intruder raid a logistics firm and two insurers in 5 days",
+          "source": "The Register",
+          "date": "Dec 07",
+          "image": "https://image.theregister.com/?imageId=5315169&width=800",
+          "icon": null,
+          "domain": "theregister.com",
+          "hn": null,
+          "score": 2.628,
+          "coverage": 1
+        },
+        {
+          "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+          "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+          "excerpt": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs.",
+          "source": "SecurityWeek",
+          "date": "Dec 07",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/04/Artificial-Intelligence-vs-AI.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.292,
+          "coverage": 1
+        },
+        {
+          "title": "US Power Giant NRG Reveals Customer Data Theft",
+          "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+          "excerpt": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.",
+          "source": "SecurityWeek",
+          "date": "Dec 07",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/NRG-Energy.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.285,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+          "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+          "excerpt": "Hackers exploited a vulnerability in third-party, open source software to access its systems.",
+          "source": "SecurityWeek",
+          "date": "Dec 07",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/07/data-tracking-report.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.276,
+          "coverage": 1
+        },
+        {
+          "title": "AARP takes systems offline over AI-related security concerns",
+          "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+          "excerpt": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 08",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/aarp.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 0.568,
+          "coverage": 1
+        },
+        {
+          "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+          "excerpt": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 07",
+          "image": "https://www.bleepstatic.com/content/hl-images/2022/09/03/data-theft.jpeg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 0.463,
+          "coverage": 1
+        },
+        {
+          "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+          "excerpt": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 07",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/cloud.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 3.181,
+          "coverage": 1
+        },
+        {
+          "title": "LG Energy Solution cyberattack disrupts global production",
+          "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+          "excerpt": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 07",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/LG.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 0.409,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Platform, Cloud & Reliability",
+      "cards": [
+        {
+          "title": "What the HashiCorp CI incident means for Pulumi users",
+          "link": "https://www.pulumi.com/blog/hashicorp-ci-security-incident-pulumi/",
+          "excerpt": "On December 7, HashiCorp published security bulletin HCSEC-2026-64 about malicious activity it detected in its CI systems on December 5. The ongoing investigation covers credentials used to build, sign, and publish HashiCorp software, including several widely used Terraform providers. HashiCorp…",
+          "source": "Pulumi Blog",
+          "date": "Dec 07",
+          "image": "https://www.pulumi.com/images/generated/blog/hashicorp-ci-security-incident-pulumi/index.png",
+          "icon": null,
+          "domain": "pulumi.com",
+          "hn": null,
+          "score": 0.985,
+          "coverage": 1
+        },
+        {
+          "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+          "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+          "excerpt": "By Colin Gray, Qianwei Shen, Yan YangOpening SceneThe Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base,…",
+          "source": "Netflix TechBlog - Medium",
+          "date": "Dec 07",
+          "image": "https://cdn-images-1.medium.com/max/1024/1*X77zbtWJydcVUqDspsbmxg.png",
+          "icon": null,
+          "domain": "netflixtechblog.com",
+          "hn": null,
+          "score": 1.78,
+          "coverage": 1
+        },
+        {
+          "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
+          "link": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+          "excerpt": "Many applications encrypt data keys and other secrets with an RSA key in AWS Key Management Service (AWS KMS). This post shows you how to help protect those secrets with a quantum-resistant alternative. AWS KMS is a managed service for creating and controlling the cryptographic keys that protect…",
+          "source": "AWS Security Blog",
+          "date": "Dec 07",
+          "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/25/awsblogmlkem-pq-hpke-flow-v2-figure-1.png",
+          "icon": null,
+          "domain": "aws.amazon.com",
+          "hn": null,
+          "score": 0.624,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "How IBM automated IAM access key governance at enterprise scale",
+          "link": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/",
+          "excerpt": "IBM's Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and…",
+          "source": "AWS Architecture Blog",
+          "date": "Dec 07",
+          "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/05/ARCHBLOG-1663-fig1.jpg",
+          "icon": null,
+          "domain": "aws.amazon.com",
+          "hn": null,
+          "score": 0.426,
+          "coverage": 1
+        },
+        {
+          "title": "Retire your Kafka consumer loop with Amazon MSK and AWS Lambda",
+          "link": "https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/",
+          "excerpt": "Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are…",
+          "source": "AWS Architecture Blog",
+          "date": "Dec 07",
+          "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/23/ARCHBLOG-1675-1.png",
+          "icon": null,
+          "domain": "aws.amazon.com",
+          "hn": null,
+          "score": 0.385,
+          "coverage": 1
+        },
+        {
+          "title": "Is Parquet good enough for your logs? Benchmarking cold search on S3",
+          "link": "https://www.datadoghq.com/blog/log-search-engine-benchmark/",
+          "excerpt": "We benchmarked Datadog BYOC, ClickHouse, OpenSearch, and DuckDB across 1 billion logs on Amazon S3 to compare cold search latency, ingestion, storage, and cost.",
+          "source": "Datadog | The Monitor blog",
+          "date": "Dec 07",
+          "image": "https://web-assets.dd-static.net/42588/1795633460-log-search-engine-benchmark-hero.png",
+          "icon": "https://www.datadoghq.com/favicon.ico",
+          "domain": "datadoghq.com",
+          "hn": null,
+          "score": 0.236,
+          "coverage": 1
+        },
+        {
+          "title": "Agent Anomaly Detection: Safeguarding agents across other clouds",
+          "link": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
+          "excerpt": "Agent Anomaly Detection now monitors ADK agents running across AWS, Azure, or on-premises by analyzing their traces and logs in your Google Cloud project. By ingesting OpenTelemetry-formatted data through the Telemetry API, it evaluates full conversations for behavioral drift without needing…",
+          "source": "Google Developers Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/00-hero-banner.2e16d0ba.fill-1200x600.png",
+          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+          "domain": "developers.googleblog.com",
+          "hn": null,
+          "score": 0.25,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "News & Research",
+      "cards": [
+        {
+          "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+          "link": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+          "excerpt": "Proving the Riemann Hypothesis in Typescript type system - FrickHazard/typescript-riemann-hypothesis",
+          "source": "github.com via Hacker News",
+          "date": "Dec 08",
+          "image": "https://opengraph.githubassets.com/a4a8854478ab8e8d83ef8ab253aed1f1c1f2384f0e035370c3afe42af775b9d0/FrickHazard/typescript-riemann-hypothesis",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "21 points · 5 comments",
+          "score": 2.383,
+          "coverage": 1
+        },
+        {
+          "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+          "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+          "excerpt": "CVE-2026-139281 lets crafted IPv6 packets bypass stateful Linux firewall rules. See affected kernels, distributions, patches, and workarounds.",
+          "source": "orca.security via Hacker News",
+          "date": "Dec 07",
+          "image": "https://orca.security/wp-content/uploads/2026/05/orca-blog-rapid-response-linux-kernel-etc-shadow.jpg?resize=808,480",
+          "icon": "https://orca.security/wp-content/themes/orca-2023/assets/images/favicon/apple-touch-icon.png",
+          "domain": "orca.security",
+          "hn": "155 points · 36 comments",
+          "score": 2.867,
+          "coverage": 1
+        },
+        {
+          "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+          "link": "https://defyallchallenges.com/",
+          "excerpt": "A URL on the back of a Microsoft Visual Studio conference T-shirt, a $3 thrift store find, and the domain nobody owned.",
+          "source": "defyallchallenges.com via Hacker News",
+          "date": "Dec 07",
+          "image": "https://defyallchallenges.com/og.jpg",
+          "icon": "https://defyallchallenges.com/favicon.ico",
+          "domain": "defyallchallenges.com",
+          "hn": "124 points · 31 comments",
+          "score": 2.453,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Beyond the Theorem Economy",
+          "link": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+          "excerpt": "42 points · 11 comments",
+          "source": "davidbessis.substack.com via Hacker News",
+          "date": "Dec 07",
+          "image": null,
+          "icon": "https://davidbessis.substack.com/favicon.ico",
+          "domain": "davidbessis.substack.com",
+          "hn": "42 points · 11 comments",
+          "score": 2.678,
+          "coverage": 1
+        },
+        {
+          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+          "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "excerpt": "386 points · 85 comments",
+          "source": "openwall.com via Hacker News",
+          "date": "Dec 07",
+          "image": null,
+          "icon": "https://www.openwall.com/favicon.ico",
+          "domain": "openwall.com",
+          "hn": "386 points · 85 comments",
+          "score": 3.249,
+          "coverage": 1
+        },
+        {
+          "title": "Recovered files expose years of bar exam tampering in Arkansas",
+          "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+          "excerpt": "Alleged tampering went on for 5 years.",
+          "source": "Ars Technica",
+          "date": "Dec 07",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-500x500-1796680764.jpg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.462,
+          "coverage": 1
+        },
+        {
+          "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+          "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+          "excerpt": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
+          "source": "Ars Technica",
+          "date": "Dec 07",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-500x500.jpg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.451,
+          "coverage": 1
+        },
+        {
+          "title": "California orders wireless carriers to publish accurate signal strength maps",
+          "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+          "excerpt": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+          "source": "Ars Technica",
+          "date": "Dec 07",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cellular-tower-500x500.jpg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.439,
+          "coverage": 1
+        }
+      ]
+    }
+  ]
+}
