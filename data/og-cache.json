@@ -221,6 +221,12 @@
   "icon": null,
   "image": null
  },
+ "https://agus.red/writeups/tcp-port-hijack/": {
+  "description": "A shortcut in the Linux TCP bind code lets any unprivileged user take over a port another program is listening on and steal its connections.",
+  "fetched": "2026-12-08",
+  "icon": null,
+  "image": null
+ },
  "https://ai-killchain.airwars.org": {
   "description": "Breaking down how militaries are offloading life and death decisions to flawed technologies",
   "fetched": "2026-12-03",
@@ -713,6 +719,12 @@
   "icon": "https://blog.kagi.com/favicon-32x32.png",
   "image": "https://blog.kagi.com/og-image.png"
  },
+ "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/": {
+  "description": "Benchmarking and reasoning about the release of Qwen4 and running local AI instead of frontier.",
+  "fetched": "2026-12-08",
+  "icon": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=180",
+  "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200"
+ },
  "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/": {
   "description": "The same 20TB drive went from $249.99 to $549.99 in two Black Fridays. I dug through eight years of receipts, including my ServerPartDeals orders.",
   "fetched": "2026-11-27",
@@ -766,6 +778,12 @@
   "fetched": "2026-12-01",
   "icon": "https://blog.trailofbits.com/favicon.png",
   "image": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/latticecryptography-socialbanner.png"
+ },
+ "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/": {
+  "description": "We’re sharing a patching playbook that helps you build, test, and review fixes more quickly, leading to faster merges that narrow the window for exploitation.",
+  "fetched": "2026-12-08",
+  "icon": "https://blog.trailofbits.com/favicon.png",
+  "image": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/blog-banner-ptp-dither-dark.png"
  },
  "https://blog.tymscar.com/posts/studiodisplayethernet/": {
   "description": "Upload at 2.4 Gbps, download at 600 Mbps, same cable and same adapter. Here's how I tracked it down to my Studio Display XDR, a tiny buffer, and a USB burst size of four packets.",
@@ -886,6 +904,12 @@
   "fetched": "2026-12-07",
   "icon": "https://carette.xyz/favicons/apple-touch-icon.png",
   "image": null
+ },
+ "https://carol-lyh.github.io/Jeveration/": {
+  "description": "A frozen vision-language model returns a whole image as one decision in a single forward pass, 122x faster than Janus-Pro-7B.",
+  "fetched": "2026-12-08",
+  "icon": null,
+  "image": "https://carol-lyh.github.io/Jeveration/assets/social-card.jpg"
  },
  "https://caveman.so/news/introducing-caveling-2-mini": {
   "description": "Inkling-2-Mini with 43.1% fewer reasoning tokens and 100.5% of its accuracy at xhigh effort, by fine-tuning only 168 attention tensors. Open weights, Apache-2.0.",
@@ -1205,6 +1229,12 @@
   "icon": "https://static.ietf.org/dt/12.83.2/ietf/images/ietf-logo-nor-180.png",
   "image": "https://static.ietf.org/dt/12.83.2/ietf/images/ietf-logo-card.png"
  },
+ "https://datatracker.ietf.org/doc/draft-wzdk-scim-agent-resource/history/#history-1254985": {
+  "description": null,
+  "fetched": "2026-12-08",
+  "icon": "https://static.ietf.org/dt/12.85.1/ietf/images/ietf-logo-nor-180.png",
+  "image": null
+ },
  "https://datatracker.ietf.org/wg/oauth/about/": {
   "description": null,
   "fetched": "2026-11-25",
@@ -1234,6 +1264,12 @@
   "fetched": "2026-11-10",
   "icon": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_2x_96dp.png",
   "image": "https://lh3.googleusercontent.com/hn6AiI6lYFo6chi1mL6uJ9nOW9UXfsAKnSyOApiie2urHNU2tmSPUmGn0hNfWyYLRcsWCGjCIrBZSCt1ihZmvW-LDJPfyolsr5w-yvzlknZVzmaH=w1200-h630-n-nu-rw"
+ },
+ "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/": {
+  "description": "Learn how AI testing differs from software testing and how golden sets, RAG and agent evaluation, and monitoring help build reliable production AI systems.",
+  "fetched": "2026-12-08",
+  "icon": "https://deepsense.ai/wp-content/smush-webp/2024/11/cropped-square-white-180x180.jpg.webp",
+  "image": "https://deepsense.ai/wp-content/smush-webp/2026/10/Harness-cover.png.webp"
  },
  "https://defang.io/blog/post/security-incident-november-2026/": {
   "description": "An attacker copied Defang's production credentials and a copy of our main database on November 12, 2026. What was exposed, what we have done, and the steps Defang users should take now.",
@@ -1480,6 +1516,12 @@
   "fetched": "2026-12-06",
   "icon": "https://discourse.nixos.org/uploads/default/optimized/3X/a/5/a5e0d7873e3d34aecf874c577c91a1c06490f436_2_180x180.svg",
   "image": "https://discourse.nixos.org/uploads/default/optimized/3X/8/c/8c7377114f8985c6382f1744988c33596bcd86b1_2_1024x512.png"
+ },
+ "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844": {
+  "description": "Bulletin ID: HCSEC-2026-64 Publication Date: December 7, 2026 On December 5, 2026, HashiCorp identified potentially malicious activity involving our continuous integration (CI) systems. We initiated an investigation and took steps to contain the activity. Our investigation includes assessing potential unauthorized access to credentials used in our software build, signing, and distribution processes, as well as any potential impact on published software releases. We are continuing to investiga...",
+  "fetched": "2026-12-08",
+  "icon": "https://global.discourse-cdn.com/hashicorp/optimized/1X/154331ed085112b536f7a0c4c5355c17a57e53c1_2_180x180.png",
+  "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png"
  },
  "https://diseasescuredbyai.com/": {
   "description": null,
@@ -2758,6 +2800,12 @@
   "fetched": "2026-11-19",
   "icon": null,
   "image": "https://huggingface.co/blog/assets/rumble-2-flash/thumbnail.png"
+ },
+ "https://huggingface.co/blog/ssh-post-quantum": {
+  "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+  "fetched": "2026-12-08",
+  "icon": null,
+  "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png"
  },
  "https://huggingface.co/blog/token-pooling": {
   "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
@@ -5339,6 +5387,12 @@
   "icon": "https://stackoverflow.blog/apple-touch-icon.png",
   "image": null
  },
+ "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/": {
+  "description": "Ryan chats with Dan Fu, Senior Vice President of Research at Together AI, about why running AI day-to-day costs so much more than building it in the first place, how servers divide up the work of reading prompts and writing answers, and how smart shortcuts—like shrinking data, guessing upcoming words, and having AI tune its own code—help bring those costs down.",
+  "fetched": "2026-12-08",
+  "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+  "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
+ },
  "https://stalw.art/blog/microsoft-exchange-replacement/": {
   "description": "Stalwart 1.2.0 speaks MAPI over HTTP, Exchange Web Services, ActiveSync and Autodiscover, so Outlook, Apple Mail and mobile devices connect to it as they would to an Exchange server. Also in this release: mail rules, read receipts, working hours, room and equipment booking, and the new Stalwart CLI 2.0 with an interactive console.",
   "fetched": "2026-11-24",
@@ -5414,6 +5468,12 @@
  "https://stratechery.com/2026/jensen-huangs-affair-the-culper-report-huangs-righteousness/": {
   "description": "Nvidia CEO Jensen Huang admitted to an affair with a Chinese spy, and that might not be the end of his troubles. I hope he survives, but his influence will never be the same.",
   "fetched": "2026-11-09",
+  "icon": "https://i0.wp.com/stratechery.com/wp-content/uploads/2018/03/cropped-android-chrome-512x512-1.png?fit=180%2C180&ssl=1",
+  "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9zdHJhdGVjaGVyeS5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMThcLzAzXC9jcm9wcGVkLWFuZHJvaWQtY2hyb21lLTUxMng1MTItMS5wbmc_Zml0PTUxMiUyQzUxMiZzc2w9MSIsInR4dCI6IlN0cmF0ZWNoZXJ5IGJ5IEJlbiBUaG9tcHNvbiIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxODgwNDM0MTV9.5VWck4PcKPWCTPe_HVznn3n3xsgn-G0b3d2OeiNNC7cMQ"
+ },
+ "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/": {
+  "description": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
+  "fetched": "2026-12-08",
   "icon": "https://i0.wp.com/stratechery.com/wp-content/uploads/2018/03/cropped-android-chrome-512x512-1.png?fit=180%2C180&ssl=1",
   "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9zdHJhdGVjaGVyeS5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMThcLzAzXC9jcm9wcGVkLWFuZHJvaWQtY2hyb21lLTUxMng1MTItMS5wbmc_Zml0PTUxMiUyQzUxMiZzc2w9MSIsInR4dCI6IlN0cmF0ZWNoZXJ5IGJ5IEJlbiBUaG9tcHNvbiIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxODgwNDM0MTV9.5VWck4PcKPWCTPe_HVznn3n3xsgn-G0b3d2OeiNNC7cMQ"
  },
@@ -5758,6 +5818,12 @@
   "fetched": "2026-12-07",
   "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/doordash-2297313981.jpg?resize=1200,912"
+ },
+ "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/": {
+  "description": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+  "fetched": "2026-12-08",
+  "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800"
  },
  "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer": {
   "description": "The agent reads the diff. I make the calls.",
@@ -6112,6 +6178,12 @@
   "fetched": "2026-12-05",
   "icon": "https://vpetersson.com/apple-touch-icon.png",
   "image": "https://vpetersson.com/assets/images/site/talk.webp"
+ },
+ "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en": {
+  "description": "Play for free with friends in the most realistic online game",
+  "fetched": "2026-12-08",
+  "icon": "https://warthunder.com/i/favicons/apple-touch-icon.png",
+  "image": "https://staticfiles.warthunder.com/upload/image/0_2026/12_December/Forum/forum_2aad712fc9d8ccdfd9b483820f66c4ed.jpg"
  },
  "https://weights-as-code.pages.dev/": {
   "description": "An LLM writes 97% of a language model's stored weights as code. 11% lower perplexity at the same size, and continual knowledge updates without training.",
@@ -8285,6 +8357,12 @@
   "icon": null,
   "image": null
  },
+ "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/granularity-of-growth-in-a-turbulent-era": {
+  "description": null,
+  "fetched": "2026-12-08",
+  "icon": null,
+  "image": null
+ },
  "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-cfos-can-make-ai-pay-off": {
   "description": null,
   "fetched": "2026-11-09",
@@ -8384,6 +8462,12 @@
  "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/brilliant-moves-coffee-with-the-coca-cola-company-ceo-henrique-braun": {
   "description": null,
   "fetched": "2026-11-11",
+  "icon": null,
+  "image": null
+ },
+ "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/more-than-machines-building-community-on-the-gym-floor": {
+  "description": null,
+  "fetched": "2026-12-08",
   "icon": null,
   "image": null
  },
@@ -9155,6 +9239,12 @@
   "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
   "image": null
  },
+ "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html": {
+  "description": "Interesting: What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the machine: Contacts, Calendar, Photos, Messages, Mail, location, Screen Time and a long tail of behavioral signals. And, more importantly, it is held as a queryable store that LLMs retrieve from (allegedly). Would you believe us?...",
+  "fetched": "2026-12-08",
+  "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
+  "image": null
+ },
  "https://www.science.org/content/article/castration-extends-life-span-surprising-way-mouse-study-suggests": {
   "description": null,
   "fetched": "2026-11-09",
@@ -9472,6 +9562,12 @@
   "fetched": "2026-11-16",
   "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
   "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg"
+ },
+ "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/": {
+  "description": "SecurityWeek tracked 31 cybersecurity merger and acquisition (M&A) deals announced by companies in November 2026.",
+  "fetched": "2026-12-08",
+  "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+  "image": "https://www.securityweek.com/wp-content/uploads/2026/02/MA-mergers-and-acquisitions.jpeg"
  },
  "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/": {
   "description": "New DOJ guidance tells prosecutors how to judge compliance programs at firms using AI, from agent access controls to safeguard testing.",
@@ -10288,6 +10384,12 @@
   "fetched": "2026-11-11",
   "icon": "https://images-stag.jazelc.com/uploads/theautopian-m2en/autopianfavicon.png",
   "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261110110448/ScionByToyota_Family_TS3.jpg"
+ },
+ "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/": {
+  "description": "Chancellor Kamar Samuels says the nation's largest district is seeking alternative search engines after Google refuses to remove AI features from school devices.",
+  "fetched": "2026-12-08",
+  "icon": "https://i0.wp.com/www.thecityreporter.nyc/wp-content/uploads/2026/05/cropped-Untitled-design-4.png?fit=180%2C180&ssl=1",
+  "image": "https://www.thecityreporter.nyc/wp-content/uploads/2026/01/012326_snow_prep_presser-3.jpg"
  },
  "https://www.thedartmouth.com/article/2026/11/gandhi-fagell-guarini-will-not-admit-math-ph-d-cohort-this-year": {
   "description": "Faculty raised concerns about the program’s suspension at the general faculty meeting on Nov. 9. A College spokesperson declined to answer questions about when applications would resume.",
