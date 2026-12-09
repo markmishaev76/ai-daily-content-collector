@@ -1,35 +1,21 @@
 {
   "date": "2026-12-09",
   "lead": {
-    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-    "excerpt": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from…",
-    "source": "Krebs on Security",
+    "title": "What the HashiCorp Breach Reveals About the Limits of Secrets Management",
+    "link": "https://aembit.io/blog/what-the-hashicorp-breach-reveals-about-the-limits-of-secrets-management/",
+    "excerpt": "5 min readThe credentials that allow a software company to build, sign, and distribute its products are among the most consequential secrets in enterprise computing. In the wrong hands, they could allow an attacker to distribute malicious software bearing the digital signature of a trusted vendor.…",
+    "source": "Aembit",
     "date": "Dec 09",
-    "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-awstoys.png",
+    "image": "https://aembit.io/wp-content/uploads/2026/12/Hashi.jpg",
     "image_credit": null,
-    "section": "Security & AppSec",
+    "section": "Secrets & NHI",
     "pinned": false,
     "note": null,
     "labels": [
-      "4 sources",
-      "Security & AppSec",
+      "Secrets & NHI",
       "1h ago"
     ],
-    "also": [
-      {
-        "name": "securityweek.com",
-        "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
-      },
-      {
-        "name": "bleepingcomputer.com",
-        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
-      },
-      {
-        "name": "theregister.com",
-        "link": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419"
-      }
-    ]
+    "also": []
   },
   "pulse": [
     {
@@ -39,7 +25,7 @@
       "link_domain": "discuss.hashicorp.com",
       "source": "Hacker News",
       "domain": "discuss.hashicorp.com",
-      "meta": "Hacker News · 753 points · 327 comments · 13h ago",
+      "meta": "Hacker News · 764 points · 330 comments · 15h ago",
       "also": [],
       "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
       "icon": "https://global.discourse-cdn.com/hashicorp/optimized/1X/154331ed085112b536f7a0c4c5355c17a57e53c1_2_180x180.png"
@@ -51,7 +37,7 @@
       "link_domain": "lesswrong.com",
       "source": "Hacker News",
       "domain": "lesswrong.com",
-      "meta": "Hacker News · 671 points · 481 comments · 11h ago",
+      "meta": "Hacker News · 730 points · 508 comments · 13h ago",
       "also": [],
       "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
       "icon": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1497915096/favicon_lncumn.ico"
@@ -63,7 +49,7 @@
       "link_domain": "thomasfazi.com",
       "source": "Hacker News",
       "domain": "thomasfazi.com",
-      "meta": "Hacker News · 671 points · 278 comments · 9h ago",
+      "meta": "Hacker News · 708 points · 287 comments · 11h ago",
       "also": [],
       "image": "https://substackcdn.com/image/fetch/$s_!qnOz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26e9b47b-600c-49b2-baef-ce5c8d618484_1920x1280.webp",
       "icon": "https://substackcdn.com/image/fetch/$s_!xSjQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fec16382a-dbac-47b4-a7b4-f00327c0a846%2Fapple-touch-icon-57x57.png"
@@ -75,7 +61,7 @@
       "link_domain": "ibtimes.co.uk",
       "source": "Hacker News",
       "domain": "ibtimes.co.uk",
-      "meta": "Hacker News · 546 points · 285 comments · 7h ago",
+      "meta": "Hacker News · 552 points · 288 comments · 9h ago",
       "also": [],
       "image": "https://d.ibtimes.co.uk/en/full/1849146/jensen-huang-senate-hearing-nvidia-china-chip-exports.png",
       "icon": "https://g.ibtimes.co.uk/themes/favicons/apple-touch-icon.png"
@@ -87,7 +73,7 @@
       "link_domain": "openrouter.ai",
       "source": "Hacker News",
       "domain": "openrouter.ai",
-      "meta": "Hacker News · 315 points · 114 comments · 9h ago",
+      "meta": "Hacker News · 355 points · 126 comments · 11h ago",
       "also": [],
       "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png",
       "icon": "https://openrouter.ai/apple-touch-icon.png"
@@ -99,7 +85,7 @@
       "link_domain": "blog.klabbet.com",
       "source": "Hacker News",
       "domain": "blog.klabbet.com",
-      "meta": "Hacker News · 252 points · 282 comments · 14h ago",
+      "meta": "Hacker News · 281 points · 295 comments · 16h ago",
       "also": [],
       "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
       "icon": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=180"
@@ -111,7 +97,7 @@
       "link_domain": "blog.github.com",
       "source": "Hacker News",
       "domain": "blog.github.com",
-      "meta": "Hacker News · 162 points · 99 comments · 8h ago",
+      "meta": "Hacker News · 170 points · 105 comments · 10h ago",
       "also": [],
       "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
       "icon": "https://blog.github.com/apple-touch-icon.png"
@@ -123,7 +109,7 @@
       "link_domain": "nine.com.au",
       "source": "Hacker News",
       "domain": "nine.com.au",
-      "meta": "Hacker News · 158 points · 79 comments · 10h ago",
+      "meta": "Hacker News · 162 points · 82 comments · 12h ago",
       "also": [],
       "image": "https://static.ffx.io/images/$zoom_0.4997%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_16/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/e609b02763aa2c5e37be8776af712a54ae7c251b6186a73d7b1b03a110abf06d",
       "icon": "https://www.nine.com.au/apple-touch-icon-180x180.png"
@@ -135,7 +121,7 @@
       "link_domain": "independent.co.uk",
       "source": "Hacker News",
       "domain": "independent.co.uk",
-      "meta": "Hacker News · 143 points · 98 comments · 10h ago",
+      "meta": "Hacker News · 146 points · 100 comments · 12h ago",
       "also": [],
       "image": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800",
       "icon": "https://www.independent.co.uk/img/shortcut-icons/icon-192x192.png"
@@ -147,7 +133,7 @@
       "link_domain": "claude.com",
       "source": "Hacker News",
       "domain": "claude.com",
-      "meta": "Hacker News · 119 points · 67 comments · 8h ago",
+      "meta": "Hacker News · 131 points · 81 comments · 10h ago",
       "also": [],
       "image": "https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&h=1260&fit=crop",
       "icon": "https://claude.com/icon.png"
@@ -164,6 +150,19 @@
       "name": "AI-Assisted Engineering",
       "cards": [
         {
+          "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+          "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+          "excerpt": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types…",
+          "source": "Simon Willison",
+          "date": "Dec 09",
+          "image": "https://static.simonwillison.net/static/2026/dbshare-squirrels.webp",
+          "icon": null,
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 7.884,
+          "coverage": 1
+        },
+        {
           "title": "Secure your repository in two minutes with gh secure",
           "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
           "excerpt": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.",
@@ -173,7 +172,7 @@
           "icon": null,
           "domain": "blog.github.com",
           "hn": null,
-          "score": 0.8,
+          "score": 0.72,
           "coverage": 1
         },
         {
@@ -186,9 +185,11 @@
           "icon": null,
           "domain": "research.google",
           "hn": null,
-          "score": 0.927,
+          "score": 0.821,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "The Datasette JSON API (Datasette Advent Day 8)",
           "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
@@ -199,11 +200,9 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 1.019,
+          "score": 0.893,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Earshot: speech to text that stays on your device",
           "link": "https://simonwillison.net/2026/Dec/8/earshot/",
@@ -214,7 +213,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.931,
+          "score": 0.824,
           "coverage": 1
         },
         {
@@ -227,7 +226,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.8,
+          "score": 0.72,
           "coverage": 1
         },
         {
@@ -240,7 +239,7 @@
           "icon": null,
           "domain": "blog.google",
           "hn": null,
-          "score": 0.682,
+          "score": 0.623,
           "coverage": 1
         },
         {
@@ -253,7 +252,7 @@
           "icon": null,
           "domain": "blog.google",
           "hn": null,
-          "score": 0.682,
+          "score": 0.623,
           "coverage": 1
         }
       ]
@@ -271,7 +270,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 3.889,
+          "score": 3.537,
           "coverage": 1
         }
       ],
@@ -290,7 +289,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 2.222,
+          "score": 2.111,
           "coverage": 1
         }
       ],
@@ -299,6 +298,19 @@
     {
       "name": "Agent Identity & Authorization",
       "cards": [
+        {
+          "title": "The Workload Authorization Grant: Cross App Access for Agents Without Users",
+          "link": "https://aaronparecki.com/2026/12/08/12/workload-authorization-grant",
+          "excerpt": "Agents with no user at all are getting a spec of their own: the Workload Authorization Grant (WAG)!",
+          "source": "Articles by Aaron Parecki",
+          "date": "Dec 08",
+          "image": "https://aaronparecki.com/2026/12/08/12/sequence.png",
+          "icon": null,
+          "domain": "aaronparecki.com",
+          "hn": null,
+          "score": 5.241,
+          "coverage": 1
+        },
         {
           "title": "WorkOS Demo Night December recap: 11 builders on where agents do their work",
           "link": "https://workos.com/blog/december-demo-night-at-workos",
@@ -309,7 +321,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.695,
+          "score": 0.623,
           "coverage": 1
         },
         {
@@ -322,9 +334,11 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.315,
+          "score": 0.299,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Rakshith Halevoor Prabhachand on the year agents have to show a P&L",
           "link": "https://workos.com/blog/qualtrics-rakshith-prabhachand-agent-pl-reinvent-2026",
@@ -335,11 +349,9 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.315,
+          "score": 0.299,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Maxim Fateev on securing the code that agents write",
           "link": "https://workos.com/blog/maxim-fateev-securing-agent-generated-code",
@@ -350,7 +362,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.315,
+          "score": 0.299,
           "coverage": 1
         }
       ]
@@ -387,7 +399,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 2.773,
+          "score": 2.484,
           "coverage": 1
         },
         {
@@ -400,7 +412,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 10.208,
+          "score": 8.882,
           "coverage": 4
         },
         {
@@ -413,7 +425,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.326,
+          "score": 0.299,
           "coverage": 1
         }
       ],
@@ -428,7 +440,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.293,
+          "score": 0.271,
           "coverage": 1
         },
         {
@@ -441,7 +453,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.276,
+          "score": 0.256,
           "coverage": 1
         },
         {
@@ -454,7 +466,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.264,
+          "score": 0.246,
           "coverage": 1
         },
         {
@@ -467,7 +479,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.262,
+          "score": 0.245,
           "coverage": 1
         },
         {
@@ -480,7 +492,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 1.681,
+          "score": 1.537,
           "coverage": 2
         }
       ]
@@ -498,7 +510,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 2.132,
+          "score": 1.948,
           "coverage": 1
         },
         {
@@ -511,7 +523,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 0.426,
+          "score": 0.39,
           "coverage": 1
         },
         {
@@ -524,7 +536,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 0.426,
+          "score": 0.39,
           "coverage": 1
         }
       ],
@@ -539,7 +551,7 @@
           "icon": null,
           "domain": "brooker.co.za",
           "hn": null,
-          "score": 1.333,
+          "score": 1.267,
           "coverage": 1
         },
         {
@@ -552,7 +564,7 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 0.682,
+          "score": 0.608,
           "coverage": 1
         },
         {
@@ -609,7 +621,7 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 3.525,
+          "score": 3.11,
           "coverage": 1
         },
         {
@@ -622,7 +634,35 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 3.008,
+          "score": 2.7,
+          "coverage": 1
+        },
+        {
+          "title": "Anneal – Formal verification for Rust programs in Lean 4",
+          "link": "https://github.com/google/anneal",
+          "excerpt": "Formal verification for Rust programs in Lean 4. Contribute to google/anneal development by creating an account on GitHub.",
+          "source": "github.com via Hacker News",
+          "date": "Dec 09",
+          "image": "https://opengraph.githubassets.com/5f7898d2d5f3faffaf55b6ed4a57b83d2e88158fa19569bf6abffe2dcaa5dc1a/google/anneal",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "22 points · 4 comments",
+          "score": 2.571,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "GameStop exits its entire Bitcoin position at below purchase price",
+          "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+          "excerpt": "167 points · 87 comments",
+          "source": "coindesk.com via Hacker News",
+          "date": "Dec 09",
+          "image": null,
+          "icon": "https://www.coindesk.com/favicon.ico",
+          "domain": "coindesk.com",
+          "hn": "167 points · 87 comments",
+          "score": 3.231,
           "coverage": 1
         },
         {
@@ -634,36 +674,21 @@
           "image": "https://storage.ghost.io/c/b1/57/b157bf7f-0fe2-447f-a945-12d7951755b3/content/images/2026/12/ipinfo-soti-2026-social-share-d-open-globe-2400x1256-1.png",
           "icon": "https://cdn.assets.ipinfo.io/static/deviceicons/apple-icon-precomposed.png",
           "domain": "ipinfo.io",
-          "hn": "33 points · 13 comments",
-          "score": 2.622,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "GameStop exits its entire Bitcoin position at below purchase price",
-          "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-          "excerpt": "104 points · 41 comments",
-          "source": "coindesk.com via Hacker News",
-          "date": "Dec 09",
-          "image": null,
-          "icon": "https://www.coindesk.com/favicon.ico",
-          "domain": "coindesk.com",
-          "hn": "104 points · 41 comments",
-          "score": 3.38,
+          "hn": "47 points · 21 comments",
+          "score": 2.486,
           "coverage": 1
         },
         {
           "title": "After the Lead Detonation in Iowa",
           "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-          "excerpt": "287 points · 178 comments",
+          "excerpt": "307 points · 202 comments",
           "source": "science.org via Hacker News",
           "date": "Dec 08",
           "image": null,
           "icon": "https://www.science.org/favicon.ico",
           "domain": "science.org",
-          "hn": "287 points · 178 comments",
-          "score": 3.217,
+          "hn": "307 points · 202 comments",
+          "score": 2.918,
           "coverage": 1
         },
         {
@@ -675,34 +700,21 @@
           "image": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/og.png?v=fea8d57e3790711b",
           "icon": "https://developers.cloudflare.com/favicon.ico",
           "domain": "developers.cloudflare.com",
-          "hn": "69 points · 21 comments",
-          "score": 4.518,
+          "hn": "102 points · 32 comments",
+          "score": 4.214,
           "coverage": 1
         },
         {
           "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
           "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-          "excerpt": "198 points · 68 comments",
+          "excerpt": "252 points · 90 comments",
           "source": "web.eecs.umich.edu via Hacker News",
           "date": "Dec 08",
           "image": null,
           "icon": "https://web.eecs.umich.edu/favicon.ico",
           "domain": "web.eecs.umich.edu",
-          "hn": "198 points · 68 comments",
-          "score": 2.792,
-          "coverage": 1
-        },
-        {
-          "title": "A.I. may threaten vital tool for digital security, NSA fears",
-          "link": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
-          "excerpt": "37 points · 54 comments",
-          "source": "nytimes.com via Hacker News",
-          "date": "Dec 08",
-          "image": null,
-          "icon": "https://www.nytimes.com/favicon.ico",
-          "domain": "nytimes.com",
-          "hn": "37 points · 54 comments",
-          "score": 2.2,
+          "hn": "252 points · 90 comments",
+          "score": 2.614,
           "coverage": 1
         }
       ]
