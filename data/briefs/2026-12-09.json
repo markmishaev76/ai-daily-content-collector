@@ -1,47 +1,23 @@
 {
   "date": "2026-12-09",
   "lead": {
-    "title": "What the HashiCorp Breach Reveals About the Limits of Secrets Management",
-    "link": "https://aembit.io/blog/what-the-hashicorp-breach-reveals-about-the-limits-of-secrets-management/",
-    "excerpt": "5 min readThe credentials that allow a software company to build, sign, and distribute its products are among the most consequential secrets in enterprise computing. In the wrong hands, they could allow an attacker to distribute malicious software bearing the digital signature of a trusted vendor.…",
-    "source": "Aembit",
+    "title": "Scaling the Gemini agent for every business",
+    "link": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/",
+    "excerpt": "Two months ago at Gemini at Work, we introduced the Gemini agent as a single, universal agent for work. You give it objectives, not step-by-step instructions. From one prompt window, it draws on your business context, memory, and reusable skills to complete multi-step work across research,…",
+    "source": "Security & Identity",
     "date": "Dec 09",
-    "image": "https://aembit.io/wp-content/uploads/2026/12/Hashi.jpg",
+    "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/12_9_hero_slides_2.max-600x600.png",
     "image_credit": null,
-    "section": "Secrets & NHI",
+    "section": "Agent Identity & Authorization",
     "pinned": false,
     "note": null,
     "labels": [
-      "Secrets & NHI",
-      "3h ago"
+      "Agent Identity & Authorization",
+      "under 1h ago"
     ],
     "also": []
   },
   "pulse": [
-    {
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "thread": "https://news.ycombinator.com/item?id=50809071",
-      "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "link_domain": "lesswrong.com",
-      "source": "Hacker News",
-      "domain": "lesswrong.com",
-      "meta": "Hacker News · 784 points · 540 comments · 15h ago",
-      "also": [],
-      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-      "icon": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1497915096/favicon_lncumn.ico"
-    },
-    {
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "thread": "https://news.ycombinator.com/item?id=50807594",
-      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "link_domain": "discuss.hashicorp.com",
-      "source": "Hacker News",
-      "domain": "discuss.hashicorp.com",
-      "meta": "Hacker News · 772 points · 331 comments · 17h ago",
-      "also": [],
-      "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
-      "icon": "https://global.discourse-cdn.com/hashicorp/optimized/1X/154331ed085112b536f7a0c4c5355c17a57e53c1_2_180x180.png"
-    },
     {
       "title": "The EU is sneaking Chat Control through the backdoor",
       "thread": "https://news.ycombinator.com/item?id=50810882",
@@ -49,7 +25,7 @@
       "link_domain": "thomasfazi.com",
       "source": "Hacker News",
       "domain": "thomasfazi.com",
-      "meta": "Hacker News · 753 points · 290 comments · 13h ago",
+      "meta": "Hacker News · 988 points · 429 comments · 21h ago",
       "also": [],
       "image": "https://substackcdn.com/image/fetch/$s_!qnOz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26e9b47b-600c-49b2-baef-ce5c8d618484_1920x1280.webp",
       "icon": "https://substackcdn.com/image/fetch/$s_!xSjQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fec16382a-dbac-47b4-a7b4-f00327c0a846%2Fapple-touch-icon-57x57.png"
@@ -61,7 +37,7 @@
       "link_domain": "ibtimes.co.uk",
       "source": "Hacker News",
       "domain": "ibtimes.co.uk",
-      "meta": "Hacker News · 557 points · 291 comments · 11h ago",
+      "meta": "Hacker News · 574 points · 313 comments · 20h ago",
       "also": [],
       "image": "https://d.ibtimes.co.uk/en/full/1849146/jensen-huang-senate-hearing-nvidia-china-chip-exports.png",
       "icon": "https://g.ibtimes.co.uk/themes/favicons/apple-touch-icon.png"
@@ -73,22 +49,34 @@
       "link_domain": "openrouter.ai",
       "source": "Hacker News",
       "domain": "openrouter.ai",
-      "meta": "Hacker News · 398 points · 135 comments · 13h ago",
+      "meta": "Hacker News · 537 points · 180 comments · 21h ago",
       "also": [],
       "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png",
       "icon": "https://openrouter.ai/apple-touch-icon.png"
     },
     {
-      "title": "Local LLM development is here?",
-      "thread": "https://news.ycombinator.com/item?id=50806994",
-      "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "link_domain": "blog.klabbet.com",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "thread": "https://news.ycombinator.com/item?id=50813672",
+      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "link_domain": "web.eecs.umich.edu",
       "source": "Hacker News",
-      "domain": "blog.klabbet.com",
-      "meta": "Hacker News · 317 points · 309 comments · 18h ago",
+      "domain": "web.eecs.umich.edu",
+      "meta": "Hacker News · 421 points · 168 comments · 18h ago",
       "also": [],
-      "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
-      "icon": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=180"
+      "image": null,
+      "icon": "https://web.eecs.umich.edu/favicon.ico"
+    },
+    {
+      "title": "I am curious about the anti-AI motivations",
+      "thread": "https://news.ycombinator.com/item?id=50812260",
+      "link": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "link_domain": "twitter.com",
+      "source": "Hacker News",
+      "domain": "twitter.com",
+      "meta": "Hacker News · 297 points · 722 comments · 20h ago",
+      "also": [],
+      "image": "https://pbs.twimg.com/profile_images/1560764938083352577/B1X3m4NN_400x400.jpg",
+      "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png"
     },
     {
       "title": "Copilot Fusion",
@@ -97,10 +85,34 @@
       "link_domain": "blog.github.com",
       "source": "Hacker News",
       "domain": "blog.github.com",
-      "meta": "Hacker News · 186 points · 113 comments · 12h ago",
+      "meta": "Hacker News · 214 points · 126 comments · 21h ago",
       "also": [],
       "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
       "icon": "https://blog.github.com/apple-touch-icon.png"
+    },
+    {
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "thread": "https://news.ycombinator.com/item?id=50811208",
+      "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "link_domain": "claude.com",
+      "source": "Hacker News",
+      "domain": "claude.com",
+      "meta": "Hacker News · 211 points · 205 comments · 21h ago",
+      "also": [],
+      "image": "https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&h=1260&fit=crop",
+      "icon": "https://claude.com/icon.png"
+    },
+    {
+      "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
+      "thread": "https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml",
+      "link": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+      "link_domain": "lexifi.com",
+      "source": "Lobsters",
+      "domain": "lexifi.com",
+      "meta": "Lobsters · 30 points · 3 comments · 18h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://www.lexifi.com/favicon.png"
     },
     {
       "title": "Australia Post hacked, data of 5M customers accessed",
@@ -109,7 +121,7 @@
       "link_domain": "nine.com.au",
       "source": "Hacker News",
       "domain": "nine.com.au",
-      "meta": "Hacker News · 165 points · 82 comments · 14h ago",
+      "meta": "Hacker News · 173 points · 85 comments · 23h ago",
       "also": [],
       "image": "https://static.ffx.io/images/$zoom_0.4997%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_16/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/e609b02763aa2c5e37be8776af712a54ae7c251b6186a73d7b1b03a110abf06d",
       "icon": "https://www.nine.com.au/apple-touch-icon-180x180.png"
@@ -121,22 +133,10 @@
       "link_domain": "independent.co.uk",
       "source": "Hacker News",
       "domain": "independent.co.uk",
-      "meta": "Hacker News · 148 points · 103 comments · 14h ago",
+      "meta": "Hacker News · 155 points · 104 comments · 23h ago",
       "also": [],
       "image": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800",
       "icon": "https://www.independent.co.uk/img/shortcut-icons/icon-192x192.png"
-    },
-    {
-      "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
-      "thread": "https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml",
-      "link": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
-      "link_domain": "lexifi.com",
-      "source": "Lobsters",
-      "domain": "lexifi.com",
-      "meta": "Lobsters · 22 points · 0 comments · 9h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://www.lexifi.com/favicon.png"
     }
   ],
   "always": [
@@ -159,7 +159,7 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 6.765,
+          "score": 4.161,
           "coverage": 1
         },
         {
@@ -172,9 +172,24 @@
           "icon": null,
           "domain": "blog.github.com",
           "hn": null,
-          "score": 0.655,
+          "score": 0.467,
           "coverage": 1
         },
+        {
+          "title": "What Can We Learn About Post-training From OpenAI’s Loss Curve?",
+          "link": "https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html",
+          "excerpt": "I compared OpenAI's base-model loss on held-out code with the Artificial Analysis Progress Index v1 to see how benchmark gains changed after GPT-4o.",
+          "source": "Sebastian Raschka",
+          "date": "Dec 09",
+          "image": "https://sebastianraschka.com/images/blog/2026/openai-pretraining-loss-vs-benchmark-scores/openai-perplexity-vs-progress-index-labeled.png",
+          "icon": "https://sebastianraschka.com/images/favicons/favicon-32x32.png",
+          "domain": "sebastianraschka.com",
+          "hn": null,
+          "score": 0.579,
+          "coverage": 1
+        }
+      ],
+      "more": [
         {
           "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
           "link": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
@@ -185,11 +200,35 @@
           "icon": null,
           "domain": "research.google",
           "hn": null,
-          "score": 0.737,
+          "score": 0.508,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
+        {
+          "title": "The questions executives still ask about AI",
+          "link": "https://newsletter.getdx.com/p/the-questions-executives-still-ask",
+          "excerpt": "The three types of questions that kept coming up at the Momentum AI conference last week.",
+          "source": "DX",
+          "date": "Dec 09",
+          "image": "https://substack-post-media.s3.amazonaws.com/public/images/be2e9cb1-bcea-46bb-b752-6027953f6f19_1200x630.png",
+          "icon": null,
+          "domain": "newsletter.getdx.com",
+          "hn": null,
+          "score": 0.907,
+          "coverage": 1
+        },
+        {
+          "title": "datasette 1.0a48",
+          "link": "https://simonwillison.net/2026/Dec/9/datasette/",
+          "excerpt": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR. A much improved UI for creating restricted API tokens. I…",
+          "source": "Simon Willison",
+          "date": "Dec 09",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.684,
+          "coverage": 1
+        },
         {
           "title": "The Datasette JSON API (Datasette Advent Day 8)",
           "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
@@ -200,7 +239,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.794,
+          "score": 0.534,
           "coverage": 1
         },
         {
@@ -213,46 +252,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.74,
-          "coverage": 1
-        },
-        {
-          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "link": "https://huggingface.co/blog/allenai/specter3",
-          "excerpt": "A Blog post by Ai2 on Hugging Face",
-          "source": "Hugging Face",
-          "date": "Dec 08",
-          "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
-          "icon": "https://huggingface.co/favicon.ico",
-          "domain": "huggingface.co",
-          "hn": null,
-          "score": 0.655,
-          "coverage": 1
-        },
-        {
-          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-          "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-          "excerpt": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-          "source": "Google AI",
-          "date": "Dec 08",
-          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
-          "icon": null,
-          "domain": "blog.google",
-          "hn": null,
-          "score": 0.574,
-          "coverage": 1
-        },
-        {
-          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-          "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-          "excerpt": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-          "source": "Google AI",
-          "date": "Dec 08",
-          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
-          "icon": null,
-          "domain": "blog.google",
-          "hn": null,
-          "score": 0.574,
+          "score": 0.509,
           "coverage": 1
         }
       ]
@@ -270,7 +270,65 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 3.243,
+          "score": 2.375,
+          "coverage": 1
+        },
+        {
+          "title": "[AINews] Nano Banana 3: Editability is All You Need",
+          "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+          "excerpt": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+          "source": "Latent Space",
+          "date": "Dec 09",
+          "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/c66574f8-64d4-4cda-a591-5f61eb3646e8/image.png?t=1796817767",
+          "icon": null,
+          "domain": "latent.space",
+          "hn": null,
+          "score": 1.014,
+          "coverage": 1
+        },
+        {
+          "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+          "link": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+          "excerpt": "This essay originally appeared in The Guardian. It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our messages won’t be…",
+          "source": "Schneier on Security",
+          "date": "Dec 09",
+          "image": null,
+          "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
+          "domain": "schneier.com",
+          "hn": null,
+          "score": 1.009,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "AI-Native SDLC & Software Factories",
+      "cards": [
+        {
+          "title": "The 5 levels of AI coding agent autonomy end at verification",
+          "link": "https://thenewstack.io/ai-coding-agent-autonomy/",
+          "excerpt": "Every team running AI coding agents ends up asking the same question: how much can we let this thing do",
+          "source": "The New Stack",
+          "date": "Dec 09",
+          "image": "https://cdn.thenewstack.io/media/2026/12/a9b28588-osarugue-igbinoba-t_yhxpigu78-unsplash-1024x576.jpg",
+          "icon": null,
+          "domain": "thenewstack.io",
+          "hn": null,
+          "score": 8.876,
+          "coverage": 1
+        },
+        {
+          "title": "What Doctors Can Teach Engineers About Shipping a Product Without Perfect Knowledge of Its Behavior",
+          "link": "https://www.oreilly.com/radar/what-doctors-can-teach-engineers-about-shipping-a-product-without-perfect-knowledge-of-its-behavior/",
+          "excerpt": "Software problems that bring down millions of cloud instances, or thousands of airplanes, remind us that computer failures today are rampant, hard to anticipate, and highly consequential. In the era of AI-generated code, software developers as well as clients need new ways to establish confidence…",
+          "source": "O'Reilly Radar",
+          "date": "Dec 09",
+          "image": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/What-doctors-can-teach-engineers-160x160.png",
+          "icon": null,
+          "domain": "oreilly.com",
+          "hn": null,
+          "score": 0.988,
           "coverage": 1
         }
       ],
@@ -289,11 +347,51 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 2.011,
+          "score": 1.663,
+          "coverage": 1
+        },
+        {
+          "title": "iOS and AI, The App Inversion, AI Abstraction",
+          "link": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+          "excerpt": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+          "source": "Stratechery by Ben Thompson",
+          "date": "Dec 09",
+          "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9zdHJhdGVjaGVyeS5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMThcLzAzXC9jcm9wcGVkLWFuZHJvaWQtY2hyb21lLTUxMng1MTItMS5wbmc_Zml0PTUxMiUyQzUxMiZzc2w9MSIsInR4dCI6IlN0cmF0ZWNoZXJ5IGJ5IEJlbiBUaG9tcHNvbiIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxODgwNDM0MTV9.5VWck4PcKPWCTPe_HVznn3n3xsgn-G0b3d2OeiNNC7cMQ",
+          "icon": "https://i0.wp.com/stratechery.com/wp-content/uploads/2018/03/cropped-android-chrome-512x512-1.png?fit=180%2C180&ssl=1",
+          "domain": "stratechery.com",
+          "hn": null,
+          "score": 0.942,
+          "coverage": 1
+        },
+        {
+          "title": "Don’t sell to yesterday’s tourist: Ten new shifts in Chinese travel",
+          "link": "https://www.mckinsey.com/industries/travel/our-insights/dont-sell-to-yesterdays-tourist-ten-new-shifts-in-chinese-travel",
+          "excerpt": "Evolving spending choices, booking habits, and AI usage are defining the next wave of growth for Chinese travelers.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 09",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 0.557,
           "coverage": 1
         }
       ],
-      "more": []
+      "more": [
+        {
+          "title": "M3 CEO Itaru Tanimura: A philosophy of continuous challenge",
+          "link": "https://www.mckinsey.com/featured-insights/future-of-asia/m3-ceo-itaru-tanimura-a-philosophy-of-continuous-challenge",
+          "excerpt": "Itaru Tanimura, one of Japan’s leading executives, unpacks his journey to success with M3.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 09",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 0.557,
+          "coverage": 1
+        }
+      ]
     },
     {
       "name": "Agent Identity & Authorization",
@@ -308,7 +406,7 @@
           "icon": null,
           "domain": "aaronparecki.com",
           "hn": null,
-          "score": 4.778,
+          "score": 3.438,
           "coverage": 1
         },
         {
@@ -321,7 +419,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.564,
+          "score": 0.399,
           "coverage": 1
         },
         {
@@ -334,7 +432,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.285,
+          "score": 0.236,
           "coverage": 1
         }
       ],
@@ -349,7 +447,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.285,
+          "score": 0.236,
           "coverage": 1
         },
         {
@@ -362,7 +460,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.285,
+          "score": 0.236,
           "coverage": 1
         }
       ]
@@ -370,6 +468,19 @@
     {
       "name": "Secrets & NHI",
       "cards": [
+        {
+          "title": "What the HashiCorp Breach Reveals About the Limits of Secrets Management",
+          "link": "https://aembit.io/blog/what-the-hashicorp-breach-reveals-about-the-limits-of-secrets-management/",
+          "excerpt": "5 min readThe credentials that allow a software company to build, sign, and distribute its products are among the most consequential secrets in enterprise computing. In the wrong hands, they could allow an attacker to distribute malicious software bearing the digital signature of a trusted vendor.…",
+          "source": "Aembit",
+          "date": "Dec 09",
+          "image": "https://aembit.io/wp-content/uploads/2026/12/Hashi.jpg",
+          "icon": "https://aembit.io/wp-content/uploads/2023/08/aembit-favicon-300x300.png",
+          "domain": "aembit.io",
+          "hn": null,
+          "score": 6.898,
+          "coverage": 1
+        },
         {
           "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
           "link": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
@@ -399,100 +510,100 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 2.249,
-          "coverage": 1
-        },
-        {
-          "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-          "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-          "excerpt": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or…",
-          "source": "The Hacker News",
-          "date": "Dec 09",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7px50tsNerWBUgmLDiw8AP4DtPWXFoeoYqtSe50GO7I7pmrlV5vC5NXyf63OLq4aXX1O9jjzV5hcTw-ID6L7xAfJRijOQAQfEscd0NUL8ZSaeu_Gl3CLS36kMQz21ju8ewE8DBy0-AyCiOjyTNyToPfiWX4AjtsIwEnnBZcHmQY3nh5EOhYnK3bvlG3U/s1600/claude-ai.png",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 2.721,
+          "score": 4.84,
           "coverage": 2
         },
         {
-          "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-          "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-          "excerpt": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed.",
-          "source": "SecurityWeek",
-          "date": "Dec 08",
-          "image": "https://www.securityweek.com/wp-content/uploads/2023/12/Microsoft-Security-leaders.jpg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
+          "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+          "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+          "excerpt": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify…",
+          "source": "The Hacker News",
+          "date": "Dec 09",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZshEfPyxHN4-MxlQJ7qpYTO-GL9oKzciSCLRCP88-inlqO_3pNsi3FhRpSg763k7dFA9SFN94yzaSxv9pGeDTS8WlNWl-j1BY2NFHZ0rT5zRiQ3hxOsRCBCJ-rVKOUVYGKwSKM7lBH4Y8xLjxlFdWjJnCThEipPj34KjWZ0rAsWF2YCRAiWHtSIuIueY/s1600/wp-admin.png",
+          "icon": null,
+          "domain": "thehackernews.com",
           "hn": null,
-          "score": 7.861,
-          "coverage": 4
+          "score": 4.84,
+          "coverage": 2
+        },
+        {
+          "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+          "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+          "excerpt": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default…",
+          "source": "The Hacker News",
+          "date": "Dec 09",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEIDqDM_F-ixzp2nhqoBKHKpT8rg5ZQKWtKlPoswDRnKRHj-TX4RC8sWSjQwSSowonNJ6M_G8hqFAxLxjrA2tQXC8-SJjEM7whzfT5GJSYGganDy7yX_KB6rg4GA6ccn1YFq1G2V-06rebTE3_aZZ0ky64GzP0aTXsW7z44nzTFER5xNGfTEDlMS0eZ8Y/s1600/gvisor.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.505,
+          "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-          "link": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
-          "excerpt": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security.",
-          "source": "SecurityWeek",
-          "date": "Dec 08",
-          "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
+          "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+          "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+          "excerpt": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or…",
+          "source": "The Hacker News",
+          "date": "Dec 09",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQRxRqvETkLk5RdYeVQAySzpiv4gKKNQPGYgtTZ4A4Yg1QfksbeISaCIlIQjMLTNsUtVDGEqpcTbcX3C_rmD9eEIilp0n7wPgozlKKbODmOXVJsx-IgzXVSsnqXUymOLxogv1ZkxMiR-twTBoi-wURRIGsSZk3br1L5kkMRJS9plVmVyV6T1OXHBVfuUg/s1600/breach.png",
+          "icon": null,
+          "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.276,
+          "score": 0.467,
           "coverage": 1
         },
         {
-          "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-          "link": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
-          "excerpt": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases.",
-          "source": "SecurityWeek",
-          "date": "Dec 08",
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Hashicorp.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
+          "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+          "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+          "excerpt": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting…",
+          "source": "The Hacker News",
+          "date": "Dec 09",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgde0a8wYbVxv2usSkFMfZE7UvStXoedDnMZBZ-p_8V4gC3Cme_W2LagGhGgZ0Z5LfHpGRoHxh9Su7lW98tfGRslbnhY7sIuPj3lAIegBFbj5t7jX4UU62oIDoarLVb1fiPEDzqcwwj_AKYs_otF48qU-lqVb9wMS7_SqWdtJops0gWAH1eeDcQ_ADh-ypT/s1600/nemesiis.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.252,
+          "score": 0.465,
           "coverage": 1
         },
         {
-          "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
-          "link": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
-          "excerpt": "Transnet Port Terminals said a key operating system was taken offline after the attack.",
-          "source": "SecurityWeek",
-          "date": "Dec 08",
-          "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
+          "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+          "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+          "excerpt": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys,…",
+          "source": "The Hacker News",
+          "date": "Dec 09",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYc46F-e1WEqEtwKRM3OmA2dc31uYPlXOHG_Czmd7zOpVOyw-V2V6AQe0LfPtBEOoyJRH6purzNIsyWlH000HgPsp-aaNcf5NYonLC9WWEbdix_bmj3SLQBiYo8BViGkrPMQhIBV-88GH4Pv9v5qDXxjvQ64RetuDGyG682wJ37oRJZHpFkC0-itEDCg/s1600/iis2bleed.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.239,
+          "score": 0.363,
           "coverage": 1
         },
         {
-          "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
-          "link": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
-          "excerpt": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”.",
-          "source": "SecurityWeek",
-          "date": "Dec 08",
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/LG-Energy-Solution.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
+          "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+          "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+          "excerpt": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called…",
+          "source": "The Hacker News",
+          "date": "Dec 09",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn5ezXkE3BtnQMgVOVj-DvfeH-3aZKDOuCbd9xz_IovEnIeyHNxeORRAErVL8qt2B-XBe_VBVzNSeCG5ykoYYreAO5x__ji_f3zyhEru6OQHgMdkl6ABTeGE4Icc5fB_tqGkqx33n2qfCCAQyCXHL5sKxVIuepNvw8OQHGO5TIFzIlpaNTc3BfyAA5iRk/s1600/NemesIIS.gif",
+          "icon": null,
+          "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.23,
-          "coverage": 1
+          "score": 7.095,
+          "coverage": 3
         },
         {
-          "title": "Researcher Earns $75,000 for Google.com Vulnerability",
-          "link": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
-          "excerpt": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services.",
-          "source": "SecurityWeek",
-          "date": "Dec 08",
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/02/API-security-risks.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
+          "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+          "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+          "excerpt": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server,…",
+          "source": "The Hacker News",
+          "date": "Dec 09",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDgnPA150XjOZ2TGVM99DQHShyphenhyphenYiH6qD-7ohzBQNUFNhjy-Sv6Amne9f6CYBcDpkXNTKBsYKKqWGK05E1Far6zsRkd2xT9UCaYxkUDPPMVgxyymnaXjuzp0mTPRtfHjZ65jq0laVkvxtqODsp0KvVsuvJTJecEO2oqlSbMUhepTo4GmcjMuT1GvhBUKhYG/s1600/ms-code.png",
+          "icon": null,
+          "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.229,
+          "score": 0.351,
           "coverage": 1
         }
       ]
@@ -500,6 +611,73 @@
     {
       "name": "Platform, Cloud & Reliability",
       "cards": [
+        {
+          "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
+          "link": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
+          "excerpt": "Generative AI has already changed how work gets done. But today, this work happens across many disconnected systems — from issues in Jira and files in Box to telemetry in Datadog, customer records in Salesforce, and relational databases in Oracle AI Database. For the first time, Google Cloud is…",
+          "source": "Cloud Blog",
+          "date": "Dec 09",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/logo_wall.max-600x600.png",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 7.882,
+          "coverage": 1
+        },
+        {
+          "title": "The latest governance, cost efficiency, and platform updates in Gemini",
+          "link": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/",
+          "excerpt": "Every enterprise adopts AI differently based on its organizational structure, specific use cases, and risk tolerance. For some, that looks like putting AI in the hands of every employee on day one and tailoring workflows as teams scale. For others, it means automating backend processes, embedding…",
+          "source": "Cloud Blog",
+          "date": "Dec 09",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/whats_new_in_gemini.max-600x600.png",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 7.091,
+          "coverage": 1
+        },
+        {
+          "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
+          "link": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "PayPal has built an enterprise Model Context Protocol (MCP) gateway connecting nearly 200 servers and 3,318 tools. It centralizes connectivity, identity, authorization, and discovery while preserving caller permissions. One-click installation simplifies client integration, while semantic search…",
+          "source": "InfoQ",
+          "date": "Dec 09",
+          "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 6.575,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Article: Turning Your Android App Into a Tool for AI Agents with AppFunctions",
+          "link": "https://www.infoq.com/articles/android-appfunctions-agent-interface/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "This article walks you through adopting Android AppFunctions to make your mobile app accessible to AI agents. It covers the benefits of this approach, key considerations, common pitfalls, how to make the most of automatic AppFunctions generation, how to test your integration, and recommended best…",
+          "source": "InfoQ",
+          "date": "Dec 09",
+          "image": "https://res.infoq.com/articles/android-appfunctions-agent-interface/en/headerimage/android-appfunctions-agent-interface-header-1796654741228.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 4.22,
+          "coverage": 1
+        },
+        {
+          "title": "Correct Software II: What Went Wrong",
+          "link": "http://brooker.co.za/blog/2026/12/08/incorrectness.html",
+          "excerpt": "Correct Software II: What Went Wrong Liveness. In my last post on Building Correct Systems Software I described the work I’d done on testing and verifying lease client, a time-based lock client for DynamoDB and DSQL. In the post, I said this: This code is likely to have the lowest bug density of…",
+          "source": "Marc Brooker",
+          "date": "Dec 08",
+          "image": null,
+          "icon": null,
+          "domain": "brooker.co.za",
+          "hn": null,
+          "score": 0.998,
+          "coverage": 1
+        },
         {
           "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
           "link": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
@@ -510,20 +688,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 1.792,
-          "coverage": 1
-        },
-        {
-          "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
-          "link": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
-          "excerpt": "For many companies, the hardest part of deploying real-time AI is often feeding fresh, accurate data into their models rather than designing the models themselves. That’s because historical training data, live streaming updates, and low-latency online serving must all work together and stay…",
-          "source": "Cloud Blog",
-          "date": "Dec 08",
-          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Airwallex-zipline-bigtable-real-time-ai-hero.max-600x600.png",
-          "icon": null,
-          "domain": "cloud.google.com",
-          "hn": null,
-          "score": 0.358,
+          "score": 1.327,
           "coverage": 1
         },
         {
@@ -536,74 +701,20 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 0.358,
+          "score": 0.265,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
-          "title": "Correct Software II: What Went Wrong",
-          "link": "http://brooker.co.za/blog/2026/12/08/incorrectness.html",
-          "excerpt": "Correct Software II: What Went Wrong Liveness. In my last post on Building Correct Systems Software I described the work I’d done on testing and verifying lease client, a time-based lock client for DynamoDB and DSQL. In the post, I said this: This code is likely to have the lowest bug density of…",
-          "source": "Marc Brooker",
+          "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
+          "link": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+          "excerpt": "For many companies, the hardest part of deploying real-time AI is often feeding fresh, accurate data into their models rather than designing the models themselves. That’s because historical training data, live streaming updates, and low-latency online serving must all work together and stay…",
+          "source": "Cloud Blog",
           "date": "Dec 08",
-          "image": null,
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Airwallex-zipline-bigtable-real-time-ai-hero.max-600x600.png",
           "icon": null,
-          "domain": "brooker.co.za",
+          "domain": "cloud.google.com",
           "hn": null,
-          "score": 1.206,
-          "coverage": 1
-        },
-        {
-          "title": "AWS Organizations adds one-time passcode verification for accepting organization invitations",
-          "link": "https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/",
-          "excerpt": "Amazon Web Services (AWS) now supports one-time passcode (OTP) verification for accepting invitations in AWS Organizations. This helps protect your accounts from unauthorized transfers between organizations. When an invitation requires an OTP, Organizations sends it to the invited account’s…",
-          "source": "AWS Security Blog",
-          "date": "Dec 08",
-          "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/08/fig1-invitation-email-otc.png",
-          "icon": null,
-          "domain": "aws.amazon.com",
-          "hn": null,
-          "score": 0.549,
-          "coverage": 1
-        },
-        {
-          "title": "Bringing Health AI to the Edge with MedGemma 2",
-          "link": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
-          "excerpt": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteRT-LM or fine-tune…",
-          "source": "Google Developers Blog",
-          "date": null,
-          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_kgiwiakgiw.2e16d0ba.fill-1200x600.jpg",
-          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
-          "domain": "developers.googleblog.com",
-          "hn": null,
-          "score": 0.25,
-          "coverage": 1
-        },
-        {
-          "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
-          "link": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
-          "excerpt": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constraints, user-guided fusions, and multi-buffering, we achieved up to a 1.10x speedup…",
-          "source": "Google Developers Blog",
-          "date": null,
-          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Header_Image.2e16d0ba.fill-1200x600.jpg",
-          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
-          "domain": "developers.googleblog.com",
-          "hn": null,
-          "score": 0.25,
-          "coverage": 1
-        },
-        {
-          "title": "On-device structured decisions in Google AI Edge Gallery",
-          "link": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
-          "excerpt": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs.…",
-          "source": "Google Developers Blog",
-          "date": null,
-          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/hero_gallery_decision_api_meta_v2.2e16d0ba.fill-1200x600.png",
-          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
-          "domain": "developers.googleblog.com",
-          "hn": null,
-          "score": 0.25,
+          "score": 0.265,
           "coverage": 1
         }
       ]
@@ -612,29 +723,83 @@
       "name": "News & Research",
       "cards": [
         {
-          "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-          "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-          "excerpt": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-          "source": "TechCrunch",
-          "date": "Dec 08",
-          "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
-          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
-          "domain": "techcrunch.com",
+          "title": "Google is rolling out its Gemini AI agent for work",
+          "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "excerpt": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The…",
+          "source": "The Verge",
+          "date": "Dec 09",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "icon": null,
+          "domain": "theverge.com",
           "hn": null,
-          "score": 2.783,
+          "score": 4.871,
           "coverage": 1
         },
         {
-          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-          "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-          "excerpt": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-          "source": "TechCrunch",
-          "date": "Dec 08",
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800",
-          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
-          "domain": "techcrunch.com",
-          "hn": null,
-          "score": 2.45,
+          "title": "We Are All Playable Characters",
+          "link": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+          "excerpt": "Diagnosing “main character syndrome.”",
+          "source": "asteriskmag.com via Hacker News",
+          "date": "Dec 09",
+          "image": "https://asteriskmag.com/media/pages/issues/16/we-are-all-playable-characters/4a9364cfab-1794508811/playable-characters-hannah-kim-1200px-1600x900-crop-sharpen50.png",
+          "icon": "https://asteriskmag.com/assets/favicon/apple-touch-icon.png",
+          "domain": "asteriskmag.com",
+          "hn": "53 points · 38 comments",
+          "score": 2.28,
+          "coverage": 1
+        },
+        {
+          "title": "The Intel 8087 chip: logarithm algorithms",
+          "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+          "excerpt": "In 1980, Intel introduced the 8087 floating-point coprocessor chip, a partner to the 8086 microprocessor that powered the IBM PC and other s...",
+          "source": "righto.com via Hacker News",
+          "date": "Dec 09",
+          "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sL0t-yXBGHJ1x7VOanAQJfRUopINigrgW_cIxhlDO6zT8ACIHwCZp2V8qHZfIUkiP5-LB8eatwnvRSDu-o0sH3ZbcU9C6l6oQfNtLEaxSQI4yjH592xE2TeofuIf4WrXi_9sSRGor9IYDDWA=w1200-h630-p-k-no-nu",
+          "icon": null,
+          "domain": "righto.com",
+          "hn": "117 points · 23 comments",
+          "score": 2.23,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+          "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+          "excerpt": "Explore the lineup arriving in 2027 and how analog film can help preserve critical records for centuries.",
+          "source": "kodak.com via Hacker News",
+          "date": "Dec 09",
+          "image": "https://www.kodak.com/content/lp/_1200x630_crop_center-center_82_none/Kodak-logo.jpg?mtime=1742606190",
+          "icon": "https://www.kodak.com/img/meta/apple-touch-icon-1024x1024.png",
+          "domain": "kodak.com",
+          "hn": "293 points · 135 comments",
+          "score": 2.5,
+          "coverage": 1
+        },
+        {
+          "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+          "link": "https://daemonless.io/",
+          "excerpt": "Run OCI containers natively on FreeBSD using Podman, AppJail, and fjord. Pre-built images for Immich, Jellyfin, Plex, Nextcloud, Radarr, PostgreSQL, and more. Zero Linux VM overhead.",
+          "source": "daemonless.io via Hacker News",
+          "date": "Dec 09",
+          "image": "https://daemonless.io/assets/images/social/index.png",
+          "icon": "https://daemonless.io/assets/favicon.ico",
+          "domain": "daemonless.io",
+          "hn": "86 points · 6 comments",
+          "score": 1.851,
+          "coverage": 1
+        },
+        {
+          "title": "Building a networking switch ASIC chip",
+          "link": "https://essenceia.github.io/projects/expresso/",
+          "excerpt": "136 points · 12 comments",
+          "source": "essenceia.github.io via Hacker News",
+          "date": "Dec 09",
+          "image": "https://essenceia.github.io/projects/expresso/feature.gif",
+          "icon": "https://essenceia.github.io/favicon.gif",
+          "domain": "essenceia.github.io",
+          "hn": "136 points · 12 comments",
+          "score": 2.008,
           "coverage": 1
         },
         {
@@ -646,36 +811,8 @@
           "image": "https://opengraph.githubassets.com/5f7898d2d5f3faffaf55b6ed4a57b83d2e88158fa19569bf6abffe2dcaa5dc1a/google/anneal",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "148 points · 49 comments",
-          "score": 3.308,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "GameStop exits its entire Bitcoin position at below purchase price",
-          "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-          "excerpt": "209 points · 120 comments",
-          "source": "coindesk.com via Hacker News",
-          "date": "Dec 09",
-          "image": null,
-          "icon": "https://www.coindesk.com/favicon.ico",
-          "domain": "coindesk.com",
-          "hn": "209 points · 120 comments",
-          "score": 2.98,
-          "coverage": 1
-        },
-        {
-          "title": "After the Lead Detonation in Iowa",
-          "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-          "excerpt": "324 points · 209 comments",
-          "source": "science.org via Hacker News",
-          "date": "Dec 08",
-          "image": null,
-          "icon": "https://www.science.org/favicon.ico",
-          "domain": "science.org",
-          "hn": "324 points · 209 comments",
-          "score": 2.66,
+          "hn": "542 points · 156 comments",
+          "score": 2.492,
           "coverage": 1
         },
         {
@@ -687,34 +824,8 @@
           "image": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/og.png?v=fea8d57e3790711b",
           "icon": "https://developers.cloudflare.com/favicon.ico",
           "domain": "developers.cloudflare.com",
-          "hn": "131 points · 42 comments",
-          "score": 3.916,
-          "coverage": 1
-        },
-        {
-          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-          "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-          "excerpt": "289 points · 106 comments",
-          "source": "web.eecs.umich.edu via Hacker News",
-          "date": "Dec 08",
-          "image": null,
-          "icon": "https://web.eecs.umich.edu/favicon.ico",
-          "domain": "web.eecs.umich.edu",
-          "hn": "289 points · 106 comments",
-          "score": 2.43,
-          "coverage": 1
-        },
-        {
-          "title": "I am curious about the anti-AI motivations",
-          "link": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-          "excerpt": "I am also genuinely curious about the anti-AI motivations. People that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I don't think the majority of the anti-AI movement directly stems from that. It s…",
-          "source": "twitter.com via Hacker News",
-          "date": "Dec 08",
-          "image": "https://pbs.twimg.com/profile_images/1560764938083352577/B1X3m4NN_400x400.jpg",
-          "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
-          "domain": "twitter.com",
-          "hn": "73 points · 108 comments",
-          "score": 2.011,
+          "hn": "227 points · 71 comments",
+          "score": 2.918,
           "coverage": 1
         }
       ]
