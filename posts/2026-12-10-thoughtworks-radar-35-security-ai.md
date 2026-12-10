@@ -6,7 +6,7 @@ summary: 117 items and 56 pages, cut down to the 26 that matter if you secure, r
 
 The new [Thoughtworks Technology Radar](https://www.thoughtworks.com/radar) has 117 items across 56 pages, and most of the people who should read it won't find the time. I read it with one question in mind: what changes for a team that has to secure, review and ship software that agents now help write? These are my 26 picks, and what I'd do about them.
 
-![My 26 picks from the Radar, grouped by ring: Adopt, Trial, Assess and Caution](/static/radar35/at-a-glance.svg)
+<div class="figure"><a href="/static/radar35/at-a-glance.svg"><img src="/static/radar35/at-a-glance.svg" alt="My 26 picks from the Radar, grouped by ring: Adopt, Trial, Assess and Caution"></a></div>
 
 ## The short version
 
@@ -27,13 +27,13 @@ Three security practices sit in Adopt, which is the Radar's way of saying "do th
 
 **Threat modeling** is described as a regular exercise led by people, with agents helping. I like how the Radar says a session should end: with explicit decisions about where unpredictable model behaviour is acceptable, and where a deterministic guardrail has to stand in front of it.
 
-**Post-quantum cryptography** is there because data captured today can be decrypted later. The NIST standards are final and governments are targeting migration between 2030 and 2035, so key exchange is the first thing to move.
+**Post-quantum cryptography** is there because data captured today can be decrypted later, which makes key exchange the first thing to migrate. The NIST standards are final, and governments are targeting 2030 to 2035.
 
 One ring below, in Trial, is **toxic flow analysis**. It traces how untrusted text can reach a tool that acts, which is the question that matters once an agent has all three of these at the same time:
 
-![The lethal trifecta: private data, untrusted content and the ability to send data out](/static/radar35/lethal-trifecta.svg)
+<div class="figure"><a href="/static/radar35/lethal-trifecta.svg"><img src="/static/radar35/lethal-trifecta.svg" alt="The lethal trifecta: private data, untrusted content and the ability to send data out"></a></div>
 
-Next to it are stateful guardrails, which judge the whole conversation because an attack can be spread across many harmless-looking messages, and MITRE ATLAS, which gives a team shared names for AI threats.
+Also in Trial are stateful guardrails, which judge the whole conversation because an attack can be spread across many harmless-looking messages. MITRE ATLAS is one ring further out, in Assess, and gives a team shared names for AI threats.
 
 ## Review is the real bottleneck
 
@@ -41,7 +41,7 @@ The Radar says it plainly: when developers run more agents, review capacity runs
 
 Its answer is risk-tiered human oversight, where the depth of review follows what a change could break. The tiers are the Radar's, and the examples in the picture are mine.
 
-![Risk-tiered human oversight: low-risk changes merge through CI, medium-risk changes get a human review, high-risk changes are applied by a person](/static/radar35/risk-tiers.svg)
+<div class="figure"><a href="/static/radar35/risk-tiers.svg"><img src="/static/radar35/risk-tiers.svg" alt="Risk-tiered human oversight: low-risk changes merge through CI, medium-risk changes get a human review, high-risk changes are applied by a person"></a></div>
 
 Two warnings from the Caution ring belong in every team's working agreement. The first is the meat proxy, a person who forwards AI output to a colleague without reading it. The Radar borrows the line from KDE's draft AI guidelines: "Don't be a meat proxy." The second is treating the share of AI-written code, or the tokens you burn, as productivity. The Radar has seen developers generate busywork to hit those numbers.
 
@@ -51,11 +51,13 @@ Mutation testing is in Adopt for the same reason. Agents write tests that pass w
 
 The instructions, skills and tools around an agent need the care we give to code, and three items say so from different angles.
 
-- **Agent instruction bloat.** Instruction files grow until they are long, stale and contradictory. The fix is to turn what you can into deterministic hooks and to delete what newer models no longer need. The Radar notes that Anthropic removed over 80% of Claude Code's system prompt for its latest models with no measurable loss.
-- **Agent skill cognitive surrender.** Teams import large community skill libraries without reading them, and unreviewed instructions end up in the execution path. For a security team this is a supply chain problem with a new file type.
-- **Agent Package Manager.** It treats agent configuration as that supply chain, with lock files that record hashes and provenance, SBOM export, and a scan for hidden Unicode.
+Agent instruction bloat is the first. Instruction files grow until they are long, stale and contradictory, and the fix is to turn what you can into deterministic hooks and to delete what newer models no longer need. The Radar notes that Anthropic removed over 80% of Claude Code's system prompt for its latest models with no measurable loss.
 
-The Radar expects the next step to be an enterprise harness: one shared layer of skills, tools, approved technologies and security policies for every team's agents.
+Agent skill cognitive surrender is the second. Teams import large community skill libraries without reading them, and unreviewed instructions end up in the execution path, which for a security team is a supply chain problem with a new file type.
+
+Agent Package Manager is the answer to both. It treats agent configuration as that supply chain, with lock files that record hashes and provenance, SBOM export, and a scan for hidden Unicode.
+
+The Radar thinks the next step may be an enterprise harness: one shared layer of skills, tools, approved technologies and security policies for every team's agents.
 
 ## Six tools I'd try
 
