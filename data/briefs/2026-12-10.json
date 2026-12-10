@@ -1,0 +1,585 @@
+{
+  "date": "2026-12-10",
+  "lead": {
+    "title": "Detecting NemesIIS Flaw: How SentinelOne Protects Against Unauthenticated Requests Running Code on IIS Servers",
+    "link": "https://www.sentinelone.com/blog/detecting-nemesiis-flaw-how-sentinelone-protects-against-unauthenticated-requests-running-code-on-iis-servers/",
+    "excerpt": "Learn how to detect, hunt, and patch NemesIIS (CVE-2026-142748), an actively exploited ASP.NET and IIS code injection flaw, with SentinelOne protection.",
+    "source": "SentinelOne",
+    "date": "Dec 09",
+    "image": "https://image.theregister.com/?imageId=5299596&width=800",
+    "image_credit": "The Register",
+    "section": "Security & AppSec",
+    "pinned": false,
+    "note": null,
+    "labels": [
+      "4 sources",
+      "CVE-2026-142748",
+      "Security & AppSec",
+      "3h ago"
+    ],
+    "also": [
+      {
+        "name": "securityweek.com",
+        "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+      },
+      {
+        "name": "bleepingcomputer.com",
+        "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+      },
+      {
+        "name": "theregister.com",
+        "link": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
+      }
+    ]
+  },
+  "pulse": [
+    {
+      "title": "Why are we taking AI executives seriously?",
+      "thread": "https://news.ycombinator.com/item?id=50822944",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 740 points · 700 comments · 11h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "thread": "https://news.ycombinator.com/item?id=50826435",
+      "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "link_domain": "aisi.gov.uk",
+      "source": "Hacker News",
+      "domain": "aisi.gov.uk",
+      "meta": "Hacker News · 320 points · 114 comments · 7h ago",
+      "also": [],
+      "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
+      "icon": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6851b4acf52818a86a4f9f86_AISI%20icon%20256.png"
+    },
+    {
+      "title": "What is your personal infosec setup?",
+      "thread": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
+      "link": null,
+      "link_domain": "",
+      "source": "Lobsters",
+      "domain": "Lobsters",
+      "meta": "Lobsters · 34 points · 49 comments · 15h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "thread": "https://news.ycombinator.com/item?id=50825328",
+      "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "link_domain": "bbc.com",
+      "source": "Hacker News",
+      "domain": "bbc.com",
+      "meta": "Hacker News · 212 points · 196 comments · 8h ago",
+      "also": [],
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+      "icon": "https://static.files.bbci.co.uk/bbcdotcom/web/20261203-114827-c15061d47f-web-3.31.1-1/apple-touch-icon.png"
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "thread": "https://news.ycombinator.com/item?id=50828791",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "link_domain": "openai.com",
+      "source": "Hacker News",
+      "domain": "openai.com",
+      "meta": "Hacker News · 179 points · 212 comments · 5h ago",
+      "also": [],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
+      "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+    },
+    {
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "thread": "https://news.ycombinator.com/item?id=50823054",
+      "link": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+      "link_domain": "reuters.com",
+      "source": "Hacker News",
+      "domain": "reuters.com",
+      "meta": "Hacker News · 117 points · 169 comments · 11h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://www.reuters.com/favicon.ico"
+    },
+    {
+      "title": "NemesIIS: The Path to RCE in Microsoft IIS",
+      "thread": "https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis",
+      "link": "https://www.slcyber.io/research/nemesiis-writeup",
+      "link_domain": "slcyber.io",
+      "source": "Lobsters",
+      "domain": "slcyber.io",
+      "meta": "Lobsters · 16 points · 6 comments · 17h ago",
+      "also": [],
+      "image": "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b1909266995e3216d9a1620_Group%202085662763.jpg",
+      "icon": "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95783/6a74e8a4177ce92fadad7573_webclip.png"
+    },
+    {
+      "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+      "thread": "https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting",
+      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "link_domain": "web.eecs.umich.edu",
+      "source": "Lobsters",
+      "domain": "web.eecs.umich.edu",
+      "meta": "Lobsters · 16 points · 0 comments · 22h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://web.eecs.umich.edu/favicon.ico"
+    }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
+  ],
+  "sections": [
+    {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "GitHub availability report: November 2026",
+          "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+          "excerpt": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.",
+          "source": "GitHub AI & ML",
+          "date": "Dec 10",
+          "image": "https://blog.github.com/media/blog/github-availability-report-november-2026/0-nov9-actions-workflow-runs-failing.png",
+          "icon": null,
+          "domain": "blog.github.com",
+          "hn": null,
+          "score": 1.153,
+          "coverage": 1
+        },
+        {
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+          "excerpt": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp) to serve local models that can then be prompted through Datasette Agent. In this video…",
+          "source": "Simon Willison",
+          "date": "Dec 09",
+          "image": "https://img.youtube.com/vi/_cUd4W6HMXI/maxresdefault.jpg",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.017,
+          "coverage": 1
+        },
+        {
+          "title": "datasette-llama-server 0.1a0",
+          "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+          "excerpt": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API…",
+          "source": "Simon Willison",
+          "date": "Dec 09",
+          "image": "https://static.simonwillison.net/static/2026/datasette-llama-server.webp",
+          "icon": null,
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.943,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "datasette-llama-server-mac 1.1.1a0",
+          "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+          "excerpt": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination…",
+          "source": "Simon Willison",
+          "date": "Dec 09",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.952,
+          "coverage": 1
+        },
+        {
+          "title": "datasette 0.65.7",
+          "link": "https://simonwillison.net/2026/Dec/8/datasette/",
+          "excerpt": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. (#3172) Tags: datasette",
+          "source": "Simon Willison",
+          "date": "Dec 08",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.246,
+          "coverage": 1
+        },
+        {
+          "title": "Engineering has an agent ownership problem",
+          "link": "https://leaddev.com/ai/engineering-has-an-agent-ownership-problem?utm_source=leaddev&utm_medium=RSS",
+          "excerpt": "59% of orgs have suffered the same agent incident twice.",
+          "source": "LeadDev",
+          "date": "Dec 09",
+          "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1536,h_864/next/2026/05/ai-04-1.webp",
+          "icon": null,
+          "domain": "leaddev.com",
+          "hn": null,
+          "score": 0.597,
+          "coverage": 1
+        },
+        {
+          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "excerpt": "A Blog post by Dharma-AI on Hugging Face",
+          "source": "Hugging Face",
+          "date": "Dec 09",
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
+          "icon": "https://huggingface.co/favicon.ico",
+          "domain": "huggingface.co",
+          "hn": null,
+          "score": 0.764,
+          "coverage": 1
+        },
+        {
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "excerpt": "A Blog post by IBM Research on Hugging Face",
+          "source": "Hugging Face",
+          "date": "Dec 09",
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
+          "icon": "https://huggingface.co/favicon.ico",
+          "domain": "huggingface.co",
+          "hn": null,
+          "score": 0.685,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "The Hidden Cost of Bias in Cybersecurity",
+          "link": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+          "excerpt": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face.",
+          "source": "SecurityWeek",
+          "date": "Dec 09",
+          "image": "https://www.securityweek.com/wp-content/uploads/2024/01/Cybersecurity-Teams.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.477,
+          "coverage": 1
+        },
+        {
+          "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+          "link": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+          "excerpt": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear.",
+          "source": "SecurityWeek",
+          "date": "Dec 09",
+          "image": "https://www.securityweek.com/wp-content/uploads/2024/02/Ivanti-Risks-Exploits.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.304,
+          "coverage": 1
+        },
+        {
+          "title": "Australia Post Data Breach Impacts 5.3 Million People",
+          "link": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+          "excerpt": "The hackers accessed personal, contact, and employment information, but no banking or credit card details.",
+          "source": "SecurityWeek",
+          "date": "Dec 09",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/10/bank-finance-lender-credit-union-hack.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 2.09,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+          "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+          "excerpt": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched.",
+          "source": "SecurityWeek",
+          "date": "Dec 09",
+          "image": "https://www.securityweek.com/wp-content/uploads/2023/11/ICS_Patches.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.294,
+          "coverage": 1
+        },
+        {
+          "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+          "link": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+          "excerpt": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline.",
+          "source": "SecurityWeek",
+          "date": "Dec 09",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/03/cobalt-strike-takedown.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.283,
+          "coverage": 1
+        },
+        {
+          "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+          "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+          "excerpt": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely.",
+          "source": "SecurityWeek",
+          "date": "Dec 09",
+          "image": "https://www.securityweek.com/wp-content/uploads/2024/04/Vulnerability-Databases.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 4.404,
+          "coverage": 4
+        },
+        {
+          "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+          "link": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+          "excerpt": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild.",
+          "source": "SecurityWeek",
+          "date": "Dec 09",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/01/Chrome-Firefox.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.271,
+          "coverage": 1
+        },
+        {
+          "title": "Cyberattacks Hit Several Munich Re Group Companies",
+          "link": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+          "excerpt": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.",
+          "source": "SecurityWeek",
+          "date": "Dec 09",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Munich-Re.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.265,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Platform, Cloud & Reliability",
+      "cards": [
+        {
+          "title": "Human review in Agent Observability: new functionality for when a judge isn't enough",
+          "link": "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/",
+          "excerpt": "Agent Observability in Grafana Cloud shows what your AI agents do in production: their conversations, their costs, and the quality of their answers. To measure quality, you can evaluate live traffic with LLM judges, rules such as a regex or a JSON schema, or scores that your own code sends.But…",
+          "source": "Grafana Labs blog on Grafana Labs",
+          "date": "Dec 09",
+          "image": "https://a-us.storyblok.com/f/1022730/1200x630/c61f2d1cad/human-review-agent-o11y-meta.jpeg/m/1200x630/filters:format(jpeg):quality(80)/",
+          "icon": "https://grafana.com/favicon.ico?67f0da79a12facce",
+          "domain": "grafana.com",
+          "hn": null,
+          "score": 2.688,
+          "coverage": 1
+        },
+        {
+          "title": "One year of Gemini on GenAI.mil",
+          "link": "https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil/",
+          "excerpt": "One year ago, the Department of War’s (DoW) Super Intelligence Office (SIO; formerly the Chief Digital and Artificial Intelligence Office) selected Google Cloud for its inaugural enterprise agentic capability on GenAI.mil. Available to roughly 3 million civilian and military personnel for…",
+          "source": "Cloud Blog",
+          "date": "Dec 09",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/9863620.max-600x600.jpg",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 1.948,
+          "coverage": 1
+        },
+        {
+          "title": "Accurate, trustworthy agents via OKF concepts and Apache Ossie models",
+          "link": "https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/",
+          "excerpt": "If you’ve started to use agents to report on business metrics, you know that agents often struggle with metrics that aren’t numerically defined, but simply described with text; when agents have a lot of room for interpretation, things can go sideways, fast. Alongside Open Knowledge Format v0.3, we…",
+          "source": "Cloud Blog",
+          "date": "Dec 09",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-2500x2500.jpg",
+          "icon": "https://www.gstatic.com/cgc/supercloud_favicon.ico",
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 0.426,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "2026 ISO and CSA STAR certificates now available with two additional services",
+          "link": "https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/",
+          "excerpt": "Amazon Web Services (AWS) successfully completed an onboarding audit with no findings for ISO 9001:2015, 27001:2022, 27017:2015, 27018:2019, 27701:2019, 20000-1:2018, and 22301:2019, and Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0. EY Certify Point auditors conducted the…",
+          "source": "AWS Security Blog",
+          "date": "Dec 08",
+          "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/06/30/Shalini-Mishra.jpg",
+          "icon": null,
+          "domain": "aws.amazon.com",
+          "hn": null,
+          "score": 0.251,
+          "coverage": 1
+        },
+        {
+          "title": "Viral month data transfer costs on the new AWS Amplify and other hosts",
+          "link": "https://aws.amazon.com/blogs/devops/viral-month-data-transfer-costs-on-the-new-aws-amplify-and-other-hosts/",
+          "excerpt": "This blog post compares what a viral month costs for data transfer and CDN requests on Amplify Pro Plus, Vercel Pro, Netlify Pro and Firebase Blaze, using list prices for a team of 5 developers. The example site sends 1 TB in a normal month and 3 TB in a viral month (10 million and […]",
+          "source": "AWS DevOps & Developer Productivity Blog",
+          "date": "Dec 08",
+          "image": "https://d2908q01vomqb2.cloudfront.net/7719a1c782a1ba91c031a682a0a2f8658209adbf/2026/12/08/ab9da187a5cb.png",
+          "icon": null,
+          "domain": "aws.amazon.com",
+          "hn": null,
+          "score": 0.219,
+          "coverage": 1
+        },
+        {
+          "title": "Ito.ai is Joining Docker",
+          "link": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
+          "excerpt": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams who know the developer space like the backs of their hands. They know what keeps…",
+          "source": "Docker",
+          "date": "Dec 09",
+          "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
+          "icon": "https://www.docker.com/favicon.ico",
+          "domain": "docker.com",
+          "hn": null,
+          "score": 0.39,
+          "coverage": 1
+        },
+        {
+          "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+          "link": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+          "excerpt": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bidirectional live…",
+          "source": "Google Developers Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-kotlin-2-0-social-share-final.2e16d0ba.fill-1200x600.png",
+          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+          "domain": "developers.googleblog.com",
+          "hn": null,
+          "score": 0.25,
+          "coverage": 1
+        },
+        {
+          "title": "What's new in TensorFlow 2.22",
+          "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+          "excerpt": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
+          "source": "Google Developers Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/TensorFlow_2.22_Blog_Banner.2e16d0ba.fill-1200x600.jpg",
+          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+          "domain": "developers.googleblog.com",
+          "hn": null,
+          "score": 0.25,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "News & Research",
+      "cards": [
+        {
+          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+          "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+          "excerpt": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+          "source": "TechCrunch",
+          "date": "Dec 10",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/11_16x9.jpg?resize=1200,675",
+          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+          "domain": "techcrunch.com",
+          "hn": null,
+          "score": 3.718,
+          "coverage": 1
+        },
+        {
+          "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+          "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+          "excerpt": "None",
+          "source": "fortiguard.com via Hacker News",
+          "date": "Dec 10",
+          "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
+          "icon": "https://filestore.fortinet.com/fortiguard/static/images/favicon.ico?v=62181",
+          "domain": "fortiguard.com",
+          "hn": "13 points · 0 comments",
+          "score": 6.176,
+          "coverage": 1
+        },
+        {
+          "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+          "link": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+          "excerpt": "More than a century ago, the link between viral infections and dementia was a fringe idea – treated with \"much hostility\" by the scientific community even in 1984.",
+          "source": "sciencealert.com via Hacker News",
+          "date": "Dec 10",
+          "image": "https://www.sciencealert.com/images/2026/11/GettyImages-1328334845-2560x1440-1.jpg",
+          "icon": "https://www.sciencealert.com/images/2022/08/cropped-sa-rounded-favicon-180x180.png",
+          "domain": "sciencealert.com",
+          "hn": "16 points · 2 comments",
+          "score": 2.833,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+          "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "excerpt": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+          "source": "techcrunch.com via Hacker News",
+          "date": "Dec 10",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+          "domain": "techcrunch.com",
+          "hn": "16 points · 2 comments",
+          "score": 2.748,
+          "coverage": 1
+        },
+        {
+          "title": "I rebuilt Chromium in Rust to reduce the memory overhead",
+          "link": "https://github.com/ShikeChen01/feather-browser",
+          "excerpt": "Feather: a browser for agents. Rust and C++ shell over WebView2, and our own engine written from the specifications. - ShikeChen01/feather-browser",
+          "source": "github.com via Hacker News",
+          "date": "Dec 10",
+          "image": "https://opengraph.githubassets.com/2de2dcbf73fa9f7df323c6f14bbb167b4b11398da8e8aa8e96640ea41a9ed59f/ShikeChen01/feather-browser",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "12 points · 3 comments",
+          "score": 2.548,
+          "coverage": 1
+        },
+        {
+          "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+          "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+          "excerpt": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to…",
+          "source": "sec.cloudapps.cisco.com via Hacker News",
+          "date": "Dec 10",
+          "image": null,
+          "icon": "https://www.cisco.com/favicon.ico",
+          "domain": "sec.cloudapps.cisco.com",
+          "hn": "54 points · 18 comments",
+          "score": 3.619,
+          "coverage": 1
+        },
+        {
+          "title": "Zerostack Client SDK – the Unix-like library for building agents",
+          "link": "https://crates.io/crates/zerostack-client-sdk",
+          "excerpt": "crates.io serves as a central registry for sharing crates, which are packages or libraries written in Rust that you can use to enhance your projects",
+          "source": "crates.io via Hacker News",
+          "date": "Dec 09",
+          "image": "https://static.crates.io/og-images/zerostack-client-sdk.png",
+          "icon": "https://crates.io/favicon.ico",
+          "domain": "crates.io",
+          "hn": "19 points · 2 comments",
+          "score": 2.426,
+          "coverage": 1
+        },
+        {
+          "title": "Anthropic announces Explore, a Claude artifacts app store",
+          "link": "https://claude.com/resources/articles/explore-artifacts",
+          "excerpt": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.",
+          "source": "claude.com via Hacker News",
+          "date": "Dec 09",
+          "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+          "icon": "https://claude.com/icon.png",
+          "domain": "claude.com",
+          "hn": "38 points · 21 comments",
+          "score": 2.979,
+          "coverage": 1
+        }
+      ]
+    }
+  ]
+}
