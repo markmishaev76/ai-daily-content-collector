@@ -1,34 +1,25 @@
 {
   "date": "2026-12-10",
   "lead": {
-    "title": "Detecting NemesIIS Flaw: How SentinelOne Protects Against Unauthenticated Requests Running Code on IIS Servers",
-    "link": "https://www.sentinelone.com/blog/detecting-nemesiis-flaw-how-sentinelone-protects-against-unauthenticated-requests-running-code-on-iis-servers/",
-    "excerpt": "Learn how to detect, hunt, and patch NemesIIS (CVE-2026-142748), an actively exploited ASP.NET and IIS code injection flaw, with SentinelOne protection.",
-    "source": "SentinelOne",
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+    "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+    "excerpt": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week.",
+    "source": "bleepingcomputer.com via Hacker News",
     "date": "Dec 09",
-    "image": "https://image.theregister.com/?imageId=5299596&width=800",
-    "image_credit": "The Register",
-    "section": "Security & AppSec",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/hashicorp.jpg",
+    "image_credit": null,
+    "section": "Secrets & NHI",
     "pinned": false,
     "note": null,
     "labels": [
-      "4 sources",
-      "CVE-2026-142748",
-      "Security & AppSec",
-      "3h ago"
+      "2 sources",
+      "Secrets & NHI",
+      "4h ago"
     ],
     "also": [
       {
-        "name": "securityweek.com",
-        "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
-      },
-      {
-        "name": "bleepingcomputer.com",
-        "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
-      },
-      {
-        "name": "theregister.com",
-        "link": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
+        "name": "status.hashicorp.com",
+        "link": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W"
       }
     ]
   },
@@ -40,7 +31,7 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 740 points · 700 comments · 11h ago",
+      "meta": "Hacker News · 757 points · 711 comments · 13h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -52,7 +43,7 @@
       "link_domain": "aisi.gov.uk",
       "source": "Hacker News",
       "domain": "aisi.gov.uk",
-      "meta": "Hacker News · 320 points · 114 comments · 7h ago",
+      "meta": "Hacker News · 364 points · 127 comments · 9h ago",
       "also": [],
       "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
       "icon": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6851b4acf52818a86a4f9f86_AISI%20icon%20256.png"
@@ -64,7 +55,7 @@
       "link_domain": "",
       "source": "Lobsters",
       "domain": "Lobsters",
-      "meta": "Lobsters · 34 points · 49 comments · 15h ago",
+      "meta": "Lobsters · 36 points · 51 comments · 17h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -76,7 +67,7 @@
       "link_domain": "bbc.com",
       "source": "Hacker News",
       "domain": "bbc.com",
-      "meta": "Hacker News · 212 points · 196 comments · 8h ago",
+      "meta": "Hacker News · 215 points · 199 comments · 11h ago",
       "also": [],
       "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
       "icon": "https://static.files.bbci.co.uk/bbcdotcom/web/20261203-114827-c15061d47f-web-3.31.1-1/apple-touch-icon.png"
@@ -88,7 +79,7 @@
       "link_domain": "openai.com",
       "source": "Hacker News",
       "domain": "openai.com",
-      "meta": "Hacker News · 179 points · 212 comments · 5h ago",
+      "meta": "Hacker News · 210 points · 236 comments · 7h ago",
       "also": [],
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
       "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
@@ -100,7 +91,7 @@
       "link_domain": "reuters.com",
       "source": "Hacker News",
       "domain": "reuters.com",
-      "meta": "Hacker News · 117 points · 169 comments · 11h ago",
+      "meta": "Hacker News · 117 points · 169 comments · 13h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reuters.com/favicon.ico"
@@ -112,22 +103,22 @@
       "link_domain": "slcyber.io",
       "source": "Lobsters",
       "domain": "slcyber.io",
-      "meta": "Lobsters · 16 points · 6 comments · 17h ago",
+      "meta": "Lobsters · 16 points · 6 comments · 19h ago",
       "also": [],
       "image": "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b1909266995e3216d9a1620_Group%202085662763.jpg",
       "icon": "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95783/6a74e8a4177ce92fadad7573_webclip.png"
     },
     {
-      "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
-      "thread": "https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting",
-      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "link_domain": "web.eecs.umich.edu",
-      "source": "Lobsters",
-      "domain": "web.eecs.umich.edu",
-      "meta": "Lobsters · 16 points · 0 comments · 22h ago",
+      "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+      "thread": "https://news.ycombinator.com/item?id=50828392",
+      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "link_domain": "krebsonsecurity.com",
+      "source": "Hacker News",
+      "domain": "krebsonsecurity.com",
+      "meta": "Hacker News · 103 points · 36 comments · 7h ago",
       "also": [],
       "image": null,
-      "icon": "https://web.eecs.umich.edu/favicon.ico"
+      "icon": "https://krebsonsecurity.com/favicon.ico"
     }
   ],
   "always": [
@@ -150,7 +141,7 @@
           "icon": null,
           "domain": "blog.github.com",
           "hn": null,
-          "score": 1.153,
+          "score": 0.993,
           "coverage": 1
         },
         {
@@ -163,7 +154,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 1.017,
+          "score": 0.891,
           "coverage": 1
         },
         {
@@ -176,7 +167,7 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.943,
+          "score": 0.834,
           "coverage": 1
         }
       ],
@@ -191,20 +182,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.952,
-          "coverage": 1
-        },
-        {
-          "title": "datasette 0.65.7",
-          "link": "https://simonwillison.net/2026/Dec/8/datasette/",
-          "excerpt": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. (#3172) Tags: datasette",
-          "source": "Simon Willison",
-          "date": "Dec 08",
-          "image": null,
-          "icon": "https://simonwillison.net/favicon.ico",
-          "domain": "simonwillison.net",
-          "hn": null,
-          "score": 0.246,
+          "score": 0.841,
           "coverage": 1
         },
         {
@@ -217,7 +195,7 @@
           "icon": null,
           "domain": "leaddev.com",
           "hn": null,
-          "score": 0.597,
+          "score": 0.552,
           "coverage": 1
         },
         {
@@ -230,7 +208,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.764,
+          "score": 0.69,
           "coverage": 1
         },
         {
@@ -243,10 +221,61 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.685,
+          "score": 0.625,
+          "coverage": 1
+        },
+        {
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "link": "https://huggingface.co/blog/recall-eval",
+          "excerpt": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "source": "Hugging Face",
+          "date": "Dec 09",
+          "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+          "icon": "https://huggingface.co/favicon.ico",
+          "domain": "huggingface.co",
+          "hn": null,
+          "score": 0.359,
           "coverage": 1
         }
       ]
+    },
+    {
+      "name": "AI Agents & Agent Security",
+      "cards": [
+        {
+          "title": "Detecting NemesIIS Flaw: How SentinelOne Protects Against Unauthenticated Requests Running Code on IIS Servers",
+          "link": "https://www.sentinelone.com/blog/detecting-nemesiis-flaw-how-sentinelone-protects-against-unauthenticated-requests-running-code-on-iis-servers/",
+          "excerpt": "Learn how to detect, hunt, and patch NemesIIS (CVE-2026-142748), an actively exploited ASP.NET and IIS code injection flaw, with SentinelOne protection.",
+          "source": "SentinelOne",
+          "date": "Dec 09",
+          "image": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt64fd9825f4d7eed3/6a836cb42f00b28518f06d6c/threat_intel_banner.jpg",
+          "icon": null,
+          "domain": "sentinelone.com",
+          "hn": null,
+          "score": 3.901,
+          "coverage": 4
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Secrets & NHI",
+      "cards": [
+        {
+          "title": "HashiCorp has identified unauthorized access within the Terraform Cloud",
+          "link": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W",
+          "excerpt": "HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS). An investigation is underway in accordance with our established incident response process and steps have been taken to contain the activity, including suspending…",
+          "source": "status.hashicorp.com via Hacker News",
+          "date": "Dec 09",
+          "image": "https://status.hashicorp.com/og-image.png",
+          "icon": "https://status.hashicorp.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fincident-io-status-page-logos%2F01K5EYDGTC2XZP1M8ZBMB67SBH%2F2025-10-13-import%2Fn0sywv7f.png&w=96&q=100",
+          "domain": "status.hashicorp.com",
+          "hn": "44 points · 2 comments",
+          "score": 10.066,
+          "coverage": 2
+        }
+      ],
+      "more": []
     },
     {
       "name": "Security & AppSec",
@@ -261,7 +290,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.477,
+          "score": 0.421,
           "coverage": 1
         },
         {
@@ -274,7 +303,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.304,
+          "score": 0.28,
           "coverage": 1
         },
         {
@@ -287,7 +316,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 2.09,
+          "score": 1.93,
           "coverage": 1
         }
       ],
@@ -302,7 +331,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.294,
+          "score": 0.272,
           "coverage": 1
         },
         {
@@ -315,7 +344,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.283,
+          "score": 0.263,
           "coverage": 1
         },
         {
@@ -328,7 +357,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 4.404,
+          "score": 3.901,
           "coverage": 4
         },
         {
@@ -341,7 +370,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.271,
+          "score": 0.252,
           "coverage": 1
         },
         {
@@ -354,7 +383,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.265,
+          "score": 0.247,
           "coverage": 1
         }
       ]
@@ -372,7 +401,7 @@
           "icon": "https://grafana.com/favicon.ico?67f0da79a12facce",
           "domain": "grafana.com",
           "hn": null,
-          "score": 2.688,
+          "score": 2.431,
           "coverage": 1
         },
         {
@@ -385,7 +414,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 1.948,
+          "score": 1.792,
           "coverage": 1
         },
         {
@@ -398,7 +427,7 @@
           "icon": "https://www.gstatic.com/cgc/supercloud_favicon.ico",
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 0.426,
+          "score": 0.389,
           "coverage": 1
         }
       ],
@@ -413,7 +442,7 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 0.251,
+          "score": 0.24,
           "coverage": 1
         },
         {
@@ -426,7 +455,7 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 0.219,
+          "score": 0.208,
           "coverage": 1
         },
         {
@@ -439,7 +468,7 @@
           "icon": "https://www.docker.com/favicon.ico",
           "domain": "docker.com",
           "hn": null,
-          "score": 0.39,
+          "score": 0.358,
           "coverage": 1
         },
         {
@@ -483,7 +512,20 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 3.718,
+          "score": 3.19,
+          "coverage": 1
+        },
+        {
+          "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+          "link": "https://github.com/facebookresearch/universal-brain",
+          "excerpt": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS - facebookresearch/universal-brain",
+          "source": "github.com via Hacker News",
+          "date": "Dec 10",
+          "image": "https://opengraph.githubassets.com/048b39a1f8a832bb473d186b77b403e0c44ac6c258067d89f2177fdccf9a78ce/facebookresearch/universal-brain",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "34 points · 13 comments",
+          "score": 3.438,
           "coverage": 1
         },
         {
@@ -495,10 +537,12 @@
           "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
           "icon": "https://filestore.fortinet.com/fortiguard/static/images/favicon.ico?v=62181",
           "domain": "fortiguard.com",
-          "hn": "13 points · 0 comments",
-          "score": 6.176,
+          "hn": "78 points · 11 comments",
+          "score": 6.59,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
           "link": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
@@ -508,12 +552,23 @@
           "image": "https://www.sciencealert.com/images/2026/11/GettyImages-1328334845-2560x1440-1.jpg",
           "icon": "https://www.sciencealert.com/images/2022/08/cropped-sa-rounded-favicon-180x180.png",
           "domain": "sciencealert.com",
-          "hn": "16 points · 2 comments",
-          "score": 2.833,
+          "hn": "73 points · 32 comments",
+          "score": 3.594,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
+        {
+          "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+          "link": "https://canaryfile.com",
+          "excerpt": "17 points · 3 comments",
+          "source": "canaryfile.com via Hacker News",
+          "date": "Dec 10",
+          "image": null,
+          "icon": "https://canaryfile.com/favicon.ico",
+          "domain": "canaryfile.com",
+          "hn": "17 points · 3 comments",
+          "score": 2.507,
+          "coverage": 1
+        },
         {
           "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
           "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
@@ -523,21 +578,21 @@
           "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
-          "hn": "16 points · 2 comments",
-          "score": 2.748,
+          "hn": "70 points · 25 comments",
+          "score": 3.437,
           "coverage": 1
         },
         {
-          "title": "I rebuilt Chromium in Rust to reduce the memory overhead",
-          "link": "https://github.com/ShikeChen01/feather-browser",
-          "excerpt": "Feather: a browser for agents. Rust and C++ shell over WebView2, and our own engine written from the specifications. - ShikeChen01/feather-browser",
-          "source": "github.com via Hacker News",
+          "title": "Oil Wells Hidden in Plain Sight in L.A",
+          "link": "https://lamag.com/technology/hidden-oil-wells/",
+          "excerpt": "Is that an office building? Nope",
+          "source": "lamag.com via Hacker News",
           "date": "Dec 10",
-          "image": "https://opengraph.githubassets.com/2de2dcbf73fa9f7df323c6f14bbb167b4b11398da8e8aa8e96640ea41a9ed59f/ShikeChen01/feather-browser",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "12 points · 3 comments",
-          "score": 2.548,
+          "image": "https://lamag.com/wp-content/uploads/2023/04/hiddenmain.jpg",
+          "icon": "https://lamag.com/wp-content/uploads/2025/08/lamag-site-icon.jpeg",
+          "domain": "lamag.com",
+          "hn": "27 points · 12 comments",
+          "score": 2.86,
           "coverage": 1
         },
         {
@@ -549,34 +604,8 @@
           "image": null,
           "icon": "https://www.cisco.com/favicon.ico",
           "domain": "sec.cloudapps.cisco.com",
-          "hn": "54 points · 18 comments",
-          "score": 3.619,
-          "coverage": 1
-        },
-        {
-          "title": "Zerostack Client SDK – the Unix-like library for building agents",
-          "link": "https://crates.io/crates/zerostack-client-sdk",
-          "excerpt": "crates.io serves as a central registry for sharing crates, which are packages or libraries written in Rust that you can use to enhance your projects",
-          "source": "crates.io via Hacker News",
-          "date": "Dec 09",
-          "image": "https://static.crates.io/og-images/zerostack-client-sdk.png",
-          "icon": "https://crates.io/favicon.ico",
-          "domain": "crates.io",
-          "hn": "19 points · 2 comments",
-          "score": 2.426,
-          "coverage": 1
-        },
-        {
-          "title": "Anthropic announces Explore, a Claude artifacts app store",
-          "link": "https://claude.com/resources/articles/explore-artifacts",
-          "excerpt": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.",
-          "source": "claude.com via Hacker News",
-          "date": "Dec 09",
-          "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
-          "icon": "https://claude.com/icon.png",
-          "domain": "claude.com",
-          "hn": "38 points · 21 comments",
-          "score": 2.979,
+          "hn": "104 points · 44 comments",
+          "score": 3.611,
           "coverage": 1
         }
       ]
