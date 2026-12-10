@@ -612,3 +612,19 @@ def test_summary_drops_the_wordpress_feed_footer():
     text = f"NIST sets a date. The post {title} appeared first on SecurityWeek."
     assert site_builder._summary(text, None, None, title) == "NIST sets a date."
     assert site_builder._summary(f"The post {title} appeared first on SecurityWeek.", "Page description", None, title) == "Page description"
+
+
+def test_post_page_uses_its_own_share_image(tmp_path):
+    build(tmp_path, posts=[dict(local_post(slug="card"), image="static/share.png"), local_post(slug="plain")])
+
+    card = (tmp_path / "blog" / "card" / "index.html").read_text()
+    plain = (tmp_path / "blog" / "plain" / "index.html").read_text()
+    assert '<meta property="og:image" content="https://thedailybrief.dev/static/share.png">' in card
+    assert '<meta property="og:image:alt" content="Hello">' in card
+    assert '<meta property="og:image" content="https://thedailybrief.dev/static/share.png">' in plain
+    assert 'og:image:alt" content="The Daily Brief: security and AI engineering, every morning"' in plain
+
+
+def test_post_share_image_must_exist(tmp_path):
+    with pytest.raises(ValueError, match="posts: card: image static/missing.png is not a file in site/"):
+        build(tmp_path, posts=[dict(local_post(slug="card"), image="static/missing.png")])

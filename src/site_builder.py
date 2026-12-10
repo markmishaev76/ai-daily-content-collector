@@ -516,6 +516,16 @@ def _week_bounds(wid: str):
     return monday, monday + timedelta(days=6)
 
 
+def _post_image(post: Dict) -> Optional[str]:
+    """Absolute URL of a post's own share image (front matter `image`), or None for the site's default card."""
+    image = post.get("image")
+    if not image:
+        return None
+    if not (SITE_DIR / image).is_file():
+        raise ValueError(f"posts: {post['slug']}: image {image} is not a file in site/")
+    return SITE_URL + image
+
+
 def _sorted_posts(posts: List[Dict]) -> List[Dict]:
     dated = sorted((p for p in posts if p.get("date")), key=lambda p: p["date"], reverse=True)
     return dated + [p for p in posts if not p.get("date")]
@@ -634,7 +644,9 @@ def build(feed: Dict[str, List[Dict]], posts: List[Dict], about_html: str,
     write("blog/index.html", "blog.html", root="../", page="blog", posts=all_posts)
     for post in all_posts:
         if post["source"] == "local":
-            write(f"blog/{post['slug']}/index.html", "post.html", root="../../", page="blog", post=post)
+            card = _post_image(post)
+            write(f"blog/{post['slug']}/index.html", "post.html", root="../../", page="blog", post=post,
+                  share_image=card, share_image_alt=post["title"] if card else None)
     write("about/index.html", "about.html", root="../", page="about", about_html=about_html)
     write("feed.xml", "feed.xml", site_url=SITE_URL, built=format_datetime(now),
           posts=[dict(p, link=p["url"] if p["source"] == "medium" else SITE_URL + p["url"],
