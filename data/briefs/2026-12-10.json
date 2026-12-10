@@ -1,27 +1,21 @@
 {
   "date": "2026-12-10",
   "lead": {
-    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-    "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-    "excerpt": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week.",
-    "source": "bleepingcomputer.com via Hacker News",
-    "date": "Dec 09",
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/hashicorp.jpg",
+    "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+    "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+    "excerpt": "None",
+    "source": "fortiguard.com via Hacker News",
+    "date": "Dec 10",
+    "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
     "image_credit": null,
-    "section": "Secrets & NHI",
+    "section": "News & Research",
     "pinned": false,
     "note": null,
     "labels": [
-      "2 sources",
-      "Secrets & NHI",
+      "News & Research",
       "4h ago"
     ],
-    "also": [
-      {
-        "name": "status.hashicorp.com",
-        "link": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W"
-      }
-    ]
+    "also": []
   },
   "pulse": [
     {
@@ -31,7 +25,7 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 757 points · 711 comments · 13h ago",
+      "meta": "Hacker News · 765 points · 722 comments · 15h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -43,7 +37,7 @@
       "link_domain": "aisi.gov.uk",
       "source": "Hacker News",
       "domain": "aisi.gov.uk",
-      "meta": "Hacker News · 364 points · 127 comments · 9h ago",
+      "meta": "Hacker News · 392 points · 128 comments · 11h ago",
       "also": [],
       "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
       "icon": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6851b4acf52818a86a4f9f86_AISI%20icon%20256.png"
@@ -55,22 +49,10 @@
       "link_domain": "",
       "source": "Lobsters",
       "domain": "Lobsters",
-      "meta": "Lobsters · 36 points · 51 comments · 17h ago",
+      "meta": "Lobsters · 37 points · 56 comments · 19h ago",
       "also": [],
       "image": null,
       "icon": null
-    },
-    {
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "thread": "https://news.ycombinator.com/item?id=50825328",
-      "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "link_domain": "bbc.com",
-      "source": "Hacker News",
-      "domain": "bbc.com",
-      "meta": "Hacker News · 215 points · 199 comments · 11h ago",
-      "also": [],
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
-      "icon": "https://static.files.bbci.co.uk/bbcdotcom/web/20261203-114827-c15061d47f-web-3.31.1-1/apple-touch-icon.png"
     },
     {
       "title": "How much water and electricity does AI use?",
@@ -79,10 +61,22 @@
       "link_domain": "openai.com",
       "source": "Hacker News",
       "domain": "openai.com",
-      "meta": "Hacker News · 210 points · 236 comments · 7h ago",
+      "meta": "Hacker News · 228 points · 246 comments · 9h ago",
       "also": [],
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
       "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+    },
+    {
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "thread": "https://news.ycombinator.com/item?id=50825328",
+      "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "link_domain": "bbc.com",
+      "source": "Hacker News",
+      "domain": "bbc.com",
+      "meta": "Hacker News · 220 points · 199 comments · 13h ago",
+      "also": [],
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+      "icon": "https://static.files.bbci.co.uk/bbcdotcom/web/20261203-114827-c15061d47f-web-3.31.1-1/apple-touch-icon.png"
     },
     {
       "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
@@ -91,22 +85,10 @@
       "link_domain": "reuters.com",
       "source": "Hacker News",
       "domain": "reuters.com",
-      "meta": "Hacker News · 117 points · 169 comments · 13h ago",
+      "meta": "Hacker News · 117 points · 169 comments · 15h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reuters.com/favicon.ico"
-    },
-    {
-      "title": "NemesIIS: The Path to RCE in Microsoft IIS",
-      "thread": "https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis",
-      "link": "https://www.slcyber.io/research/nemesiis-writeup",
-      "link_domain": "slcyber.io",
-      "source": "Lobsters",
-      "domain": "slcyber.io",
-      "meta": "Lobsters · 16 points · 6 comments · 19h ago",
-      "also": [],
-      "image": "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b1909266995e3216d9a1620_Group%202085662763.jpg",
-      "icon": "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95783/6a74e8a4177ce92fadad7573_webclip.png"
     },
     {
       "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
@@ -115,10 +97,34 @@
       "link_domain": "krebsonsecurity.com",
       "source": "Hacker News",
       "domain": "krebsonsecurity.com",
-      "meta": "Hacker News · 103 points · 36 comments · 7h ago",
+      "meta": "Hacker News · 108 points · 38 comments · 9h ago",
       "also": [],
       "image": null,
       "icon": "https://krebsonsecurity.com/favicon.ico"
+    },
+    {
+      "title": "NemesIIS: The Path to RCE in Microsoft IIS",
+      "thread": "https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis",
+      "link": "https://www.slcyber.io/research/nemesiis-writeup",
+      "link_domain": "slcyber.io",
+      "source": "Lobsters",
+      "domain": "slcyber.io",
+      "meta": "Lobsters · 16 points · 6 comments · 21h ago",
+      "also": [],
+      "image": "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b1909266995e3216d9a1620_Group%202085662763.jpg",
+      "icon": "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95783/6a74e8a4177ce92fadad7573_webclip.png"
+    },
+    {
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "thread": "https://news.ycombinator.com/item?id=50829443",
+      "link": "https://claude.com/resources/articles/explore-artifacts",
+      "link_domain": "claude.com",
+      "source": "Hacker News",
+      "domain": "claude.com",
+      "meta": "Hacker News · 105 points · 70 comments · 8h ago",
+      "also": [],
+      "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+      "icon": "https://claude.com/icon.png"
     }
   ],
   "always": [
@@ -141,7 +147,20 @@
           "icon": null,
           "domain": "blog.github.com",
           "hn": null,
-          "score": 0.993,
+          "score": 0.873,
+          "coverage": 1
+        },
+        {
+          "title": "PSF Fundraiser campaign for 2026",
+          "link": "https://simonwillison.net/2026/Dec/10/donate/",
+          "excerpt": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there, make…",
+          "source": "Simon Willison",
+          "date": "Dec 10",
+          "image": "https://static.simonwillison.net/static/2026/karaoke-snake.webp",
+          "icon": null,
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.875,
           "coverage": 1
         },
         {
@@ -154,20 +173,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.891,
-          "coverage": 1
-        },
-        {
-          "title": "datasette-llama-server 0.1a0",
-          "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-          "excerpt": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API…",
-          "source": "Simon Willison",
-          "date": "Dec 09",
-          "image": "https://static.simonwillison.net/static/2026/datasette-llama-server.webp",
-          "icon": null,
-          "domain": "simonwillison.net",
-          "hn": null,
-          "score": 0.834,
+          "score": 0.793,
           "coverage": 1
         }
       ],
@@ -182,7 +188,20 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.841,
+          "score": 0.753,
+          "coverage": 1
+        },
+        {
+          "title": "datasette-llama-server 0.1a0",
+          "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+          "excerpt": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API…",
+          "source": "Simon Willison",
+          "date": "Dec 09",
+          "image": "https://static.simonwillison.net/static/2026/datasette-llama-server.webp",
+          "icon": null,
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.747,
           "coverage": 1
         },
         {
@@ -195,7 +214,7 @@
           "icon": null,
           "domain": "leaddev.com",
           "hn": null,
-          "score": 0.552,
+          "score": 0.512,
           "coverage": 1
         },
         {
@@ -208,7 +227,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.69,
+          "score": 0.63,
           "coverage": 1
         },
         {
@@ -221,20 +240,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.625,
-          "coverage": 1
-        },
-        {
-          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-          "link": "https://huggingface.co/blog/recall-eval",
-          "excerpt": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "source": "Hugging Face",
-          "date": "Dec 09",
-          "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
-          "icon": "https://huggingface.co/favicon.ico",
-          "domain": "huggingface.co",
-          "hn": null,
-          "score": 0.359,
+          "score": 0.575,
           "coverage": 1
         }
       ]
@@ -242,6 +248,19 @@
     {
       "name": "AI Agents & Agent Security",
       "cards": [
+        {
+          "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+          "link": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+          "excerpt": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+          "source": "Latent Space",
+          "date": "Dec 10",
+          "image": "https://latent.space/og/card/post/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/acf12919275dd7968be5a40eb3c46efcc26aec51336aa87cf56b74b67f480cb0.png",
+          "icon": "https://latent.space/favicon.png",
+          "domain": "latent.space",
+          "hn": null,
+          "score": 1.122,
+          "coverage": 1
+        },
         {
           "title": "Detecting NemesIIS Flaw: How SentinelOne Protects Against Unauthenticated Requests Running Code on IIS Servers",
           "link": "https://www.sentinelone.com/blog/detecting-nemesiis-flaw-how-sentinelone-protects-against-unauthenticated-requests-running-code-on-iis-servers/",
@@ -252,27 +271,40 @@
           "icon": null,
           "domain": "sentinelone.com",
           "hn": null,
-          "score": 3.901,
+          "score": 3.501,
           "coverage": 4
         }
       ],
       "more": []
     },
     {
-      "name": "Secrets & NHI",
+      "name": "Leadership",
       "cards": [
         {
-          "title": "HashiCorp has identified unauthorized access within the Terraform Cloud",
-          "link": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W",
-          "excerpt": "HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS). An investigation is underway in accordance with our established incident response process and steps have been taken to contain the activity, including suspending…",
-          "source": "status.hashicorp.com via Hacker News",
-          "date": "Dec 09",
-          "image": "https://status.hashicorp.com/og-image.png",
-          "icon": "https://status.hashicorp.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fincident-io-status-page-logos%2F01K5EYDGTC2XZP1M8ZBMB67SBH%2F2025-10-13-import%2Fn0sywv7f.png&w=96&q=100",
-          "domain": "status.hashicorp.com",
-          "hn": "44 points · 2 comments",
-          "score": 10.066,
-          "coverage": 2
+          "title": "The future of marketing: Unlocking enterprise growth with AI",
+          "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
+          "excerpt": "CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the organization, not just adopting the tools.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 10",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 4.141,
+          "coverage": 1
+        },
+        {
+          "title": "Business value and disruption from AI",
+          "link": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
+          "excerpt": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI strengthens and move early.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 10",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 0.828,
+          "coverage": 1
         }
       ],
       "more": []
@@ -290,7 +322,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.421,
+          "score": 0.377,
           "coverage": 1
         },
         {
@@ -303,7 +335,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.28,
+          "score": 0.26,
           "coverage": 1
         },
         {
@@ -316,7 +348,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 1.93,
+          "score": 1.792,
           "coverage": 1
         }
       ],
@@ -331,7 +363,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.272,
+          "score": 0.253,
           "coverage": 1
         },
         {
@@ -344,7 +376,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.263,
+          "score": 0.245,
           "coverage": 1
         },
         {
@@ -357,7 +389,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 3.901,
+          "score": 3.501,
           "coverage": 4
         },
         {
@@ -370,7 +402,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.252,
+          "score": 0.235,
           "coverage": 1
         },
         {
@@ -383,7 +415,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.247,
+          "score": 0.231,
           "coverage": 1
         }
       ]
@@ -401,7 +433,7 @@
           "icon": "https://grafana.com/favicon.ico?67f0da79a12facce",
           "domain": "grafana.com",
           "hn": null,
-          "score": 2.431,
+          "score": 2.218,
           "coverage": 1
         },
         {
@@ -414,7 +446,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 1.792,
+          "score": 1.66,
           "coverage": 1
         },
         {
@@ -427,7 +459,7 @@
           "icon": "https://www.gstatic.com/cgc/supercloud_favicon.ico",
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 0.389,
+          "score": 0.358,
           "coverage": 1
         }
       ],
@@ -442,7 +474,7 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 0.24,
+          "score": 0.23,
           "coverage": 1
         },
         {
@@ -455,7 +487,7 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 0.208,
+          "score": 0.199,
           "coverage": 1
         },
         {
@@ -468,7 +500,7 @@
           "icon": "https://www.docker.com/favicon.ico",
           "domain": "docker.com",
           "hn": null,
-          "score": 0.358,
+          "score": 0.332,
           "coverage": 1
         },
         {
@@ -512,7 +544,20 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 3.19,
+          "score": 2.793,
+          "coverage": 1
+        },
+        {
+          "title": "Run iOS 27 as an App on Android",
+          "link": "https://github.com/tiann/iDroid",
+          "excerpt": "Open an app. You're in iOS. Contribute to tiann/iDroid development by creating an account on GitHub.",
+          "source": "github.com via Hacker News",
+          "date": "Dec 10",
+          "image": "https://opengraph.githubassets.com/d5794c494f12b208ae3756fbc57f36155b7fdc4d5dbe25dcad65ee511a920882/tiann/iDroid",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "28 points · 4 comments",
+          "score": 3.158,
           "coverage": 1
         },
         {
@@ -524,25 +569,25 @@
           "image": "https://opengraph.githubassets.com/048b39a1f8a832bb473d186b77b403e0c44ac6c258067d89f2177fdccf9a78ce/facebookresearch/universal-brain",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "34 points · 13 comments",
-          "score": 3.438,
-          "coverage": 1
-        },
-        {
-          "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-          "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-          "excerpt": "None",
-          "source": "fortiguard.com via Hacker News",
-          "date": "Dec 10",
-          "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
-          "icon": "https://filestore.fortinet.com/fortiguard/static/images/favicon.ico?v=62181",
-          "domain": "fortiguard.com",
-          "hn": "78 points · 11 comments",
-          "score": 6.59,
+          "hn": "142 points · 65 comments",
+          "score": 3.938,
           "coverage": 1
         }
       ],
       "more": [
+        {
+          "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+          "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "excerpt": "110 points · 34 comments",
+          "source": "sarajacobs.house.gov via Hacker News",
+          "date": "Dec 10",
+          "image": null,
+          "icon": "https://sarajacobs.house.gov/favicon.ico",
+          "domain": "sarajacobs.house.gov",
+          "hn": "110 points · 34 comments",
+          "score": 4.179,
+          "coverage": 1
+        },
         {
           "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
           "link": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
@@ -552,34 +597,8 @@
           "image": "https://www.sciencealert.com/images/2026/11/GettyImages-1328334845-2560x1440-1.jpg",
           "icon": "https://www.sciencealert.com/images/2022/08/cropped-sa-rounded-favicon-180x180.png",
           "domain": "sciencealert.com",
-          "hn": "73 points · 32 comments",
-          "score": 3.594,
-          "coverage": 1
-        },
-        {
-          "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
-          "link": "https://canaryfile.com",
-          "excerpt": "17 points · 3 comments",
-          "source": "canaryfile.com via Hacker News",
-          "date": "Dec 10",
-          "image": null,
-          "icon": "https://canaryfile.com/favicon.ico",
-          "domain": "canaryfile.com",
-          "hn": "17 points · 3 comments",
-          "score": 2.507,
-          "coverage": 1
-        },
-        {
-          "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
-          "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-          "excerpt": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-          "source": "techcrunch.com via Hacker News",
-          "date": "Dec 10",
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
-          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
-          "domain": "techcrunch.com",
-          "hn": "70 points · 25 comments",
-          "score": 3.437,
+          "hn": "114 points · 56 comments",
+          "score": 3.451,
           "coverage": 1
         },
         {
@@ -591,8 +610,8 @@
           "image": "https://lamag.com/wp-content/uploads/2023/04/hiddenmain.jpg",
           "icon": "https://lamag.com/wp-content/uploads/2025/08/lamag-site-icon.jpeg",
           "domain": "lamag.com",
-          "hn": "27 points · 12 comments",
-          "score": 2.86,
+          "hn": "41 points · 15 comments",
+          "score": 2.735,
           "coverage": 1
         },
         {
@@ -604,8 +623,8 @@
           "image": null,
           "icon": "https://www.cisco.com/favicon.ico",
           "domain": "sec.cloudapps.cisco.com",
-          "hn": "104 points · 44 comments",
-          "score": 3.611,
+          "hn": "134 points · 62 comments",
+          "score": 3.363,
           "coverage": 1
         }
       ]
