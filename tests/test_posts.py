@@ -64,3 +64,28 @@ def test_render_markdown_file(tmp_path):
     about.write_text("I lead **security**.")
 
     assert posts.render_markdown_file(about) == "<p>I lead <strong>security</strong>.</p>"
+
+
+def test_image_is_optional_and_kept(tmp_path):
+    write(tmp_path, "2026-10-22-plain.md", "---\ntitle: Plain\ndate: 2026-10-22\n---\nBody")
+    write(tmp_path, "2026-10-23-card.md", "---\ntitle: Card\ndate: 2026-10-23\nimage: static/radar35/share.png\n---\nBody")
+
+    card, plain = posts.load_local_posts(tmp_path)
+
+    assert card["image"] == "static/radar35/share.png" and plain["image"] is None
+
+
+@pytest.mark.parametrize("image", ["https://evil.example/x.png", "static/../secret.png", "/static/x.png",
+                                   "static/x.svg", "posts/x.png", "3"])
+def test_rejects_image_outside_static_or_not_raster(tmp_path, image):
+    write(tmp_path, "2026-10-22-bad.md", f"---\ntitle: Bad\ndate: 2026-10-22\nimage: {image}\n---\nBody")
+
+    with pytest.raises(ValueError, match="2026-10-22-bad.md: image must be"):
+        posts.load_local_posts(tmp_path)
+
+
+def test_rejects_image_with_a_trailing_newline(tmp_path):
+    write(tmp_path, "2026-10-22-bad.md", "---\nimage: |\n  static/x.png\ntitle: Bad\ndate: 2026-10-22\n---\nBody")
+
+    with pytest.raises(ValueError, match="2026-10-22-bad.md: image must be"):
+        posts.load_local_posts(tmp_path)

@@ -12,6 +12,8 @@ import yaml
 
 FILENAME_RE = re.compile(r'^(\d{4}-\d{2}-\d{2})-([a-z0-9-]+)\.md$')
 FRONT_MATTER_RE = re.compile(r'\A---\n(.*?)\n---\n?(.*)\Z', re.S)
+# Link previews need a raster image, and the path is joined to the site URL, so it stays inside site/static.
+IMAGE_RE = re.compile(r'^static/(?!.*\.\.)[A-Za-z0-9._/-]+\.(?:png|jpe?g)$')
 
 
 def _parse(path: Path) -> Dict:
@@ -35,12 +37,17 @@ def _parse(path: Path) -> Dict:
         raise ValueError(f"{path.name}: date must be YYYY-MM-DD, got {post_date!r}")
     post_date = post_date.isoformat()
 
+    image = meta.get('image')
+    if image is not None and not (isinstance(image, str) and IMAGE_RE.fullmatch(image)):
+        raise ValueError(f"{path.name}: image must be a .png or .jpg path under static/, got {image!r}")
+
     slug = match.group(2)
     return {
         'title': str(meta['title']),
         'date': str(post_date),
         'slug': slug,
         'summary': meta.get('summary'),
+        'image': image,
         'html': markdown.markdown(fm.group(2), extensions=['fenced_code', 'tables']),
         'url': f"blog/{slug}/",
         'source': 'local',

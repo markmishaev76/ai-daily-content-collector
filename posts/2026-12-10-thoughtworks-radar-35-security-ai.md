@@ -2,11 +2,14 @@
 title: "Thoughtworks Radar Vol 35: what I took from it for security and AI engineering"
 date: 2026-12-10
 summary: 117 items and 56 pages, cut down to the 26 that matter if you secure, review and ship software that agents help write.
+image: static/radar35/share.png
 ---
 
 The new [Thoughtworks Technology Radar](https://www.thoughtworks.com/radar) has 117 items across 56 pages, and most of the people who should read it won't find the time. I read it with one question in mind: what changes for a team that has to secure, review and ship software that agents now help write? These are my 26 picks, and what I'd do about them.
 
 <div class="figure"><a href="/static/radar35/at-a-glance.svg"><img src="/static/radar35/at-a-glance.svg" alt="My 26 picks from the Radar, grouped by ring: Adopt, Trial, Assess and Caution"></a></div>
+
+Source: [Thoughtworks Technology Radar, Volume 35](https://www.thoughtworks.com/radar), November 2026 ([PDF](https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf)). The picks and the grouping in the pictures are mine.
 
 ## The short version
 
