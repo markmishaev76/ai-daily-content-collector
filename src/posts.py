@@ -12,8 +12,14 @@ import yaml
 
 FILENAME_RE = re.compile(r'^(\d{4}-\d{2}-\d{2})-([a-z0-9-]+)\.md$')
 FRONT_MATTER_RE = re.compile(r'\A---\n(.*?)\n---\n?(.*)\Z', re.S)
+EXTERNAL_LINK_RE = re.compile(r'<a href="(https?://[^"]+)"')
 # Link previews need a raster image, and the path is joined to the site URL, so it stays inside site/static.
 IMAGE_RE = re.compile(r'^static/(?!.*\.\.)[A-Za-z0-9._/-]+\.(?:png|jpe?g)$')
+
+
+def _open_external_in_new_tab(html: str) -> str:
+    """External links in a post open a new tab, like the site's other external links."""
+    return EXTERNAL_LINK_RE.sub(r'<a href="\1" target="_blank" rel="noopener noreferrer"', html)
 
 
 def _parse(path: Path) -> Dict:
@@ -48,7 +54,7 @@ def _parse(path: Path) -> Dict:
         'slug': slug,
         'summary': meta.get('summary'),
         'image': image,
-        'html': markdown.markdown(fm.group(2), extensions=['fenced_code', 'tables']),
+        'html': _open_external_in_new_tab(markdown.markdown(fm.group(2), extensions=['fenced_code', 'tables'])),
         'url': f"blog/{slug}/",
         'source': 'local',
     }

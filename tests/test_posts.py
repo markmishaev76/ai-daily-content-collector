@@ -89,3 +89,13 @@ def test_rejects_image_with_a_trailing_newline(tmp_path):
 
     with pytest.raises(ValueError, match="2026-10-22-bad.md: image must be"):
         posts.load_local_posts(tmp_path)
+
+
+def test_external_links_open_a_new_tab_and_site_links_do_not(tmp_path):
+    write(tmp_path, "2026-10-22-links.md",
+          "---\ntitle: Links\ndate: 2026-10-22\n---\n[out](https://example.com/a?b=1&c=2) and [in](/learn/)")
+
+    [post] = posts.load_local_posts(tmp_path)
+
+    assert '<a href="https://example.com/a?b=1&amp;c=2" target="_blank" rel="noopener noreferrer">out</a>' in post["html"]
+    assert '<a href="/learn/">in</a>' in post["html"]

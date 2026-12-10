@@ -384,6 +384,9 @@ a:hover { color: var(--accent); }
 .post-row p { margin: 4px 0 0; color: #444; }
 .post h1 { margin-bottom: 4px; }
 .post img { max-width: 100%; }
+/* The site's links inherit the text colour, so links inside a post's prose need their own style to be seen. */
+.post :is(p, li, td, th, dd, figcaption) a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.post :is(p, li, td, th, dd, figcaption) a:hover { text-decoration-thickness: 2px; }
 .post pre { overflow-x: auto; background: var(--panel); padding: 12px; }
 .post table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 15px; }
 .post th, .post td { padding: 8px 10px; border-top: 1px solid var(--line); text-align: left; vertical-align: top; overflow-wrap: normal; word-break: normal; }
