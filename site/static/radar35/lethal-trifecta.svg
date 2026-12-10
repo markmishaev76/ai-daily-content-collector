@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="The lethal trifecta: an agent with access to private data, exposure to untrusted content and the ability to communicate externally can be made to leak data" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="12" y="30" font-size="19" font-weight="700" fill="#1d1d24">The lethal trifecta</text>
+<text x="12" y="52" font-size="13" fill="#5b6270">An agent with all three can be tricked into leaking data. Remove one where you can.</text>
+<circle cx="290" cy="180" r="100" fill="#5a4fcf" fill-opacity="0.16" stroke="#5a4fcf" stroke-width="2"/>
+<circle cx="205" cy="300" r="100" fill="#e07a1f" fill-opacity="0.16" stroke="#e07a1f" stroke-width="2"/>
+<circle cx="375" cy="300" r="100" fill="#d6456b" fill-opacity="0.16" stroke="#d6456b" stroke-width="2"/>
+<text x="290" y="128" font-size="14" font-weight="700" fill="#1d1d24" text-anchor="middle">Private data</text><text x="290" y="146" font-size="12" fill="#5b6270" text-anchor="middle">repos, secrets, tickets</text>
+<text x="172" y="322" font-size="14" font-weight="700" fill="#1d1d24" text-anchor="middle">Untrusted content</text><text x="172" y="340" font-size="12" fill="#5b6270" text-anchor="middle">web, issues, skills</text>
+<text x="410" y="322" font-size="14" font-weight="700" fill="#1d1d24" text-anchor="middle">Can send data out</text><text x="410" y="340" font-size="12" fill="#5b6270" text-anchor="middle">HTTP, email, push</text>
+<text x="290" y="252" font-size="13" font-weight="700" fill="#b02a4f" text-anchor="middle">Danger</text><text x="290" y="268" font-size="12" fill="#b02a4f" text-anchor="middle">zone</text>
+<text x="548" y="112" font-size="15" font-weight="700" fill="#1d1d24">What helps</text>
+<rect x="548" y="130" width="400" height="52" rx="8" fill="#f6f6f9" stroke="#ececf2"/><text x="562" y="152" font-size="14" font-weight="700" fill="#1d1d24">Sandbox the agent</text><text x="562" y="170" font-size="12" fill="#5b6270">cut what it can read and where it can send</text>
+<rect x="548" y="194" width="400" height="52" rx="8" fill="#f6f6f9" stroke="#ececf2"/><text x="562" y="216" font-size="14" font-weight="700" fill="#1d1d24">Map the toxic flows</text><text x="562" y="234" font-size="12" fill="#5b6270">trace how untrusted text reaches a tool that acts</text>
+<rect x="548" y="258" width="400" height="52" rx="8" fill="#f6f6f9" stroke="#ececf2"/><text x="562" y="280" font-size="14" font-weight="700" fill="#1d1d24">Keep secrets out of reach</text><text x="562" y="298" font-size="12" fill="#5b6270">inject at runtime, never in plain files</text>
+<rect x="548" y="322" width="400" height="52" rx="8" fill="#f6f6f9" stroke="#ececf2"/><text x="562" y="344" font-size="14" font-weight="700" fill="#1d1d24">Guard the whole conversation</text><text x="562" y="362" font-size="12" fill="#5b6270">a single-message check misses slow attacks</text>
+</svg>
