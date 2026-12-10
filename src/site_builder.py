@@ -13,6 +13,7 @@ from typing import Dict, Iterable, List, Optional
 from urllib.parse import urlparse
 
 from jinja2 import Environment, FileSystemLoader
+from PIL import Image
 
 from src import briefs as brief_store
 from src import events as event_radar
@@ -36,6 +37,8 @@ CFP_STRIP = 3
 LEAD_ID_LABELS = 2
 PALETTE = ["#5a4fcf", "#ad3a8a", "#1f9d8b", "#d6456b", "#e07a1f", "#3577d4", "#7a8b2d", "#5b6270"]
 SHARE_PICKS = 3
+# The og:image:width and og:image:height tags in base.html state this size for every page.
+SHARE_IMAGE_SIZE = (1200, 627)
 BUTTONDOWN_USER = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
 
 SITE_DIR = Path(__file__).resolve().parent.parent / "site"
@@ -521,9 +524,16 @@ def _post_image(post: Dict) -> Optional[str]:
     image = post.get("image")
     if not image:
         return None
-    if not (SITE_DIR / image).is_file():
+    path = SITE_DIR / image
+    if not path.is_file():
         raise ValueError(f"posts: {post['slug']}: image {image} is not a file in site/")
-    return SITE_URL + image
+    with Image.open(path) as picture:
+        size = picture.size
+    if size != SHARE_IMAGE_SIZE:
+        raise ValueError(f"posts: {post['slug']}: image {image} is {size[0]}x{size[1]}, link previews need "
+                         f"{SHARE_IMAGE_SIZE[0]}x{SHARE_IMAGE_SIZE[1]}")
+    # Crawlers cache a preview image by URL, so the hash makes a redrawn card a new address.
+    return f"{SITE_URL}{image}?v={hashlib.sha256(path.read_bytes()).hexdigest()[:10]}"
 
 
 def _sorted_posts(posts: List[Dict]) -> List[Dict]:

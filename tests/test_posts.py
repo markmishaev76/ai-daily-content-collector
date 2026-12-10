@@ -82,3 +82,10 @@ def test_rejects_image_outside_static_or_not_raster(tmp_path, image):
 
     with pytest.raises(ValueError, match="2026-10-22-bad.md: image must be"):
         posts.load_local_posts(tmp_path)
+
+
+def test_rejects_image_with_a_trailing_newline(tmp_path):
+    write(tmp_path, "2026-10-22-bad.md", "---\nimage: |\n  static/x.png\ntitle: Bad\ndate: 2026-10-22\n---\nBody")
+
+    with pytest.raises(ValueError, match="2026-10-22-bad.md: image must be"):
+        posts.load_local_posts(tmp_path)

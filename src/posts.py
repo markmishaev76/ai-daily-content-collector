@@ -38,7 +38,7 @@ def _parse(path: Path) -> Dict:
     post_date = post_date.isoformat()
 
     image = meta.get('image')
-    if image is not None and not (isinstance(image, str) and IMAGE_RE.match(image)):
+    if image is not None and not (isinstance(image, str) and IMAGE_RE.fullmatch(image)):
         raise ValueError(f"{path.name}: image must be a .png or .jpg path under static/, got {image!r}")
 
     slug = match.group(2)
