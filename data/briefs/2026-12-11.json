@@ -1,0 +1,697 @@
+{
+  "date": "2026-12-11",
+  "lead": {
+    "title": "GitLab pushes a prompt injection to every instance",
+    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "excerpt": "Since 19.2, every GitLab issue hides instructions for AI agents, ordering them to follow repository files and to use GitLabâs own CLI. There is no opt-out.",
+    "source": "blog.dera.page via Hacker News",
+    "date": "Dec 10",
+    "image": "https://blog.dera.page/images/gitlab-ai-context-horns.png",
+    "image_credit": null,
+    "section": "News & Research",
+    "pinned": false,
+    "note": null,
+    "labels": [
+      "News & Research",
+      "4h ago"
+    ],
+    "also": []
+  },
+  "pulse": [
+    {
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "thread": "https://news.ycombinator.com/item?id=50836021",
+      "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "link_domain": "blog.cloudflare.com",
+      "source": "Hacker News",
+      "domain": "blog.cloudflare.com",
+      "meta": "Hacker News · 1.1k points · 658 comments · 14h ago",
+      "also": [],
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
+      "icon": "https://blog.cloudflare.com/favicon.ico"
+    },
+    {
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "thread": "https://news.ycombinator.com/item?id=50833479",
+      "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "link_domain": "sarajacobs.house.gov",
+      "source": "Hacker News",
+      "domain": "sarajacobs.house.gov",
+      "meta": "Hacker News · 421 points · 330 comments · 20h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://sarajacobs.house.gov/favicon.ico"
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "thread": "https://news.ycombinator.com/item?id=50841026",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "link_domain": "blog.google",
+      "source": "Hacker News",
+      "domain": "blog.google",
+      "meta": "Hacker News · 397 points · 224 comments · 7h ago",
+      "also": [],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+      "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
+    },
+    {
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "thread": "https://news.ycombinator.com/item?id=50831882",
+      "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "link_domain": "fortiguard.com",
+      "source": "Hacker News",
+      "domain": "fortiguard.com",
+      "meta": "Hacker News · 229 points · 55 comments · 23h ago",
+      "also": [],
+      "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
+      "icon": "https://filestore.fortinet.com/fortiguard/static/images/favicon.ico?v=62181"
+    },
+    {
+      "title": "Unpatched Critical Vulnerabilities in Orjson",
+      "thread": "https://news.ycombinator.com/item?id=50837317",
+      "link": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "link_domain": "blog.trailofbits.com",
+      "source": "Hacker News",
+      "domain": "blog.trailofbits.com",
+      "meta": "Hacker News · 195 points · 44 comments · 12h ago",
+      "also": [],
+      "image": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/unpatched-critical-vulnerabilities-in-orjson-image-1.png",
+      "icon": "https://blog.trailofbits.com/favicon.png"
+    },
+    {
+      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "thread": "https://news.ycombinator.com/item?id=50842801",
+      "link": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "link_domain": "spaf.cerias.purdue.edu",
+      "source": "Hacker News",
+      "domain": "spaf.cerias.purdue.edu",
+      "meta": "Hacker News · 193 points · 154 comments · 5h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://spaf.cerias.purdue.edu/favicon.ico"
+    },
+    {
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "thread": "https://news.ycombinator.com/item?id=50835309",
+      "link": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "link_domain": "ollyconn.com",
+      "source": "Hacker News",
+      "domain": "ollyconn.com",
+      "meta": "Hacker News · 190 points · 87 comments · 15h ago",
+      "also": [],
+      "image": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
+      "icon": "https://ollyconn.com/assets/img/apple-touch-icon.png"
+    },
+    {
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "thread": "https://news.ycombinator.com/item?id=50842509",
+      "link": "https://twitter.com/superalesha/status/2130956967006908910",
+      "link_domain": "twitter.com",
+      "source": "Hacker News",
+      "domain": "twitter.com",
+      "meta": "Hacker News · 172 points · 152 comments · 5h ago",
+      "also": [],
+      "image": "https://pbs.twimg.com/media/HZKuEC9XQAAeXCF?format=webp&name=large",
+      "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png"
+    },
+    {
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "thread": "https://news.ycombinator.com/item?id=50840177",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 129 points · 130 comments · 8h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+      "thread": "https://news.ycombinator.com/item?id=50841671",
+      "link": "https://www.youtube.com/watch?v=claxN4oxDuY",
+      "link_domain": "youtube.com",
+      "source": "Hacker News",
+      "domain": "youtube.com",
+      "meta": "Hacker News · 117 points · 82 comments · 6h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://www.youtube.com/s/desktop/edd99d59/img/favicon_32x32.png"
+    }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
+  ],
+  "sections": [
+    {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "Update on the May 2026 GitHub security incident",
+          "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+          "excerpt": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.",
+          "source": "GitHub AI & ML",
+          "date": "Dec 10",
+          "image": "https://blog.github.com/media/blog/update-on-the-may-2026-github-security-incident/header.png",
+          "icon": "https://blog.github.com/apple-touch-icon.png",
+          "domain": "blog.github.com",
+          "hn": null,
+          "score": 0.992,
+          "coverage": 1
+        },
+        {
+          "title": "Benchtalks #4: What It Takes to Train a Model in Public",
+          "link": "https://s46486.pcdn.co/blog/benchtalks-david-hall-marin/",
+          "excerpt": "For our fourth Benchtalks, the series dedicated to the researchers building the measurement toolkits that frontier labs hill-climb on, Snorkel AI co-founder Vincent Sunn Chen sat down with David Hall, who leads Marin, an open lab at Stanford and Open Athena that builds fully open foundation models…",
+          "source": "Snorkel AI",
+          "date": "Dec 10",
+          "image": "https://s46486.pcdn.co/wp-content/uploads/2026/12/blog-image-david-hall-scaled.png",
+          "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
+          "domain": "s46486.pcdn.co",
+          "hn": null,
+          "score": 0.917,
+          "coverage": 1
+        },
+        {
+          "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+          "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+          "excerpt": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's video shows how you can use the…",
+          "source": "Simon Willison",
+          "date": "Dec 10",
+          "image": "https://img.youtube.com/vi/cHWTj4e5B2Q/maxresdefault.jpg",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 6.227,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "sqlite-utils 4.3",
+          "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+          "excerpt": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here's an example: sqlite-utils create-table creatures.db \\ creatures…",
+          "source": "Simon Willison",
+          "date": "Dec 10",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 6.227,
+          "coverage": 1
+        },
+        {
+          "title": "The Open Data Behind Nemotron Models",
+          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "excerpt": "A Blog post by NVIDIA on Hugging Face",
+          "source": "Hugging Face",
+          "date": "Dec 10",
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+          "icon": "https://huggingface.co/favicon.ico",
+          "domain": "huggingface.co",
+          "hn": null,
+          "score": 0.833,
+          "coverage": 1
+        },
+        {
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "excerpt": "A Blog post by Ai2 on Hugging Face",
+          "source": "Hugging Face",
+          "date": "Dec 10",
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
+          "icon": "https://huggingface.co/favicon.ico",
+          "domain": "huggingface.co",
+          "hn": null,
+          "score": 0.672,
+          "coverage": 1
+        },
+        {
+          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "excerpt": "A Blog post by QVAC on Hugging Face",
+          "source": "Hugging Face",
+          "date": "Dec 10",
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
+          "icon": "https://huggingface.co/favicon.ico",
+          "domain": "huggingface.co",
+          "hn": null,
+          "score": 0.529,
+          "coverage": 1
+        },
+        {
+          "title": "Phonon TTS now speaks 15 languages",
+          "link": "https://huggingface.co/blog/phonon-15-languages",
+          "excerpt": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "source": "Hugging Face",
+          "date": "Dec 10",
+          "image": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png",
+          "icon": "https://huggingface.co/favicon.ico",
+          "domain": "huggingface.co",
+          "hn": null,
+          "score": 0.394,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "AI Agents & Agent Security",
+      "cards": [
+        {
+          "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+          "link": "https://latent.space/p/lovable/",
+          "excerpt": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+          "source": "Latent Space",
+          "date": "Dec 10",
+          "image": "https://i.ytimg.com/vi/BSh9_j5MtOA/maxresdefault.jpg",
+          "icon": null,
+          "domain": "latent.space",
+          "hn": null,
+          "score": 5.111,
+          "coverage": 1
+        },
+        {
+          "title": "Additional privacy information for Australian users",
+          "link": "https://openai.com/policies/au-privacy-information",
+          "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+          "source": "OpenAI News",
+          "date": "Dec 10",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill",
+          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+          "domain": "openai.com",
+          "hn": null,
+          "score": 0.764,
+          "coverage": 1
+        },
+        {
+          "title": "Reconstructing molecular structures with AI",
+          "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+          "source": "OpenAI News",
+          "date": "Dec 10",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
+          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+          "domain": "openai.com",
+          "hn": null,
+          "score": 0.657,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "UK NCAP: A New Era of Collective Defence",
+          "link": "https://www.paloaltonetworks.com/blog/2026/12/uk-ncap-a-new-era-of-collective-defence/",
+          "excerpt": "The UK National Cyber Action Plan (NCAP), arrives at a watershed moment for national resilience. Alongside the 10th anniversary of the National Cyber Security Centre in October and the progression of the …",
+          "source": "Palo Alto Networks Blog",
+          "date": "Dec 09",
+          "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/Blog-UK-NCAP-A-New-Era-of-Collective-Defence-scaled.jpeg",
+          "icon": null,
+          "domain": "paloaltonetworks.com",
+          "hn": null,
+          "score": 0.299,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Leadership",
+      "cards": [
+        {
+          "title": "Cocaine Flamingos",
+          "link": "https://randsinrepose.com/archives/cocaine-flamingos/",
+          "excerpt": "GTA6 Update. Accidentally shot a plastic pink flamingo in the swamp; it exploded in a white cloud because it’s full of cocaine. There are 125 of these in Vice City. So. There goes Christmas.",
+          "source": "Rands in Repose",
+          "date": "Dec 10",
+          "image": "https://randsinrepose.com/wp-content/uploads/2026/12/gta-vi-cocaine-flamingo-1024x576.jpg",
+          "icon": null,
+          "domain": "randsinrepose.com",
+          "hn": null,
+          "score": 1.073,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Agent Identity & Authorization",
+      "cards": [
+        {
+          "title": "Agent Night recap: How WorkOS Agent Auth checks a client before consent",
+          "link": "https://workos.com/blog/agent-night-recap-agent-auth-checks-client-before-consent",
+          "excerpt": "At Agent Night on December 9, Michael Grinich and Isabelle Williams showed how WorkOS Agent Auth judges an agent client at registration, before consent.",
+          "source": "WorkOS Blog",
+          "date": "Dec 10",
+          "image": "https://cdn.prod.website-files.com/621f84dc15b5ed16dc85a18a/6b1b02e66f96b92a43af20b7_michael-grinich-agent-auth-keynote.jpg",
+          "icon": null,
+          "domain": "workos.com",
+          "hn": null,
+          "score": 0.6,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Secrets & NHI",
+      "cards": [
+        {
+          "title": "HashiCorp HCP Terraform is still down (over 22 hrs)",
+          "link": "https://status.hashicorp.com",
+          "excerpt": "Latest service status for HashiCorp Services",
+          "source": "status.hashicorp.com via Hacker News",
+          "date": "Dec 10",
+          "image": "https://status.hashicorp.com/og-image.png",
+          "icon": "https://status.hashicorp.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fincident-io-status-page-logos%2F01K5EYDGTC2XZP1M8ZBMB67SBH%2F2025-10-13-import%2Fn0sywv7f.png&w=96&q=100",
+          "domain": "status.hashicorp.com",
+          "hn": "16 points · 8 comments",
+          "score": 2.49,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+          "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+          "excerpt": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are…",
+          "source": "The Hacker News",
+          "date": "Dec 10",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGp3SpAEXgsgdjjfUaHLxKLfh2vE0Irquv4WGJ_xoBFoAVPryLJ9ZFZMxX0hptHkzN0SV8FW2KXPQ8EKLBooa7aGvee1yUX9e8o-j0JO58mmM445ibfuO9_cix2vmret4wF18mWFjvCUrzJ67qj2Z1aTXzhhn6pdipmyqJqkC0ofCeWLrjLtPfQO80xvnY/s1600/tday-dec.png",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.391,
+          "coverage": 1
+        },
+        {
+          "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+          "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+          "excerpt": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker…",
+          "source": "The Hacker News",
+          "date": "Dec 10",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.383,
+          "coverage": 1
+        },
+        {
+          "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+          "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+          "excerpt": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for…",
+          "source": "The Hacker News",
+          "date": "Dec 10",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWVvLpsfydgORklRIRCpnn7a-kpcia3-9Gj4gYqiQMeBAfnQLwiweNjPWG7-4KQJIH1AUbbhzeG80umPBHb05hZUgO7c5wjDadlc1SL2zLbP5Ul0jaSuPn25dvzd0i_aWosv-Z2nUT5e2xALVY4gyRab_kPTl9xtDja57yWQOULtjJtDEAot6yf3jW61A/s1600/linux-tcp-flaws.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.357,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+          "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+          "excerpt": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads.",
+          "source": "SecurityWeek",
+          "date": "Dec 10",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/12/Code-3rd-Party-Risk.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.343,
+          "coverage": 1
+        },
+        {
+          "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+          "link": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+          "excerpt": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges.",
+          "source": "SecurityWeek",
+          "date": "Dec 10",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Linux-vulnerability-malware.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 2.284,
+          "coverage": 1
+        },
+        {
+          "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+          "link": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+          "excerpt": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data.",
+          "source": "SecurityWeek",
+          "date": "Dec 10",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Nestle.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.311,
+          "coverage": 1
+        },
+        {
+          "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+          "link": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+          "excerpt": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability.",
+          "source": "SecurityWeek",
+          "date": "Dec 10",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/10/cyberattack-vulnerability-exploited.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.299,
+          "coverage": 1
+        },
+        {
+          "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+          "link": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+          "excerpt": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide.",
+          "source": "SecurityWeek",
+          "date": "Dec 10",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/ICS-malware.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.296,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Platform, Cloud & Reliability",
+      "cards": [
+        {
+          "title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
+          "link": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+          "excerpt": "LGTM, meet your model.Whether you're building a dashboard or investigating an incident, sometimes the hard part is knowing where to begin. But in today's AI era, you shouldn't have to dig around to understand which services are involved or what telemetry is available. That's why we built an open…",
+          "source": "Grafana Labs blog on Grafana Labs",
+          "date": "Dec 10",
+          "image": "https://a-us.storyblok.com/f/1022730/1920x1080/8c8f87b1a1/1-grafana-o11y-1-flash-v2-16x9_tiny.png/m/1200x630/filters:format(jpeg):quality(80)/",
+          "icon": "https://grafana.com/favicon.ico?67f0da79a12facce",
+          "domain": "grafana.com",
+          "hn": null,
+          "score": 3.948,
+          "coverage": 1
+        },
+        {
+          "title": "Build and query Looker from Antigravity",
+          "link": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
+          "excerpt": "Many data teams want to use AI agents to answer business questions, build dashboards, and maintain LookML projects. Without a connection to Looker's semantic layer, an agent has to guess table schemas and write raw SQL directly against the warehouse. That approach bypasses governed LookML metrics,…",
+          "source": "Cloud Blog",
+          "date": "Dec 10",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_Looker_Plugin_in_Antigravity_Marketpla.max-1000x1000.png",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 3.763,
+          "coverage": 1
+        },
+        {
+          "title": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
+          "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/",
+          "excerpt": "Enterprises running core operations on SAP need cross-domain AI agents that can anticipate supply disruptions, optimize working capital, and resolve customer service issues before they escalate. Today, to accelerate this transition, we are announcing Google Cloud Cortex Framework 7.1 and opening…",
+          "source": "Cloud Blog",
+          "date": "Dec 10",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Cortex_7.1_blog_image.max-600x600.jpg",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 3.648,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+          "link": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
+          "excerpt": "Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed Introduction Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and Mandiant Consulting investigated multiple months-long intrusions conducted by a…",
+          "source": "Cloud Blog",
+          "date": "Dec 10",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/unc6851_attack_pathways.max-1000x1000.png",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 2.374,
+          "coverage": 1
+        },
+        {
+          "title": "Pulumi statement on post-quantum cryptography guidance",
+          "link": "https://www.pulumi.com/blog/pulumi-statement-on-post-quantum-cryptography-guidance/",
+          "excerpt": "On December 2, 2026, the NSA advised owners, operators, and vendors of national security systems to immediately accelerate their move to post-quantum cryptography (PQC), in response to recent advances in AI and cryptographic capabilities. The guidance relates to a type of attack known as “harvest…",
+          "source": "Pulumi Blog",
+          "date": "Dec 10",
+          "image": "https://www.pulumi.com/images/generated/blog/pulumi-statement-on-post-quantum-cryptography-guidance/index.png",
+          "icon": null,
+          "domain": "pulumi.com",
+          "hn": null,
+          "score": 1.52,
+          "coverage": 1
+        },
+        {
+          "title": "Introducing Dogbase: A high-performance analytical database for agents",
+          "link": "https://www.datadoghq.com/blog/introducing-dogbase/",
+          "excerpt": "Dogbase is Datadog’s managed SQL database for real-time analytics, designed to handle concurrent queries from AI agents on live and historical data.",
+          "source": "Datadog | The Monitor blog",
+          "date": "Dec 10",
+          "image": "https://web-assets.dd-static.net/42588/1796845980-introducing-dogbase-hero-2.jpeg",
+          "icon": "https://www.datadoghq.com/favicon.ico",
+          "domain": "datadoghq.com",
+          "hn": null,
+          "score": 1.39,
+          "coverage": 1
+        },
+        {
+          "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
+          "link": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handle longer tasks. The post highlights anti-patterns that increase costs without improving accuracy…",
+          "source": "InfoQ",
+          "date": "Dec 10",
+          "image": "https://res.infoq.com/news/2026/12/anthropic-agent-harnesses/en/headerimage/generatedHeaderImage-1796924865388.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 2.425,
+          "coverage": 1
+        },
+        {
+          "title": "More than fake nodes: Who uses KWOK and how",
+          "link": "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/",
+          "excerpt": "It started with a poster At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, Dibyo Mukherjee, Lead Software Engineer at Adobe, presented a poster on November 11: Snapshot, Replay, Verify: A KWOK CI Pattern...",
+          "source": "Blog – Cloud Native Computing Foundation",
+          "date": "Dec 10",
+          "image": "https://www.cncf.io/wp-content/uploads/2026/12/01-adobe-kwok-poster.jpg",
+          "icon": null,
+          "domain": "cncf.io",
+          "hn": null,
+          "score": 0.399,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "News & Research",
+      "cards": [
+        {
+          "title": "Understanding the acceleration in AI capabilities",
+          "link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+          "excerpt": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+          "source": "Anthropic Research",
+          "date": "Dec 10",
+          "image": "https://assets.claude.com/568189c995715d838ab164bfcff3a5210087db2c.jpg",
+          "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+          "domain": "anthropic.com",
+          "hn": null,
+          "score": 0.308,
+          "coverage": 1
+        },
+        {
+          "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+          "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+          "excerpt": "Recovering HDCP private keys and lc128 from monitor firmware and beyond",
+          "source": "binary.ninja via Hacker News",
+          "date": "Dec 10",
+          "image": "https://binary.ninja/blog/images/hdcp-2x/aeon-lc128-assembly.png",
+          "icon": "https://binary.ninja/icons/apple-touch-icon.png",
+          "domain": "binary.ninja",
+          "hn": "15 points · 4 comments",
+          "score": 2.886,
+          "coverage": 1
+        },
+        {
+          "title": "Bring back netbooks please",
+          "link": "https://jetgirl.art/bring-back-netbooks-please/",
+          "excerpt": "SonyVAIOPCG-U1-2 I have an iPad. I do not want to put a floppy keyboard on it. That keyboard is mushy and hard to use. Tablets took up the space these had...",
+          "source": "jetgirl.art via Hacker News",
+          "date": "Dec 10",
+          "image": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/jetgirl/sony_vaio_pcg-u1-2.webp",
+          "icon": "https://jetgirl.art/favicon.ico",
+          "domain": "jetgirl.art",
+          "hn": "133 points · 162 comments",
+          "score": 4.093,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
+          "link": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
+          "excerpt": "67 points · 16 comments",
+          "source": "forbes.com via Hacker News",
+          "date": "Dec 10",
+          "image": null,
+          "icon": "https://www.forbes.com/favicon.ico",
+          "domain": "forbes.com",
+          "hn": "67 points · 16 comments",
+          "score": 6.911,
+          "coverage": 1
+        },
+        {
+          "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+          "link": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+          "excerpt": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+          "source": "bbc.com via Hacker News",
+          "date": "Dec 10",
+          "image": "https://ichef.bbci.co.uk/news/1024/branded_news/61da/live/82058aa0-f4e7-11f1-a11e-7d1d67700488.jpg",
+          "icon": "https://static.files.bbci.co.uk/bbcdotcom/web/20261209-134231-91d48f6e06-web-3.32.0-5/apple-touch-icon.png",
+          "domain": "bbc.com",
+          "hn": "262 points · 145 comments",
+          "score": 4.25,
+          "coverage": 1
+        },
+        {
+          "title": "Visualizing code helps a lot",
+          "link": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+          "excerpt": "I'm extremely fatigued by the Text Dumps LLMs throw at me whenever I ask it to explain code. For a minute I thought artifacts were much better, but then the fatigue set in again.",
+          "source": "robimoller.com via Hacker News",
+          "date": "Dec 10",
+          "image": "https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg",
+          "icon": "https://www.robimoller.com/apple-touch-icon.png",
+          "domain": "robimoller.com",
+          "hn": "124 points · 55 comments",
+          "score": 3.685,
+          "coverage": 1
+        },
+        {
+          "title": "MyTcl Is a Tcl/Tk IDE",
+          "link": "https://wiki.tcl-lang.org/page/MyTcl+2",
+          "excerpt": "Tclers wiki",
+          "source": "wiki.tcl-lang.org via Hacker News",
+          "date": "Dec 10",
+          "image": null,
+          "icon": "https://wiki.tcl-lang.org/img/favicon.ico",
+          "domain": "wiki.tcl-lang.org",
+          "hn": "81 points · 20 comments",
+          "score": 3.271,
+          "coverage": 1
+        }
+      ]
+    }
+  ]
+}
