@@ -8,12 +8,12 @@
     "date": "Dec 10",
     "image": "https://blog.dera.page/images/gitlab-ai-context-horns.png",
     "image_credit": null,
-    "section": "News & Research",
+    "section": "Agent Identity & Authorization",
     "pinned": false,
     "note": null,
     "labels": [
-      "News & Research",
-      "4h ago"
+      "Agent Identity & Authorization",
+      "5h ago"
     ],
     "also": []
   },
@@ -25,8 +25,13 @@
       "link_domain": "blog.cloudflare.com",
       "source": "Hacker News",
       "domain": "blog.cloudflare.com",
-      "meta": "Hacker News · 1.1k points · 658 comments · 14h ago",
-      "also": [],
+      "meta": "Hacker News · 1.1k points · 667 comments · 15h ago",
+      "also": [
+        {
+          "source": "Lobsters",
+          "thread": "https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from"
+        }
+      ],
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
       "icon": "https://blog.cloudflare.com/favicon.ico"
     },
@@ -37,7 +42,7 @@
       "link_domain": "sarajacobs.house.gov",
       "source": "Hacker News",
       "domain": "sarajacobs.house.gov",
-      "meta": "Hacker News · 421 points · 330 comments · 20h ago",
+      "meta": "Hacker News · 422 points · 331 comments · 21h ago",
       "also": [],
       "image": null,
       "icon": "https://sarajacobs.house.gov/favicon.ico"
@@ -49,32 +54,37 @@
       "link_domain": "blog.google",
       "source": "Hacker News",
       "domain": "blog.google",
-      "meta": "Hacker News · 397 points · 224 comments · 7h ago",
+      "meta": "Hacker News · 418 points · 240 comments · 8h ago",
       "also": [],
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
       "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
     },
     {
-      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-      "thread": "https://news.ycombinator.com/item?id=50831882",
-      "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-      "link_domain": "fortiguard.com",
-      "source": "Hacker News",
-      "domain": "fortiguard.com",
-      "meta": "Hacker News · 229 points · 55 comments · 23h ago",
+      "title": "libexpat and Sorona.xyz are not on the same team",
+      "thread": "https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team",
+      "link": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
+      "link_domain": "blog.hartwork.org",
+      "source": "Lobsters",
+      "domain": "blog.hartwork.org",
+      "meta": "Lobsters · 58 points · 10 comments · 12h ago",
       "also": [],
-      "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
-      "icon": "https://filestore.fortinet.com/fortiguard/static/images/favicon.ico?v=62181"
+      "image": null,
+      "icon": "https://blog.hartwork.org/apple-touch-icon-57x57.png"
     },
     {
-      "title": "Unpatched Critical Vulnerabilities in Orjson",
-      "thread": "https://news.ycombinator.com/item?id=50837317",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "thread": "https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities",
       "link": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
       "link_domain": "blog.trailofbits.com",
-      "source": "Hacker News",
+      "source": "Lobsters",
       "domain": "blog.trailofbits.com",
-      "meta": "Hacker News · 195 points · 44 comments · 12h ago",
-      "also": [],
+      "meta": "Lobsters · 36 points · 5 comments · 10h ago",
+      "also": [
+        {
+          "source": "Hacker News",
+          "thread": "https://news.ycombinator.com/item?id=50837317"
+        }
+      ],
       "image": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/unpatched-critical-vulnerabilities-in-orjson-image-1.png",
       "icon": "https://blog.trailofbits.com/favicon.png"
     },
@@ -85,10 +95,22 @@
       "link_domain": "spaf.cerias.purdue.edu",
       "source": "Hacker News",
       "domain": "spaf.cerias.purdue.edu",
-      "meta": "Hacker News · 193 points · 154 comments · 5h ago",
+      "meta": "Hacker News · 227 points · 172 comments · 6h ago",
       "also": [],
       "image": null,
       "icon": "https://spaf.cerias.purdue.edu/favicon.ico"
+    },
+    {
+      "title": "Rebuild What, Exactly?",
+      "thread": "https://lobste.rs/s/d11dew/rebuild_what_exactly",
+      "link": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+      "link_domain": "samhenri.gold",
+      "source": "Lobsters",
+      "domain": "samhenri.gold",
+      "meta": "Lobsters · 31 points · 1 comments · 14h ago",
+      "also": [],
+      "image": "https://samhenri.gold/.netlify/images?url=_astro%2Fcover.BlPAjQ9T.jpg&fm=jpg&w=1200&h=630&dpl=6b19f24957125fcd048b36c5",
+      "icon": "https://samhenri.gold/spherical_256.png"
     },
     {
       "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
@@ -97,7 +119,7 @@
       "link_domain": "ollyconn.com",
       "source": "Hacker News",
       "domain": "ollyconn.com",
-      "meta": "Hacker News · 190 points · 87 comments · 15h ago",
+      "meta": "Hacker News · 193 points · 89 comments · 17h ago",
       "also": [],
       "image": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
       "icon": "https://ollyconn.com/assets/img/apple-touch-icon.png"
@@ -109,34 +131,22 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 172 points · 152 comments · 5h ago",
+      "meta": "Hacker News · 177 points · 162 comments · 7h ago",
       "also": [],
       "image": "https://pbs.twimg.com/media/HZKuEC9XQAAeXCF?format=webp&name=large",
       "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png"
     },
     {
-      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-      "thread": "https://news.ycombinator.com/item?id=50840177",
-      "link": null,
-      "link_domain": "",
-      "source": "Hacker News",
-      "domain": "Hacker News",
-      "meta": "Hacker News · 129 points · 130 comments · 8h ago",
+      "title": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
+      "thread": "https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global",
+      "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "link_domain": "eaton-works.com",
+      "source": "Lobsters",
+      "domain": "eaton-works.com",
+      "meta": "Lobsters · 23 points · 2 comments · 6h ago",
       "also": [],
-      "image": null,
-      "icon": null
-    },
-    {
-      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-      "thread": "https://news.ycombinator.com/item?id=50841671",
-      "link": "https://www.youtube.com/watch?v=claxN4oxDuY",
-      "link_domain": "youtube.com",
-      "source": "Hacker News",
-      "domain": "youtube.com",
-      "meta": "Hacker News · 117 points · 82 comments · 6h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://www.youtube.com/s/desktop/edd99d59/img/favicon_32x32.png"
+      "image": "https://eaton-works.com/promo_gfx/god-mode-at-the-border.png",
+      "icon": "https://eaton-works.com/favicon.ico"
     }
   ],
   "always": [
@@ -159,7 +169,7 @@
           "icon": "https://blog.github.com/apple-touch-icon.png",
           "domain": "blog.github.com",
           "hn": null,
-          "score": 0.992,
+          "score": 0.896,
           "coverage": 1
         },
         {
@@ -172,7 +182,7 @@
           "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
           "domain": "s46486.pcdn.co",
           "hn": null,
-          "score": 0.917,
+          "score": 0.834,
           "coverage": 1
         },
         {
@@ -185,7 +195,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 6.227,
+          "score": 5.56,
           "coverage": 1
         }
       ],
@@ -200,7 +210,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 6.227,
+          "score": 5.56,
           "coverage": 1
         },
         {
@@ -213,7 +223,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.833,
+          "score": 0.764,
           "coverage": 1
         },
         {
@@ -226,7 +236,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.672,
+          "score": 0.626,
           "coverage": 1
         },
         {
@@ -239,7 +249,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.529,
+          "score": 0.5,
           "coverage": 1
         },
         {
@@ -252,7 +262,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.394,
+          "score": 0.378,
           "coverage": 1
         }
       ]
@@ -270,7 +280,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 5.111,
+          "score": 4.618,
           "coverage": 1
         },
         {
@@ -283,7 +293,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.764,
+          "score": 0.718,
           "coverage": 1
         },
         {
@@ -296,7 +306,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.657,
+          "score": 0.623,
           "coverage": 1
         }
       ],
@@ -311,7 +321,7 @@
           "icon": null,
           "domain": "paloaltonetworks.com",
           "hn": null,
-          "score": 0.299,
+          "score": 0.29,
           "coverage": 1
         }
       ]
@@ -329,7 +339,7 @@
           "icon": null,
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 1.073,
+          "score": 0.965,
           "coverage": 1
         }
       ],
@@ -348,26 +358,7 @@
           "icon": null,
           "domain": "workos.com",
           "hn": null,
-          "score": 0.6,
-          "coverage": 1
-        }
-      ],
-      "more": []
-    },
-    {
-      "name": "Secrets & NHI",
-      "cards": [
-        {
-          "title": "HashiCorp HCP Terraform is still down (over 22 hrs)",
-          "link": "https://status.hashicorp.com",
-          "excerpt": "Latest service status for HashiCorp Services",
-          "source": "status.hashicorp.com via Hacker News",
-          "date": "Dec 10",
-          "image": "https://status.hashicorp.com/og-image.png",
-          "icon": "https://status.hashicorp.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fincident-io-status-page-logos%2F01K5EYDGTC2XZP1M8ZBMB67SBH%2F2025-10-13-import%2Fn0sywv7f.png&w=96&q=100",
-          "domain": "status.hashicorp.com",
-          "hn": "16 points · 8 comments",
-          "score": 2.49,
+          "score": 0.557,
           "coverage": 1
         }
       ],
@@ -386,7 +377,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.391,
+          "score": 0.36,
           "coverage": 1
         },
         {
@@ -399,7 +390,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.383,
+          "score": 0.353,
           "coverage": 1
         },
         {
@@ -412,7 +403,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.357,
+          "score": 0.332,
           "coverage": 1
         }
       ],
@@ -427,7 +418,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.343,
+          "score": 0.319,
           "coverage": 1
         },
         {
@@ -440,7 +431,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 2.284,
+          "score": 2.132,
           "coverage": 1
         },
         {
@@ -453,7 +444,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.311,
+          "score": 0.292,
           "coverage": 1
         },
         {
@@ -466,7 +457,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.299,
+          "score": 0.281,
           "coverage": 1
         },
         {
@@ -479,7 +470,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.296,
+          "score": 0.278,
           "coverage": 1
         }
       ]
@@ -497,7 +488,7 @@
           "icon": "https://grafana.com/favicon.ico?67f0da79a12facce",
           "domain": "grafana.com",
           "hn": null,
-          "score": 3.948,
+          "score": 3.657,
           "coverage": 1
         },
         {
@@ -510,7 +501,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 3.763,
+          "score": 3.484,
           "coverage": 1
         },
         {
@@ -523,7 +514,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 3.648,
+          "score": 3.377,
           "coverage": 1
         }
       ],
@@ -538,7 +529,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 2.374,
+          "score": 2.242,
           "coverage": 1
         },
         {
@@ -551,7 +542,7 @@
           "icon": null,
           "domain": "pulumi.com",
           "hn": null,
-          "score": 1.52,
+          "score": 1.457,
           "coverage": 1
         },
         {
@@ -564,7 +555,7 @@
           "icon": "https://www.datadoghq.com/favicon.ico",
           "domain": "datadoghq.com",
           "hn": null,
-          "score": 1.39,
+          "score": 1.333,
           "coverage": 1
         },
         {
@@ -577,7 +568,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 2.425,
+          "score": 2.236,
           "coverage": 1
         },
         {
@@ -590,7 +581,7 @@
           "icon": null,
           "domain": "cncf.io",
           "hn": null,
-          "score": 0.399,
+          "score": 0.373,
           "coverage": 1
         }
       ]
@@ -608,7 +599,48 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 0.308,
+          "score": 0.295,
+          "coverage": 1
+        },
+        {
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "link": "https://www.anthropic.com/news/risk-report-updates",
+          "excerpt": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+          "source": "Anthropic",
+          "date": "Dec 10",
+          "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+          "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+          "domain": "anthropic.com",
+          "hn": null,
+          "score": 0.295,
+          "coverage": 1
+        },
+        {
+          "title": "Artex: AI autonomous penetration testing system",
+          "link": "https://github.com/BaaRai/ARTEX",
+          "excerpt": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. - BaaRai/ARTEX",
+          "source": "github.com via Hacker News",
+          "date": "Dec 11",
+          "image": "https://opengraph.githubassets.com/2c4b54a098b297760fb38fad3416ecfec9bee37cd635a1163ba3ed6b1b7629bc/BaaRai/ARTEX",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "25 points · 7 comments",
+          "score": 3.13,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Bots are spamming HN posters:(",
+          "link": "https://eskibars.github.io/eskibars/HN-50694644/",
+          "excerpt": "11 points · 4 comments",
+          "source": "eskibars.github.io via Hacker News",
+          "date": "Dec 11",
+          "image": null,
+          "icon": "https://eskibars.github.io/favicon.ico",
+          "domain": "eskibars.github.io",
+          "hn": "11 points · 4 comments",
+          "score": 2.694,
           "coverage": 1
         },
         {
@@ -620,8 +652,8 @@
           "image": "https://binary.ninja/blog/images/hdcp-2x/aeon-lc128-assembly.png",
           "icon": "https://binary.ninja/icons/apple-touch-icon.png",
           "domain": "binary.ninja",
-          "hn": "15 points · 4 comments",
-          "score": 2.886,
+          "hn": "54 points · 19 comments",
+          "score": 3.471,
           "coverage": 1
         },
         {
@@ -633,23 +665,8 @@
           "image": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/jetgirl/sony_vaio_pcg-u1-2.webp",
           "icon": "https://jetgirl.art/favicon.ico",
           "domain": "jetgirl.art",
-          "hn": "133 points · 162 comments",
-          "score": 4.093,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
-          "link": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
-          "excerpt": "67 points · 16 comments",
-          "source": "forbes.com via Hacker News",
-          "date": "Dec 10",
-          "image": null,
-          "icon": "https://www.forbes.com/favicon.ico",
-          "domain": "forbes.com",
-          "hn": "67 points · 16 comments",
-          "score": 6.911,
+          "hn": "192 points · 216 comments",
+          "score": 3.908,
           "coverage": 1
         },
         {
@@ -661,8 +678,8 @@
           "image": "https://ichef.bbci.co.uk/news/1024/branded_news/61da/live/82058aa0-f4e7-11f1-a11e-7d1d67700488.jpg",
           "icon": "https://static.files.bbci.co.uk/bbcdotcom/web/20261209-134231-91d48f6e06-web-3.32.0-5/apple-touch-icon.png",
           "domain": "bbc.com",
-          "hn": "262 points · 145 comments",
-          "score": 4.25,
+          "hn": "312 points · 214 comments",
+          "score": 4.015,
           "coverage": 1
         },
         {
@@ -674,21 +691,8 @@
           "image": "https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg",
           "icon": "https://www.robimoller.com/apple-touch-icon.png",
           "domain": "robimoller.com",
-          "hn": "124 points · 55 comments",
-          "score": 3.685,
-          "coverage": 1
-        },
-        {
-          "title": "MyTcl Is a Tcl/Tk IDE",
-          "link": "https://wiki.tcl-lang.org/page/MyTcl+2",
-          "excerpt": "Tclers wiki",
-          "source": "wiki.tcl-lang.org via Hacker News",
-          "date": "Dec 10",
-          "image": null,
-          "icon": "https://wiki.tcl-lang.org/img/favicon.ico",
-          "domain": "wiki.tcl-lang.org",
-          "hn": "81 points · 20 comments",
-          "score": 3.271,
+          "hn": "146 points · 60 comments",
+          "score": 3.437,
           "coverage": 1
         }
       ]
