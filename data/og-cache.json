@@ -383,6 +383,12 @@
   "icon": "https://artificialanalysis.ai/favicon.ico?favicon.168k27omhwe4f.ico",
   "image": "https://artificialanalysis.ai/en/models/minimax-m4/opengraph-image?d11f2807267f3140"
  },
+ "https://arxiv.org/abs/2509.24372": {
+  "description": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes. This paper overturns this assumption by demonstrating the first successful application of ES to full-parameter fine-tuning of LLMs at the billion-parameter scale, without dimensionality reduction. ES can indeed search over extremely high-dimensional parameter spaces and outperform established RL implementations across multiple axes, including improved tolerance to long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. These findings suggest that ES is not merely a viable alternative to RL, but a fundamentally different and powerful backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches.",
+  "fetched": "2026-12-11",
+  "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+  "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+ },
  "https://arxiv.org/abs/2602.20031": {
   "description": "We uncover a latent capacity for introspection in a Qwen 32B model, demonstrating that the model can detect when concepts have been injected into its earlier context and identify which concept was injected. While the model denies injection in sampled outputs, logit lens analysis reveals clear detection signals in the residual stream, which are attenuated in the final layers. Furthermore, prompting the model with accurate information about AI introspection mechanisms can dramatically strengthen this effect: the sensitivity to injection increases massively (0.3% -> 39.9%) with only a 0.6% increase in false positives. Also, mutual information between nine injected and recovered concepts rises from 0.61 bits to 1.05 bits, ruling out generic noise explanations. Our results demonstrate models can have a surprising capacity for introspection and steering awareness that is easy to overlook, with consequences for latent reasoning and safety.",
   "fetched": "2026-11-24",
@@ -2975,6 +2981,12 @@
   "icon": null,
   "image": null
  },
+ "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn": {
+  "description": "Why standard IT redundancy fails on the plant floor—and the physical-layer, multicast, protocol, and chaos-testing lessons senior OT engineers use to build truly fault-tolerant industrial networks.",
+  "fetched": "2026-12-11",
+  "icon": "https://iiotjob.com/apple-icon.png?a0dd5d2ef2bd51c1",
+  "image": "https://iiotjob.com/img/755"
+ },
  "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants": {
   "description": null,
   "fetched": "2026-12-11",
@@ -4126,6 +4138,18 @@
   "fetched": "2026-11-18",
   "icon": null,
   "image": null
+ },
+ "https://openai.com/index/introducing-gpt-6-3-astra": {
+  "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+  "fetched": "2026-12-11",
+  "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+  "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg"
+ },
+ "https://openai.com/index/introducing-gpt-6-3-astra/": {
+  "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+  "fetched": "2026-12-11",
+  "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+  "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg"
  },
  "https://openai.com/index/introducing-medchembench": {
   "description": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
@@ -6221,6 +6245,12 @@
   "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
   "image": "https://pbs.twimg.com/profile_images/673095429748350976/ei5eeouV_400x400.png"
  },
+ "https://twitter.com/GergelyOrosz/status/2131474363119800642": {
+  "description": "Well, if you want to know why HashiCorp is issuing zero public updates 52 hours into this incident, I have the details: IBM CEO Arvind Krishna personally veto’d comms. HashiCorp employees are revolting and WANT to communicate + post updates. They cannot. Welcome to IBM…",
+  "fetched": "2026-12-11",
+  "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
+  "image": "https://pbs.twimg.com/profile_images/673095429748350976/ei5eeouV_400x400.png"
+ },
  "https://twitter.com/ID_AA_Carmack/status/2130364067005251907": {
   "description": "I am also genuinely curious about the anti-AI motivations. People that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I don't think the majority of the anti-AI movement directly stems from that. It s…",
   "fetched": "2026-12-09",
@@ -6286,6 +6316,12 @@
   "fetched": "2026-11-17",
   "icon": "https://x.com/apple-touch-icon.png",
   "image": "https://pbs.twimg.com/profile_images/1560764938083352577/B1X3m4NN_400x400.jpg"
+ },
+ "https://twitter.com/jcenters/status/2131159012800626885": {
+  "description": "Claude suspected I was removing DRM from my Kindle books (which I own), so it peeked into my Downloads folder (without my permission) and then shut itself down.",
+  "fetched": "2026-12-11",
+  "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
+  "image": "https://pbs.twimg.com/profile_images/2131138600959881216/TXTODMYE_400x400.jpg"
  },
  "https://twitter.com/justalexoki/status/2127397764250456277": {
   "description": "\"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings\"",
@@ -8879,6 +8915,12 @@
   "icon": null,
   "image": null
  },
+ "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle": {
+  "description": null,
+  "fetched": "2026-12-11",
+  "icon": null,
+  "image": null
+ },
  "https://www.mckinsey.com/industries/healthcare/our-insights/testing-article-cs": {
   "description": null,
   "fetched": "2026-11-26",
@@ -10810,6 +10852,12 @@
   "fetched": "2026-11-16",
   "icon": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/static/media/favicon.1cfcdb44759a0f93ddf5feb5405dd4cc.ico",
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/10/MITTRInfosysSAP-social-card.png?resize=1200,600"
+ },
+ "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/": {
+  "description": "Human review can’t keep up with agents. A dim factory puts people where they matter and builds confidence in what ships.",
+  "fetched": "2026-12-11",
+  "icon": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/static/media/favicon.1cfcdb44759a0f93ddf5feb5405dd4cc.ico",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?resize=1200,600"
  },
  "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus": {
   "description": null,
