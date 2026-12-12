@@ -1739,6 +1739,12 @@
   "icon": null,
   "image": null
  },
+ "https://eprint.iacr.org/2026/3187": {
+  "description": "We give a classical algorithm for computing discrete logarithms on elliptic curves over $b$-bit prime fields in expected time $2^{O(b/(\\log b)^{1/4})}$. For a prime-order subgroup of order $r$, the best previously known general-purpose classical algorithm was Pollard's rho method, which matches the generic square-root bound of $\\Theta(\\sqrt r)$ group operations in expectation. Our algorithm beats this bound asymptotically whenever $\\log r=\\Theta(b)$. Our conceptual contribution is to use Boolean tensor networks (BTNs) as a tool for deriving subexponential attacks. We encode the relation-finding step of index calculus with randomly hashed factor bases as a BTN and find relations using OpenAI's contraction algorithm [Ope26, Theorem D.1], which runs in time $2^{O(s/\\sqrt{\\log s})}$ on networks with $s$ edges and low maximum degree. We then recover the discrete logarithm by linear algebra. The only curve-specific ingredients are $O(b)$-edge encodings of group membership and addition. This covers elliptic curves of arbitrary cofactor and Jacobians of fixed-genus hyperelliptic curves, for any base point of known order. More generally, we obtain an expected running time of $2^{O(n/(\\log n)^{1/4})}$ for groups of known $n$-bit prime order whose elements have $O(1)$ coordinates over an $O(n)$-bit prime field and whose group law can be verified by a constant-size arithmetic circuit over that field with $O(1)$ witness inputs. Our estimated crossover with Pollard's rho lies far beyond the group sizes of deployed curves such as NIST P-256, NIST P-521, and Ed25519.",
+  "fetched": "2026-12-12",
+  "icon": "https://eprint.iacr.org/img/apple-touch-icon-180x180.png",
+  "image": "https://eprint.iacr.org/img/iacrlogo.png"
+ },
  "https://eraofai.org/": {
   "description": "An open timeline of how artificial intelligence developed since 1700 and what it changed, field by field. Every event cites its sources.",
   "fetched": "2026-12-12",
@@ -2344,6 +2350,12 @@
   "fetched": "2026-12-05",
   "icon": "https://github.githubassets.com/favicons/favicon.svg",
   "image": "https://opengraph.githubassets.com/b9146c5ab212857018e494c7d57e3f1c0b2c366ac5513d753d6d6f04aa140725/openai/math"
+ },
+ "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf": {
+  "description": "Contribute to openai/math development by creating an account on GitHub.",
+  "fetched": "2026-12-12",
+  "icon": "https://github.githubassets.com/favicons/favicon.svg",
+  "image": "https://opengraph.githubassets.com/480b7a7239850ab2f97e2a54af0f468aa16402fd03da74a3b8d8564ea677baae/openai/math"
  },
  "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf": {
   "description": "Contribute to openai/math development by creating an account on GitHub.",
@@ -4859,6 +4871,12 @@
   "icon": null,
   "image": null
  },
+ "https://science.caseyhandmer.com/alzheimers/": {
+  "description": "While I'm working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer's research. Already wracked by scandal, I thought the odds of additional sloppiness and/or fraud would be quite",
+  "fetched": "2026-12-12",
+  "icon": null,
+  "image": null
+ },
  "https://scottaaronson.blog/?p=10379": {
   "description": "I feel like my previous posts (and post titles), and podcasts, and talks, have failed to do full justice to the magnitude of what’s now happening, so I’m trying again. Last night, we ha…",
   "fetched": "2026-11-26",
@@ -5404,6 +5422,12 @@
   "fetched": "2026-11-18",
   "icon": "https://socket.dev/next-public-assets/apple-icon.png",
   "image": "https://cdn.sanity.io/images/cgdhsj6q/production/b3d51ac973b4096a30d7b59bd0d2584ee04810b6-2736x1378.png?w=1000&q=95&fit=max&auto=format"
+ },
+ "https://solidcommunity.au/": {
+  "description": null,
+  "fetched": "2026-12-12",
+  "icon": "https://solidcommunity.au/assets/img/favicon.ico",
+  "image": null
  },
  "https://space.stackexchange.com/questions/37775": {
   "description": null,
@@ -6088,6 +6112,12 @@
   "fetched": "2026-12-12",
   "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
   "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
+ },
+ "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": {
+  "description": "OpenAI reportedly missed most of its revenue targets in November.",
+  "fetched": "2026-12-12",
+  "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024"
  },
  "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer": {
   "description": "The agent reads the diff. I make the calls.",
@@ -8386,6 +8416,12 @@
   "fetched": "2026-12-08",
   "icon": "https://www.hollywoodreporter.com/wp-content/uploads/2026/05/thr-site-icon.png?w=180",
   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Frank-Miller-obit-temp-getty-H-2026.png?w=1296&h=730&crop=1"
+ },
+ "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/": {
+  "description": "Update to Home Assistant 2026.12.2 now to fix critical vulnerabilities in the orjson library. Learn how to update and what it means for remote access.",
+  "fetched": "2026-12-12",
+  "icon": "https://www.home-assistant.io/images/favicon-192x192.png",
+  "image": "https://www.home-assistant.io/images/blog/2026-12-critical-security-update-in-home-assistant-2026-12-2/art.webp"
  },
  "https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf": {
   "description": null,
@@ -11003,6 +11039,12 @@
   "icon": "https://vanilla.futurecdn.net/tomshardware/1839695/apple-touch-icon.png",
   "image": "https://cdn.mos.cms.futurecdn.net/MfcKVimCD9VZGjFeH5mwYN-1920-80.png"
  },
+ "https://www.tunbury.org/2026/12/02/zinc-fpga/": {
+  "description": "I’ve had a Digilent Nexys A7-100T sitting in its box for a while. The reason it was still in the box is that I couldn’t think of what to do with it. LED counters, VGA, UARTs, soft RISC-V cores and retro CPUs on FPGAs are all well-trodden ground. I recently enjoyed a YouTube series about building a 6502 on an FPGA, Gate by Gate, but what would I do with a 6502?",
+  "fetched": "2026-12-12",
+  "icon": null,
+  "image": "https://www.tunbury.org/images/zinc-nexys-a7.jpg"
+ },
  "https://www.umr.io/blog/charlie-munger-harvard-speech": {
   "description": "invert everything. instead of asking what you want, ask yourself what you do not want",
   "fetched": "2026-11-30",
@@ -11102,6 +11144,12 @@
  "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645": {
   "description": null,
   "fetched": "2026-12-05",
+  "icon": null,
+  "image": null
+ },
+ "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98": {
+  "description": null,
+  "fetched": "2026-12-12",
   "icon": null,
   "image": null
  },
