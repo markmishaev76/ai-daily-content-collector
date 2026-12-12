@@ -1,41 +1,23 @@
 {
   "date": "2026-12-12",
   "lead": {
-    "title": "GPT-6.3 Astra",
-    "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-    "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial…",
-    "source": "Simon Willison",
-    "date": "Dec 11",
-    "image": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp",
+    "title": "OpenAI proves the abc conjecture [pdf]",
+    "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "excerpt": "Contribute to openai/math development by creating an account on GitHub.",
+    "source": "github.com via Hacker News",
+    "date": "Dec 12",
+    "image": "https://opengraph.githubassets.com/e12ff7b88b49fc586e7b777ce42734c6a6ac7a572926f3036a9d8395c424404b/openai/math",
     "image_credit": null,
-    "section": "AI-Assisted Engineering",
+    "section": "News & Research",
     "pinned": false,
     "note": null,
     "labels": [
-      "2 sources",
-      "AI-Assisted Engineering",
-      "18h ago"
+      "News & Research",
+      "1h ago"
     ],
-    "also": [
-      {
-        "name": "twitter.com",
-        "link": "https://twitter.com/icedritual/status/2131323670509617231"
-      }
-    ]
+    "also": []
   },
   "pulse": [
-    {
-      "title": "GPT-6.3 Astra",
-      "thread": "https://news.ycombinator.com/item?id=50857431",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "link_domain": "openai.com",
-      "source": "Hacker News",
-      "domain": "openai.com",
-      "meta": "Hacker News · 1.6k points · 910 comments · 21h ago",
-      "also": [],
-      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
-      "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
-    },
     {
       "title": "Search smuggling: AI rigs its research to prove its point",
       "thread": "https://news.ycombinator.com/item?id=50863065",
@@ -43,7 +25,7 @@
       "link_domain": "danshapiro.com",
       "source": "Hacker News",
       "domain": "danshapiro.com",
-      "meta": "Hacker News · 490 points · 140 comments · 10h ago",
+      "meta": "Hacker News · 603 points · 172 comments · 13h ago",
       "also": [],
       "image": "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png",
       "icon": "https://www.danshapiro.com/blog/apple-touch-icon.png?v=fe20ebfa3176"
@@ -55,34 +37,10 @@
       "link_domain": "artificialanalysis.ai",
       "source": "Hacker News",
       "domain": "artificialanalysis.ai",
-      "meta": "Hacker News · 471 points · 215 comments · 19h ago",
+      "meta": "Hacker News · 485 points · 220 comments · 22h ago",
       "also": [],
       "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
       "icon": "https://artificialanalysis.ai/favicon.ico?favicon.168k27omhwe4f.ico"
-    },
-    {
-      "title": "A Statement from Cryptography Researchers",
-      "thread": "https://lobste.rs/s/qtl2h5/statement_from_cryptography",
-      "link": "https://cryptography-letter.ai/",
-      "link_domain": "cryptography-letter.ai",
-      "source": "Lobsters",
-      "domain": "cryptography-letter.ai",
-      "meta": "Lobsters · 40 points · 4 comments · 23h ago",
-      "also": [],
-      "image": "https://cryptography-letter.ai/social-card.png",
-      "icon": "https://cryptography-letter.ai/favicon.ico"
-    },
-    {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "thread": "https://news.ycombinator.com/item?id=50855968",
-      "link": "https://arxiv.org/abs/2509.24372",
-      "link_domain": "arxiv.org",
-      "source": "Hacker News",
-      "domain": "arxiv.org",
-      "meta": "Hacker News · 220 points · 41 comments · 23h ago",
-      "also": [],
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png"
     }
   ],
   "always": [
@@ -96,6 +54,19 @@
       "name": "AI-Assisted Engineering",
       "cards": [
         {
+          "title": "Debugging Routers",
+          "link": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+          "excerpt": "I have been using Pi quite excessively for things that are not coding. In particular, troubleshooting. Because it runs in a terminal, you can have it running on remote servers trivially and even in recovery consoles. Models for a while have also been really quite good at debugging networking…",
+          "source": "Armin Ronacher",
+          "date": "Dec 12",
+          "image": "https://lucumr.pocoo.org/social/2026-12-12-debugging-routers-social.png",
+          "icon": "https://lucumr.pocoo.org/static/avatar-small.jpg",
+          "domain": "lucumr.pocoo.org",
+          "hn": null,
+          "score": 0.561,
+          "coverage": 1
+        },
+        {
           "title": "How US and Chinese LLMs Build on Each Other",
           "link": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
           "excerpt": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
@@ -105,7 +76,7 @@
           "icon": "https://substackcdn.com/image/fetch/$s_!_bhP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F342e39ec-514c-4b4d-8a76-6acf0cbd8248%2Fapple-touch-icon-57x57.png",
           "domain": "magazine.sebastianraschka.com",
           "hn": null,
-          "score": 1.086,
+          "score": 0.913,
           "coverage": 1
         },
         {
@@ -118,9 +89,11 @@
           "icon": "https://sebastianraschka.com/images/favicons/favicon-32x32.png",
           "domain": "sebastianraschka.com",
           "hn": null,
-          "score": 0.633,
+          "score": 0.57,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
           "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
@@ -131,11 +104,22 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.619,
+          "score": 0.559,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial…",
+          "source": "Simon Willison",
+          "date": "Dec 11",
+          "image": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp",
+          "icon": null,
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.268,
+          "coverage": 1
+        },
         {
           "title": "datasette-graphql 3.2a0",
           "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
@@ -146,7 +130,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.568,
+          "score": 0.517,
           "coverage": 1
         },
         {
@@ -159,7 +143,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.34,
+          "score": 0.321,
           "coverage": 1
         },
         {
@@ -172,20 +156,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.34,
-          "coverage": 1
-        },
-        {
-          "title": "Dispatches from O'Reilly: The interfaces are arriving",
-          "link": "https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/",
-          "excerpt": "What agent interoperability standards change.",
-          "source": "Stack Overflow Blog",
-          "date": "Dec 11",
-          "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/f67d094b96bec257c2011a99f351211c369ba0b2-12000x6300.jpg?w=1200&h=630&auto=format",
-          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
-          "domain": "stackoverflow.blog",
-          "hn": null,
-          "score": 0.493,
+          "score": 0.321,
           "coverage": 1
         }
       ]
@@ -203,7 +174,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 2.561,
+          "score": 2.269,
           "coverage": 1
         },
         {
@@ -216,7 +187,7 @@
           "icon": "https://latent.space/favicon.png",
           "domain": "latent.space",
           "hn": null,
-          "score": 0.556,
+          "score": 0.498,
           "coverage": 1
         },
         {
@@ -229,7 +200,7 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 0.487,
+          "score": 0.442,
           "coverage": 1
         }
       ],
@@ -248,7 +219,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.952,
+          "score": 0.762,
           "coverage": 1
         }
       ],
@@ -267,7 +238,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.283,
+          "score": 0.268,
           "coverage": 1
         }
       ],
@@ -286,7 +257,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 2.976,
+          "score": 2.42,
           "coverage": 1
         },
         {
@@ -299,8 +270,8 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.42,
-          "coverage": 1
+          "score": 2.443,
+          "coverage": 2
         },
         {
           "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
@@ -312,7 +283,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 2.793,
+          "score": 2.379,
           "coverage": 1
         }
       ],
@@ -327,7 +298,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.384,
+          "score": 0.329,
           "coverage": 1
         },
         {
@@ -340,7 +311,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.375,
+          "score": 0.322,
           "coverage": 1
         },
         {
@@ -353,7 +324,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.383,
+          "score": 0.328,
           "coverage": 1
         },
         {
@@ -366,7 +337,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.192,
+          "score": 0.177,
           "coverage": 1
         },
         {
@@ -379,7 +350,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.186,
+          "score": 0.172,
           "coverage": 1
         }
       ]
@@ -397,7 +368,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 2.536,
+          "score": 2.309,
           "coverage": 1
         },
         {
@@ -410,7 +381,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 0.25,
+          "score": 0.23,
           "coverage": 1
         },
         {
@@ -423,7 +394,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 0.25,
+          "score": 0.23,
           "coverage": 1
         }
       ],
@@ -438,7 +409,7 @@
           "icon": "https://grafana.com/favicon.ico?67f0da79a12facce",
           "domain": "grafana.com",
           "hn": null,
-          "score": 0.212,
+          "score": 0.197,
           "coverage": 1
         },
         {
@@ -451,7 +422,7 @@
           "icon": "https://www.datadoghq.com/favicon.ico",
           "domain": "datadoghq.com",
           "hn": null,
-          "score": 0.17,
+          "score": 0.161,
           "coverage": 1
         },
         {
@@ -464,7 +435,7 @@
           "icon": null,
           "domain": "pulumi.com",
           "hn": null,
-          "score": 0.17,
+          "score": 0.161,
           "coverage": 1
         },
         {
@@ -477,7 +448,7 @@
           "icon": null,
           "domain": "pulumi.com",
           "hn": null,
-          "score": 0.17,
+          "score": 0.161,
           "coverage": 1
         },
         {
@@ -490,7 +461,7 @@
           "icon": null,
           "domain": "blog.cloudflare.com",
           "hn": null,
-          "score": 0.305,
+          "score": 0.281,
           "coverage": 1
         }
       ]
@@ -499,109 +470,96 @@
       "name": "News & Research",
       "cards": [
         {
-          "title": "Where We Live, and Where We Don't",
-          "link": "https://wherewelive.bogachev.fr/",
-          "excerpt": "People live on 16% of the worldâs land. A 3D globe of where we live and why the rest is empty.",
-          "source": "wherewelive.bogachev.fr via Hacker News",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "excerpt": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in…",
+          "source": "The Verge",
           "date": "Dec 12",
-          "image": "https://wherewelive.bogachev.fr/og.png",
-          "icon": "https://wherewelive.bogachev.fr/apple-touch-icon.png",
-          "domain": "wherewelive.bogachev.fr",
-          "hn": "36 points · 10 comments",
-          "score": 2.676,
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "icon": null,
+          "domain": "theverge.com",
+          "hn": null,
+          "score": 3.161,
           "coverage": 1
         },
         {
-          "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-          "link": "https://github.com/dadanobel/ptolemy",
-          "excerpt": "A PowerPC-based Mac emulator for Apple Silicon processors. It supports Mac OS 9 and X without any modifications: PowerPC code is converted to ARM64 and executed on Mac cores managed by Hypervisor.f...",
-          "source": "github.com via Hacker News",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+          "source": "TechCrunch",
           "date": "Dec 12",
-          "image": "https://repository-images.githubusercontent.com/1425445320/740f7a14-ac63-4917-9e36-eeca04434f45",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "23 points · 7 comments",
-          "score": 2.365,
+          "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+          "domain": "techcrunch.com",
+          "hn": null,
+          "score": 2.558,
           "coverage": 1
         },
         {
-          "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-          "link": "https://github.com/Azzurriii/egron",
-          "excerpt": "An open source application firewall and network monitor for macOS. - Azzurriii/egron",
-          "source": "github.com via Hacker News",
+          "title": "I looked at 767 YC startups",
+          "link": "https://chrystianschutz.com/blog/yc-767-startups/",
+          "excerpt": "In four YC batches, the share of startups building something physical went from 15% to 35%. I also checked what 754 landing pages tell you about trying the product and how much it costs.",
+          "source": "chrystianschutz.com via Hacker News",
           "date": "Dec 12",
-          "image": "https://opengraph.githubassets.com/d2a9684725ad94f001797e711ee967f23a05ecd1333cb2166df7529f8fed6428/Azzurriii/egron",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "28 points · 10 comments",
-          "score": 2.383,
+          "image": "https://chrystianschutz.com/images/blog/yc-767-startups.png",
+          "icon": "https://chrystianschutz.com/favicon.svg",
+          "domain": "chrystianschutz.com",
+          "hn": "12 points · 1 comments",
+          "score": 2.079,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "What are your favorite niche books?",
-          "link": "https://news.ycombinator.com/item?id=50865757",
-          "excerpt": "51 points · 54 comments",
-          "source": "Hacker News",
+          "title": "Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks",
+          "link": "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks",
+          "excerpt": "18 points · 4 comments",
+          "source": "manufacturing.net via Hacker News",
           "date": "Dec 12",
           "image": null,
+          "icon": "https://www.manufacturing.net/favicon.ico",
+          "domain": "manufacturing.net",
+          "hn": "18 points · 4 comments",
+          "score": 2.455,
+          "coverage": 1
+        },
+        {
+          "title": "Introducing Powercore | Tesla Megapack",
+          "link": "https://www.youtube.com/watch?v=ttP8a-bwyMs",
+          "excerpt": "17 points · 4 comments",
+          "source": "youtube.com via Hacker News",
+          "date": "Dec 12",
+          "image": null,
+          "icon": "https://www.youtube.com/s/desktop/a7eea984/img/favicon_32x32.png",
+          "domain": "youtube.com",
+          "hn": "17 points · 4 comments",
+          "score": 2.335,
+          "coverage": 1
+        },
+        {
+          "title": "QEMU is wasting your time",
+          "link": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+          "excerpt": "NixOS tests are one of the best parts of nixpkgs and heavily underutilized. You can define tests based on a set of declarative NixOS configurations and use a Python shell to interact with them through QEMU as the backend. It’s like Docker Compose but good.",
+          "source": "fzakaria.com via Hacker News",
+          "date": "Dec 12",
+          "image": null,
+          "icon": "https://fzakaria.com/assets/images/avatar.ico",
+          "domain": "fzakaria.com",
+          "hn": "63 points · 16 comments",
+          "score": 2.891,
+          "coverage": 1
+        },
+        {
+          "title": "For sale: Custom space program, ready to launch",
+          "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+          "excerpt": "Countries no longer need a national space program. What does that mean for geopolitics?",
+          "source": "Ars Technica",
+          "date": "Dec 12",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-500x500.jpg",
           "icon": null,
-          "domain": "news.ycombinator.com",
-          "hn": "51 points · 54 comments",
-          "score": 2.963,
-          "coverage": 1
-        },
-        {
-          "title": "Which UK city leaves you with the most money after rent?",
-          "link": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
-          "excerpt": "Comparing salaries against rents across 15 UK cities.",
-          "source": "priceplanet.org via Hacker News",
-          "date": "Dec 12",
-          "image": "https://priceplanet.org/blog/uk-london-vauxhall-2026.jpg",
-          "icon": "https://priceplanet.org/favicon.png",
-          "domain": "priceplanet.org",
-          "hn": "53 points · 51 comments",
-          "score": 2.67,
-          "coverage": 1
-        },
-        {
-          "title": "Majority of proposed data centres in Texas do not have customers",
-          "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
-          "excerpt": "85 points · 44 comments",
-          "source": "ft.com via Hacker News",
-          "date": "Dec 12",
-          "image": null,
-          "icon": "https://www.ft.com/favicon.ico",
-          "domain": "ft.com",
-          "hn": "85 points · 44 comments",
-          "score": 2.572,
-          "coverage": 1
-        },
-        {
-          "title": "Show HN: Building a Peer to Peer \"Internet\"",
-          "link": "https://github.com/plainprince/pwb",
-          "excerpt": "PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom com...",
-          "source": "github.com via Hacker News",
-          "date": "Dec 12",
-          "image": "https://opengraph.githubassets.com/3c8d597a1466a073550a7e5e52097c56643c8a9062b66f0279c5308e5c33565c/plainprince/pwb",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "111 points · 64 comments",
-          "score": 2.58,
-          "coverage": 1
-        },
-        {
-          "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-          "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-          "excerpt": "S3 FUSE mount performance: lakeFS Mount beat Mountpoint for Amazon S3 on cold and warm reads in the MLPerf Storage benchmark. Here is how we built it.",
-          "source": "lakefs.io via Hacker News",
-          "date": "Dec 12",
-          "image": "https://i0.wp.com/lakefs.io/wp-content/uploads/2026/10/lakefs-mount_featured-image_1200x630-v1-1.png?fit=1200%2C630&quality=80&ssl=1",
-          "icon": "https://lakefs.io/favicon.ico",
-          "domain": "lakefs.io",
-          "hn": "47 points · 11 comments",
-          "score": 2.077,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.362,
           "coverage": 1
         }
       ]
