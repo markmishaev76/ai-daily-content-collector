@@ -1,25 +1,29 @@
 {
   "date": "2026-12-12",
   "lead": {
-    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-    "excerpt": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only…",
-    "source": "The Verge",
+    "title": "GPT-6.3 Astra",
+    "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial…",
+    "source": "Simon Willison",
     "date": "Dec 11",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "image_credit": null,
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100",
+    "image_credit": "The Verge",
     "section": "AI-Assisted Engineering",
     "pinned": false,
     "note": null,
     "labels": [
-      "2 sources",
+      "3 sources",
       "AI-Assisted Engineering",
-      "4h ago"
+      "under 1h ago"
     ],
     "also": [
       {
-        "name": "blog.google",
-        "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        "name": "signalandnoise.email",
+        "link": "https://www.signalandnoise.email/projects/geb-astra/"
+      },
+      {
+        "name": "theverge.com",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
       }
     ]
   },
@@ -31,7 +35,7 @@
       "link_domain": "impidev.substack.com",
       "source": "Hacker News",
       "domain": "impidev.substack.com",
-      "meta": "Hacker News · 1.9k points · 909 comments · 15h ago",
+      "meta": "Hacker News · 1.9k points · 928 comments · 17h ago",
       "also": [],
       "image": null,
       "icon": "https://impidev.substack.com/favicon.ico"
@@ -43,22 +47,10 @@
       "link_domain": "openai.com",
       "source": "Hacker News",
       "domain": "openai.com",
-      "meta": "Hacker News · 1.2k points · 690 comments · 9h ago",
+      "meta": "Hacker News · 1.3k points · 729 comments · 11h ago",
       "also": [],
       "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
       "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
-    },
-    {
-      "title": "Is your son an open source AI hacker?",
-      "thread": "https://news.ycombinator.com/item?id=50848787",
-      "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "link_domain": "trustmebrocertificateauthority.com",
-      "source": "Hacker News",
-      "domain": "trustmebrocertificateauthority.com",
-      "meta": "Hacker News · 1.1k points · 195 comments · 23h ago",
-      "also": [],
-      "image": "https://trustmebrocertificateauthority.com/doc/cs/security/is-your-son-an-open-source-ai-hacker-reginald.png",
-      "icon": "https://trustmebrocertificateauthority.com/doc/cs/security/favicon-adequacy.ico"
     },
     {
       "title": "OpenFace – A permanent archive for open-source AI models",
@@ -67,7 +59,7 @@
       "link_domain": "openface.co",
       "source": "Hacker News",
       "domain": "openface.co",
-      "meta": "Hacker News · 928 points · 180 comments · 19h ago",
+      "meta": "Hacker News · 942 points · 182 comments · 21h ago",
       "also": [],
       "image": "https://openface.co/og-card.png?v=3",
       "icon": "https://openface.co/logo.png"
@@ -79,7 +71,7 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 381 points · 282 comments · 11h ago",
+      "meta": "Hacker News · 414 points · 296 comments · 13h ago",
       "also": [],
       "image": "https://pbs.twimg.com/profile_images/2131138600959881216/TXTODMYE_400x400.jpg",
       "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png"
@@ -91,10 +83,22 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 381 points · 134 comments · 14h ago",
+      "meta": "Hacker News · 387 points · 134 comments · 16h ago",
       "also": [],
       "image": "https://pbs.twimg.com/profile_images/673095429748350976/ei5eeouV_400x400.png",
       "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png"
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "thread": "https://news.ycombinator.com/item?id=50859326",
+      "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "link_domain": "artificialanalysis.ai",
+      "source": "Hacker News",
+      "domain": "artificialanalysis.ai",
+      "meta": "Hacker News · 353 points · 151 comments · 8h ago",
+      "also": [],
+      "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
+      "icon": "https://artificialanalysis.ai/favicon.ico?favicon.168k27omhwe4f.ico"
     },
     {
       "title": "How to make real pixel art games with AI",
@@ -103,7 +107,7 @@
       "link_domain": "mopan.ai",
       "source": "Hacker News",
       "domain": "mopan.ai",
-      "meta": "Hacker News · 241 points · 165 comments · 21h ago",
+      "meta": "Hacker News · 241 points · 165 comments · 23h ago",
       "also": [],
       "image": "https://d2xgca3wj83hg6.cloudfront.net/storage/v1/object/public/user-assets/blog/f90c139076352246d70d5d21d7da9b717fe3718dcfd600fe43c00d088325b703.webp",
       "icon": "https://mopan.ai/apple-touch-icon.png"
@@ -115,22 +119,10 @@
       "link_domain": "arxiv.org",
       "source": "Hacker News",
       "domain": "arxiv.org",
-      "meta": "Hacker News · 185 points · 39 comments · 10h ago",
+      "meta": "Hacker News · 197 points · 39 comments · 12h ago",
       "also": [],
       "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
       "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png"
-    },
-    {
-      "title": "Why write engineering blog posts?",
-      "thread": "https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts",
-      "link": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
-      "link_domain": "writethatblog.substack.com",
-      "source": "Lobsters",
-      "domain": "writethatblog.substack.com",
-      "meta": "Lobsters · 23 points · 7 comments · 14h ago",
-      "also": [],
-      "image": "https://substackcdn.com/image/fetch/$s_!1vod!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0dc59e73-d283-4ca2-9fb2-8dbd8bf0c4cb_1456x1048.png",
-      "icon": "https://substackcdn.com/image/fetch/$s_!3dHU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa988cd7-0d48-4560-82f1-9056a0d84a7b%2Fapple-touch-icon-57x57.png"
     },
     {
       "title": "Ask HN: Technical books for learning AI?",
@@ -139,10 +131,22 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 148 points · 80 comments · 12h ago",
+      "meta": "Hacker News · 177 points · 87 comments · 14h ago",
       "also": [],
       "image": null,
       "icon": null
+    },
+    {
+      "title": "Why write engineering blog posts?",
+      "thread": "https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts",
+      "link": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
+      "link_domain": "writethatblog.substack.com",
+      "source": "Lobsters",
+      "domain": "writethatblog.substack.com",
+      "meta": "Lobsters · 25 points · 7 comments · 16h ago",
+      "also": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!1vod!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0dc59e73-d283-4ca2-9fb2-8dbd8bf0c4cb_1456x1048.png",
+      "icon": "https://substackcdn.com/image/fetch/$s_!3dHU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa988cd7-0d48-4560-82f1-9056a0d84a7b%2Fapple-touch-icon-57x57.png"
     }
   ],
   "always": [
@@ -165,21 +169,8 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 1.109,
+          "score": 0.987,
           "coverage": 1
-        },
-        {
-          "title": "GPT-6.3 Astra",
-          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-          "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial…",
-          "source": "Simon Willison",
-          "date": "Dec 11",
-          "image": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp",
-          "icon": null,
-          "domain": "simonwillison.net",
-          "hn": null,
-          "score": 2.557,
-          "coverage": 2
         },
         {
           "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
@@ -191,7 +182,20 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.449,
+          "score": 0.427,
+          "coverage": 1
+        },
+        {
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "link": "https://huggingface.co/blog/hf-s3ream",
+          "excerpt": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "source": "Hugging Face",
+          "date": "Dec 11",
+          "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
+          "icon": "https://huggingface.co/favicon.ico",
+          "domain": "huggingface.co",
+          "hn": null,
+          "score": 0.427,
           "coverage": 1
         }
       ],
@@ -206,20 +210,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.955,
-          "coverage": 1
-        },
-        {
-          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "link": "https://huggingface.co/blog/hf-s3ream",
-          "excerpt": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "source": "Hugging Face",
-          "date": "Dec 11",
-          "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
-          "icon": "https://huggingface.co/favicon.ico",
-          "domain": "huggingface.co",
-          "hn": null,
-          "score": 0.449,
+          "score": 0.864,
           "coverage": 1
         },
         {
@@ -232,7 +223,7 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 0.761,
+          "score": 0.701,
           "coverage": 1
         },
         {
@@ -245,7 +236,7 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 0.572,
+          "score": 0.538,
           "coverage": 1
         },
         {
@@ -258,7 +249,7 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 0.39,
+          "score": 0.374,
           "coverage": 1
         }
       ]
@@ -266,6 +257,19 @@
     {
       "name": "AI Agents & Agent Security",
       "cards": [
+        {
+          "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+          "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+          "excerpt": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+          "source": "Latent Space",
+          "date": "Dec 12",
+          "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/f990fd5a-ec74-44f2-901b-c5703160c048/image.png?t=1797049371",
+          "icon": null,
+          "domain": "latent.space",
+          "hn": null,
+          "score": 4.599,
+          "coverage": 1
+        },
         {
           "title": "[AINews] TRACE Act tracks Open Weights Downloads",
           "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
@@ -276,20 +280,7 @@
           "icon": "https://latent.space/favicon.png",
           "domain": "latent.space",
           "hn": null,
-          "score": 1.059,
-          "coverage": 1
-        },
-        {
-          "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-          "link": "https://eraofai.org/",
-          "excerpt": "An open timeline of how artificial intelligence developed since 1700 and what it changed, field by field. Every event cites its sources.",
-          "source": "eraofai.org via Hacker News",
-          "date": "Dec 12",
-          "image": "https://eraofai.org/og.png",
-          "icon": "https://eraofai.org/favicon.svg",
-          "domain": "eraofai.org",
-          "hn": "18 points · 4 comments",
-          "score": 4.461,
+          "score": 0.928,
           "coverage": 1
         },
         {
@@ -302,7 +293,26 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 0.833,
+          "score": 0.75,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "AI-Native SDLC & Software Factories",
+      "cards": [
+        {
+          "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+          "link": "https://news.ycombinator.com/item?id=50859956",
+          "excerpt": "21 points · 19 comments",
+          "source": "Hacker News",
+          "date": "Dec 11",
+          "image": null,
+          "icon": null,
+          "domain": "news.ycombinator.com",
+          "hn": "21 points · 19 comments",
+          "score": 6.495,
           "coverage": 1
         }
       ],
@@ -321,7 +331,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.374,
+          "score": 0.356,
           "coverage": 1
         }
       ],
@@ -340,7 +350,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.218,
+          "score": 0.206,
           "coverage": 1
         },
         {
@@ -353,7 +363,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.215,
+          "score": 0.203,
           "coverage": 1
         },
         {
@@ -366,7 +376,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.292,
+          "score": 0.27,
           "coverage": 1
         }
       ],
@@ -381,7 +391,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.278,
+          "score": 0.258,
           "coverage": 1
         },
         {
@@ -394,7 +404,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.276,
+          "score": 0.256,
           "coverage": 1
         },
         {
@@ -407,7 +417,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.271,
+          "score": 0.252,
           "coverage": 1
         },
         {
@@ -420,7 +430,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 1.81,
+          "score": 1.688,
           "coverage": 1
         },
         {
@@ -433,7 +443,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 1.788,
+          "score": 1.669,
           "coverage": 1
         }
       ]
@@ -451,7 +461,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 4.239,
+          "score": 3.837,
           "coverage": 1
         },
         {
@@ -464,7 +474,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 0.389,
+          "score": 0.358,
           "coverage": 1
         },
         {
@@ -477,7 +487,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 0.389,
+          "score": 0.358,
           "coverage": 1
         }
       ],
@@ -492,7 +502,7 @@
           "icon": null,
           "domain": "cncf.io",
           "hn": null,
-          "score": 0.173,
+          "score": 0.166,
           "coverage": 1
         },
         {
@@ -505,7 +515,7 @@
           "icon": "https://grafana.com/favicon.ico?67f0da79a12facce",
           "domain": "grafana.com",
           "hn": null,
-          "score": 0.304,
+          "score": 0.285,
           "coverage": 1
         },
         {
@@ -518,7 +528,7 @@
           "icon": "https://www.datadoghq.com/favicon.ico",
           "domain": "datadoghq.com",
           "hn": null,
-          "score": 0.224,
+          "score": 0.214,
           "coverage": 1
         },
         {
@@ -531,7 +541,7 @@
           "icon": null,
           "domain": "pulumi.com",
           "hn": null,
-          "score": 0.224,
+          "score": 0.214,
           "coverage": 1
         },
         {
@@ -544,7 +554,7 @@
           "icon": null,
           "domain": "pulumi.com",
           "hn": null,
-          "score": 0.224,
+          "score": 0.214,
           "coverage": 1
         }
       ]
@@ -552,6 +562,32 @@
     {
       "name": "News & Research",
       "cards": [
+        {
+          "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
+          "link": "https://blue-continuum.com/the-invention-of-immortality",
+          "excerpt": "Raymond Roussel’s 1914 novel anticipated the age of digital resurrection",
+          "source": "blue-continuum.com via Hacker News",
+          "date": "Dec 12",
+          "image": "https://blue-continuum.com/__l5e/assets-v1/6912927a-6d04-432e-a82e-90e9d47b682f/aldini-galvanism.jpg",
+          "icon": "https://blue-continuum.com/favicon-192.png",
+          "domain": "blue-continuum.com",
+          "hn": "17 points · 0 comments",
+          "score": 1.818,
+          "coverage": 1
+        },
+        {
+          "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "link": "https://eraofai.org/",
+          "excerpt": "An open timeline of how artificial intelligence developed since 1700 and what it changed, field by field. Every event cites its sources.",
+          "source": "eraofai.org via Hacker News",
+          "date": "Dec 12",
+          "image": "https://eraofai.org/og.png",
+          "icon": "https://eraofai.org/favicon.svg",
+          "domain": "eraofai.org",
+          "hn": "37 points · 14 comments",
+          "score": 2.276,
+          "coverage": 1
+        },
         {
           "title": "How Diplomats See the World",
           "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
@@ -561,10 +597,12 @@
           "image": "https://asteriskmag.com/media/pages/issues/15/how-diplomats-see-the-world/f5dab104fb-1785769907/diplomats-abi-olvera-1600x900-crop-sharpen50.png",
           "icon": "https://asteriskmag.com/assets/favicon/apple-touch-icon.png",
           "domain": "asteriskmag.com",
-          "hn": "39 points · 10 comments",
-          "score": 2.494,
+          "hn": "108 points · 27 comments",
+          "score": 2.671,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Cosmopolitan v5.0",
           "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
@@ -574,8 +612,8 @@
           "image": "https://opengraph.githubassets.com/b3017e5138184f8a9d45ea7f7abecb0b2816711b1fb98a0cc122421270415a79/jart/cosmopolitan/releases/tag/5.0.0",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "161 points · 38 comments",
-          "score": 2.857,
+          "hn": "215 points · 46 comments",
+          "score": 2.669,
           "coverage": 1
         },
         {
@@ -587,12 +625,10 @@
           "image": "https://res.cloudinary.com/dmukukwp6/image/upload/posthog_got_attacked_here_s_what_we_re_doing_about_it_0ab2baaf74.png",
           "icon": "https://posthog.com/favicon.ico",
           "domain": "posthog.com",
-          "hn": "106 points · 68 comments",
-          "score": 2.727,
+          "hn": "125 points · 73 comments",
+          "score": 2.498,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Detecting unreported random number generation in scientific papers",
           "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
@@ -602,8 +638,8 @@
           "image": "https://substackcdn.com/image/fetch/$s_!wHcX!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63d16086-0c72-4b9c-a0b3-50a18e07b538_2400x1260.png",
           "icon": "https://substackcdn.com/image/fetch/$s_!19nq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d29031b-6ca6-434e-b1b9-a35ffb93ca43%2Fapple-touch-icon-57x57.png",
           "domain": "moreisdifferent.blog",
-          "hn": "167 points · 20 comments",
-          "score": 2.598,
+          "hn": "230 points · 34 comments",
+          "score": 2.478,
           "coverage": 1
         },
         {
@@ -615,8 +651,8 @@
           "image": null,
           "icon": "https://portablemarkdown.com/favicon.ico",
           "domain": "portablemarkdown.com",
-          "hn": "256 points · 130 comments",
-          "score": 2.889,
+          "hn": "307 points · 137 comments",
+          "score": 2.663,
           "coverage": 1
         },
         {
@@ -628,34 +664,8 @@
           "image": "https://bearblog.dev/static/og-image.png",
           "icon": "https://unturnedhovel.bearblog.dev/favicon.ico",
           "domain": "unturnedhovel.bearblog.dev",
-          "hn": "115 points · 31 comments",
-          "score": 2.453,
-          "coverage": 1
-        },
-        {
-          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "excerpt": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index",
-          "source": "artificialanalysis.ai via Hacker News",
-          "date": "Dec 11",
-          "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
-          "icon": "https://artificialanalysis.ai/favicon.ico?favicon.168k27omhwe4f.ico",
-          "domain": "artificialanalysis.ai",
-          "hn": "289 points · 119 comments",
-          "score": 2.862,
-          "coverage": 1
-        },
-        {
-          "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-          "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-          "excerpt": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
-          "source": "Ars Technica",
-          "date": "Dec 11",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-500x500.jpg",
-          "icon": null,
-          "domain": "arstechnica.com",
-          "hn": null,
-          "score": 0.414,
+          "hn": "158 points · 44 comments",
+          "score": 2.34,
           "coverage": 1
         }
       ]
