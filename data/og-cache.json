@@ -1265,6 +1265,12 @@
   "icon": "https://static.ietf.org/dt/12.83.2/ietf/images/ietf-logo-nor-180.png",
   "image": null
  },
+ "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/": {
+  "description": "Over the last decade I’ve been playing with dozens of servers from multiple providers. These are the steps I’ve been perfecting to get up to speed fast and feel …",
+  "fetched": "2026-12-13",
+  "icon": "https://david.alvarezrosa.com/apple-touch-icon.png",
+  "image": "https://david.alvarezrosa.com/images/home-illustration.png"
+ },
  "https://davidbessis.substack.com/p/beyond-the-theorem-economy": {
   "description": null,
   "fetched": "2026-12-08",
@@ -2495,6 +2501,12 @@
   "icon": "https://goteleport.com/blog/static/apple.png",
   "image": "https://goteleport.com/blog/static/og-image.png"
  },
+ "https://goteleport.com/blog/verifying-program-correctness/": {
+  "description": "Learn how Teleport engineers used formal methods to model the Event Handler, write safety and liveness properties, and catch a concurrency bug with a model checker.",
+  "fetched": "2026-12-13",
+  "icon": "https://goteleport.com/blog/static/apple.png",
+  "image": "https://goteleport.com/blog/_next/static/media/verifying-program-correctness-header.de80b475.png"
+ },
  "https://gothamist.com/news/nyc-council-passes-ban-on-surveillance-pricing-that-relies-on-personal-data": {
   "description": "“It's a practice that worsens the affordability crisis,\" Speaker Julie Menin said.",
   "fetched": "2026-11-13",
@@ -2602,6 +2614,12 @@
   "fetched": "2026-12-03",
   "icon": "https://guitarist.tools/icon-180.png",
   "image": "https://guitarist.tools/screenshots/songs-dark.webp"
+ },
+ "https://hackios.appaiproxy.com/": {
+  "description": null,
+  "fetched": "2026-12-13",
+  "icon": null,
+  "image": null
  },
  "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
   "description": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.",
@@ -2927,6 +2945,12 @@
   "icon": null,
   "image": null
  },
+ "https://iforgot.apple.com/": {
+  "description": null,
+  "fetched": "2026-12-13",
+  "icon": null,
+  "image": null
+ },
  "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn": {
   "description": "Why standard IT redundancy fails on the plant floor—and the physical-layer, multicast, protocol, and chaos-testing lessons senior OT engineers use to build truly fault-tolerant industrial networks.",
   "fetched": "2026-12-11",
@@ -3022,6 +3046,12 @@
   "fetched": "2026-12-11",
   "icon": null,
   "image": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/jetgirl/sony_vaio_pcg-u1-2.webp"
+ },
+ "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html": {
+  "description": "Tracing PostgreSQL with eBPF is a powerful technique to understand the internals of the database. However, tracing production builds of PostgreSQL (i.e., the optimized and stripped binaries that distributions ship) can be challenging due to compiler optimizations and missing debug symbols. For a long time, my pg-lock-tracer tool collection needed a debug build of PostgreSQL (i.e., a build compiled without optimizations and with debug symbols) to work properly. The tools trace the locking activity of PostgreSQL in real time, for example, which locks a backend requests and is granted, and which tables it opens and closes. Without a debug build, they could not find many of the traced functions, since they are inlined or not visible in production builds. This was a huge limitation, and I started to look for ways to make it work with production builds. Since version 0.8.1, pg-lock-tracer has experimental support for tracing production builds using DWARF debug information (the same information that debuggers use).",
+  "fetched": "2026-12-13",
+  "icon": "https://jnidzwetzki.github.io/assets/favicon.ico",
+  "image": "https://jnidzwetzki.github.io/assets/img/ebpf-dwarf/header_thumbnail.png"
  },
  "https://jordi.inversethought.com/blog/25-of-my-favourite-modern-nes-games/": {
   "description": null,
@@ -4541,6 +4571,12 @@
   "icon": null,
   "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-76.png"
  },
+ "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/": {
+  "description": "I wired an old Echo Dot to Codex for voice-driven development. With Python, OpenStreetMap, Blender and Three.js, I built a 144 km² browser game of my hometown.",
+  "fetched": "2026-12-13",
+  "icon": "https://quesma.com/apple-touch-icon.png",
+  "image": "https://quesma.com/_astro/kudowa-in-play-poster.CXQd94OF.jpg"
+ },
  "https://qwen.ai/blog?id=qwen4-max": {
   "description": "Qwen offers comprehensive functionality spanning chatbot, image and video understanding, image generation, document processing, web search integration, tool utilization, and artifacts.",
   "fetched": "2026-11-16",
@@ -4834,6 +4870,12 @@
   "fetched": "2026-11-18",
   "icon": "https://sebastianraschka.com/images/favicons/favicon-32x32.png",
   "image": "https://sebastianraschka.com/images/blog/2026/llm-pretraining-without-learning-rate-decay/pretraining-without-learning-rate-decay.webp"
+ },
+ "https://sebastianraschka.com/blog/2026/open-weight-llms-mistral-llama-qwen.html": {
+  "description": "How Mistral 7B uses ideas from the US and China, and how European research on RMSNorm and DeltaNet made its way into LLaMA and Qwen3-Next.",
+  "fetched": "2026-12-13",
+  "icon": "https://sebastianraschka.com/images/favicons/favicon-32x32.png",
+  "image": "https://sebastianraschka.com/images/blog/2026/open-weight-llms-mistral-llama-qwen/us-china-europe.webp"
  },
  "https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html": {
   "description": "I compared OpenAIâs base-model loss on held-out code with the Artificial Analysis Progress Index v1 to see how benchmark gains changed after GPT-4o.",
@@ -6005,6 +6047,12 @@
   "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
   "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024"
  },
+ "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": {
+  "description": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+  "fetched": "2026-12-13",
+  "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800"
+ },
  "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer": {
   "description": "The agent reads the diff. I make the calls.",
   "fetched": "2026-12-04",
@@ -6671,6 +6719,12 @@
   "icon": "https://www.aboutamazon.com/_next/static/media/apple-touch-icon.706b1b87.png",
   "image": "https://assets.aboutamazon.com/dims4/default/ab8915d/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png"
  },
+ "https://www.adriankrebs.ch/blog/white-christmas/": {
+  "description": "It’s this time of the year again when we hear this question a lot: “Will we have a white Christmas this year?” So I looked at the historical data :)",
+  "fetched": "2026-12-13",
+  "icon": "https://www.adriankrebs.ch/favicon.svg?v=2",
+  "image": "https://www.adriankrebs.ch/_astro/white-christmas.BmtXx9jv.png"
+ },
  "https://www.aikido.dev/blog/compromised-github-accounts-push-ci-secret-stealer-to-tens-of-thousands-of-repositories": {
   "description": "A wave of compromised accounts are pushing a CI secret stealer. See if you’re affected, what it steals, and what to rotate.",
   "fetched": "2026-11-13",
@@ -7024,6 +7078,12 @@
   "fetched": "2026-12-09",
   "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/21/robot.jpg"
+ },
+ "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/": {
+  "description": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites.",
+  "fetched": "2026-12-13",
+  "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/cloudflare-belgium.jpg"
  },
  "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/": {
   "description": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems.",
@@ -7462,6 +7522,12 @@
   "fetched": "2026-11-28",
   "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/cacti.jpg"
+ },
+ "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/": {
+  "description": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code.",
+  "fetched": "2026-12-13",
+  "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/Python_Package_Pipeline.jpg"
  },
  "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/": {
   "description": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department.",
@@ -8410,6 +8476,12 @@
   "fetched": "2026-11-24",
   "icon": "https://www.kadoa.com/congress/favicon.svg",
   "image": "https://www.kadoa.com/congress/og/trump-nvidia.png"
+ },
+ "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat": {
+  "description": "Researchers at King Abdullah University of Science and Technology (KAUST) have developed a textile that keeps skin cooler than cotton in extreme heat while suppressing bacteria associated with sweat-s...",
+  "fetched": "2026-12-13",
+  "icon": null,
+  "image": "https://www.kaust.edu.sa/images/kaustlibraries/publishingimages/news/2026/cooling-textile-hero-image.tmb-th1200x600.png?Culture=en&sfvrsn=5f75bb42_1"
  },
  "https://www.kimi.ai/news/kimi-for-science-program": {
   "description": "Apply by Dec 8 for the first cohort. More cohorts will open soon.. Selected applicants will receive up to $20,000 in Kimi API credits (approx. 7B tokens), with the exact amount determined by research needs and review outcomes.",
