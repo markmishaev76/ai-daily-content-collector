@@ -1,35 +1,23 @@
 {
   "date": "2026-12-13",
   "lead": {
-    "title": "First Steps on a New Server",
-    "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-    "excerpt": "Over the last decade I’ve been playing with dozens of servers from multiple providers. These are the steps I’ve been perfecting to get up to speed fast and feel …",
-    "source": "david.alvarezrosa.com via Hacker News",
+    "title": "A Language For Nobody",
+    "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+    "excerpt": "Earlier in the year I wrote about what a language for agents. The basic premise was that there would be languages for agents and probably that they take quite a bit of Go and effect systems. Mere ten months later and there has been a Cambrian explosion of people dabbling with languages for agents.…",
+    "source": "Armin Ronacher",
     "date": "Dec 13",
-    "image": "https://david.alvarezrosa.com/images/home-illustration.png",
+    "image": "https://lucumr.pocoo.org/social/2026-12-13-a-language-for-nobody-social.png",
     "image_credit": null,
-    "section": "News & Research",
+    "section": "AI-Assisted Engineering",
     "pinned": false,
     "note": null,
     "labels": [
-      "News & Research",
-      "1h ago"
+      "AI-Assisted Engineering",
+      "19h ago"
     ],
     "also": []
   },
   "pulse": [
-    {
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "thread": "https://news.ycombinator.com/item?id=50867211",
-      "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "link_domain": "home-assistant.io",
-      "source": "Hacker News",
-      "domain": "home-assistant.io",
-      "meta": "Hacker News · 254 points · 168 comments · 22h ago",
-      "also": [],
-      "image": "https://www.home-assistant.io/images/blog/2026-12-critical-security-update-in-home-assistant-2026-12-2/art.webp",
-      "icon": "https://www.home-assistant.io/images/favicon-192x192.png"
-    },
     {
       "title": "OpenAI reportedly sees major revenue slowdown",
       "thread": "https://news.ycombinator.com/item?id=50869544",
@@ -37,7 +25,7 @@
       "link_domain": "wsj.com",
       "source": "Hacker News",
       "domain": "wsj.com",
-      "meta": "Hacker News · 196 points · 160 comments · 19h ago",
+      "meta": "Hacker News · 201 points · 161 comments · 22h ago",
       "also": [],
       "image": null,
       "icon": "https://www.wsj.com/favicon.ico"
@@ -49,7 +37,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 120 points · 83 comments · 18h ago",
+      "meta": "Hacker News · 121 points · 86 comments · 21h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/480b7a7239850ab2f97e2a54af0f468aa16402fd03da74a3b8d8564ea677baae/openai/math",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -75,7 +63,7 @@
           "icon": "https://sebastianraschka.com/images/favicons/favicon-32x32.png",
           "domain": "sebastianraschka.com",
           "hn": null,
-          "score": 1.475,
+          "score": 1.147,
           "coverage": 1
         },
         {
@@ -88,7 +76,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.641,
+          "score": 0.57,
           "coverage": 1
         },
         {
@@ -101,7 +89,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.641,
+          "score": 0.57,
           "coverage": 1
         }
       ],
@@ -111,20 +99,60 @@
       "name": "AI Agents & Agent Security",
       "cards": [
         {
+          "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+          "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+          "excerpt": "Xusheng Li broke HDCP 2.x copy protection with 12 private keys left in public firmware for 303 monitors, including Samsung and LG.",
+          "source": "tomshardware.com via Hacker News",
+          "date": "Dec 13",
+          "image": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg",
+          "icon": "https://vanilla.futurecdn.net/tomshardware/1847651/apple-touch-icon.png",
+          "domain": "tomshardware.com",
+          "hn": "11 points · 2 comments",
+          "score": 8.037,
+          "coverage": 2
+        },
+        {
+          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "link": "https://www.air.security/blog-posts/ai-hulud",
+          "excerpt": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them…",
+          "source": "air.security via Hacker News",
+          "date": "Dec 13",
+          "image": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b1c6095f058bdc426ffef60_2026-12-11_1609_cage-against-machine-open-door_A-v1%20(1)_compressed.png",
+          "icon": "https://cdn.prod.website-files.com/6a1557357aace3d4dbe73ca3/6a54bb9174bcd438498dafd4_favicon-32x32.png",
+          "domain": "air.security",
+          "hn": "42 points · 15 comments",
+          "score": 12.685,
+          "coverage": 1
+        },
+        {
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "excerpt": "We estimate that LLMs generated an indexed public web’s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains the methodology.",
+          "source": "sid.ai via Hacker News",
+          "date": "Dec 13",
+          "image": "https://www.sid.ai/share.png",
+          "icon": "https://www.sid.ai/apple-touch-icon.png",
+          "domain": "sid.ai",
+          "hn": "23 points · 9 comments",
+          "score": 5.717,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
           "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
           "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-          "excerpt": "17 points · 0 comments",
+          "excerpt": "18 points · 0 comments",
           "source": "mlq.ai via Hacker News",
           "date": "Dec 12",
           "image": null,
           "icon": "https://mlq.ai/favicon.ico",
           "domain": "mlq.ai",
-          "hn": "17 points · 0 comments",
-          "score": 9.351,
+          "hn": "18 points · 0 comments",
+          "score": 8.037,
           "coverage": 2
         }
-      ],
-      "more": []
+      ]
     },
     {
       "name": "AI-Native SDLC & Software Factories",
@@ -139,7 +167,26 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.888,
+          "score": 0.706,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Leadership",
+      "cards": [
+        {
+          "title": "A Roll of Craps",
+          "link": "https://randsinrepose.com/archives/a-role-of-craps/",
+          "excerpt": "The current browser situation. For years, I’d attempted to use Safari, but became increasingly frustrated with performance over time. Safari… got slower. I’d return to Chrome, which was usually spunky, even though Google is an ad company — so you never knew how their policy was contorted to…",
+          "source": "Rands in Repose",
+          "date": "Dec 13",
+          "image": null,
+          "icon": "https://randsinrepose.com/nitropack_static/pYcrXSmzMTYaBCajyDlByLkiWOiRWpVF/assets/images/optimized/rev-647d227/randsinrepose.com/wp-content/uploads/2025/08/cropped-rands-favicon-1-180x180.png",
+          "domain": "randsinrepose.com",
+          "hn": null,
+          "score": 1.03,
           "coverage": 1
         }
       ],
@@ -158,7 +205,7 @@
           "icon": "https://goteleport.com/blog/static/apple.png",
           "domain": "goteleport.com",
           "hn": null,
-          "score": 0.428,
+          "score": 0.381,
           "coverage": 1
         }
       ],
@@ -177,7 +224,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.413,
+          "score": 0.356,
           "coverage": 1
         },
         {
@@ -190,7 +237,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 0.716,
+          "score": 0.561,
           "coverage": 1
         },
         {
@@ -203,7 +250,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 1.844,
+          "score": 1.674,
           "coverage": 1
         }
       ],
@@ -218,7 +265,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 0.238,
+          "score": 0.218,
           "coverage": 1
         },
         {
@@ -231,46 +278,46 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 1.13,
+          "score": 1.064,
           "coverage": 1
         },
         {
-          "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-          "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-          "excerpt": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-          "source": "BleepingComputer",
+          "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+          "link": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+          "excerpt": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
+          "source": "The Register",
           "date": "Dec 11",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/logitech-harmony.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 0.159,
-          "coverage": 1
-        },
-        {
-          "title": "Czech government shuts down IT systems to contain cyberattack",
-          "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-          "excerpt": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 11",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/czech.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 0.156,
-          "coverage": 1
-        },
-        {
-          "title": "Unpatched critical orjson Python library flaws allow code execution",
-          "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-          "excerpt": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 11",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/Python_Package_Pipeline.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
+          "image": "https://image.theregister.com/?imageId=5316242&width=800",
+          "icon": null,
+          "domain": "theregister.com",
           "hn": null,
           "score": 0.155,
+          "coverage": 1
+        },
+        {
+          "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+          "link": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+          "excerpt": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
+          "source": "The Register",
+          "date": "Dec 11",
+          "image": "https://image.theregister.com/?imageId=5314340&width=800",
+          "icon": null,
+          "domain": "theregister.com",
+          "hn": null,
+          "score": 1.05,
+          "coverage": 1
+        },
+        {
+          "title": "Pwned as intended: weaponizing documentation at scale",
+          "link": "https://portswigger.net/research/pwned-as-intended",
+          "excerpt": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-",
+          "source": "PortSwigger Research",
+          "date": "Dec 12",
+          "image": "https://portswigger.net/cms/images/98/15/dd78-twittercard-pwned_as_intended_x.png",
+          "icon": null,
+          "domain": "portswigger.net",
+          "hn": null,
+          "score": 0.234,
           "coverage": 1
         }
       ]
@@ -288,7 +335,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.748,
+          "score": 0.58,
           "coverage": 1
         },
         {
@@ -301,7 +348,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.419,
+          "score": 0.36,
           "coverage": 1
         },
         {
@@ -314,7 +361,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.212,
+          "score": 0.196,
           "coverage": 1
         }
       ],
@@ -329,7 +376,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.204,
+          "score": 0.189,
           "coverage": 1
         },
         {
@@ -342,46 +389,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.167,
-          "coverage": 1
-        },
-        {
-          "title": "Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload",
-          "link": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated into its shared queue library, it reduces pressure on unhealthy dependencies without an external coordinator. During a 32.5-hour sustained overload, workers completed 63.3 million…",
-          "source": "InfoQ",
-          "date": "Dec 11",
-          "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
-          "icon": null,
-          "domain": "infoq.com",
-          "hn": null,
-          "score": 0.151,
-          "coverage": 1
-        },
-        {
-          "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
-          "link": "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces Quarkus Data, experimental HTTP/3 support, and an Observability dashboard in the Dev UI. By Diogo…",
-          "source": "InfoQ",
-          "date": "Dec 11",
-          "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
-          "icon": null,
-          "domain": "infoq.com",
-          "hn": null,
-          "score": 1.052,
-          "coverage": 1
-        },
-        {
-          "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
-          "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
-          "excerpt": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference ProtocolBy Rajat Shah, Fan Yang, Daneo ZhangHistorically, running a model at Netflix looked like a function call. The inference step, which executes the trained model, ran in the same JVM…",
-          "source": "Netflix TechBlog - Medium",
-          "date": "Dec 11",
-          "image": "https://cdn-images-1.medium.com/max/1024/1*XiCUhwch_csf7qKEmb0XOA.png",
-          "icon": null,
-          "domain": "netflixtechblog.com",
-          "hn": null,
-          "score": 0.153,
+          "score": 0.157,
           "coverage": 1
         }
       ]
@@ -399,7 +407,74 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 3.383,
+          "score": 2.623,
+          "coverage": 1
+        },
+        {
+          "title": "Google Fi adds Verizon as a second 5G network",
+          "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+          "excerpt": "Google Fi Wireless is launching a new super network, combining two 5G networks with millions of Wi-Fi networks in one phone plan.",
+          "source": "blog.google via Hacker News",
+          "date": "Dec 13",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Super_Network_SocialShare.width-1300.png",
+          "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024",
+          "domain": "blog.google",
+          "hn": "12 points · 2 comments",
+          "score": 2.208,
+          "coverage": 1
+        },
+        {
+          "title": "First Steps on a New Server",
+          "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+          "excerpt": "Over the last decade I’ve been playing with dozens of servers from multiple providers. These are the steps I’ve been perfecting to get up to speed fast and feel …",
+          "source": "david.alvarezrosa.com via Hacker News",
+          "date": "Dec 13",
+          "image": "https://david.alvarezrosa.com/images/home-illustration.png",
+          "icon": "https://david.alvarezrosa.com/apple-touch-icon.png",
+          "domain": "david.alvarezrosa.com",
+          "hn": "230 points · 122 comments",
+          "score": 3.108,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "'The era of NDAs is over': Tech companies retrench under pressure",
+          "link": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
+          "excerpt": "55 points · 22 comments",
+          "source": "politico.com via Hacker News",
+          "date": "Dec 13",
+          "image": null,
+          "icon": "https://www.politico.com/favicon.ico",
+          "domain": "politico.com",
+          "hn": "55 points · 22 comments",
+          "score": 2.839,
+          "coverage": 1
+        },
+        {
+          "title": "Rust Needs to Decentralize",
+          "link": "https://jyn.dev/rust-needs-to-decentralize/",
+          "excerpt": "we can't stop the world from changing, but we can influence how it changes",
+          "source": "jyn.dev via Hacker News",
+          "date": "Dec 13",
+          "image": null,
+          "icon": "https://jyn.dev/favicon.jpg",
+          "domain": "jyn.dev",
+          "hn": "44 points · 10 comments",
+          "score": 2.423,
+          "coverage": 1
+        },
+        {
+          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+          "excerpt": "Your BitTorrent swiss army knife for AI model P2P sharing - pirateface/pirateface_cli",
+          "source": "github.com via Hacker News",
+          "date": "Dec 13",
+          "image": "https://repository-images.githubusercontent.com/1414466549/6daf9d2a-46c7-48f3-9348-f645a75b48cf",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "140 points · 28 comments",
+          "score": 2.758,
           "coverage": 1
         },
         {
@@ -411,75 +486,21 @@
           "image": "https://quesma.com/_astro/kudowa-in-play-poster.CXQd94OF.jpg",
           "icon": "https://quesma.com/apple-touch-icon.png",
           "domain": "quesma.com",
-          "hn": "52 points · 24 comments",
-          "score": 2.96,
+          "hn": "214 points · 103 comments",
+          "score": 3.019,
           "coverage": 1
         },
         {
-          "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-          "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-          "excerpt": "Researchers at King Abdullah University of Science and Technology (KAUST) have developed a textile that keeps skin cooler than cotton in extreme heat while suppressing bacteria associated with sweat-s...",
-          "source": "kaust.edu.sa via Hacker News",
-          "date": "Dec 13",
-          "image": "https://www.kaust.edu.sa/images/kaustlibraries/publishingimages/news/2026/cooling-textile-hero-image.tmb-th1200x600.png?Culture=en&sfvrsn=5f75bb42_1",
-          "icon": "https://www.kaust.edu.sa/favicon.ico",
-          "domain": "kaust.edu.sa",
-          "hn": "86 points · 49 comments",
-          "score": 2.745,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
-          "link": "https://hackios.appaiproxy.com/",
-          "excerpt": "13 points · 4 comments",
-          "source": "hackios.appaiproxy.com via Hacker News",
+          "title": "Ask HN: Best Podcasts of 2026?",
+          "link": "https://news.ycombinator.com/item?id=50876124",
+          "excerpt": "61 points · 94 comments",
+          "source": "Hacker News",
           "date": "Dec 13",
           "image": null,
-          "icon": "https://hackios.appaiproxy.com/favicon.ico",
-          "domain": "hackios.appaiproxy.com",
-          "hn": "13 points · 4 comments",
-          "score": 2.135,
-          "coverage": 1
-        },
-        {
-          "title": "Apple's password reset is offline with error 503",
-          "link": "https://iforgot.apple.com/",
-          "excerpt": "120 points · 44 comments",
-          "source": "iforgot.apple.com via Hacker News",
-          "date": "Dec 13",
-          "image": null,
-          "icon": "https://iforgot.apple.com/favicon.ico",
-          "domain": "iforgot.apple.com",
-          "hn": "120 points · 44 comments",
-          "score": 3.043,
-          "coverage": 1
-        },
-        {
-          "title": "Disappearing White Christmas",
-          "link": "https://www.adriankrebs.ch/blog/white-christmas/",
-          "excerpt": "It’s this time of the year again when we hear this question a lot: “Will we have a white Christmas this year?” So I looked at the historical data :)",
-          "source": "adriankrebs.ch via Hacker News",
-          "date": "Dec 13",
-          "image": "https://www.adriankrebs.ch/_astro/white-christmas.BmtXx9jv.png",
-          "icon": "https://www.adriankrebs.ch/favicon.svg?v=2",
-          "domain": "adriankrebs.ch",
-          "hn": "188 points · 100 comments",
-          "score": 2.939,
-          "coverage": 1
-        },
-        {
-          "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-          "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-          "excerpt": "Tracing PostgreSQL with eBPF is a powerful technique to understand the internals of the database. However, tracing production builds of PostgreSQL (i.e., the optimized and stripped binaries that distributions ship) can be challenging due to compiler optimizations and missing debug symbols. For a…",
-          "source": "jnidzwetzki.github.io via Hacker News",
-          "date": "Dec 13",
-          "image": "https://jnidzwetzki.github.io/assets/img/ebpf-dwarf/header_thumbnail.png",
-          "icon": "https://jnidzwetzki.github.io/assets/favicon.ico",
-          "domain": "jnidzwetzki.github.io",
-          "hn": "40 points · 0 comments",
-          "score": 1.87,
+          "icon": null,
+          "domain": "news.ycombinator.com",
+          "hn": "61 points · 94 comments",
+          "score": 2.56,
           "coverage": 1
         }
       ]
