@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-13",
+  "lead": {
+    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "link": "https://math.mit.edu/~drew/erh/",
+    "excerpt": "",
+    "source": "math.mit.edu via Hacker News",
+    "date": "Dec 12",
+    "image": null,
+    "image_credit": null,
+    "section": "News & Research",
+    "pinned": false,
+    "note": null,
+    "labels": [
+      "News & Research",
+      "3h ago"
+    ],
+    "also": []
+  },
+  "pulse": [
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "thread": "https://news.ycombinator.com/item?id=50863065",
+      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "link_domain": "danshapiro.com",
+      "source": "Hacker News",
+      "domain": "danshapiro.com",
+      "meta": "Hacker News · 705 points · 200 comments · 19h ago",
+      "also": [],
+      "image": "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png",
+      "icon": "https://www.danshapiro.com/blog/apple-touch-icon.png?v=fe20ebfa3176"
+    },
+    {
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "thread": "https://news.ycombinator.com/item?id=50867211",
+      "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "link_domain": "home-assistant.io",
+      "source": "Hacker News",
+      "domain": "home-assistant.io",
+      "meta": "Hacker News · 165 points · 133 comments · 9h ago",
+      "also": [],
+      "image": "https://www.home-assistant.io/images/blog/2026-12-critical-security-update-in-home-assistant-2026-12-2/art.webp",
+      "icon": "https://www.home-assistant.io/images/favicon-192x192.png"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "thread": "https://news.ycombinator.com/item?id=50869544",
+      "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "link_domain": "wsj.com",
+      "source": "Hacker News",
+      "domain": "wsj.com",
+      "meta": "Hacker News · 135 points · 115 comments · 5h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://www.wsj.com/favicon.ico"
+    },
+    {
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "thread": "https://news.ycombinator.com/item?id=50869920",
+      "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "link_domain": "github.com",
+      "source": "Hacker News",
+      "domain": "github.com",
+      "meta": "Hacker News · 110 points · 68 comments · 4h ago",
+      "also": [],
+      "image": "https://opengraph.githubassets.com/480b7a7239850ab2f97e2a54af0f468aa16402fd03da74a3b8d8564ea677baae/openai/math",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
+    }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
+  ],
+  "sections": [
+    {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+          "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+          "excerpt": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike…",
+          "source": "Simon Willison",
+          "date": "Dec 12",
+          "image": "https://img.youtube.com/vi/f6HoRQdFVXw/maxresdefault.jpg",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.269,
+          "coverage": 1
+        },
+        {
+          "title": "datasette-auth-atproto 0.1",
+          "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+          "excerpt": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of…",
+          "source": "Simon Willison",
+          "date": "Dec 12",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.269,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "AI Agents & Agent Security",
+      "cards": [
+        {
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "excerpt": "12 points · 0 comments",
+          "source": "mlq.ai via Hacker News",
+          "date": "Dec 12",
+          "image": null,
+          "icon": "https://mlq.ai/favicon.ico",
+          "domain": "mlq.ai",
+          "hn": "12 points · 0 comments",
+          "score": 8.111,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Secrets & NHI",
+      "cards": [
+        {
+          "title": "Internal Is Not Private: Why Language Can't Replace Proper Tooling",
+          "link": "https://www.gingerbill.org/article/2026/12/12/internal-is-not-private/",
+          "excerpt": "Why people keep asking a language to do what should be done by its tooling",
+          "source": "gingerbill.org via Hacker News",
+          "date": "Dec 12",
+          "image": "https://www.gingerbill.org/images/internal-is-not-private.jpg",
+          "icon": "https://www.gingerbill.org/apple-touch-icon.png",
+          "domain": "gingerbill.org",
+          "hn": "11 points · 0 comments",
+          "score": 2.307,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+          "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+          "excerpt": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS).",
+          "source": "SecurityWeek",
+          "date": "Dec 11",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/09/switch-router.webp",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 1.226,
+          "coverage": 1
+        },
+        {
+          "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+          "link": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+          "excerpt": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers.",
+          "source": "SecurityWeek",
+          "date": "Dec 11",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/03/kubernetes-cloud.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.171,
+          "coverage": 1
+        },
+        {
+          "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+          "link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+          "excerpt": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties.",
+          "source": "SecurityWeek",
+          "date": "Dec 11",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/06/vulnerability-software-bug.webp",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.169,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "EVE Online data breach exposes players' real-world identities",
+          "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+          "excerpt": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 12",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/12/eve-online.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 3.111,
+          "coverage": 1
+        },
+        {
+          "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+          "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+          "excerpt": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 12",
+          "image": "https://www.bleepstatic.com/content/posts/2026/12/09/mobile-app-attack.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 0.376,
+          "coverage": 1
+        },
+        {
+          "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+          "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+          "excerpt": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 11",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/ryanair-header.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 1.506,
+          "coverage": 1
+        },
+        {
+          "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+          "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+          "excerpt": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 11",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/logitech-harmony.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 0.211,
+          "coverage": 1
+        },
+        {
+          "title": "Czech government shuts down IT systems to contain cyberattack",
+          "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+          "excerpt": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 11",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/czech.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 0.206,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Platform, Cloud & Reliability",
+      "cards": [
+        {
+          "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+          "link": "https://blog.cloudflare.com/open-sourcing-infire/",
+          "excerpt": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+          "source": "Cloudflare Blog",
+          "date": "Dec 11",
+          "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2HBFR9G2HWTERVFCYB2D.png",
+          "icon": null,
+          "domain": "blog.cloudflare.com",
+          "hn": null,
+          "score": 0.234,
+          "coverage": 1
+        },
+        {
+          "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+          "link": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The feature lets platform teams proxy trusted GitHub repositories. By Claudio Masolo",
+          "source": "InfoQ",
+          "date": "Dec 12",
+          "image": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.315,
+          "coverage": 1
+        },
+        {
+          "title": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
+          "link": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "AWS has made Elastic Load Balancing for Envoy generally available, a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instances in the customer's VPC. Teams keep their Envoy configuration, extensions, and xDS control planes, while AWS handles scaling, patching, and…",
+          "source": "InfoQ",
+          "date": "Dec 12",
+          "image": "https://res.infoq.com/news/2026/12/elb-envoy-generally-available/en/headerimage/generatedHeaderImage-1796126631654.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.298,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
+          "link": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review. Most objections were centered on Contracts, which former C++ ISO committee chair Herb Sutter describes as \"the most controversial…",
+          "source": "InfoQ",
+          "date": "Dec 11",
+          "image": "https://res.infoq.com/news/2026/12/cpp-26-contracts-objections/en/headerimage/cpp-26-feature-complete-1797025941583.jpeg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.224,
+          "coverage": 1
+        },
+        {
+          "title": "Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload",
+          "link": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated into its shared queue library, it reduces pressure on unhealthy dependencies without an external coordinator. During a 32.5-hour sustained overload, workers completed 63.3 million…",
+          "source": "InfoQ",
+          "date": "Dec 11",
+          "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.197,
+          "coverage": 1
+        },
+        {
+          "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+          "link": "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces Quarkus Data, experimental HTTP/3 support, and an Observability dashboard in the Dev UI. By Diogo…",
+          "source": "InfoQ",
+          "date": "Dec 11",
+          "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 1.371,
+          "coverage": 1
+        },
+        {
+          "title": "Presentation: Not Just I/O: Using Async/Await for Computational Scheduling",
+          "link": "https://www.infoq.com/presentations/async-rust-polars/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Orson Peters shares how Polars challenges standard systems dogma by applying async/await to compute-heavy workloads. He discusses isolating CPU and I/O into two distinct executors, implementing custom user-space scheduling primitives, and leveraging morsel-driven parallelism with LIFO task queues…",
+          "source": "InfoQ",
+          "date": "Dec 11",
+          "image": "https://res.infoq.com/presentations/async-rust-polars/en/mediumimage/OrsonPeters-medium-1794402687707.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.176,
+          "coverage": 1
+        },
+        {
+          "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+          "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+          "excerpt": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference ProtocolBy Rajat Shah, Fan Yang, Daneo ZhangHistorically, running a model at Netflix looked like a function call. The inference step, which executes the trained model, ran in the same JVM…",
+          "source": "Netflix TechBlog - Medium",
+          "date": "Dec 11",
+          "image": "https://cdn-images-1.medium.com/max/1024/1*XiCUhwch_csf7qKEmb0XOA.png",
+          "icon": null,
+          "domain": "netflixtechblog.com",
+          "hn": null,
+          "score": 0.2,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "News & Research",
+      "cards": [
+        {
+          "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+          "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+          "excerpt": "Seagate has already committed the HDD capacity it expects to produce over the next four quarters, but it continues to offer additional production at higher prices to gauge customer demands.",
+          "source": "tomshardware.com via Hacker News",
+          "date": "Dec 13",
+          "image": "https://cdn.mos.cms.futurecdn.net/4eDU5cTdxeCZ2AdfeYdEyj-2560-80.jpg",
+          "icon": "https://vanilla.futurecdn.net/tomshardware/1847651/apple-touch-icon.png",
+          "domain": "tomshardware.com",
+          "hn": "19 points · 6 comments",
+          "score": 2.468,
+          "coverage": 1
+        },
+        {
+          "title": "Installing PWA just became way easier",
+          "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+          "excerpt": "The web is a great platform for building, discovering, and using applications. That's why we've been working with the Chromium open-source community to make web app installation simpler and more flexible. We're excited to announce a new feature, ava",
+          "source": "blogs.windows.com via Hacker News",
+          "date": "Dec 13",
+          "image": "https://winblogs.thesourcemediaassets.com/sites/33/2020/09/Edge-Hero-scaled.jpg",
+          "icon": "https://winblogs.thesourcemediaassets.com/sites/33/2021/06/cropped-browser-icon-logo-180x180.jpg",
+          "domain": "blogs.windows.com",
+          "hn": "47 points · 6 comments",
+          "score": 2.76,
+          "coverage": 1
+        },
+        {
+          "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+          "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+          "excerpt": "Contribute to openai/math development by creating an account on GitHub.",
+          "source": "github.com via Hacker News",
+          "date": "Dec 12",
+          "image": "https://opengraph.githubassets.com/5eaa81bba8535da3f8a045acce7924e2ced88b4c1ada47b995c92457ffa81814/openai/math",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "37 points · 10 comments",
+          "score": 2.362,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "BMDS – Bare Metal Do Stuff",
+          "link": "https://github.com/jthwho/bmds",
+          "excerpt": "BMDS (Bare Metal Do Stuff): a small DOS-like operating system for the ESP32-P4, on the Olimex ESP32-P4-PC - jthwho/bmds",
+          "source": "github.com via Hacker News",
+          "date": "Dec 12",
+          "image": "https://repository-images.githubusercontent.com/1442447669/010028b1-5f2f-4967-8586-86163253af90",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "37 points · 10 comments",
+          "score": 2.34,
+          "coverage": 1
+        },
+        {
+          "title": "The Making of a Market Maker (2025)",
+          "link": "https://colossus.com/article/thomas-peterffy-market-maker/",
+          "excerpt": "How Thomas Peterffy built the machines that killed the trading floor and made Interactive Brokers into a $100 billion business",
+          "source": "colossus.com via Hacker News",
+          "date": "Dec 12",
+          "image": "https://colossus.com/wp-content/uploads/2025/09/Peterffy-preview-card.jpg",
+          "icon": "https://colossus.com/wp-content/themes/colossus/assets/images/icons/apple-touch-icon.png",
+          "domain": "colossus.com",
+          "hn": "26 points · 3 comments",
+          "score": 1.94,
+          "coverage": 1
+        },
+        {
+          "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+          "link": "https://github.com/Pauli1Go/a12z-linux",
+          "excerpt": "Linux (Debian 13, GNOME) on the iPad Pro 2020 (A12Z): patch stacks, build, install and boot scripts, documentation - Pauli1Go/a12z-linux",
+          "source": "github.com via Hacker News",
+          "date": "Dec 12",
+          "image": "https://opengraph.githubassets.com/aaa906a858bdbe9e817c52e24aa03ad36669146b3ea506f7466d5b0bc305dbb7/Pauli1Go/a12z-linux",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "45 points · 1 comments",
+          "score": 2.099,
+          "coverage": 1
+        },
+        {
+          "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+          "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+          "excerpt": "95,000 pages: A transcription odyssey.",
+          "source": "Ars Technica",
+          "date": "Dec 12",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120926a-lg-500x500.jpg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.266,
+          "coverage": 1
+        }
+      ]
+    }
+  ]
+}
