@@ -1,48 +1,29 @@
 {
   "date": "2026-12-13",
   "lead": {
-    "title": "A Language For Nobody",
-    "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-    "excerpt": "Earlier in the year I wrote about what a language for agents. The basic premise was that there would be languages for agents and probably that they take quite a bit of Go and effect systems. Mere ten months later and there has been a Cambrian explosion of people dabbling with languages for agents.…",
-    "source": "Armin Ronacher",
+    "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+    "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+    "excerpt": "Xusheng Li broke HDCP 2.x copy protection with 12 private keys left in public firmware for 303 monitors, including Samsung and LG.",
+    "source": "tomshardware.com via Hacker News",
     "date": "Dec 13",
-    "image": "https://lucumr.pocoo.org/social/2026-12-13-a-language-for-nobody-social.png",
+    "image": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg",
     "image_credit": null,
-    "section": "AI-Assisted Engineering",
+    "section": "AI Agents & Agent Security",
     "pinned": false,
     "note": null,
     "labels": [
-      "AI-Assisted Engineering",
-      "19h ago"
+      "2 sources",
+      "AI Agents & Agent Security",
+      "15h ago"
     ],
-    "also": []
+    "also": [
+      {
+        "name": "mlq.ai",
+        "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+      }
+    ]
   },
-  "pulse": [
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "thread": "https://news.ycombinator.com/item?id=50869544",
-      "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "link_domain": "wsj.com",
-      "source": "Hacker News",
-      "domain": "wsj.com",
-      "meta": "Hacker News · 201 points · 161 comments · 22h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://www.wsj.com/favicon.ico"
-    },
-    {
-      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-      "thread": "https://news.ycombinator.com/item?id=50869920",
-      "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-      "link_domain": "github.com",
-      "source": "Hacker News",
-      "domain": "github.com",
-      "meta": "Hacker News · 121 points · 86 comments · 21h ago",
-      "also": [],
-      "image": "https://opengraph.githubassets.com/480b7a7239850ab2f97e2a54af0f468aa16402fd03da74a3b8d8564ea677baae/openai/math",
-      "icon": "https://github.githubassets.com/favicons/favicon.svg"
-    }
-  ],
+  "pulse": [],
   "always": [
     "AI-Assisted Engineering",
     "AI Agents & Agent Security",
@@ -54,6 +35,32 @@
       "name": "AI-Assisted Engineering",
       "cards": [
         {
+          "title": "A Language For Nobody",
+          "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+          "excerpt": "Earlier in the year I wrote about what a language for agents. The basic premise was that there would be languages for agents and probably that they take quite a bit of Go and effect systems. Mere ten months later and there has been a Cambrian explosion of people dabbling with languages for agents.…",
+          "source": "Armin Ronacher",
+          "date": "Dec 13",
+          "image": "https://lucumr.pocoo.org/social/2026-12-13-a-language-for-nobody-social.png",
+          "icon": "https://lucumr.pocoo.org/static/avatar-small.jpg",
+          "domain": "lucumr.pocoo.org",
+          "hn": null,
+          "score": 6.963,
+          "coverage": 1
+        },
+        {
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results.…",
+          "source": "Simon Willison",
+          "date": "Dec 13",
+          "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+          "icon": null,
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 5.894,
+          "coverage": 1
+        },
+        {
           "title": "Where Does Europe Fit Into the Open-Weight LLM Timeline?",
           "link": "https://sebastianraschka.com/blog/2026/open-weight-llms-mistral-llama-qwen.html",
           "excerpt": "How Mistral 7B uses ideas from the US and China, and how European research on RMSNorm and DeltaNet made its way into LLaMA and Qwen3-Next.",
@@ -63,9 +70,11 @@
           "icon": "https://sebastianraschka.com/images/favicons/favicon-32x32.png",
           "domain": "sebastianraschka.com",
           "hn": null,
-          "score": 1.147,
+          "score": 0.937,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
           "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
@@ -76,7 +85,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.57,
+          "score": 0.513,
           "coverage": 1
         },
         {
@@ -89,70 +98,29 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.57,
+          "score": 0.513,
           "coverage": 1
         }
-      ],
-      "more": []
+      ]
     },
     {
       "name": "AI Agents & Agent Security",
       "cards": [
         {
-          "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
-          "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
-          "excerpt": "Xusheng Li broke HDCP 2.x copy protection with 12 private keys left in public firmware for 303 monitors, including Samsung and LG.",
-          "source": "tomshardware.com via Hacker News",
-          "date": "Dec 13",
-          "image": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg",
-          "icon": "https://vanilla.futurecdn.net/tomshardware/1847651/apple-touch-icon.png",
-          "domain": "tomshardware.com",
-          "hn": "11 points · 2 comments",
-          "score": 8.037,
-          "coverage": 2
-        },
-        {
-          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-          "link": "https://www.air.security/blog-posts/ai-hulud",
-          "excerpt": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them…",
-          "source": "air.security via Hacker News",
-          "date": "Dec 13",
-          "image": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b1c6095f058bdc426ffef60_2026-12-11_1609_cage-against-machine-open-door_A-v1%20(1)_compressed.png",
-          "icon": "https://cdn.prod.website-files.com/6a1557357aace3d4dbe73ca3/6a54bb9174bcd438498dafd4_favicon-32x32.png",
-          "domain": "air.security",
-          "hn": "42 points · 15 comments",
-          "score": 12.685,
-          "coverage": 1
-        },
-        {
-          "title": "AI is writing the equivalent of the public internet every 15 days",
-          "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-          "excerpt": "We estimate that LLMs generated an indexed public web’s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains the methodology.",
-          "source": "sid.ai via Hacker News",
-          "date": "Dec 13",
-          "image": "https://www.sid.ai/share.png",
-          "icon": "https://www.sid.ai/apple-touch-icon.png",
-          "domain": "sid.ai",
-          "hn": "23 points · 9 comments",
-          "score": 5.717,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
           "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
           "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-          "excerpt": "18 points · 0 comments",
+          "excerpt": "293 points · 79 comments",
           "source": "mlq.ai via Hacker News",
           "date": "Dec 12",
           "image": null,
           "icon": "https://mlq.ai/favicon.ico",
           "domain": "mlq.ai",
-          "hn": "18 points · 0 comments",
-          "score": 8.037,
+          "hn": "293 points · 79 comments",
+          "score": 8.803,
           "coverage": 2
         }
-      ]
+      ],
+      "more": []
     },
     {
       "name": "AI-Native SDLC & Software Factories",
@@ -167,7 +135,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.706,
+          "score": 0.585,
           "coverage": 1
         }
       ],
@@ -186,7 +154,7 @@
           "icon": "https://randsinrepose.com/nitropack_static/pYcrXSmzMTYaBCajyDlByLkiWOiRWpVF/assets/images/optimized/rev-647d227/randsinrepose.com/wp-content/uploads/2025/08/cropped-rands-favicon-1-180x180.png",
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 1.03,
+          "score": 0.829,
           "coverage": 1
         }
       ],
@@ -205,7 +173,7 @@
           "icon": "https://goteleport.com/blog/static/apple.png",
           "domain": "goteleport.com",
           "hn": null,
-          "score": 0.381,
+          "score": 0.343,
           "coverage": 1
         }
       ],
@@ -224,7 +192,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.356,
+          "score": 0.313,
           "coverage": 1
         },
         {
@@ -237,7 +205,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 0.561,
+          "score": 0.46,
           "coverage": 1
         },
         {
@@ -250,7 +218,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 1.674,
+          "score": 1.53,
           "coverage": 1
         }
       ],
@@ -265,46 +233,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 0.218,
-          "coverage": 1
-        },
-        {
-          "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-          "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-          "excerpt": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 11",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/ryanair-header.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 1.064,
-          "coverage": 1
-        },
-        {
-          "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-          "link": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-          "excerpt": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
-          "source": "The Register",
-          "date": "Dec 11",
-          "image": "https://image.theregister.com/?imageId=5316242&width=800",
-          "icon": null,
-          "domain": "theregister.com",
-          "hn": null,
-          "score": 0.155,
-          "coverage": 1
-        },
-        {
-          "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
-          "link": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
-          "excerpt": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
-          "source": "The Register",
-          "date": "Dec 11",
-          "image": "https://image.theregister.com/?imageId=5314340&width=800",
-          "icon": null,
-          "domain": "theregister.com",
-          "hn": null,
-          "score": 1.05,
+          "score": 0.201,
           "coverage": 1
         },
         {
@@ -317,7 +246,7 @@
           "icon": null,
           "domain": "portswigger.net",
           "hn": null,
-          "score": 0.234,
+          "score": 0.214,
           "coverage": 1
         }
       ]
@@ -335,7 +264,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.58,
+          "score": 0.473,
           "coverage": 1
         },
         {
@@ -348,7 +277,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.36,
+          "score": 0.316,
           "coverage": 1
         },
         {
@@ -361,7 +290,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.196,
+          "score": 0.182,
           "coverage": 1
         }
       ],
@@ -376,20 +305,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.189,
-          "coverage": 1
-        },
-        {
-          "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
-          "link": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review. Most objections were centered on Contracts, which former C++ ISO committee chair Herb Sutter describes as \"the most controversial…",
-          "source": "InfoQ",
-          "date": "Dec 11",
-          "image": "https://res.infoq.com/news/2026/12/cpp-26-contracts-objections/en/headerimage/cpp-26-feature-complete-1797025941583.jpeg",
-          "icon": null,
-          "domain": "infoq.com",
-          "hn": null,
-          "score": 0.157,
+          "score": 0.176,
           "coverage": 1
         }
       ]
@@ -397,6 +313,19 @@
     {
       "name": "News & Research",
       "cards": [
+        {
+          "title": "Claude users’ biggest request is AI safety",
+          "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+          "source": "TechCrunch",
+          "date": "Dec 13",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+          "domain": "techcrunch.com",
+          "hn": null,
+          "score": 3.56,
+          "coverage": 1
+        },
         {
           "title": "There’s more to the AI viking slop that’s circulating the internet",
           "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
@@ -407,100 +336,87 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 2.623,
+          "score": 2.137,
           "coverage": 1
         },
         {
-          "title": "Google Fi adds Verizon as a second 5G network",
-          "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-          "excerpt": "Google Fi Wireless is launching a new super network, combining two 5G networks with millions of Wi-Fi networks in one phone plan.",
-          "source": "blog.google via Hacker News",
+          "title": "Native macOS on OnePlus Pad 2 Pro",
+          "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+          "excerpt": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite) - yzddmr6/onepluspad-2pro-macos",
+          "source": "github.com via Hacker News",
           "date": "Dec 13",
-          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Super_Network_SocialShare.width-1300.png",
-          "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024",
-          "domain": "blog.google",
-          "hn": "12 points · 2 comments",
-          "score": 2.208,
-          "coverage": 1
-        },
-        {
-          "title": "First Steps on a New Server",
-          "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-          "excerpt": "Over the last decade I’ve been playing with dozens of servers from multiple providers. These are the steps I’ve been perfecting to get up to speed fast and feel …",
-          "source": "david.alvarezrosa.com via Hacker News",
-          "date": "Dec 13",
-          "image": "https://david.alvarezrosa.com/images/home-illustration.png",
-          "icon": "https://david.alvarezrosa.com/apple-touch-icon.png",
-          "domain": "david.alvarezrosa.com",
-          "hn": "230 points · 122 comments",
-          "score": 3.108,
+          "image": "https://opengraph.githubassets.com/eb8fbbedd76b54566f7e10ba0931a6d2da8a327c03b0be7082a2425dba9505b9/yzddmr6/onepluspad-2pro-macos",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "53 points · 21 comments",
+          "score": 2.895,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "'The era of NDAs is over': Tech companies retrench under pressure",
-          "link": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
-          "excerpt": "55 points · 22 comments",
-          "source": "politico.com via Hacker News",
+          "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+          "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+          "excerpt": "Versions current as of 25 September 2026. Benchmark figures come from real hardware runs published by modern-fs-benchmark. For twenty years the filesystem argument has been framed as a speed contes…",
+          "source": "padoka.org via Hacker News",
           "date": "Dec 13",
-          "image": null,
-          "icon": "https://www.politico.com/favicon.ico",
-          "domain": "politico.com",
-          "hn": "55 points · 22 comments",
-          "score": 2.839,
+          "image": "https://i0.wp.com/www.padoka.org/wp-content/uploads/2021/05/cropped-avatar_svg_2_png_huge-1.png?fit=512%2C512&ssl=1",
+          "icon": "https://i0.wp.com/www.padoka.org/wp-content/uploads/2021/05/cropped-avatar_svg_2_png_huge-1.png?fit=180%2C180&ssl=1",
+          "domain": "padoka.org",
+          "hn": "34 points · 32 comments",
+          "score": 2.685,
           "coverage": 1
         },
         {
-          "title": "Rust Needs to Decentralize",
-          "link": "https://jyn.dev/rust-needs-to-decentralize/",
-          "excerpt": "we can't stop the world from changing, but we can influence how it changes",
-          "source": "jyn.dev via Hacker News",
-          "date": "Dec 13",
-          "image": null,
-          "icon": "https://jyn.dev/favicon.jpg",
-          "domain": "jyn.dev",
-          "hn": "44 points · 10 comments",
-          "score": 2.423,
-          "coverage": 1
-        },
-        {
-          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-          "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-          "excerpt": "Your BitTorrent swiss army knife for AI model P2P sharing - pirateface/pirateface_cli",
-          "source": "github.com via Hacker News",
-          "date": "Dec 13",
-          "image": "https://repository-images.githubusercontent.com/1414466549/6daf9d2a-46c7-48f3-9348-f645a75b48cf",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "140 points · 28 comments",
-          "score": 2.758,
-          "coverage": 1
-        },
-        {
-          "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-          "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-          "excerpt": "I wired an old Echo Dot to Codex for voice-driven development. With Python, OpenStreetMap, Blender and Three.js, I built a 144 km² browser game of my hometown.",
-          "source": "quesma.com via Hacker News",
-          "date": "Dec 13",
-          "image": "https://quesma.com/_astro/kudowa-in-play-poster.CXQd94OF.jpg",
-          "icon": "https://quesma.com/apple-touch-icon.png",
-          "domain": "quesma.com",
-          "hn": "214 points · 103 comments",
-          "score": 3.019,
-          "coverage": 1
-        },
-        {
-          "title": "Ask HN: Best Podcasts of 2026?",
-          "link": "https://news.ycombinator.com/item?id=50876124",
-          "excerpt": "61 points · 94 comments",
+          "title": "Ask HN: What are you working on? (December 2026)",
+          "link": "https://news.ycombinator.com/item?id=50880426",
+          "excerpt": "99 points · 342 comments",
           "source": "Hacker News",
           "date": "Dec 13",
           "image": null,
           "icon": null,
           "domain": "news.ycombinator.com",
-          "hn": "61 points · 94 comments",
-          "score": 2.56,
+          "hn": "99 points · 342 comments",
+          "score": 3.637,
+          "coverage": 1
+        },
+        {
+          "title": "Global Azure Outage",
+          "link": "https://azure.status.microsoft/en-us/status",
+          "excerpt": "Check the current Azure health status and view past incidents.",
+          "source": "azure.status.microsoft via Hacker News",
+          "date": "Dec 13",
+          "image": null,
+          "icon": "https://azure.status.microsoft/images/icon/favicon.ico",
+          "domain": "azure.status.microsoft",
+          "hn": "111 points · 21 comments",
+          "score": 2.996,
+          "coverage": 1
+        },
+        {
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "link": "https://gravitylinux.org/blog/m4-release/",
+          "excerpt": "Gravity Linux is a Fedora remix bringing a fast, modern Linux desktop to Apple Silicon Macs.",
+          "source": "gravitylinux.org via Hacker News",
+          "date": "Dec 13",
+          "image": null,
+          "icon": "https://gravitylinux.org/favicon.svg",
+          "domain": "gravitylinux.org",
+          "hn": "236 points · 105 comments",
+          "score": 5.822,
+          "coverage": 1
+        },
+        {
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "excerpt": "We estimate that LLMs generated an indexed public web’s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains the methodology.",
+          "source": "sid.ai via Hacker News",
+          "date": "Dec 13",
+          "image": "https://www.sid.ai/share.png",
+          "icon": "https://www.sid.ai/apple-touch-icon.png",
+          "domain": "sid.ai",
+          "hn": "272 points · 206 comments",
+          "score": 3.477,
           "coverage": 1
         }
       ]
