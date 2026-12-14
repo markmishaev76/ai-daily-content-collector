@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-14",
+  "lead": {
+    "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+    "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+    "excerpt": "",
+    "source": "nvd.nist.gov via Hacker News",
+    "date": "Dec 14",
+    "image": null,
+    "image_credit": null,
+    "section": "News & Research",
+    "pinned": false,
+    "note": null,
+    "labels": [
+      "CVE-2026-146431",
+      "News & Research",
+      "1h ago"
+    ],
+    "also": []
+  },
+  "pulse": [
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "thread": "https://news.ycombinator.com/item?id=50879862",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "link_domain": "sid.ai",
+      "source": "Hacker News",
+      "domain": "sid.ai",
+      "meta": "Hacker News · 354 points · 236 comments · 7h ago",
+      "also": [],
+      "image": "https://www.sid.ai/share.png",
+      "icon": "https://www.sid.ai/apple-touch-icon.png"
+    },
+    {
+      "title": "Global Azure Outage",
+      "thread": "https://news.ycombinator.com/item?id=50880412",
+      "link": "https://azure.status.microsoft/en-us/status",
+      "link_domain": "azure.status.microsoft",
+      "source": "Hacker News",
+      "domain": "azure.status.microsoft",
+      "meta": "Hacker News · 196 points · 43 comments · 6h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://azure.status.microsoft/images/icon/favicon.ico"
+    }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
+  ],
+  "sections": [
+    {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+          "link": "https://eugeneyan.com/speaking/neurips-2026",
+          "excerpt": "The nuance behind an aggregated eval score, and where evals go next.",
+          "source": "Eugene Yan",
+          "date": "Dec 12",
+          "image": "https://eugeneyan.com/assets/og_image/judge-2026.jpg",
+          "icon": "https://eugeneyan.com/assets/favicon/apple-touch-icon.png",
+          "domain": "eugeneyan.com",
+          "hn": null,
+          "score": 0.29,
+          "coverage": 1
+        },
+        {
+          "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+          "excerpt": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a…",
+          "source": "Simon Willison",
+          "date": "Dec 13",
+          "image": "https://img.youtube.com/vi/jvSoHC_Phfg/maxresdefault.jpg",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.254,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "AI-Native SDLC & Software Factories",
+      "cards": [
+        {
+          "title": "automatically verifying software via loops of agony",
+          "link": "https://ghuntley.com/agony/",
+          "excerpt": "In the Dune universe, the 'agony box' is a secret Bene Gesserit device that inflicts escalating, unbearable pain by inducing nerve-node pain without causing physical damage. In this blog post, I'll show you how to create your own agony box, which you can use to",
+          "source": "Geoffrey Huntley",
+          "date": "Dec 14",
+          "image": "https://storage.ghost.io/c/06/e5/06e5d12b-0328-469d-a0d0-3a0f0ba34c46/content/images/2026/12/Symbolic-traditional-tattoo-art-print-of-a-silhouetted-computer-software-program-enduring-the-Dune-agony-box--represented-by-a-distressed-glowing-monitor-face-and-curling-streams-of-code.-A-bright-light-behind-the-subject-forms-a-warm-halo-.jpg",
+          "icon": null,
+          "domain": "ghuntley.com",
+          "hn": null,
+          "score": 1.11,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+          "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+          "excerpt": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
+          "source": "The Register",
+          "date": "Dec 14",
+          "image": "https://image.theregister.com/?imageId=5316296&width=800",
+          "icon": null,
+          "domain": "theregister.com",
+          "hn": null,
+          "score": 0.694,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "News & Research",
+      "cards": [
+        {
+          "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+          "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+          "excerpt": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+          "source": "Ars Technica",
+          "date": "Dec 13",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-500x500.jpg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.277,
+          "coverage": 1
+        },
+        {
+          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+          "excerpt": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+          "source": "TechCrunch",
+          "date": "Dec 13",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+          "domain": "techcrunch.com",
+          "hn": null,
+          "score": 0.443,
+          "coverage": 1
+        },
+        {
+          "title": "The best apps to make new friends right now",
+          "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+          "excerpt": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+          "source": "TechCrunch",
+          "date": "Dec 13",
+          "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-596631439.jpg?resize=1200,800",
+          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+          "domain": "techcrunch.com",
+          "hn": null,
+          "score": 0.398,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+          "link": "https://colo.to/vtv.html",
+          "excerpt": "A firsthand account of building VTV: spherical video and virtual-reality dewarping on a Pentium laptop in the 1990s.",
+          "source": "colo.to via Hacker News",
+          "date": "Dec 14",
+          "image": null,
+          "icon": "https://colo.to/favicon.ico",
+          "domain": "colo.to",
+          "hn": "16 points · 2 comments",
+          "score": 2.218,
+          "coverage": 1
+        },
+        {
+          "title": "MIT CADR Lisp Machine Emulator in the Browser",
+          "link": "https://stass.github.io/webcadr/",
+          "excerpt": "15 points · 2 comments",
+          "source": "stass.github.io via Hacker News",
+          "date": "Dec 14",
+          "image": null,
+          "icon": "https://stass.github.io/favicon.ico",
+          "domain": "stass.github.io",
+          "hn": "15 points · 2 comments",
+          "score": 2.131,
+          "coverage": 1
+        },
+        {
+          "title": "Why I Am Leaving Canonical",
+          "link": "https://vurt.org/articles/leaving-canonical/",
+          "excerpt": "138 points · 27 comments",
+          "source": "vurt.org via Hacker News",
+          "date": "Dec 13",
+          "image": null,
+          "icon": "https://vurt.org/favicon.ico",
+          "domain": "vurt.org",
+          "hn": "138 points · 27 comments",
+          "score": 3.215,
+          "coverage": 1
+        },
+        {
+          "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+          "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+          "excerpt": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+          "source": "TechCrunch",
+          "date": "Dec 13",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903",
+          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+          "domain": "techcrunch.com",
+          "hn": null,
+          "score": 0.372,
+          "coverage": 1
+        }
+      ]
+    }
+  ]
+}
