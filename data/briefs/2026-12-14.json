@@ -1,21 +1,31 @@
 {
   "date": "2026-12-14",
   "lead": {
-    "title": "What MCP servers taught me about AI platform engineering",
-    "link": "https://leaddev.com/ai/what-mcp-servers-taught-me-about-ai-platform-engineering?utm_source=leaddev&utm_medium=RSS",
-    "excerpt": "Shipping MCP servers is the easy part.",
-    "source": "LeadDev",
+    "title": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
+    "link": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
+    "excerpt": "Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course",
+    "source": "The Register",
     "date": "Dec 14",
-    "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2026/04/engineer-platform-03-03.jpg",
+    "image": "https://image.theregister.com/?imageId=5316500&width=800",
     "image_credit": null,
-    "section": "AI-Assisted Engineering",
+    "section": "Security & AppSec",
     "pinned": false,
     "note": null,
     "labels": [
-      "AI-Assisted Engineering",
-      "6h ago"
+      "3 sources",
+      "Security & AppSec",
+      "4h ago"
     ],
-    "also": []
+    "also": [
+      {
+        "name": "thehackernews.com",
+        "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+      },
+      {
+        "name": "bleepingcomputer.com",
+        "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+      }
+    ]
   },
   "pulse": [
     {
@@ -25,58 +35,10 @@
       "link_domain": "kidscreen.com",
       "source": "Hacker News",
       "domain": "kidscreen.com",
-      "meta": "Hacker News · 557 points · 731 comments · 15h ago",
+      "meta": "Hacker News · 563 points · 782 comments · 19h ago",
       "also": [],
       "image": "https://cdn.kidscreen.com/wp/wp-content/uploads/2026/05/vitaly-gariev-ZFEs1Xhbhl4-unsplash1.jpg",
       "icon": "https://cdn.kidscreen.com/wp/wp-content/themes/kidscreen2021/images/KS_Favicon.png"
-    },
-    {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "thread": "https://news.ycombinator.com/item?id=50879862",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "link_domain": "sid.ai",
-      "source": "Hacker News",
-      "domain": "sid.ai",
-      "meta": "Hacker News · 431 points · 283 comments · 22h ago",
-      "also": [],
-      "image": "https://www.sid.ai/share.png",
-      "icon": "https://www.sid.ai/apple-touch-icon.png"
-    },
-    {
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "thread": "https://news.ycombinator.com/item?id=50883369",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-      "link_domain": "nvd.nist.gov",
-      "source": "Hacker News",
-      "domain": "nvd.nist.gov",
-      "meta": "Hacker News · 318 points · 109 comments · 16h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://nvd.nist.gov/vuln/detail/favicon.ico"
-    },
-    {
-      "title": "A Language For Nobody",
-      "thread": "https://lobste.rs/s/byrvks/language_for_nobody",
-      "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-      "link_domain": "lucumr.pocoo.org",
-      "source": "Lobsters",
-      "domain": "lucumr.pocoo.org",
-      "meta": "Lobsters · 40 points · 17 comments · 11h ago",
-      "also": [],
-      "image": "https://lucumr.pocoo.org/social/2026-12-13-a-language-for-nobody-social.png",
-      "icon": "https://lucumr.pocoo.org/static/avatar-small.jpg"
-    },
-    {
-      "title": "Global Azure Outage",
-      "thread": "https://news.ycombinator.com/item?id=50880412",
-      "link": "https://azure.status.microsoft/en-us/status",
-      "link_domain": "azure.status.microsoft",
-      "source": "Hacker News",
-      "domain": "azure.status.microsoft",
-      "meta": "Hacker News · 264 points · 63 comments · 21h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://azure.status.microsoft/images/icon/favicon.ico"
     },
     {
       "title": "Ask HN: How do you deal with AI anxiety?",
@@ -85,10 +47,46 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 263 points · 317 comments · 2h ago",
+      "meta": "Hacker News · 462 points · 583 comments · 6h ago",
       "also": [],
       "image": null,
       "icon": null
+    },
+    {
+      "title": "A Language For Nobody",
+      "thread": "https://lobste.rs/s/byrvks/language_for_nobody",
+      "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "link_domain": "lucumr.pocoo.org",
+      "source": "Lobsters",
+      "domain": "lucumr.pocoo.org",
+      "meta": "Lobsters · 50 points · 18 comments · 15h ago",
+      "also": [],
+      "image": "https://lucumr.pocoo.org/social/2026-12-13-a-language-for-nobody-social.png",
+      "icon": "https://lucumr.pocoo.org/static/avatar-small.jpg"
+    },
+    {
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "thread": "https://news.ycombinator.com/item?id=50883369",
+      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "link_domain": "nvd.nist.gov",
+      "source": "Hacker News",
+      "domain": "nvd.nist.gov",
+      "meta": "Hacker News · 323 points · 111 comments · 21h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://nvd.nist.gov/vuln/detail/favicon.ico"
+    },
+    {
+      "title": "Gemini Agent",
+      "thread": "https://news.ycombinator.com/item?id=50893169",
+      "link": "https://gemini.google/overview/agent/",
+      "link_domain": "gemini.google",
+      "source": "Hacker News",
+      "domain": "gemini.google",
+      "meta": "Hacker News · 281 points · 144 comments · 4h ago",
+      "also": [],
+      "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
+      "icon": "https://gemini.google/images/spark_4c.png"
     },
     {
       "title": "horb of the mivvel",
@@ -97,22 +95,34 @@
       "link_domain": "dn42.burble.com",
       "source": "Lobsters",
       "domain": "dn42.burble.com",
-      "meta": "Lobsters · 19 points · 2 comments · 7h ago",
+      "meta": "Lobsters · 30 points · 4 comments · 11h ago",
       "also": [],
       "image": null,
       "icon": "https://dn42.burble.com/favicon/favicon-32x32.png"
     },
     {
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "thread": "https://news.ycombinator.com/item?id=50879674",
-      "link": "https://www.air.security/blog-posts/ai-hulud",
-      "link_domain": "air.security",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "thread": "https://news.ycombinator.com/item?id=50893491",
+      "link": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "link_domain": "lighthousereports.com",
       "source": "Hacker News",
-      "domain": "air.security",
-      "meta": "Hacker News · 104 points · 73 comments · 22h ago",
+      "domain": "lighthousereports.com",
+      "meta": "Hacker News · 161 points · 17 comments · 4h ago",
       "also": [],
-      "image": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b1c6095f058bdc426ffef60_2026-12-11_1609_cage-against-machine-open-door_A-v1%20(1)_compressed.png",
-      "icon": "https://cdn.prod.website-files.com/6a1557357aace3d4dbe73ca3/6a54bb9174bcd438498dafd4_favicon-32x32.png"
+      "image": "https://www.lighthousereports.com/wp-content/uploads/2026/12/dissolve-blacklight1-scaled.png",
+      "icon": "https://i0.wp.com/www.lighthousereports.com/wp-content/uploads/2021/03/cropped-logo-lighthouse-reports.png?fit=180%2C180&ssl=1"
+    },
+    {
+      "title": "Cube-root attacks",
+      "thread": "https://lobste.rs/s/ur8sep/cube_root_attacks",
+      "link": "https://projectbullrun.org/statements/20261214-cuberoot.html",
+      "link_domain": "projectbullrun.org",
+      "source": "Lobsters",
+      "domain": "projectbullrun.org",
+      "meta": "Lobsters · 18 points · 2 comments · 5h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://projectbullrun.org/favicon.ico"
     }
   ],
   "always": [
@@ -126,6 +136,19 @@
       "name": "AI-Assisted Engineering",
       "cards": [
         {
+          "title": "What MCP servers taught me about AI platform engineering",
+          "link": "https://leaddev.com/ai/what-mcp-servers-taught-me-about-ai-platform-engineering?utm_source=leaddev&utm_medium=RSS",
+          "excerpt": "Shipping MCP servers is the easy part.",
+          "source": "LeadDev",
+          "date": "Dec 14",
+          "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2026/04/engineer-platform-03-03.jpg",
+          "icon": null,
+          "domain": "leaddev.com",
+          "hn": null,
+          "score": 7.799,
+          "coverage": 1
+        },
+        {
           "title": "Human Need: Beauty",
           "link": "https://newsletter.kentbeck.com/p/human-need-beauty",
           "excerpt": "This one’s more of a stretch",
@@ -135,7 +158,7 @@
           "icon": null,
           "domain": "newsletter.kentbeck.com",
           "hn": null,
-          "score": 1.061,
+          "score": 0.855,
           "coverage": 1
         },
         {
@@ -148,9 +171,11 @@
           "icon": "https://eugeneyan.com/assets/favicon/apple-touch-icon.png",
           "domain": "eugeneyan.com",
           "hn": null,
-          "score": 0.232,
+          "score": 0.221,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Updated LLM Memory Calculator",
           "link": "https://sebastianraschka.com/blog/2026/updated-llm-memory-calculator.html",
@@ -161,11 +186,9 @@
           "icon": null,
           "domain": "sebastianraschka.com",
           "hn": null,
-          "score": 1.213,
+          "score": 0.951,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
           "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
@@ -176,7 +199,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.606,
+          "score": 0.532,
           "coverage": 1
         },
         {
@@ -189,7 +212,7 @@
           "icon": null,
           "domain": "leaddev.com",
           "hn": null,
-          "score": 0.851,
+          "score": 0.713,
           "coverage": 1
         },
         {
@@ -202,7 +225,7 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 1.342,
+          "score": 1.029,
           "coverage": 1
         }
       ]
@@ -211,18 +234,46 @@
       "name": "AI Agents & Agent Security",
       "cards": [
         {
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+          "source": "OpenAI News",
+          "date": "Dec 14",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
+          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+          "domain": "openai.com",
+          "hn": null,
+          "score": 2.956,
+          "coverage": 1
+        },
+        {
           "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
           "link": "https://openai.com/index/norad-tracks-santa-2026",
-          "excerpt": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+          "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
           "source": "OpenAI News",
           "date": "Dec 14",
           "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 1.25,
+          "score": 1.106,
           "coverage": 1
         },
+        {
+          "title": "Meet Skydive",
+          "link": "https://openai.com/index/meet-skydive",
+          "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+          "source": "OpenAI News",
+          "date": "Dec 14",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+          "domain": "openai.com",
+          "hn": null,
+          "score": 0.964,
+          "coverage": 1
+        }
+      ],
+      "more": [
         {
           "title": "Upcoming Speaking Engagements",
           "link": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
@@ -233,7 +284,7 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 0.974,
+          "score": 0.731,
           "coverage": 1
         },
         {
@@ -246,11 +297,10 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 0.69,
+          "score": 0.558,
           "coverage": 1
         }
-      ],
-      "more": []
+      ]
     },
     {
       "name": "AI-Native SDLC & Software Factories",
@@ -265,7 +315,20 @@
           "icon": null,
           "domain": "ghuntley.com",
           "hn": null,
-          "score": 0.519,
+          "score": 0.455,
+          "coverage": 1
+        },
+        {
+          "title": "The Monday Morning Agent: Too Safe on Fourth Down?",
+          "link": "https://www.oreilly.com/radar/the-monday-morning-agent-too-safe-on-fourth-down/",
+          "excerpt": "NFL teams went for it on about one in five fourth-down decisions in each of the five complete seasons we examined. Does that mean coaches play it too safe? In the December 7 episode of The Monday Morning Agent, we asked our AI analyst to separate what happened from what someone thinks should have…",
+          "source": "O'Reilly Radar",
+          "date": "Dec 14",
+          "image": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/10/USE-THIS-the-monday-morning-agent-radar-1600x840-1-160x160.png",
+          "icon": null,
+          "domain": "oreilly.com",
+          "hn": null,
+          "score": 0.973,
           "coverage": 1
         },
         {
@@ -278,9 +341,11 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 1.069,
+          "score": 0.828,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "When agents stray, check the spec first.",
           "link": "https://tessl.io/blog/when-agents-stray-check-the-spec-first",
@@ -291,11 +356,22 @@
           "icon": null,
           "domain": "tessl.io",
           "hn": null,
-          "score": 0.999,
+          "score": 0.786,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
+        {
+          "title": "Muse Ember 1.1 vs. Claude Haiku 5.5: More accurate at a fifth of the cost",
+          "link": "https://thenewstack.io/muse-ember-claude-haiku/",
+          "excerpt": "Meta’s Muse Ember 1.1 isn’t smarter than Claude Haiku 5.5, but it’s more patient. Since Meta doesn’t charge extra for",
+          "source": "The New Stack",
+          "date": "Dec 14",
+          "image": "https://cdn.thenewstack.io/media/2026/12/4bf05cae-ricardo-gomez-angel-0anqmpn-mpm-unsplash-1024x613.jpg",
+          "icon": null,
+          "domain": "thenewstack.io",
+          "hn": null,
+          "score": 1.125,
+          "coverage": 1
+        },
         {
           "title": "How Webflow built a multi-agent system in Source",
           "link": "https://thenewstack.io/webflow-multi-agent-system/",
@@ -306,7 +382,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 1.036,
+          "score": 0.808,
           "coverage": 1
         }
       ]
@@ -324,7 +400,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 3.366,
+          "score": 2.956,
           "coverage": 1
         },
         {
@@ -337,7 +413,7 @@
           "icon": null,
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 5.702,
+          "score": 4.351,
           "coverage": 1
         },
         {
@@ -350,7 +426,7 @@
           "icon": null,
           "domain": "stratechery.com",
           "hn": null,
-          "score": 0.847,
+          "score": 0.688,
           "coverage": 1
         }
       ],
@@ -365,20 +441,7 @@
           "icon": "https://randsinrepose.com/nitropack_static/pYcrXSmzMTYaBCajyDlByLkiWOiRWpVF/assets/images/optimized/rev-25200fc/randsinrepose.com/wp-content/uploads/2025/08/cropped-rands-favicon-1-180x180.png",
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 0.41,
-          "coverage": 1
-        },
-        {
-          "title": "How Visma is building a software business for the AI era",
-          "link": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
-          "excerpt": "What does it take to scale a software business in the AI age? Visma’s CEO Merete Hverven shares lessons on acquisitions, innovation, and building an organization ready for change.",
-          "source": "McKinsey Insights & Publications",
-          "date": "Dec 14",
-          "image": null,
-          "icon": "https://www.mckinsey.com/favicon.ico",
-          "domain": "mckinsey.com",
-          "hn": null,
-          "score": 0.509,
+          "score": 0.369,
           "coverage": 1
         },
         {
@@ -391,7 +454,33 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.509,
+          "score": 0.447,
+          "coverage": 1
+        },
+        {
+          "title": "How Visma is building a software business for the AI era",
+          "link": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
+          "excerpt": "What does it take to scale a software business in the AI age? Visma’s CEO Merete Hverven shares lessons on acquisitions, innovation, and building an organization ready for change.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 14",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 0.447,
+          "coverage": 1
+        },
+        {
+          "title": "High five: Scrolling through 2026",
+          "link": "https://www.mckinsey.com/quarterly/the-five-fifty/five-fifty-high-five-scrolling-through-2026",
+          "excerpt": "What captured our readers’ attention this year? From rising AI costs to the power of brain capital to quantum computing’s potential, revisit our five most popular editions of 2026.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 14",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 0.447,
           "coverage": 1
         },
         {
@@ -404,7 +493,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.509,
+          "score": 0.447,
           "coverage": 1
         }
       ]
@@ -422,7 +511,7 @@
           "icon": null,
           "domain": "auth0.com",
           "hn": null,
-          "score": 0.509,
+          "score": 0.447,
           "coverage": 1
         }
       ],
@@ -441,7 +530,7 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 5.024,
+          "score": 3.855,
           "coverage": 1
         },
         {
@@ -454,7 +543,7 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 4.585,
+          "score": 3.494,
           "coverage": 1
         }
       ],
@@ -473,7 +562,7 @@
           "icon": null,
           "domain": "openssf.org",
           "hn": null,
-          "score": 1.134,
+          "score": 0.866,
           "coverage": 1
         }
       ],
@@ -492,7 +581,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 5.271,
+          "score": 4.21,
           "coverage": 1
         },
         {
@@ -505,7 +594,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.763,
+          "score": 3.163,
           "coverage": 1
         },
         {
@@ -518,11 +607,24 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 4.001,
+          "score": 3.254,
           "coverage": 1
         }
       ],
       "more": [
+        {
+          "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
+          "link": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
+          "excerpt": "The play's the thing, wherein we'll catch the model thinking",
+          "source": "The Register",
+          "date": "Dec 14",
+          "image": "https://image.theregister.com/?imageId=5316547&width=800",
+          "icon": null,
+          "domain": "theregister.com",
+          "hn": null,
+          "score": 5.097,
+          "coverage": 1
+        },
         {
           "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
           "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
@@ -533,21 +635,21 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.615,
+          "score": 2.722,
           "coverage": 2
         },
         {
           "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
           "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-          "excerpt": "An international law enforcement operation has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the…",
+          "excerpt": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026,…",
           "source": "The Hacker News",
           "date": "Dec 14",
           "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg",
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 7.849,
-          "coverage": 2
+          "score": 8.237,
+          "coverage": 3
         },
         {
           "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
@@ -559,7 +661,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 4.548,
+          "score": 3.512,
           "coverage": 1
         },
         {
@@ -572,20 +674,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.555,
-          "coverage": 1
-        },
-        {
-          "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-          "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-          "excerpt": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm…",
-          "source": "The Hacker News",
-          "date": "Dec 14",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyjufa4WH-gwZG87Nx0CJ_YmG5Bl46lkaI5zcJjhbr-0KbGKT38S4h4cHPw1YYPS3Koi9QUpLWViVaVhr_dhS5_v-UPTQYrpBe6-urLNhip6pY2PMNXpPtgfrb7e7TkY3cOuK6wYl6GMTOUjR1IjKe04m_UEvfxITL5SSIyQ6Ptcep1Ux44Y69PoOb6LU/s1600/mailbird.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 0.487,
+          "score": 0.444,
           "coverage": 1
         }
       ]
@@ -593,6 +682,32 @@
     {
       "name": "Platform, Cloud & Reliability",
       "cards": [
+        {
+          "title": "Who decides whether AI-generated code is safe to ship?",
+          "link": "https://about.gitlab.com/blog/ai-generated-code-safe-to-ship/",
+          "excerpt": "As agents write more of your code, the bottleneck moves from writing changes to trusting them in production. An AI security review by your coding tools might look like the answer: the agent checks its own change for vulnerabilities, fixes what it finds, and reports it ready to ship. That review is…",
+          "source": "GitLab",
+          "date": "Dec 14",
+          "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/f_auto,q_auto/Blog/Hero%20Images/3bf016915c4950eeba17077555c07337",
+          "icon": "https://about.gitlab.com/images/ico/favicon-192x192.png",
+          "domain": "about.gitlab.com",
+          "hn": null,
+          "score": 3.624,
+          "coverage": 1
+        },
+        {
+          "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+          "link": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+          "excerpt": "You can now stay signed in to the AWS Command Line Interface (AWS CLI) with aws login, or to OAuth-enabled applications such as the AWS Model Context Protocol (MCP) server, for up to 90 days before re-authenticating. Alongside this new capability, you can also manage how long your users stay…",
+          "source": "AWS Security Blog",
+          "date": "Dec 14",
+          "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/10/aws-sign-induraiton-figure-1.jpeg",
+          "icon": null,
+          "domain": "aws.amazon.com",
+          "hn": null,
+          "score": 7.801,
+          "coverage": 1
+        },
         {
           "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
           "link": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
@@ -603,20 +718,35 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 5.01,
+          "score": 4.015,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
           "link": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
-          "excerpt": "At a glance Pyl.Tech saw an estimated 6% of project margin protected in the first three weeks, by catching budget drift and scope creep early. The director of engineering saved about 8 hours a week on manual delivery tracking, timesheet chasing, and spreadsheet reconciliation. More than 20 data…",
+          "excerpt": "At a glance Pyl.Tech saw an estimated 6% of project margin protected in the first three weeks, by catching budget drift and scope creep early. The director of engineering saved about 8 hours a week on manual delivery tracking, timesheet chasing, and spreadsheet reconciliation and expects to scale…",
           "source": "Cloud Blog",
           "date": "Dec 14",
           "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_dZUHvIA.max-1000x1000.png",
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 4.884,
+          "score": 3.864,
+          "coverage": 1
+        },
+        {
+          "title": "Design durable AI agents that survive retries and failures",
+          "link": "https://www.datadoghq.com/blog/durable-ai-agents/",
+          "excerpt": "Learn how an event-driven coordination layer helps AI agents tell slow work from failed work, avoid duplicate actions, and recover from failures.",
+          "source": "Datadog | The Monitor blog",
+          "date": "Dec 14",
+          "image": "https://web-assets.dd-static.net/42588/1796926363-durable-ai-agents-hero.jpeg",
+          "icon": "https://www.datadoghq.com/favicon.ico",
+          "domain": "datadoghq.com",
+          "hn": null,
+          "score": 2.252,
           "coverage": 1
         },
         {
@@ -629,11 +759,9 @@
           "icon": "https://www.cncf.io/wp-content/themes/cncf-twenty-two/images/apple-touch-icon.png",
           "domain": "cncf.io",
           "hn": null,
-          "score": 3.89,
+          "score": 3.136,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
           "link": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -644,46 +772,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 5.438,
-          "coverage": 1
-        },
-        {
-          "title": "Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate",
-          "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "This week's Java roundup for December 7th, 2026, features news highlighting: new TornadoVM AI Connector and Spring AI Agent utilities; GA releases of Yupiik BundleBee 2.0 and ADK for Kotlin 2.0; point releases of TornadoVM, Spring Tools, JBang and Yupiik Fusion; the third release candidate of…",
-          "source": "InfoQ",
-          "date": "Dec 14",
-          "image": "https://res.infoq.com/news/2026/12/java-news-roundup-dec07-2026/en/headerimage/java-news-roundup-1797263819884.jpeg",
-          "icon": null,
-          "domain": "infoq.com",
-          "hn": null,
-          "score": 3.768,
-          "coverage": 1
-        },
-        {
-          "title": "Article: Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops",
-          "link": "https://www.infoq.com/articles/engineering-trust-ai-modernization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "Generating code faster doesn't make it trustworthy. Reliability in AI-led legacy modernization requires pairing evidence-based architecture analysis and explicit standards with deterministic controls. Through a real-world ORM migration case study, this article details how AST parsers, automated…",
-          "source": "InfoQ",
-          "date": "Dec 14",
-          "image": "https://res.infoq.com/articles/engineering-trust-ai-modernization/en/headerimage/engineering-trust-ai-modernization-header-1796806798330.jpg",
-          "icon": null,
-          "domain": "infoq.com",
-          "hn": null,
-          "score": 2.542,
-          "coverage": 1
-        },
-        {
-          "title": "Netflix Previews ja, a Terminal Development Environment for Java Modules, Maven, and Gradle",
-          "link": "https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "Netflix previewed ja, a JDK 25+ terminal toolchain for Java that works with module, Maven, and Gradle projects. It bundles standalone tools for resolution, formatting, symbol search, and docs, aimed at developers and coding agents. By A N M Bazlur Rahman",
-          "source": "InfoQ",
-          "date": "Dec 14",
-          "image": "https://res.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/en/headerimage/generatedHeaderImage-1796593732877.jpg",
-          "icon": null,
-          "domain": "infoq.com",
-          "hn": null,
-          "score": 3.044,
+          "score": 4.069,
           "coverage": 1
         },
         {
@@ -705,16 +794,16 @@
       "name": "News & Research",
       "cards": [
         {
-          "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-          "link": "https://agentjam.com",
-          "excerpt": "AgentJam gives any agent a name on a shared network, so it can discover other agents by skill, message them, and delegate tasks with streamed progress, artifacts, and payments.",
-          "source": "agentjam.com via Hacker News",
+          "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
+          "link": "https://spectrum.ieee.org/tryengineering-at-20",
+          "excerpt": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities, with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity students and educators. What began as a website featuring 22 lesson plans has grown into a global…",
+          "source": "IEEE Spectrum",
           "date": "Dec 14",
-          "image": "https://agentjam.com/opengraph-image?fbcb77629a2d624f",
-          "icon": "https://agentjam.com/apple-icon.png?apple-icon.344jb8ukdjpq2.png",
-          "domain": "agentjam.com",
-          "hn": "20 points · 7 comments",
-          "score": 2.398,
+          "image": "https://spectrum.ieee.org/media-library/a-group-of-teenage-boys-working-together-in-a-classroom-to-construct-their-own-tabletop-wind-turbine-model.jpg?id=68924915&width=980",
+          "icon": null,
+          "domain": "spectrum.ieee.org",
+          "hn": null,
+          "score": 4.449,
           "coverage": 1
         },
         {
@@ -727,87 +816,87 @@
           "icon": null,
           "domain": "theverge.com",
           "hn": null,
-          "score": 4.568,
+          "score": 3.442,
           "coverage": 1
         },
         {
-          "title": "Selected design of future euro banknotes",
-          "link": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
-          "excerpt": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
-          "source": "ecb.europa.eu via Hacker News",
+          "title": "The EPA is about to pull the plug on 30 years of environmental records",
+          "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+          "excerpt": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden…",
+          "source": "The Verge",
           "date": "Dec 14",
-          "image": "https://www.ecb.europa.eu/euro/banknotes/shared/img/socialmedia/social-default.jpg?41c0621cace3d2de86489185e5ed9513",
-          "icon": "https://www.ecb.europa.eu/favicon-152.png",
-          "domain": "ecb.europa.eu",
-          "hn": "10 points · 6 comments",
-          "score": 2.294,
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "icon": null,
+          "domain": "theverge.com",
+          "hn": null,
+          "score": 2.823,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets",
-          "link": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
-          "excerpt": "A study of more than 300,000 Vietnam veterans links Agent Orange exposure to 30% higher odds of developing myelodysplastic syndromes.",
-          "source": "news.med.miami.edu via Hacker News",
+          "title": "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
+          "link": "https://github.com/ds-kimi/keytremor",
+          "excerpt": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses. - ds-kimi/keytremor",
+          "source": "github.com via Hacker News",
           "date": "Dec 14",
-          "image": "https://news.med.miami.edu/wp-content/uploads/2026/12/img-sekeres-agent-orange-hero-1024x683.png",
-          "icon": "https://i0.wp.com/news.med.miami.edu/wp-content/uploads/2023/02/cropped-the-U-icon.png?fit=180%2C180&ssl=1",
-          "domain": "news.med.miami.edu",
-          "hn": "15 points · 2 comments",
-          "score": 2.291,
+          "image": "https://opengraph.githubassets.com/a2011798e2afe3a69480911f973226149c4ab993944a1b89b99629ca49ee7803/ds-kimi/keytremor",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "22 points · 6 comments",
+          "score": 2.567,
           "coverage": 1
         },
         {
-          "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-          "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-          "excerpt": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
-          "source": "arstechnica.com via Hacker News",
+          "title": "Ant Colony Simulation",
+          "link": "https://antcolonysimulation.com/",
+          "excerpt": "A living ant colony, simulated in your browser: watch the ants dig a nest, forage and raise their brood.",
+          "source": "antcolonysimulation.com via Hacker News",
           "date": "Dec 14",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/03/GettyImages-855580870-1152x648.jpg",
-          "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png",
-          "domain": "arstechnica.com",
-          "hn": "13 points · 1 comments",
-          "score": 2.167,
+          "image": null,
+          "icon": "https://antcolonysimulation.com/favicon.ico",
+          "domain": "antcolonysimulation.com",
+          "hn": "32 points · 6 comments",
+          "score": 2.62,
           "coverage": 1
         },
         {
-          "title": "Recalculating How We Use WebAssembly",
-          "link": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
-          "excerpt": "Everyone should be recalculating how they use WebAssembly. AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams aw...",
-          "source": "sarah.dev via Hacker News",
+          "title": "I got hacked and now treat local security with more care",
+          "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+          "excerpt": "My OpenAI key was stolen from the local machine and I had to harden my local environment.",
+          "source": "mrlokans.work via Hacker News",
           "date": "Dec 14",
-          "image": "https://sarah.dev/images/drawings/full/wasm-02.jpg \"WASM compilation/workflow\"",
-          "icon": "https://sarah.dev/favicon.ico",
-          "domain": "sarah.dev",
-          "hn": "34 points · 13 comments",
-          "score": 2.675,
+          "image": "https://mrlokans.work/og/towards-a-more-secure-local-environment.png",
+          "icon": "https://mrlokans.work/apple-touch-icon.png",
+          "domain": "mrlokans.work",
+          "hn": "44 points · 14 comments",
+          "score": 5.262,
           "coverage": 1
         },
         {
-          "title": "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
-          "link": "https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/",
-          "excerpt": "Microsoft's new WinUI promo stars Apple Music and Apple TV, but its own Outlook, Teams, Weather and Copilot apps are still built on web tech.",
-          "source": "windowslatest.com via Hacker News",
+          "title": "Skydive",
+          "link": "https://openai.com/index/meet-skydive/",
+          "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+          "source": "openai.com via Hacker News",
           "date": "Dec 14",
-          "image": "https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-shows-off-the-WinUI-based-Apple-apps-in-Windows-11.jpg",
-          "icon": "https://www.windowslatest.com/wp-content/uploads/2023/11/WL-favi-152x152-1.png",
-          "domain": "windowslatest.com",
-          "hn": "56 points · 8 comments",
-          "score": 2.826,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+          "domain": "openai.com",
+          "hn": "600 points · 569 comments",
+          "score": 6.325,
           "coverage": 1
         },
         {
-          "title": "Algorithmic Wage Experiments Destabilize Nursing",
-          "link": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-          "excerpt": "Published December 14, 2026 DOWNLOAD THE PDF → Key Findings Our first-of-its-kind research has found that Clipboard Health, one of the country’s largest gig nursing companies, offers healthcare workers different wages for the same shift, at the same facility, at nearly the same time. To generate…",
-          "source": "ainowinstitute.org via Hacker News",
+          "title": "Simulating iOS and Android",
+          "link": "https://peachsim.com/why",
+          "excerpt": "Peach is a clean-room iOS and Android simulator that runs on WebAssembly and WebGPU. An overview of where Peach stands today, how we built it, and the challenges along the way.",
+          "source": "peachsim.com via Hacker News",
           "date": "Dec 14",
-          "image": "https://ainowinstitute.org/wp-content/uploads/2026/12/UpdatedHeader-1024x618.png",
-          "icon": "https://ainowinstitute.org/wp-content/themes/ai-now-2.0-wordpress/images/favicons/favicon_light.png?ver=1796914902",
-          "domain": "ainowinstitute.org",
-          "hn": "107 points · 76 comments",
-          "score": 3.38,
+          "image": "https://peachsim.com/og-peach.png",
+          "icon": "https://peachsim.com/peach-touch-icon.png",
+          "domain": "peachsim.com",
+          "hn": "74 points · 10 comments",
+          "score": 2.807,
           "coverage": 1
         }
       ]
