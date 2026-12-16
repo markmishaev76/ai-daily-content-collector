@@ -443,6 +443,12 @@
   "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
  },
+ "https://arxiv.org/abs/2612.23815": {
+  "description": "The loader, or dynamic linker, builds a process's memory image before the program runs. Its work includes mapping shared libraries into memory, resolving symbols and applying relocations. On Unix-like systems, the loader is tightly coupled with the C library. A program that uses a loader of its own must therefore also bring its own libc in place of the system's, which is too great a maintenance burden for most developers. This holds back innovation in the loader. This paper shows that the loader and libc can be separated. We define a small public interface between them. In it, the loader owns loading, linking and thread-local storage, and libc owns everything else. We reorganize glibc, musl and FreeBSD's libc around the interface without changing their ABIs and validate them with their own test suites. To demonstrate what the separation enables, we write a loader from scratch that works with all three C libraries. We add three features to it, such as performing a whole-program analysis at load time to strengthen control-flow protection. Each needs only a small change to the loader and none to libc. With this separation, loader ideas that required changing libc for everyone can now be explored by anyone in their own programs.",
+  "fetched": "2026-12-16",
+  "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+  "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+ },
  "https://asteriskmag.com/issues/15/how-diplomats-see-the-world": {
   "description": "Inside the boring-by-design U.S. fact-checking machine.",
   "fetched": "2026-12-12",
@@ -2393,6 +2399,12 @@
   "icon": "https://github.githubassets.com/favicons/favicon.svg",
   "image": "https://opengraph.githubassets.com/268d4526e8971d3cd3befa0ce13b93817cce7ead26c2140fbe74c6c6c85cf050/pocketbase/pocketbase/issues/7872"
  },
+ "https://github.com/saadkamal/opensky": {
+  "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkam...",
+  "fetched": "2026-12-16",
+  "icon": "https://github.githubassets.com/favicons/favicon.svg",
+  "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112"
+ },
  "https://github.com/samcorcos/legatum/issues/147": {
   "description": "What happened Treasury CIO is vibecoding games instead of getting FinCEN back online. What you expected FinCEN to work. How to reproduce it Try to file. Where https://bsaefiling.fincen.gov/ Anythin...",
   "fetched": "2026-11-25",
@@ -3638,6 +3650,12 @@
  "https://newsletter.kentbeck.com/p/separate-idea-generation-from-evaluation-5b9": {
   "description": "I referenced this one in my Human Needs post yesterday so wanted to send it out.",
   "fetched": "2026-12-09",
+  "icon": "https://substackcdn.com/icons/substack/apple-touch-icon.png",
+  "image": "https://substackcdn.com/image/fetch/$s_!glPN!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Ftidyfirst.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D1077263058%26version%3D9"
+ },
+ "https://newsletter.kentbeck.com/p/tired-buildbuy-wired-ownrent": {
+  "description": "I saw a poorly-thought-through take that because ChatGPT could calculate a paycheck given gross pay, deductions, and location that therefore Gusto was doomed (disclaimer: a large part of my theoretical net worth remains in Gusto options).",
+  "fetched": "2026-12-16",
   "icon": "https://substackcdn.com/icons/substack/apple-touch-icon.png",
   "image": "https://substackcdn.com/image/fetch/$s_!glPN!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Ftidyfirst.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D1077263058%26version%3D9"
  },
@@ -6179,6 +6197,12 @@
   "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
   "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg?resize=1200,675"
  },
+ "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/": {
+  "description": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
+  "fetched": "2026-12-16",
+  "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/image-3.png?resize=1200,800"
+ },
  "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer": {
   "description": "The agent reads the diff. I make the calls.",
   "fetched": "2026-12-04",
@@ -7037,6 +7061,12 @@
   "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
   "image": "https://assets.claude.com/cd30ce2e82eb423476801098073b39e025839018.jpg"
  },
+ "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/": {
+  "description": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+  "fetched": "2026-12-16",
+  "icon": null,
+  "image": "https://www.apple.com/newsroom/images/default/apple-logo-og.jpg?202612161415"
+ },
  "https://www.attentionshoppers.net/": {
   "description": "The music Kmart played over the store PA, 1973–1992. 33 in-store tapes, streamed from the Internet Archive.",
   "fetched": "2026-11-29",
@@ -7222,6 +7252,12 @@
   "fetched": "2026-12-07",
   "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/Microsoft-Azure.jpg"
+ },
+ "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/": {
+  "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands.",
+  "fetched": "2026-12-16",
+  "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/vmware.jpg"
  },
  "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/": {
   "description": "E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers' payment card information, including credit card numbers and CVV security codes.",
@@ -10037,6 +10073,12 @@
   "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
   "image": "https://www.securityweek.com/wp-content/uploads/2025/11/NPM-code-software-development.jpeg"
  },
+ "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/": {
+  "description": "AI-assisted exploitation of CVE-2026-123903, a critical VMware vCenter flaw, was seen days after disclosure.",
+  "fetched": "2026-12-16",
+  "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+  "image": "https://www.securityweek.com/wp-content/uploads/2022/08/VMWare.jpg"
+ },
  "https://www.securityweek.com/crowdstrike-to-acquire-zscaler-in-43-9-billion-deal/": {
   "description": null,
   "fetched": "2026-11-24",
@@ -11158,6 +11200,12 @@
   "fetched": "2026-12-07",
   "icon": "https://xogium.me/favicon.ico",
   "image": "https://xogium.me/img/avatars/t.png"
+ },
+ "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/": {
+  "description": null,
+  "fetched": "2026-12-16",
+  "icon": "https://xpil.eu/wp-content/uploads/2016/01/cropped-stork.png",
+  "image": null
  },
  "https://xusheng.dev/posts/windows-coding-agent-telemetry/": {
   "description": "Reverse engineering Windows 11's MissionControlAggregator reveals coding-agent and developer-tool usage bits in a diagnostic ETW report.",
