@@ -1,21 +1,27 @@
 {
   "date": "2026-12-16",
   "lead": {
-    "title": "Inside Agents’ Last Exam: Evaluating AI Agents on Real Work",
-    "link": "https://s46486.pcdn.co/blog/inside-agents-last-exam/",
-    "excerpt": "Twenty interviews. No usable tasks. That’s what Agents’ Last Exam (ALE) co-lead David Han encountered when he spoke with finance and banking experts while building the benchmark that has shown up on several frontier model cards. The experts were interested in AI, but turning their work into…",
-    "source": "Snorkel AI",
-    "date": "Dec 15",
-    "image": "https://s46486.pcdn.co/wp-content/uploads/2022/01/AGL-cover-2-1-1024x576.png",
+    "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+    "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+    "excerpt": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details.",
+    "source": "SecurityWeek",
+    "date": "Dec 16",
+    "image": "https://www.securityweek.com/wp-content/uploads/2025/08/Trend-Micro.jpeg",
     "image_credit": null,
-    "section": "AI-Assisted Engineering",
+    "section": "Security & AppSec",
     "pinned": false,
     "note": null,
     "labels": [
-      "AI-Assisted Engineering",
-      "6h ago"
+      "2 sources",
+      "Security & AppSec",
+      "under 1h ago"
     ],
-    "also": []
+    "also": [
+      {
+        "name": "bleepingcomputer.com",
+        "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+      }
+    ]
   },
   "pulse": [
     {
@@ -25,22 +31,22 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 2k points · 1k comments · 14h ago",
+      "meta": "Hacker News · 2.3k points · 1.2k comments · 21h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/51f24d1f73c786376eb8ff813db2d5e36960fafedbfd9d538b6c795d2475deab/lostfnm/hotd0g",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
     },
     {
-      "title": "MNT Research: AI Policy",
-      "thread": "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy",
-      "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-      "link_domain": "mntre.com",
-      "source": "Lobsters",
-      "domain": "mntre.com",
-      "meta": "Lobsters · 109 points · 46 comments · 16h ago",
+      "title": "Gemini Decision 2",
+      "thread": "https://news.ycombinator.com/item?id=50911482",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "link_domain": "blog.google",
+      "source": "Hacker News",
+      "domain": "blog.google",
+      "meta": "Hacker News · 487 points · 141 comments · 15h ago",
       "also": [],
-      "image": null,
-      "icon": "https://mntre.com/favicon.ico"
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+      "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
     },
     {
       "title": "Go Contributions in the LLM Era",
@@ -49,7 +55,7 @@
       "link_domain": "go.dev",
       "source": "Hacker News",
       "domain": "go.dev",
-      "meta": "Hacker News · 382 points · 134 comments · 15h ago",
+      "meta": "Hacker News · 462 points · 168 comments · 22h ago",
       "also": [],
       "image": "https://go.dev/doc/gopher/runningsquare.jpg",
       "icon": "https://go.dev/images/favicon-gopher-plain.png"
@@ -61,34 +67,34 @@
       "link_domain": "health100.com",
       "source": "Hacker News",
       "domain": "health100.com",
-      "meta": "Hacker News · 360 points · 102 comments · 9h ago",
+      "meta": "Hacker News · 377 points · 110 comments · 16h ago",
       "also": [],
       "image": "https://www.health100.com/content/dam/enterprise/headless/health100/health100-nav/en/assets/images/health100-logo-og.jpg",
       "icon": "https://www.health100.com/assets/favicon.svg"
     },
     {
-      "title": "Gemini Decision 2",
-      "thread": "https://news.ycombinator.com/item?id=50911482",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "link_domain": "blog.google",
+      "title": "AI was cheap until we couldn't work without it",
+      "thread": "https://news.ycombinator.com/item?id=50911359",
+      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "link_domain": "thepricer.org",
       "source": "Hacker News",
-      "domain": "blog.google",
-      "meta": "Hacker News · 329 points · 95 comments · 7h ago",
+      "domain": "thepricer.org",
+      "meta": "Hacker News · 311 points · 341 comments · 15h ago",
       "also": [],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
-      "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+      "image": "https://www.thepricer.org/wp-content/uploads/2026/12/late-stage-artificial-intelligence-ai-was-cheap.webp",
+      "icon": "https://www.thepricer.org/wp-content/uploads/2023/04/thepricer-favicon.png"
     },
     {
-      "title": "I Already Had OpenSSH",
-      "thread": "https://lobste.rs/s/ag8brs/i_already_had_openssh",
-      "link": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
-      "link_domain": "it-notes.dragas.net",
-      "source": "Lobsters",
-      "domain": "it-notes.dragas.net",
-      "meta": "Lobsters · 38 points · 6 comments · 20h ago",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "thread": "https://news.ycombinator.com/item?id=50914441",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "link_domain": "krebsonsecurity.com",
+      "source": "Hacker News",
+      "domain": "krebsonsecurity.com",
+      "meta": "Hacker News · 303 points · 203 comments · 10h ago",
       "also": [],
-      "image": "https://it-notes.dragas.net/featured/terminal_htop.webp",
-      "icon": "https://it-notes.dragas.net/favicon.ico"
+      "image": null,
+      "icon": "https://krebsonsecurity.com/favicon.ico"
     },
     {
       "title": "Ask HN: Is Hacker News getting slower?",
@@ -97,7 +103,7 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 237 points · 124 comments · 9h ago",
+      "meta": "Hacker News · 272 points · 135 comments · 16h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -109,22 +115,22 @@
       "link_domain": "jo3-l.dev",
       "source": "Hacker News",
       "domain": "jo3-l.dev",
-      "meta": "Hacker News · 188 points · 113 comments · 13h ago",
+      "meta": "Hacker News · 233 points · 122 comments · 21h ago",
       "also": [],
       "image": null,
       "icon": "https://jo3-l.dev/apple-touch-icon.png"
     },
     {
-      "title": "AI was cheap until we couldn't work without it",
-      "thread": "https://news.ycombinator.com/item?id=50911359",
-      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "link_domain": "thepricer.org",
+      "title": "Way faster lossless compression with LLMs",
+      "thread": "https://news.ycombinator.com/item?id=50913660",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "link_domain": "blog.voyageai.com",
       "source": "Hacker News",
-      "domain": "thepricer.org",
-      "meta": "Hacker News · 160 points · 203 comments · 8h ago",
+      "domain": "blog.voyageai.com",
+      "meta": "Hacker News · 157 points · 77 comments · 11h ago",
       "also": [],
-      "image": "https://www.thepricer.org/wp-content/uploads/2026/12/late-stage-artificial-intelligence-ai-was-cheap.webp",
-      "icon": "https://www.thepricer.org/wp-content/uploads/2023/04/thepricer-favicon.png"
+      "image": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
+      "icon": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2024/10/cropped-favicon.png?fit=180%2C180&quality=80&ssl=1"
     },
     {
       "title": "ChatGPT: Chat, Work and Codex now share usage limits",
@@ -133,7 +139,7 @@
       "link_domain": "help.openai.com",
       "source": "Hacker News",
       "domain": "help.openai.com",
-      "meta": "Hacker News · 147 points · 102 comments · 13h ago",
+      "meta": "Hacker News · 153 points · 106 comments · 20h ago",
       "also": [],
       "image": "https://help.openai.com/og-image.png",
       "icon": "https://help.openai.com/apple-touch-icon.png"
@@ -150,6 +156,19 @@
       "name": "AI-Assisted Engineering",
       "cards": [
         {
+          "title": "Inside Agents’ Last Exam: Evaluating AI Agents on Real Work",
+          "link": "https://s46486.pcdn.co/blog/inside-agents-last-exam/",
+          "excerpt": "Twenty interviews. No usable tasks. That’s what Agents’ Last Exam (ALE) co-lead David Han encountered when he spoke with finance and banking experts while building the benchmark that has shown up on several frontier model cards. The experts were interested in AI, but turning their work into…",
+          "source": "Snorkel AI",
+          "date": "Dec 15",
+          "image": "https://s46486.pcdn.co/wp-content/uploads/2022/01/AGL-cover-2-1-1024x576.png",
+          "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
+          "domain": "s46486.pcdn.co",
+          "hn": null,
+          "score": 5.857,
+          "coverage": 1
+        },
+        {
           "title": "CollusionBench: Can Monitors Detect AI Agent Collusion?",
           "link": "https://snorkel.ai/blog/collusionbench-agent-collusion-detection/",
           "excerpt": "CollusionBench is a benchmark that measures how well frontier models, acting as monitors, detect collusion among teams of AI agents. It was built by researchers at Carnegie Mellon University with support from Snorkel AI’s Open Benchmarks Grants. Snorkel also helped review tasks prior to release.…",
@@ -159,7 +178,7 @@
           "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
           "domain": "snorkel.ai",
           "hn": null,
-          "score": 1.25,
+          "score": 1.178,
           "coverage": 1
         },
         {
@@ -172,7 +191,35 @@
           "icon": null,
           "domain": "research.google",
           "hn": null,
-          "score": 0.852,
+          "score": 0.631,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Orchestrating agents has a limit",
+          "link": "https://newsletter.getdx.com/p/orchestrating-agents-has-a-limit",
+          "excerpt": "Three recent acquisitions point to where the software industry is headed: running fleets of agents.",
+          "source": "DX",
+          "date": "Dec 16",
+          "image": "https://substack-post-media.s3.amazonaws.com/public/images/98713963-7fa7-4da9-954b-57a84595cd2a_2400x1260.png",
+          "icon": null,
+          "domain": "newsletter.getdx.com",
+          "hn": null,
+          "score": 1.259,
+          "coverage": 1
+        },
+        {
+          "title": "datasette 1.0a49",
+          "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+          "excerpt": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API…",
+          "source": "Simon Willison",
+          "date": "Dec 16",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.901,
           "coverage": 1
         },
         {
@@ -185,22 +232,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.989,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "datasette 1.0a49",
-          "link": "https://simonwillison.net/2026/Dec/16/datasette/",
-          "excerpt": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API…",
-          "source": "Simon Willison",
-          "date": "Dec 16",
-          "image": null,
-          "icon": "https://simonwillison.net/favicon.ico",
-          "domain": "simonwillison.net",
-          "hn": null,
-          "score": 1.429,
+          "score": 0.703,
           "coverage": 1
         },
         {
@@ -213,7 +245,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.941,
+          "score": 0.679,
           "coverage": 1
         },
         {
@@ -226,20 +258,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.941,
-          "coverage": 1
-        },
-        {
-          "title": "datasette-secrets 0.3a1",
-          "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-          "excerpt": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
-          "source": "Simon Willison",
-          "date": "Dec 15",
-          "image": "https://static.simonwillison.net/static/2026/datasette-secrets-ui.webp",
-          "icon": null,
-          "domain": "simonwillison.net",
-          "hn": null,
-          "score": 0.916,
+          "score": 0.679,
           "coverage": 1
         }
       ]
@@ -257,7 +276,20 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 4.976,
+          "score": 3.647,
+          "coverage": 1
+        },
+        {
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "source": "OpenAI News",
+          "date": "Dec 16",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
+          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+          "domain": "openai.com",
+          "hn": null,
+          "score": 2.453,
           "coverage": 1
         },
         {
@@ -270,7 +302,22 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.928,
+          "score": 0.591,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Hacking the Law",
+          "link": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+          "excerpt": "In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of thing, but really…",
+          "source": "Schneier on Security",
+          "date": "Dec 16",
+          "image": null,
+          "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
+          "domain": "schneier.com",
+          "hn": null,
+          "score": 0.892,
           "coverage": 1
         },
         {
@@ -283,15 +330,27 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 0.399,
+          "score": 0.321,
           "coverage": 1
         }
-      ],
-      "more": []
+      ]
     },
     {
       "name": "AI-Native SDLC & Software Factories",
       "cards": [
+        {
+          "title": "Botsitting Doesn't Scale: Move Engineering Judgment Earlier",
+          "link": "https://tessl.io/blog/botsitting-doesnt-scale-move-engineering-judgment-earlier",
+          "excerpt": "Coding agents can produce pull requests faster than a team can review them, leaving useful work waiting long enough to be abandoned.",
+          "source": "Tessl",
+          "date": "Dec 16",
+          "image": "https://cdn.sanity.io/images/ojuglg5y/production/aa4c07b5c0e1b451f6eb20f9a68ea7f1c42638f4-3840x2160.png?w=450",
+          "icon": null,
+          "domain": "tessl.io",
+          "hn": null,
+          "score": 5.092,
+          "coverage": 1
+        },
         {
           "title": "The stitched-together AI search pilot is dead. Here’s what comes next.",
           "link": "https://thenewstack.io/elasticsearch-hybrid-vector-search/",
@@ -302,7 +361,71 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.596,
+          "score": 0.461,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Leadership",
+      "cards": [
+        {
+          "title": "Agents need master data management, and it needs them",
+          "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
+          "excerpt": "AI agents are both dependents and orchestrators of master data. They need organized data to operate but can also do the work of keeping it organized, accessible, and trustworthy.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 16",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 3.321,
+          "coverage": 1
+        },
+        {
+          "title": "Skydive, The Transition Period, Claude Widgets",
+          "link": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+          "excerpt": "Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.",
+          "source": "Stratechery by Ben Thompson",
+          "date": "Dec 16",
+          "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9zdHJhdGVjaGVyeS5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMThcLzAzXC9jcm9wcGVkLWFuZHJvaWQtY2hyb21lLTUxMng1MTItMS5wbmc_Zml0PTUxMiUyQzUxMiZzc2w9MSIsInR4dCI6IlN0cmF0ZWNoZXJ5IGJ5IEJlbiBUaG9tcHNvbiIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxODgwNDM0MTV9.5VWck4PcKPWCTPe_HVznn3n3xsgn-G0b3d2OeiNNC7cMQ",
+          "icon": "https://i0.wp.com/stratechery.com/wp-content/uploads/2018/03/cropped-android-chrome-512x512-1.png?fit=180%2C180&ssl=1",
+          "domain": "stratechery.com",
+          "hn": null,
+          "score": 1.035,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Agent Identity & Authorization",
+      "cards": [
+        {
+          "title": "Advancing sovereign hyperscaler innovation in Germany",
+          "link": "https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/",
+          "excerpt": "Effective digital sovereignty needs more than local data storage. Today’s organizations require auditable operational independence. Following the launch of the PREMI3NS blueprint with S3NS in France, Google Cloud and Thales are marking a foundational milestone in Germany: Google Cloud Dedicated…",
+          "source": "Security & Identity",
+          "date": "Dec 16",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_6HJ30ea.max-1000x1000.png",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 4.139,
+          "coverage": 1
+        },
+        {
+          "title": "Ory vs ZITADEL",
+          "link": "https://cerbos.dev/blog/ory-vs-zitadel",
+          "excerpt": "Ory vs ZITADEL, compared side by side. Compare architecture, organizations and project grants, Kratos headless login, licensing, patch cadence and built-in authorization, so you can pick the right open source identity stack for a B2B or customer-facing product.",
+          "source": "Cerbos",
+          "date": "Dec 16",
+          "image": "https://stylish-appliance-1c1cc1c30d.media.strapiapp.com/Ory_vs_Zitadel_def1830535.png",
+          "icon": null,
+          "domain": "cerbos.dev",
+          "hn": null,
+          "score": 0.675,
           "coverage": 1
         }
       ],
@@ -321,7 +444,7 @@
           "icon": "https://openssf.org/wp-content/uploads/2021/09/cropped-favicon-300x300.png",
           "domain": "openssf.org",
           "hn": null,
-          "score": 3.749,
+          "score": 2.738,
           "coverage": 1
         }
       ],
@@ -330,6 +453,99 @@
     {
       "name": "Security & AppSec",
       "cards": [
+        {
+          "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+          "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+          "excerpt": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security.",
+          "source": "SecurityWeek",
+          "date": "Dec 16",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/12/cyber-security-investment.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 4.407,
+          "coverage": 1
+        },
+        {
+          "title": "Rebuild the planet",
+          "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+          "excerpt": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too.…",
+          "source": "The Hacker News",
+          "date": "Dec 16",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBQR7I2o2E1FIcR4RO8tnXM4H4DaileZUTMK-d7vzV1XNj1BMddHv2oTSd2IPMTI8KIffU_8_DQH0p0Lv84cGgW3NyeZy2qNf2fWBepWgMPAvX5bQZYLKBbsQKjJG8KqHC_bLdLxSWI5zlJo-eA44MI_e9JLpxoB6snWfOoZve6NKDHV2ZCjA4Bs1KnNo/s1600/planet.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.525,
+          "coverage": 1
+        },
+        {
+          "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+          "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+          "excerpt": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20…",
+          "source": "The Hacker News",
+          "date": "Dec 16",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzeOmIGockMYA-ASHPzAp7CBaXuoNO6TAFkHaEL3s3mM99G-iSvdk_pcApOTpdmVo9177_kQRuXSGVJl6uIh9yG7Ni950KM9sMkVoOloxy0s-ECSx6F00baIi-GijQCt8Jrobl4i0OGb5nk4xdeUa1ZIkcwZFfbUgmPkPtrCcucN4ACpqXuwjAbmqDIh4E/s1600/gitlab-exiftool.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.511,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+          "excerpt": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver…",
+          "source": "The Hacker News",
+          "date": "Dec 16",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9uSxZETlJKJ4XxQSsAbyIv5p9LBD_-Q3iB4kAzNlbUrhBRDHIhFwRRDNGY84Z2TwDWdpgfuM4SD3QnTwzfSH4kAt0lWcjW4txdffoyBbEX0PIllTIf5TJzgaIravdzyIHN2NLrU3g9Bz-Gvmj9DYyOYsm2iTWZxT-HIElJ3Aa_h4JTUeA0eHTWwvLT8fe/s1600/sap-flaw.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.477,
+          "coverage": 1
+        },
+        {
+          "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+          "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+          "excerpt": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an…",
+          "source": "The Hacker News",
+          "date": "Dec 16",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.394,
+          "coverage": 1
+        },
+        {
+          "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+          "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+          "excerpt": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it…",
+          "source": "The Hacker News",
+          "date": "Dec 16",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHUlEmiInf514zv-mYPckv_rGCvE33quYX-VDRSeG1pUnTXU_HpQZONrj7gRYa72E7GZ2Wd3TbbdEJ_KjKe-oJExYwUgr2Q5Js75JTRYoqgX55SbG55Kw3IffS4JRFwLDagXTxL_Nlr-gmsm74xyc1mIWMbOQahINSEVXM9ORaCGNX-gxSKYfttjoNp7I/s1600/oracle24shell.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.378,
+          "coverage": 1
+        },
+        {
+          "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+          "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+          "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -…",
+          "source": "The Hacker News",
+          "date": "Dec 16",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_PpaL8ri1rTJcCPT-Hk2MCkiZI41bHlLtf4gerRf6g2cJ00lMKIfP9LSVZm3kPwfHcSo26NWls4TXYuSQ1miEzKZRvqtTLy5mJN-9d8d_5qCntoON9euv-gJXk5ylQ3ZDz725NDv434f0qKXgxAcRPh0W3Gb__7KCsE5eCAEYIcNzdlcDbdi6LBbsclWx/s1600/vmaware-onlyoffice.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 2.095,
+          "coverage": 2
+        },
         {
           "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
           "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
@@ -340,100 +556,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.245,
-          "coverage": 1
-        },
-        {
-          "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-          "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-          "excerpt": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone…",
-          "source": "The Hacker News",
-          "date": "Dec 15",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 0.231,
-          "coverage": 1
-        },
-        {
-          "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-          "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-          "excerpt": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated…",
-          "source": "The Hacker News",
-          "date": "Dec 15",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOqN_QNpuJV7P9AQ-8X2mRVg0I6BYKE4PKRk8-MsE7F0Fi6Lu01hT3ivBRA5ZJpnn3q986l0qVLImEKAVLxFDVbnb3ym_soBo7tQwj5WkWGhN1kRZKBCVVYZYes1S1G0lVNxggsIqMzyWvS8u22B5zAzjBFI-uD-Kqr3V_GkF9S9svApE3mLA5Xg9gIsJZ/s1600/name.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 2.426,
-          "coverage": 2
-        }
-      ],
-      "more": [
-        {
-          "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-          "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-          "excerpt": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them,…",
-          "source": "The Hacker News",
-          "date": "Dec 15",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgORTbmcy7dgZ2SWIc3xUqA-fbcJNza8i-a6JFY9wSp9R_BhLIp0-g7hCbgrrhtZAsO3RXvdhKJ_JHf658CSSUTyn50AW1o1UE1Ny8vyqu4wCIV6A074_SnMEpM9H2h2fxdRoNDKadvLkYQ0GDEFHaWpkW5mXmJtSZjbbGjFfbSkJPx08KJ-rAOuwM7KdBZ/s1600/firefox-malware.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 0.216,
-          "coverage": 1
-        },
-        {
-          "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-          "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-          "excerpt": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud.",
-          "source": "SecurityWeek",
-          "date": "Dec 15",
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Doppel.jpg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 0.292,
-          "coverage": 1
-        },
-        {
-          "title": "Aurascape Raises $55 Million in Series B Funding",
-          "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
-          "excerpt": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide.",
-          "source": "SecurityWeek",
-          "date": "Dec 15",
-          "image": "https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-3.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 0.282,
-          "coverage": 1
-        },
-        {
-          "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-          "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-          "excerpt": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves.",
-          "source": "SecurityWeek",
-          "date": "Dec 15",
-          "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 0.251,
-          "coverage": 1
-        },
-        {
-          "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-          "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
-          "excerpt": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory.",
-          "source": "SecurityWeek",
-          "date": "Dec 15",
-          "image": "https://www.securityweek.com/wp-content/uploads/2025/03/sanctions.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 0.25,
+          "score": 0.196,
           "coverage": 1
         }
       ]
@@ -441,6 +564,60 @@
     {
       "name": "Platform, Cloud & Reliability",
       "cards": [
+        {
+          "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
+          "link": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and limits, model-boundary controls, audit logging, and canary tests in CI. A synthetic…",
+          "source": "InfoQ",
+          "date": "Dec 16",
+          "image": "https://res.infoq.com/articles/privacy-aware-mcp-servers-runbook/en/headerimage/privacy-aware-mcp-servers-runbook-header-1796984788822.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 5.412,
+          "coverage": 1
+        },
+        {
+          "title": "How to run governed BigQuery forecasting from Google Antigravity",
+          "link": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-run-governed-bigquery-forecasting-from-google-antigravity/",
+          "excerpt": "Forecasting on warehouse data often means switching between your code editor, the BigQuery console, CSV exports, and a custom forecasting script. The shortcut, pasting a sensitive schema into an unmanaged chat, is worse because your data leaves the controls that your organization set up. This post…",
+          "source": "Cloud Blog",
+          "date": "Dec 15",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/how-to-run-governed-bigquery-forecasting-fro.max-600x600.jpg",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 2.261,
+          "coverage": 1
+        },
+        {
+          "title": "AWS Assurance Automates Audit Evidence Across Accounts and AI Agents",
+          "link": "https://www.infoq.com/news/2026/12/aws-assurance-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "AWS has made AWS Assurance generally available, an AI-powered service that continuously collects audit evidence and maps it to more than 15 frameworks, including SOC 2 and FedRAMP. It scans Bedrock AgentCore agents, exposes an MCP server, and bills per Assurance Processing Unit, arriving months…",
+          "source": "InfoQ",
+          "date": "Dec 16",
+          "image": "https://res.infoq.com/news/2026/12/aws-assurance-ga/en/headerimage/generatedHeaderImage-1796561639750.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 4.847,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
+          "link": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Jaeger, the CNCF-graduated distributed tracing project, has previewed its first integrated AI-assisted troubleshooting and GenAI observability experience. The experimental capabilities, available in Jaeger v2.22, combine an in-product natural-language assistant, native Model Context Protocol (MCP)…",
+          "source": "InfoQ",
+          "date": "Dec 16",
+          "image": "https://res.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/en/headerimage/generatedHeaderImage-1797020152724.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 4.171,
+          "coverage": 1
+        },
         {
           "title": "From Lean to everyday QA: Formal methods for technical docs",
           "link": "https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/",
@@ -451,7 +628,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 2.118,
+          "score": 1.677,
           "coverage": 1
         },
         {
@@ -464,7 +641,7 @@
           "icon": "https://www.cncf.io/wp-content/themes/cncf-twenty-two/images/apple-touch-icon.png",
           "domain": "cncf.io",
           "hn": null,
-          "score": 1.98,
+          "score": 1.538,
           "coverage": 1
         },
         {
@@ -477,11 +654,9 @@
           "icon": null,
           "domain": "cncf.io",
           "hn": null,
-          "score": 1.52,
+          "score": 1.216,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
           "link": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
@@ -492,59 +667,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 1.495,
-          "coverage": 1
-        },
-        {
-          "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
-          "link": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/",
-          "excerpt": "For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click. That was SEO. That contract is breaking. AI answer engines, the LLM-powered assistants and search experiences now…",
-          "source": "Cloud Blog",
-          "date": "Dec 15",
-          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_SPE5L8N.max-1000x1000.png",
-          "icon": null,
-          "domain": "cloud.google.com",
-          "hn": null,
-          "score": 0.358,
-          "coverage": 1
-        },
-        {
-          "title": "Optimizing token usage with semantic caching",
-          "link": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
-          "excerpt": "As AI applications move from development to production, companies need a more reliable infrastructure to support them. Users expect faster performance, and leadership needs to control costs. Semantic caching lets systems handle high-volume queries efficiently, delivering consistent results without…",
-          "source": "Cloud Blog",
-          "date": "Dec 15",
-          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/1_gA1uAnD.png",
-          "icon": null,
-          "domain": "cloud.google.com",
-          "hn": null,
-          "score": 0.358,
-          "coverage": 1
-        },
-        {
-          "title": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
-          "link": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
-          "excerpt": "Snap aims to help people discover relevant content and connect with friends on Snapchat. This case study focuses on improving the computational efficiency of a video recommendation model used in the recommendation workflow. Generative retrieval is one component of the video recommendation…",
-          "source": "Cloud Blog",
-          "date": "Dec 15",
-          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/snap-rl-learning-savings-gke.max-600x600.png",
-          "icon": null,
-          "domain": "cloud.google.com",
-          "hn": null,
-          "score": 0.358,
-          "coverage": 1
-        },
-        {
-          "title": "Google AI Studio: Publish more, see your data, track usage",
-          "link": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
-          "excerpt": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.",
-          "source": "Google Developers Blog",
-          "date": null,
-          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Hero_Image.2e16d0ba.fill-1200x600.png",
-          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
-          "domain": "developers.googleblog.com",
-          "hn": null,
-          "score": 0.25,
+          "score": 1.155,
           "coverage": 1
         }
       ]
@@ -552,6 +675,19 @@
     {
       "name": "News & Research",
       "cards": [
+        {
+          "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+          "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+          "excerpt": "DeepSeek V4.1 Flash 1214 gains 12 points on the Artificial Analysis Coding Agent Index to 49, level with Kimi K3.1 Pro as the top open weights model Results are for max effort in DeepSeek Harness (DSH). DSH compacts long conversations, so no attempt hit the 1M token context limit. DeepSeek self-r…",
+          "source": "twitter.com via Hacker News",
+          "date": "Dec 16",
+          "image": "https://pbs.twimg.com/media/HZn2lC8aAAA00Cj?format=webp&name=large",
+          "icon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
+          "domain": "twitter.com",
+          "hn": "76 points · 28 comments",
+          "score": 5.976,
+          "coverage": 1
+        },
         {
           "title": "Policy principles for embedding independent evaluators in frontier AI companies",
           "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
@@ -562,100 +698,87 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 0.267,
+          "score": 0.227,
           "coverage": 1
         },
         {
-          "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-          "link": "https://sparkyniner.github.io/undertone/",
-          "excerpt": "Open this page on two devices and send a text through the air using just the speakers and microphones.",
-          "source": "sparkyniner.github.io via Hacker News",
+          "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+          "link": "https://blog.ui.com/article/introducing-unifi-remote",
+          "excerpt": "Introducing UniFi Remote. Secure screen sharing, remote desktop access, and 4K hardware KVM in one seamless, license-free platform.",
+          "source": "blog.ui.com via Hacker News",
           "date": "Dec 16",
-          "image": "https://sparkyniner.github.io/undertone/preview.png",
-          "icon": "https://sparkyniner.github.io/undertone/relay-180.png",
-          "domain": "sparkyniner.github.io",
-          "hn": "11 points · 1 comments",
-          "score": 2.482,
-          "coverage": 1
-        },
-        {
-          "title": "MacKenzie Scott donates $1B to Feeding America",
-          "link": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
-          "excerpt": "The donation will support food banks across the country in their fight to end hunger.",
-          "source": "abcnews.com via Hacker News",
-          "date": "Dec 16",
-          "image": "https://i.abcnewsfe.com/a/e1941731-08cf-4886-bdad-45fc7916d683/MacKenzie-Scott-gty-sn-261215_1797372962436_hpMain_16x9.jpg?w=1600",
-          "icon": "https://s.abcnews.com/assets/dtci/images/favicon.ico",
-          "domain": "abcnews.com",
-          "hn": "82 points · 52 comments",
-          "score": 3.955,
+          "image": "https://cdn.blog.svc.ui.com/Remote_KVM_Thumb_e2be6d0cb0.jpg",
+          "icon": "https://blog.ui.com/favicon.ico",
+          "domain": "blog.ui.com",
+          "hn": "16 points · 7 comments",
+          "score": 2.923,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
-          "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-          "excerpt": "38 points · 20 comments",
-          "source": "jaywamsted.substack.com via Hacker News",
+          "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+          "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+          "excerpt": "85 points · 37 comments",
+          "source": "ft.com via Hacker News",
           "date": "Dec 16",
           "image": null,
-          "icon": "https://jaywamsted.substack.com/favicon.ico",
-          "domain": "jaywamsted.substack.com",
-          "hn": "38 points · 20 comments",
-          "score": 3.656,
+          "icon": "https://www.ft.com/favicon.ico",
+          "domain": "ft.com",
+          "hn": "85 points · 37 comments",
+          "score": 4.263,
           "coverage": 1
         },
         {
-          "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-          "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-          "excerpt": "Mathematical preprints, Lean formalizations, and reproducible experiments. - kzoacn/math",
-          "source": "github.com via Hacker News",
+          "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+          "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+          "excerpt": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error.",
+          "source": "radaibench.org via Hacker News",
           "date": "Dec 16",
-          "image": "https://opengraph.githubassets.com/5cb0be75988ef18d5e534cd90f193f044ca6c653d60d561e009c5e28fda60aa0/kzoacn/math",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "18 points · 5 comments",
-          "score": 2.75,
+          "image": "https://radaibench.org/og-card.png",
+          "icon": "https://radaibench.org/favicon.svg",
+          "domain": "radaibench.org",
+          "hn": "329 points · 184 comments",
+          "score": 4.834,
           "coverage": 1
         },
         {
-          "title": "AI attack tools are making margin calls on tech debt",
-          "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-          "excerpt": "99 points · 61 comments",
-          "source": "krebsonsecurity.com via Hacker News",
+          "title": "Pwned Rewind: Your Data Breach History in Review",
+          "link": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+          "excerpt": "I found my Spotify \"Wrapped\" review of 2026 kinda interesting. The Duolingo equivalent was also pretty neat. But given the current unprecedented climate of data breaches, where's my Have I Been Pwned version? Pondering this right as ChatGPT Astra 6.3 dropped and people started building (even more)…",
+          "source": "troyhunt.com via Hacker News",
           "date": "Dec 16",
-          "image": null,
-          "icon": "https://krebsonsecurity.com/favicon.ico",
-          "domain": "krebsonsecurity.com",
-          "hn": "99 points · 61 comments",
-          "score": 3.633,
+          "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/size/w1200/2026/12/2026-12-15_16-12-08.jpg",
+          "icon": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/size/w256h256/2021/12/Troy-Hunt-LM-0059_square.png",
+          "domain": "troyhunt.com",
+          "hn": "36 points · 8 comments",
+          "score": 6.034,
           "coverage": 1
         },
         {
-          "title": "Way faster lossless compression with LLMs",
-          "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-          "excerpt": "Discover ilogs, an LLM-powered lossless text compressor that delivers 26x faster compression and better results for agent logs.",
-          "source": "blog.voyageai.com via Hacker News",
+          "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+          "link": "https://cloud-lab-lovis.vercel.app",
+          "excerpt": "Eight cloud families, seven lights and a flight through the heart of a cumulus.",
+          "source": "cloud-lab-lovis.vercel.app via Hacker News",
           "date": "Dec 16",
-          "image": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
-          "icon": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2024/10/cropped-favicon.png?fit=180%2C180&quality=80&ssl=1",
-          "domain": "blog.voyageai.com",
-          "hn": "87 points · 32 comments",
-          "score": 3.375,
+          "image": "https://cloud-lab-lovis.vercel.app/preview.jpg",
+          "icon": "https://cloud-lab-lovis.vercel.app/favicon.ico",
+          "domain": "cloud-lab-lovis.vercel.app",
+          "hn": "148 points · 23 comments",
+          "score": 3.865,
           "coverage": 1
         },
         {
-          "title": "We call upon Congress to protect open source and open-weight A.I.",
-          "link": "https://openintelligence.foundation/protect-open-models/",
-          "excerpt": "610 points · 236 comments",
-          "source": "openintelligence.foundation via Hacker News",
+          "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+          "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+          "excerpt": "North Korean hackers stole a record $7.4 billion in cryptocurrency this year, accounting for 83% of digital assets stolen in hacks worldwide, according to a new report.",
+          "source": "upi.com via Hacker News",
           "date": "Dec 16",
-          "image": null,
-          "icon": "https://openintelligence.foundation/favicon.ico",
-          "domain": "openintelligence.foundation",
-          "hn": "610 points · 236 comments",
-          "score": 4.278,
+          "image": "https://cdnph.upi.com/sv/ph/og/upi/8841797409775/2026/1/4c3f6c8b230cc7b0cd6743a7d20d3e12/v1.5/North-Korea-behind-83-of-global-crypto-theft-in-2026-report-says.jpg",
+          "icon": "https://www.upi.com/favico.png",
+          "domain": "upi.com",
+          "hn": "128 points · 78 comments",
+          "score": 3.723,
           "coverage": 1
         }
       ]
