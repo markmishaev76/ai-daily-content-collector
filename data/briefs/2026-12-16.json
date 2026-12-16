@@ -1,0 +1,644 @@
+{
+  "date": "2026-12-16",
+  "lead": {
+    "title": "Inside Agents’ Last Exam: Evaluating AI Agents on Real Work",
+    "link": "https://s46486.pcdn.co/blog/inside-agents-last-exam/",
+    "excerpt": "Twenty interviews. No usable tasks. That’s what Agents’ Last Exam (ALE) co-lead David Han encountered when he spoke with finance and banking experts while building the benchmark that has shown up on several frontier model cards. The experts were interested in AI, but turning their work into…",
+    "source": "Snorkel AI",
+    "date": "Dec 15",
+    "image": "https://s46486.pcdn.co/wp-content/uploads/2022/01/AGL-cover-2-1-1024x576.png",
+    "image_credit": null,
+    "section": "AI-Assisted Engineering",
+    "pinned": false,
+    "note": null,
+    "labels": [
+      "AI-Assisted Engineering",
+      "1h ago"
+    ],
+    "also": []
+  },
+  "pulse": [
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "thread": "https://news.ycombinator.com/item?id=50906571",
+      "link": "https://github.com/lostfnm/hotd0g",
+      "link_domain": "github.com",
+      "source": "Hacker News",
+      "domain": "github.com",
+      "meta": "Hacker News · 1.7k points · 879 comments · 8h ago",
+      "also": [],
+      "image": "https://opengraph.githubassets.com/51f24d1f73c786376eb8ff813db2d5e36960fafedbfd9d538b6c795d2475deab/lostfnm/hotd0g",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "thread": "https://lobste.rs/s/3dxee8/go_contributions_llm_era",
+      "link": "https://go.dev/blog/llm-era",
+      "link_domain": "go.dev",
+      "source": "Lobsters",
+      "domain": "go.dev",
+      "meta": "Lobsters · 112 points · 32 comments · 21h ago",
+      "also": [
+        {
+          "source": "Hacker News",
+          "thread": "https://news.ycombinator.com/item?id=50905666"
+        }
+      ],
+      "image": "https://go.dev/doc/gopher/runningsquare.jpg",
+      "icon": "https://go.dev/images/favicon-gopher-plain.png"
+    },
+    {
+      "title": "MNT Research: AI Policy",
+      "thread": "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy",
+      "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "link_domain": "mntre.com",
+      "source": "Lobsters",
+      "domain": "mntre.com",
+      "meta": "Lobsters · 94 points · 32 comments · 11h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://mntre.com/favicon.ico"
+    },
+    {
+      "title": "I Already Had OpenSSH",
+      "thread": "https://lobste.rs/s/ag8brs/i_already_had_openssh",
+      "link": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+      "link_domain": "it-notes.dragas.net",
+      "source": "Lobsters",
+      "domain": "it-notes.dragas.net",
+      "meta": "Lobsters · 35 points · 3 comments · 15h ago",
+      "also": [],
+      "image": "https://it-notes.dragas.net/featured/terminal_htop.webp",
+      "icon": "https://it-notes.dragas.net/favicon.ico"
+    },
+    {
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "thread": "https://news.ycombinator.com/item?id=50910683",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 173 points · 94 comments · 3h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
+      "thread": "https://lobste.rs/s/o0mw1w/i_spent_weekend_cloning_irc_gemini",
+      "link": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol",
+      "link_domain": "wgx.gemlogger.com",
+      "source": "Lobsters",
+      "domain": "wgx.gemlogger.com",
+      "meta": "Lobsters · 24 points · 0 comments · 22h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://wgx.gemlogger.com/.well-known/gemlogger/favicon/"
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "thread": "https://news.ycombinator.com/item?id=50906767",
+      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "link_domain": "jo3-l.dev",
+      "source": "Hacker News",
+      "domain": "jo3-l.dev",
+      "meta": "Hacker News · 160 points · 100 comments · 8h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://jo3-l.dev/apple-touch-icon.png"
+    },
+    {
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "thread": "https://news.ycombinator.com/item?id=50906936",
+      "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "link_domain": "help.openai.com",
+      "source": "Hacker News",
+      "domain": "help.openai.com",
+      "meta": "Hacker News · 143 points · 99 comments · 8h ago",
+      "also": [],
+      "image": "https://help.openai.com/og-image.png",
+      "icon": "https://help.openai.com/apple-touch-icon.png"
+    },
+    {
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "thread": "https://news.ycombinator.com/item?id=50899739",
+      "link": "https://nu-mcp.nubank.com.br/?lang=en",
+      "link_domain": "nu-mcp.nubank.com.br",
+      "source": "Hacker News",
+      "domain": "nu-mcp.nubank.com.br",
+      "meta": "Hacker News · 125 points · 60 comments · 23h ago",
+      "also": [],
+      "image": "https://nu-mcp.nubank.com.br/assets/social/nubank-para-ias.png",
+      "icon": "https://nu-mcp.nubank.com.br/favicon.ico"
+    }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
+  ],
+  "sections": [
+    {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "CollusionBench: Can Monitors Detect AI Agent Collusion?",
+          "link": "https://snorkel.ai/blog/collusionbench-agent-collusion-detection/",
+          "excerpt": "CollusionBench is a benchmark that measures how well frontier models, acting as monitors, detect collusion among teams of AI agents. It was built by researchers at Carnegie Mellon University with support from Snorkel AI’s Open Benchmarks Grants. Snorkel also helped review tasks prior to release.…",
+          "source": "Snorkel AI",
+          "date": "Dec 11",
+          "image": "https://s46486.pcdn.co/wp-content/uploads/2026/12/Collusion-Bench-Featured-Image-1024x538.png",
+          "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
+          "domain": "snorkel.ai",
+          "hn": null,
+          "score": 1.308,
+          "coverage": 1
+        },
+        {
+          "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+          "link": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+          "excerpt": "Algorithms & Theory",
+          "source": "Google Research",
+          "date": "Dec 15",
+          "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EOY2026Figure0-HeroCollage.gif",
+          "icon": null,
+          "domain": "research.google",
+          "hn": null,
+          "score": 1.143,
+          "coverage": 1
+        },
+        {
+          "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+          "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+          "excerpt": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January. I've been looking for ways to add sandboxed code execution to…",
+          "source": "Simon Willison",
+          "date": "Dec 15",
+          "image": "https://img.youtube.com/vi/qYDOK5alwy8/maxresdefault.jpg",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.403,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "datasette-secrets 0.3a1",
+          "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+          "excerpt": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+          "source": "Simon Willison",
+          "date": "Dec 15",
+          "image": "https://static.simonwillison.net/static/2026/datasette-secrets-ui.webp",
+          "icon": null,
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.261,
+          "coverage": 1
+        },
+        {
+          "title": "Ask HN: How do I stop getting dumber",
+          "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+          "excerpt": "My comment on Ask HN: How do I stop getting dumber — Hacker News.Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing)…",
+          "source": "Simon Willison",
+          "date": "Dec 15",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.867,
+          "coverage": 1
+        },
+        {
+          "title": "AI makes bad code look good",
+          "link": "https://leaddev.com/ai/ai-makes-bad-code-look-good?utm_source=leaddev&utm_medium=RSS",
+          "excerpt": "Here’s how to keep it out of code review.",
+          "source": "LeadDev",
+          "date": "Dec 15",
+          "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/04/mandate-brink-02.jpg",
+          "icon": null,
+          "domain": "leaddev.com",
+          "hn": null,
+          "score": 0.635,
+          "coverage": 1
+        },
+        {
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "excerpt": "A Blog post by NVIDIA on Hugging Face",
+          "source": "Hugging Face",
+          "date": "Dec 15",
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
+          "icon": "https://huggingface.co/favicon.ico",
+          "domain": "huggingface.co",
+          "hn": null,
+          "score": 0.962,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "AI Agents & Agent Security",
+      "cards": [
+        {
+          "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+          "link": "https://latent.space/p/harbor/",
+          "excerpt": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+          "source": "Latent Space",
+          "date": "Dec 15",
+          "image": "https://i.ytimg.com/vi/RCHv_id4yJU/maxresdefault.jpg",
+          "icon": null,
+          "domain": "latent.space",
+          "hn": null,
+          "score": 6.776,
+          "coverage": 1
+        },
+        {
+          "title": "AI Recovers Typing from Audio",
+          "link": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+          "excerpt": "Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone.",
+          "source": "Schneier on Security",
+          "date": "Dec 15",
+          "image": null,
+          "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
+          "domain": "schneier.com",
+          "hn": null,
+          "score": 0.487,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "AI-Native SDLC & Software Factories",
+      "cards": [
+        {
+          "title": "The stitched-together AI search pilot is dead. Here’s what comes next.",
+          "link": "https://thenewstack.io/elasticsearch-hybrid-vector-search/",
+          "excerpt": "Enterprises can spend too much time and money assembling the infrastructure behind AI search. Preparing business data for retrieval is",
+          "source": "The New Stack",
+          "date": "Dec 15",
+          "image": "https://cdn.thenewstack.io/media/2026/12/2e27423b-a-c-2jqarv2swu4-unsplash-1024x762.jpg",
+          "icon": null,
+          "domain": "thenewstack.io",
+          "hn": null,
+          "score": 0.758,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Supply Chain & Builds",
+      "cards": [
+        {
+          "title": "Why upstream-downstream collaboration is critical for the CRA to succeed | Tech Talk",
+          "link": "https://openssf.org/policy/2026/12/15/why-upstream-downstream-collaboration-is-critical-for-the-cra-to-succeed-tech-talk/",
+          "excerpt": "As the EU Cyber Resilience Act takes effect, open source maintainers, upstream projects and downstream manufacturers must work together. This OpenSSF Tech Talk explores why that collaboration is essential for CRA compliance and a more secure open source supply chain.",
+          "source": "Open Source Security Foundation",
+          "date": "Dec 15",
+          "image": "https://openssf.org/wp-content/uploads/2026/12/OpenSSF-Blog-Graphics-78.png",
+          "icon": "https://openssf.org/wp-content/uploads/2021/09/cropped-favicon-300x300.png",
+          "domain": "openssf.org",
+          "hn": null,
+          "score": 5.129,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+          "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+          "excerpt": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an…",
+          "source": "The Hacker News",
+          "date": "Dec 15",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDFqNC9Kdl3QdJ3v8gLFVxv9OKWRMFMqyrHuogsQ2r5QfsyalSu3QncWBPVoJDC9KZ4pFJ10KtSl99sfHkMHRIKVt0BjGbWMijAB69yox0RKzGiBEf6QQOcOQoIBEFk1fXdjOiT1EckBXuP9P7YU8qLk4yG1ovAR1uv7lLS1ycI4svNTjUKy1zo0Slhus/s1600/anyrun-cover.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.299,
+          "coverage": 1
+        },
+        {
+          "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+          "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+          "excerpt": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone…",
+          "source": "The Hacker News",
+          "date": "Dec 15",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.28,
+          "coverage": 1
+        },
+        {
+          "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+          "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+          "excerpt": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated…",
+          "source": "The Hacker News",
+          "date": "Dec 15",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOqN_QNpuJV7P9AQ-8X2mRVg0I6BYKE4PKRk8-MsE7F0Fi6Lu01hT3ivBRA5ZJpnn3q986l0qVLImEKAVLxFDVbnb3ym_soBo7tQwj5WkWGhN1kRZKBCVVYZYes1S1G0lVNxggsIqMzyWvS8u22B5zAzjBFI-uD-Kqr3V_GkF9S9svApE3mLA5Xg9gIsJZ/s1600/name.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 2.904,
+          "coverage": 2
+        }
+      ],
+      "more": [
+        {
+          "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+          "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+          "excerpt": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them,…",
+          "source": "The Hacker News",
+          "date": "Dec 15",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgORTbmcy7dgZ2SWIc3xUqA-fbcJNza8i-a6JFY9wSp9R_BhLIp0-g7hCbgrrhtZAsO3RXvdhKJ_JHf658CSSUTyn50AW1o1UE1Ny8vyqu4wCIV6A074_SnMEpM9H2h2fxdRoNDKadvLkYQ0GDEFHaWpkW5mXmJtSZjbbGjFfbSkJPx08KJ-rAOuwM7KdBZ/s1600/firefox-malware.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.258,
+          "coverage": 1
+        },
+        {
+          "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+          "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+          "excerpt": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud.",
+          "source": "SecurityWeek",
+          "date": "Dec 15",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Doppel.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.373,
+          "coverage": 1
+        },
+        {
+          "title": "Aurascape Raises $55 Million in Series B Funding",
+          "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+          "excerpt": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide.",
+          "source": "SecurityWeek",
+          "date": "Dec 15",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-3.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.357,
+          "coverage": 1
+        },
+        {
+          "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+          "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+          "excerpt": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves.",
+          "source": "SecurityWeek",
+          "date": "Dec 15",
+          "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.309,
+          "coverage": 1
+        },
+        {
+          "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+          "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+          "excerpt": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory.",
+          "source": "SecurityWeek",
+          "date": "Dec 15",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/03/sanctions.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.308,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Platform, Cloud & Reliability",
+      "cards": [
+        {
+          "title": "From Lean to everyday QA: Formal methods for technical docs",
+          "link": "https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/",
+          "excerpt": "You've probably seen Lean in headlines about AI models solving hard math proofs, or recent research using proof assistants to verify library code. The same family of formal methods also works for everyday quality assurance on documentation. In this post, we show how you can pair a constraint…",
+          "source": "Cloud Blog",
+          "date": "Dec 15",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/formal-methods-for-tech-docs-hero.max-600x600.jpg",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 2.619,
+          "coverage": 1
+        },
+        {
+          "title": "What’s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live",
+          "link": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/",
+          "excerpt": "What happens when AI agents become another workload that platform teams need to manage? How do we balance the growing demand for compute with the realities of infrastructure costs? And how do we maintain trust and...",
+          "source": "Blog – Cloud Native Computing Foundation",
+          "date": "Dec 15",
+          "image": "https://www.cncf.io/wp-content/uploads/2026/12/Blog-Default-16.jpg",
+          "icon": "https://www.cncf.io/wp-content/themes/cncf-twenty-two/images/apple-touch-icon.png",
+          "domain": "cncf.io",
+          "hn": null,
+          "score": 2.506,
+          "coverage": 1
+        },
+        {
+          "title": "The platform must account for what its agents do",
+          "link": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
+          "excerpt": "Implementing the Safe Operating Model with cloud native technologies In our previous article, The boundary problem in agentic AI is a platform problem, we established that bounded autonomy is a property of the platform an agent...",
+          "source": "Blog – Cloud Native Computing Foundation",
+          "date": "Dec 15",
+          "image": "https://www.cncf.io/wp-content/uploads/2026/12/image-978cb500.jpg",
+          "icon": null,
+          "domain": "cncf.io",
+          "hn": null,
+          "score": 1.857,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
+          "link": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
+          "excerpt": "Inside a Virtual Private Cloud (VPC), enterprise architectures have grown increasingly modular, isolating microservices, multi-tenant platforms, and GPU/TPU workloads behind strict governance boundaries. Yet at the egress boundary, that internal context disappears. Cloud NAT can steer outbound…",
+          "source": "Cloud Blog",
+          "date": "Dec 15",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/Cloud_NAT__Public__Private_Hybrid_Architecture.jpg",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 1.902,
+          "coverage": 1
+        },
+        {
+          "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
+          "link": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/",
+          "excerpt": "For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click. That was SEO. That contract is breaking. AI answer engines, the LLM-powered assistants and search experiences now…",
+          "source": "Cloud Blog",
+          "date": "Dec 15",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_SPE5L8N.max-1000x1000.png",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 0.456,
+          "coverage": 1
+        },
+        {
+          "title": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
+          "link": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+          "excerpt": "Snap aims to help people discover relevant content and connect with friends on Snapchat. This case study focuses on improving the computational efficiency of a video recommendation model used in the recommendation workflow. Generative retrieval is one component of the video recommendation…",
+          "source": "Cloud Blog",
+          "date": "Dec 15",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/snap-rl-learning-savings-gke.max-600x600.png",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 0.456,
+          "coverage": 1
+        },
+        {
+          "title": "Optimizing token usage with semantic caching",
+          "link": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
+          "excerpt": "As AI applications move from development to production, companies need a more reliable infrastructure to support them. Users expect faster performance, and leadership needs to control costs. Semantic caching lets systems handle high-volume queries efficiently, delivering consistent results without…",
+          "source": "Cloud Blog",
+          "date": "Dec 15",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/1_gA1uAnD.png",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 0.456,
+          "coverage": 1
+        },
+        {
+          "title": "Google AI Studio: Publish more, see your data, track usage",
+          "link": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+          "excerpt": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.",
+          "source": "Google Developers Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Hero_Image.2e16d0ba.fill-1200x600.png",
+          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+          "domain": "developers.googleblog.com",
+          "hn": null,
+          "score": 0.25,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "News & Research",
+      "cards": [
+        {
+          "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+          "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "excerpt": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+          "source": "Anthropic",
+          "date": "Dec 15",
+          "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg",
+          "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+          "domain": "anthropic.com",
+          "hn": null,
+          "score": 0.306,
+          "coverage": 1
+        },
+        {
+          "title": "Gemini Decision 2",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "excerpt": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+          "source": "blog.google via Hacker News",
+          "date": "Dec 15",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+          "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
+          "domain": "blog.google",
+          "hn": "122 points · 49 comments",
+          "score": 4.036,
+          "coverage": 1
+        },
+        {
+          "title": "AI was cheap until we couldn't work without it",
+          "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+          "excerpt": "Four years after ChatGPT arrived as a free research preview, OpenAI has introduced a computer assistant that could consume $18 to $20 in purchased credits",
+          "source": "thepricer.org via Hacker News",
+          "date": "Dec 15",
+          "image": "https://www.thepricer.org/wp-content/uploads/2026/12/late-stage-artificial-intelligence-ai-was-cheap.webp",
+          "icon": "https://www.thepricer.org/wp-content/uploads/2023/04/thepricer-favicon.png",
+          "domain": "thepricer.org",
+          "hn": "40 points · 76 comments",
+          "score": 3.732,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+          "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+          "excerpt": "10 points · 1 comments",
+          "source": "youtube.com via Hacker News",
+          "date": "Dec 16",
+          "image": null,
+          "icon": "https://www.youtube.com/s/desktop/70df5e9a/img/favicon_32x32.png",
+          "domain": "youtube.com",
+          "hn": "10 points · 1 comments",
+          "score": 2.64,
+          "coverage": 1
+        },
+        {
+          "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+          "link": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+          "excerpt": "18 points · 1 comments",
+          "source": "nytimes.com via Hacker News",
+          "date": "Dec 16",
+          "image": null,
+          "icon": "https://www.nytimes.com/favicon.ico",
+          "domain": "nytimes.com",
+          "hn": "18 points · 1 comments",
+          "score": 3.037,
+          "coverage": 1
+        },
+        {
+          "title": "Statement on Blacklight Findings",
+          "link": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+          "excerpt": "December 12, 2026: I am very concerned about the data abnormalities found in one of our papers in electron microscopy particle size distributions and confocal imaging fluorescence intensity data. We are currently investigating these matters thoroughly and will provide a detailed report on how…",
+          "source": "ipd.uw.edu via Hacker News",
+          "date": "Dec 15",
+          "image": null,
+          "icon": "https://www.ipd.uw.edu/wp-content/uploads/2015/01/cropped-P-icon-color-180x180.jpg",
+          "domain": "ipd.uw.edu",
+          "hn": "49 points · 7 comments",
+          "score": 3.12,
+          "coverage": 1
+        },
+        {
+          "title": "Ask HN: Is Hacker News getting slower?",
+          "link": "https://news.ycombinator.com/item?id=50910683",
+          "excerpt": "172 points · 92 comments",
+          "source": "Hacker News",
+          "date": "Dec 15",
+          "image": null,
+          "icon": null,
+          "domain": "news.ycombinator.com",
+          "hn": "172 points · 92 comments",
+          "score": 4.034,
+          "coverage": 1
+        },
+        {
+          "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+          "link": "https://www.health100.com/phr_privacy_policy",
+          "excerpt": "Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI health assistant.",
+          "source": "health100.com via Hacker News",
+          "date": "Dec 15",
+          "image": "https://www.health100.com/content/dam/enterprise/headless/health100/health100-nav/en/assets/images/health100-logo-og.jpg",
+          "icon": "https://www.health100.com/assets/favicon.svg",
+          "domain": "health100.com",
+          "hn": "299 points · 94 comments",
+          "score": 4.223,
+          "coverage": 1
+        }
+      ]
+    }
+  ]
+}
