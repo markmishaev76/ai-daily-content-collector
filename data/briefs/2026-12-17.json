@@ -1,21 +1,31 @@
 {
   "date": "2026-12-17",
   "lead": {
-    "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
-    "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
-    "excerpt": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
-    "source": "Stratechery by Ben Thompson",
+    "title": "TikTok fined $2 bilion in Europe over addictive design",
+    "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+    "excerpt": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+    "source": "BleepingComputer",
     "date": "Dec 17",
-    "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/10/Stripe-wordmark-Blurple-Small.png?resize=330%2C138&ssl=1",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/TikTok.jpg",
     "image_credit": null,
-    "section": "Leadership",
+    "section": "News & Research",
     "pinned": false,
     "note": null,
     "labels": [
-      "Leadership",
-      "under 1h ago"
+      "3 sources",
+      "News & Research",
+      "1h ago"
     ],
-    "also": []
+    "also": [
+      {
+        "name": "nytimes.com",
+        "link": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
+      },
+      {
+        "name": "theverge.com",
+        "link": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features"
+      }
+    ]
   },
   "pulse": [
     {
@@ -25,7 +35,7 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 1.6k points · 713 comments · 11h ago",
+      "meta": "Hacker News · 1.7k points · 756 comments · 15h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -37,7 +47,7 @@
       "link_domain": "blog.google",
       "source": "Hacker News",
       "domain": "blog.google",
-      "meta": "Hacker News · 710 points · 326 comments · 19h ago",
+      "meta": "Hacker News · 727 points · 330 comments · 22h ago",
       "also": [],
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
       "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
@@ -49,10 +59,22 @@
       "link_domain": "reuters.com",
       "source": "Hacker News",
       "domain": "reuters.com",
-      "meta": "Hacker News · 599 points · 235 comments · 19h ago",
+      "meta": "Hacker News · 606 points · 241 comments · 22h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reuters.com/favicon.ico"
+    },
+    {
+      "title": "Own Your Phone initiative",
+      "thread": "https://lobste.rs/s/m1joiz/own_your_phone_initiative",
+      "link": "https://www.ownyourphone.org/",
+      "link_domain": "ownyourphone.org",
+      "source": "Lobsters",
+      "domain": "ownyourphone.org",
+      "meta": "Lobsters · 86 points · 9 comments · 19h ago",
+      "also": [],
+      "image": "https://www.ownyourphone.org/hero-phone.png",
+      "icon": "https://www.ownyourphone.org/apple-touch-icon.png"
     },
     {
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
@@ -61,7 +83,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 530 points · 137 comments · 19h ago",
+      "meta": "Hacker News · 563 points · 148 comments · 23h ago",
       "also": [],
       "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -73,22 +95,10 @@
       "link_domain": "fast.ai",
       "source": "Hacker News",
       "domain": "fast.ai",
-      "meta": "Hacker News · 525 points · 216 comments · 18h ago",
+      "meta": "Hacker News · 559 points · 230 comments · 22h ago",
       "also": [],
       "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
       "icon": "https://www.fast.ai/favicon.ico"
-    },
-    {
-      "title": "Own Your Phone initiative",
-      "thread": "https://lobste.rs/s/m1joiz/own_your_phone_initiative",
-      "link": "https://www.ownyourphone.org/",
-      "link_domain": "ownyourphone.org",
-      "source": "Lobsters",
-      "domain": "ownyourphone.org",
-      "meta": "Lobsters · 78 points · 9 comments · 16h ago",
-      "also": [],
-      "image": "https://www.ownyourphone.org/hero-phone.png",
-      "icon": "https://www.ownyourphone.org/apple-touch-icon.png"
     },
     {
       "title": "Allstate has been attacked almost continuously by AI tools",
@@ -97,7 +107,7 @@
       "link_domain": "allstate.com",
       "source": "Hacker News",
       "domain": "allstate.com",
-      "meta": "Hacker News · 506 points · 376 comments · 18h ago",
+      "meta": "Hacker News · 530 points · 387 comments · 22h ago",
       "also": [],
       "image": null,
       "icon": "https://www.allstate.com/favicon.ico"
@@ -109,22 +119,10 @@
       "link_domain": "redis.io",
       "source": "Hacker News",
       "domain": "redis.io",
-      "meta": "Hacker News · 373 points · 92 comments · 16h ago",
+      "meta": "Hacker News · 401 points · 99 comments · 19h ago",
       "also": [],
       "image": "https://cdn.sanity.io/images/sy1jschh/production/bda4a9c6461b0d88c3f1e02386debdc8627e0725-1200x628.png?w=1200&h=630&fit=crop",
       "icon": "https://redis.io/apple-icon.png?apple-icon.0oi7qb05iiq_i.png"
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "thread": "https://news.ycombinator.com/item?id=50925298",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "link_domain": "blog.google",
-      "source": "Hacker News",
-      "domain": "blog.google",
-      "meta": "Hacker News · 323 points · 121 comments · 15h ago",
-      "also": [],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
-      "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
     },
     {
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
@@ -133,10 +131,22 @@
       "link_domain": "wisdomtable.ai",
       "source": "Hacker News",
       "domain": "wisdomtable.ai",
-      "meta": "Hacker News · 319 points · 81 comments · 12h ago",
+      "meta": "Hacker News · 379 points · 109 comments · 15h ago",
       "also": [],
       "image": "https://wisdomtable.ai/og-image-v2.png",
       "icon": "https://wisdomtable.ai/apple-touch-icon.png"
+    },
+    {
+      "title": "Upcoming Critical PHP Security Release",
+      "thread": "https://news.ycombinator.com/item?id=50925121",
+      "link": "https://www.php.net/archive/2026.php",
+      "link_domain": "php.net",
+      "source": "Hacker News",
+      "domain": "php.net",
+      "meta": "Hacker News · 341 points · 208 comments · 18h ago",
+      "also": [],
+      "image": "https://www.php.net/images/meta-image.png",
+      "icon": "https://www.php.net/favicon.svg?v=2"
     }
   ],
   "always": [
@@ -150,6 +160,19 @@
       "name": "AI-Assisted Engineering",
       "cards": [
         {
+          "title": "Human Need: Mastery",
+          "link": "https://newsletter.kentbeck.com/p/human-need-mastery",
+          "excerpt": "How would the genie look differently if it enabled users to master the topics it was applying?",
+          "source": "Kent Beck",
+          "date": "Dec 17",
+          "image": "https://substackcdn.com/image/fetch/$s_!zrtz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5092820e-83c8-48f5-bca7-49f213e3c21d_2643x1264.jpeg",
+          "icon": null,
+          "domain": "newsletter.kentbeck.com",
+          "hn": null,
+          "score": 1.194,
+          "coverage": 1
+        },
+        {
           "title": "Building planetary resilience against disease outbreaks",
           "link": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
           "excerpt": "Earth AI",
@@ -159,7 +182,7 @@
           "icon": null,
           "domain": "research.google",
           "hn": null,
-          "score": 0.567,
+          "score": 0.502,
           "coverage": 1
         },
         {
@@ -172,20 +195,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.617,
-          "coverage": 1
-        },
-        {
-          "title": "California Brown Pelican",
-          "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-          "excerpt": "California Brown Pelican, in Pillar Point Harbor, CA, USIt's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International…",
-          "source": "Simon Willison",
-          "date": "Dec 16",
-          "image": "https://static.inaturalist.org/photos/775173386/large.jpg",
-          "icon": null,
-          "domain": "simonwillison.net",
-          "hn": null,
-          "score": 0.47,
+          "score": 0.54,
           "coverage": 1
         }
       ],
@@ -200,7 +210,20 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.577,
+          "score": 0.51,
+          "coverage": 1
+        },
+        {
+          "title": "California Brown Pelican",
+          "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+          "excerpt": "California Brown Pelican, in Pillar Point Harbor, CA, USIt's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International…",
+          "source": "Simon Willison",
+          "date": "Dec 16",
+          "image": "https://static.inaturalist.org/photos/775173386/large.jpg",
+          "icon": null,
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.424,
           "coverage": 1
         },
         {
@@ -213,7 +236,7 @@
           "icon": null,
           "domain": "leaddev.com",
           "hn": null,
-          "score": 0.942,
+          "score": 0.775,
           "coverage": 1
         },
         {
@@ -226,7 +249,7 @@
           "icon": null,
           "domain": "leaddev.com",
           "hn": null,
-          "score": 0.37,
+          "score": 0.341,
           "coverage": 1
         },
         {
@@ -239,20 +262,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.413,
-          "coverage": 1
-        },
-        {
-          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-          "link": "https://huggingface.co/blog/tokenizers-v1-release",
-          "excerpt": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "source": "Hugging Face",
-          "date": "Dec 16",
-          "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
-          "icon": "https://huggingface.co/favicon.ico",
-          "domain": "huggingface.co",
-          "hn": null,
-          "score": 0.305,
+          "score": 0.377,
           "coverage": 1
         }
       ]
@@ -270,7 +280,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 5.841,
+          "score": 4.756,
           "coverage": 1
         },
         {
@@ -283,9 +293,24 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 3.363,
+          "score": 2.944,
           "coverage": 1
         },
+        {
+          "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+          "link": "https://latent.space/p/langchain-agents/",
+          "excerpt": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+          "source": "Latent Space",
+          "date": "Dec 17",
+          "image": "https://i.ytimg.com/vi/SX1e13JPYvA/maxresdefault.jpg",
+          "icon": null,
+          "domain": "latent.space",
+          "hn": null,
+          "score": 1.207,
+          "coverage": 1
+        }
+      ],
+      "more": [
         {
           "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
           "link": "https://latent.space/p/dyno/",
@@ -296,11 +321,35 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.719,
+          "score": 0.621,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
+        {
+          "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+          "link": "https://news.ycombinator.com/item?id=50936068",
+          "excerpt": "13 points · 3 comments",
+          "source": "Hacker News",
+          "date": "Dec 17",
+          "image": null,
+          "icon": null,
+          "domain": "news.ycombinator.com",
+          "hn": "13 points · 3 comments",
+          "score": 11.125,
+          "coverage": 1
+        },
+        {
+          "title": "New Cryptanalytic Results Against ECC",
+          "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+          "excerpt": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result, published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek’s comments: If this holds this is a huge result. The constant factor in…",
+          "source": "Schneier on Security",
+          "date": "Dec 17",
+          "image": null,
+          "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
+          "domain": "schneier.com",
+          "hn": null,
+          "score": 1.038,
+          "coverage": 1
+        },
         {
           "title": "Defender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography",
           "link": "https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/",
@@ -311,7 +360,7 @@
           "icon": null,
           "domain": "paloaltonetworks.com",
           "hn": null,
-          "score": 0.451,
+          "score": 0.41,
           "coverage": 1
         },
         {
@@ -320,24 +369,11 @@
           "excerpt": "Learn how SentinelOne and Incalmo's 168-run test of ARTEX revealed that raw AI models beat the loud, costly framework and why model capability is the risk.",
           "source": "SentinelOne",
           "date": "Dec 17",
-          "image": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/bltcf1680e1919cb9c7/6b22fb5758796d607b61d08c/Blog_ARTEX2_1680x520.jpg",
+          "image": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/bltbd06989e2a8b343b/6b22bace5213cc0b736e87c6/attacker_goals_artex.jpg",
           "icon": null,
           "domain": "sentinelone.com",
           "hn": null,
-          "score": 0.99,
-          "coverage": 1
-        },
-        {
-          "title": "SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses",
-          "link": "https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/",
-          "excerpt": "Read how SentinelOne and CMU CyLab's Cyber Autonomy Initiative is advancing autonomous cyber defense through realistic testing and human-AI collaboration.",
-          "source": "SentinelOne",
-          "date": "Dec 17",
-          "image": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt5b2b0c8b06e60a33/6b22fb5705d1bb6fe5f38393/Blog_CyLab_1680x520.jpg",
-          "icon": null,
-          "domain": "sentinelone.com",
-          "hn": null,
-          "score": 0.989,
+          "score": 1.195,
           "coverage": 1
         }
       ]
@@ -355,7 +391,7 @@
           "icon": null,
           "domain": "thoughtworks.com",
           "hn": null,
-          "score": 0.645,
+          "score": 0.565,
           "coverage": 1
         }
       ],
@@ -364,6 +400,60 @@
     {
       "name": "Leadership",
       "cards": [
+        {
+          "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+          "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+          "excerpt": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
+          "source": "Stratechery by Ben Thompson",
+          "date": "Dec 17",
+          "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/10/Stripe-wordmark-Blurple-Small.png?resize=330%2C138&ssl=1",
+          "icon": null,
+          "domain": "stratechery.com",
+          "hn": null,
+          "score": 7.371,
+          "coverage": 1
+        },
+        {
+          "title": "How agentic modernization can break the tech-debt spiral to enable AI at scale",
+          "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enable-ai-at-scale",
+          "excerpt": "AI won’t automatically make legacy modernization easy. But it can help companies understand their technology estates to simplify scope before they modernize and then accelerate delivery.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 17",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 3.736,
+          "coverage": 1
+        },
+        {
+          "title": "Out-invent, don’t out-execute: Noubar Afeyan on turning ideas into companies",
+          "link": "https://www.mckinsey.com/industries/life-sciences/our-insights/out-invent-dont-out-execute-noubar-afeyan-on-turning-ideas-into-companies",
+          "excerpt": "The founder and CEO of Flagship Pioneering and cofounder and chairman of Moderna explains how future-back thinking and tackling uncertainty have led to the formation of 130-plus new companies.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 17",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 0.565,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "From muscle to momentum: The velocity premium in synergy realization",
+          "link": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/from-muscle-to-momentum-the-velocity-premium-in-synergy-realization",
+          "excerpt": "Ambition sets the ceiling on synergy value, but speed determines how much of it is reached. Our latest research shows what the fastest acquirers do differently, and where AI can help.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 17",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 0.565,
+          "coverage": 1
+        },
         {
           "title": "Competing in an escalation era: Six strategies for tech, media, and telecom",
           "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
@@ -374,7 +464,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.317,
+          "score": 0.297,
           "coverage": 1
         },
         {
@@ -387,15 +477,27 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.317,
+          "score": 0.297,
           "coverage": 1
         }
-      ],
-      "more": []
+      ]
     },
     {
       "name": "Agent Identity & Authorization",
       "cards": [
+        {
+          "title": "Identity governance for AI agents: lifecycle management when an agent lives for one task",
+          "link": "https://cerbos.dev/blog/identity-governance-for-ai-agents",
+          "excerpt": "Identity governance for AI agents, explained by experts. Covers AI agent lifecycle management from one named owner to the end of the task, agents that create agents, restarted agents, failure modes, and confidence thresholds for when a person should approve an agent's action.",
+          "source": "Cerbos",
+          "date": "Dec 17",
+          "image": "https://stylish-appliance-1c1cc1c30d.media.strapiapp.com/identity_governance_for_ai_agents_lifecycle_management_8a624f0f15.png",
+          "icon": null,
+          "domain": "cerbos.dev",
+          "hn": null,
+          "score": 7.509,
+          "coverage": 1
+        },
         {
           "title": "Bank of Canada chooses FAPI 2.0 for consumer-driven banking",
           "link": "https://openid.net/bank-of-canada-chooses-fapi-2-0-for-consumer-driven-banking/",
@@ -406,7 +508,7 @@
           "icon": null,
           "domain": "openid.net",
           "hn": null,
-          "score": 1.117,
+          "score": 0.897,
           "coverage": 1
         },
         {
@@ -419,7 +521,7 @@
           "icon": null,
           "domain": "workos.com",
           "hn": null,
-          "score": 0.444,
+          "score": 0.395,
           "coverage": 1
         }
       ],
@@ -438,7 +540,7 @@
           "icon": "https://aembit.io/wp-content/uploads/2023/08/aembit-favicon-300x300.png",
           "domain": "aembit.io",
           "hn": null,
-          "score": 4.725,
+          "score": 4.245,
           "coverage": 1
         }
       ],
@@ -457,7 +559,7 @@
           "icon": "https://www.chainguard.dev/favicon.ico",
           "domain": "chainguard.dev",
           "hn": null,
-          "score": 0.254,
+          "score": 0.237,
           "coverage": 1
         }
       ],
@@ -476,20 +578,48 @@
           "icon": null,
           "domain": "snyk.io",
           "hn": null,
-          "score": 1.498,
+          "score": 1.392,
           "coverage": 1
         },
         {
-          "title": "Redis recovering after attackers creamed creds, boosted backups",
-          "link": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
-          "excerpt": "Database outfit confident this didn’t escalate to a supply chain attack",
-          "source": "The Register",
+          "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+          "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+          "excerpt": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar…",
+          "source": "The Hacker News",
           "date": "Dec 17",
-          "image": "https://image.theregister.com/?imageId=1624827&width=800",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg",
           "icon": null,
-          "domain": "theregister.com",
+          "domain": "thehackernews.com",
           "hn": null,
-          "score": 1.864,
+          "score": 0.53,
+          "coverage": 1
+        },
+        {
+          "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+          "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+          "excerpt": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA…",
+          "source": "The Hacker News",
+          "date": "Dec 17",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7yFWn_yGRKP4YyixH1olBlo1EqYeZ8CyGuXOl2yrNJXnGPCMXqtgYxqiaWPQv2M4KHsu2tqe13RQrIJ2lll_P7sJ9kVp3zsGpkVVTPWGJjyY5v5BQRLnZ-3DAoZ6jeAwM_MOGVEe3OZ9db74H24dXrfZ4cg69vJH-ioS_Wtb5Jc9QKmtkb333Ou4irbsp/s1600/sans-predict.png",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.518,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+          "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+          "excerpt": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's…",
+          "source": "The Hacker News",
+          "date": "Dec 17",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4K3d0jfDY4rGSmQA-33hXCVNXx_HbK3rmfDZO9Z8J_3SCwdfElDKorSdKCiaP3TF2vLxuxTVTqSrstYihxYhUD3LHnD-eyfzWphqopc6cOTTbqM2EjtI6GkH1Q-OskyNt4CpLAGNUurf0xR8-f3KOQFogLHnWpvV9qEniuDdqrm0b7KLAjr3XVjaMoC6g/s1600/google-gemini.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.479,
           "coverage": 1
         },
         {
@@ -502,11 +632,9 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.498,
+          "score": 0.405,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
           "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
@@ -517,7 +645,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.492,
+          "score": 0.401,
           "coverage": 1
         },
         {
@@ -530,7 +658,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.488,
+          "score": 0.399,
           "coverage": 1
         },
         {
@@ -543,34 +671,8 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.31,
+          "score": 2.72,
           "coverage": 1
-        },
-        {
-          "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-          "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-          "excerpt": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were…",
-          "source": "The Hacker News",
-          "date": "Dec 17",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 3.148,
-          "coverage": 1
-        },
-        {
-          "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-          "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-          "excerpt": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to…",
-          "source": "The Hacker News",
-          "date": "Dec 17",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 7.61,
-          "coverage": 4
         }
       ]
     },
@@ -587,7 +689,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 2.872,
+          "score": 2.576,
           "coverage": 1
         },
         {
@@ -600,7 +702,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 4.156,
+          "score": 3.484,
           "coverage": 1
         },
         {
@@ -613,7 +715,7 @@
           "icon": null,
           "domain": "blog.argoproj.io",
           "hn": null,
-          "score": 2.778,
+          "score": 2.424,
           "coverage": 1
         }
       ],
@@ -628,7 +730,7 @@
           "icon": null,
           "domain": "kubernetes.io",
           "hn": null,
-          "score": 1.575,
+          "score": 1.472,
           "coverage": 1
         },
         {
@@ -641,7 +743,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 1.836,
+          "score": 1.655,
           "coverage": 1
         },
         {
@@ -654,7 +756,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 1.488,
+          "score": 1.341,
           "coverage": 1
         },
         {
@@ -667,7 +769,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 1.241,
+          "score": 1.138,
           "coverage": 1
         },
         {
@@ -689,6 +791,19 @@
       "name": "News & Research",
       "cards": [
         {
+          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+          "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "excerpt": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives,…",
+          "source": "The Verge",
+          "date": "Dec 17",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "icon": null,
+          "domain": "theverge.com",
+          "hn": null,
+          "score": 5.791,
+          "coverage": 1
+        },
+        {
           "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
           "link": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
           "excerpt": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a challenge to solicit their ideas.That is the aim of the IEEE Future Tech Explorers…",
@@ -698,7 +813,7 @@
           "icon": null,
           "domain": "spectrum.ieee.org",
           "hn": null,
-          "score": 1.798,
+          "score": 1.61,
           "coverage": 1
         },
         {
@@ -711,87 +826,74 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 1.967,
-          "coverage": 1
-        },
-        {
-          "title": "Our buildings have grown uglier",
-          "link": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
-          "excerpt": "Cycles of taste cannot explain the unpopularity of postwar building.",
-          "source": "worksinprogress.news via Hacker News",
-          "date": "Dec 17",
-          "image": "https://substackcdn.com/image/fetch/$s_!F4U_!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47a0b1ef-64d6-4914-8030-568f3e35e058_2560x1707.jpeg",
-          "icon": "https://substackcdn.com/image/fetch/$s_!3CgJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1928a761-c368-4a01-adef-68f8656aa6fe%2Fapple-touch-icon-57x57.png",
-          "domain": "worksinprogress.news",
-          "hn": "71 points · 55 comments",
-          "score": 3.707,
+          "score": 1.718,
           "coverage": 1
         }
       ],
       "more": [
         {
+          "title": "Christianity as an Alignment Technology",
+          "link": "https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology",
+          "excerpt": "Qwen contemplates Fra Angelico.",
+          "source": "asteriskmag.com via Hacker News",
+          "date": "Dec 17",
+          "image": "https://asteriskmag.com/media/pages/issues/16/christianity-as-an-alignment-technology/c5d85d7add-1797186279/christian-alignment-tim-hwang-1600x900-crop-sharpen50.png",
+          "icon": "https://asteriskmag.com/assets/favicon/apple-touch-icon.png",
+          "domain": "asteriskmag.com",
+          "hn": "26 points · 8 comments",
+          "score": 3.387,
+          "coverage": 1
+        },
+        {
+          "title": "Thailand to charge $13 entry fee",
+          "link": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
+          "excerpt": "Foreign tourists entering Thailand by air, land, or sea will face a uniform entry fee of 450 baht (HK$110) after the country's cabinet approved the measure on Tuesday, granting visitors 30-day multiple-entry validity and travel insurance coverage.",
+          "source": "thestandard.com.hk via Hacker News",
+          "date": "Dec 17",
+          "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/b9469ee64161d2d4a36fd2a39be06c25/2026-12/photo_jpg_E02d_fac02p98220413COVER.jpg",
+          "icon": "https://www.thestandard.com.hk/ts/assets/favicon/apple-icon-57x57.png",
+          "domain": "thestandard.com.hk",
+          "hn": "34 points · 22 comments",
+          "score": 3.742,
+          "coverage": 1
+        },
+        {
+          "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+          "link": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+          "excerpt": "67 points · 49 comments",
+          "source": "nytimes.com via Hacker News",
+          "date": "Dec 17",
+          "image": null,
+          "icon": "https://www.nytimes.com/favicon.ico",
+          "domain": "nytimes.com",
+          "hn": "67 points · 49 comments",
+          "score": 10.412,
+          "coverage": 3
+        },
+        {
           "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
           "link": "https://news.ycombinator.com/item?id=50933620",
-          "excerpt": "21 points · 25 comments",
+          "excerpt": "131 points · 166 comments",
           "source": "Hacker News",
           "date": "Dec 17",
           "image": null,
           "icon": null,
           "domain": "news.ycombinator.com",
-          "hn": "21 points · 25 comments",
-          "score": 3.563,
+          "hn": "131 points · 166 comments",
+          "score": 3.971,
           "coverage": 1
         },
         {
           "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
           "link": "https://news.ycombinator.com/item?id=50933107",
-          "excerpt": "68 points · 31 comments",
+          "excerpt": "369 points · 158 comments",
           "source": "Hacker News",
           "date": "Dec 17",
           "image": null,
           "icon": null,
           "domain": "news.ycombinator.com",
-          "hn": "68 points · 31 comments",
-          "score": 3.84,
-          "coverage": 1
-        },
-        {
-          "title": "A woman buried in France 23k years ago carried Siberian DNA",
-          "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-          "excerpt": "The result showed that disparate populations of humans mixed at the height of the ice age.",
-          "source": "theconversation.com via Hacker News",
-          "date": "Dec 17",
-          "image": "https://images.theconversation.com/files/777837/original/file-20261210-62-dcp9xy.jpg?ixlib=rb-4.1.1&rect=0%2C1170%2C8192%2C4096&q=45&auto=format&w=1356&h=668&fit=crop",
-          "icon": "https://images.theconversation.com/files/581997/original/9275d5c0-7dd5-4ddf-b50b-98d537e016f4.png",
-          "domain": "theconversation.com",
-          "hn": "92 points · 33 comments",
-          "score": 2.607,
-          "coverage": 1
-        },
-        {
-          "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-          "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-          "excerpt": "198 points · 41 comments",
-          "source": "pgbouncer.org via Hacker News",
-          "date": "Dec 17",
-          "image": null,
-          "icon": "https://www.pgbouncer.org/images/apple-touch-icon.png",
-          "domain": "pgbouncer.org",
-          "hn": "198 points · 41 comments",
-          "score": 2.825,
-          "coverage": 1
-        },
-        {
-          "title": "Linux privilege escalation on every kernel from v4.20",
-          "link": "https://seclists.org/oss-sec/2026/q4/1214",
-          "excerpt": "448 points · 167 comments",
-          "source": "seclists.org via Hacker News",
-          "date": "Dec 17",
-          "image": "https://seclists.org/images/oss-sec-img.png",
-          "icon": "https://seclists.org/shared/images/tiny-eyeicon.png",
-          "domain": "seclists.org",
-          "hn": "448 points · 167 comments",
-          "score": 3.093,
+          "hn": "369 points · 158 comments",
+          "score": 4.065,
           "coverage": 1
         }
       ]
