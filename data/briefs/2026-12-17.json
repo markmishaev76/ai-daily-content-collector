@@ -12,10 +12,10 @@
     "pinned": false,
     "note": null,
     "labels": [
-      "4 sources",
+      "3 sources",
       "CVE-2026-142383",
       "Security & AppSec",
-      "under 1h ago"
+      "3h ago"
     ],
     "also": [
       {
@@ -25,10 +25,6 @@
       {
         "name": "bleepingcomputer.com",
         "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
-      },
-      {
-        "name": "theregister.com",
-        "link": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
       }
     ]
   },
@@ -40,7 +36,7 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 1.3k points · 602 comments · 6h ago",
+      "meta": "Hacker News · 1.5k points · 669 comments · 9h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -52,7 +48,7 @@
       "link_domain": "blog.google",
       "source": "Hacker News",
       "domain": "blog.google",
-      "meta": "Hacker News · 672 points · 310 comments · 14h ago",
+      "meta": "Hacker News · 700 points · 315 comments · 16h ago",
       "also": [],
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
       "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
@@ -64,7 +60,7 @@
       "link_domain": "reuters.com",
       "source": "Hacker News",
       "domain": "reuters.com",
-      "meta": "Hacker News · 584 points · 227 comments · 14h ago",
+      "meta": "Hacker News · 594 points · 229 comments · 16h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reuters.com/favicon.ico"
@@ -76,7 +72,7 @@
       "link_domain": "radaibench.org",
       "source": "Hacker News",
       "domain": "radaibench.org",
-      "meta": "Hacker News · 564 points · 343 comments · 19h ago",
+      "meta": "Hacker News · 566 points · 343 comments · 21h ago",
       "also": [],
       "image": "https://radaibench.org/og-card.png",
       "icon": "https://radaibench.org/favicon.svg"
@@ -88,7 +84,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 479 points · 121 comments · 14h ago",
+      "meta": "Hacker News · 508 points · 122 comments · 17h ago",
       "also": [],
       "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -100,7 +96,7 @@
       "link_domain": "allstate.com",
       "source": "Hacker News",
       "domain": "allstate.com",
-      "meta": "Hacker News · 472 points · 353 comments · 13h ago",
+      "meta": "Hacker News · 492 points · 362 comments · 16h ago",
       "also": [],
       "image": null,
       "icon": "https://www.allstate.com/favicon.ico"
@@ -112,22 +108,10 @@
       "link_domain": "fast.ai",
       "source": "Hacker News",
       "domain": "fast.ai",
-      "meta": "Hacker News · 440 points · 193 comments · 13h ago",
+      "meta": "Hacker News · 481 points · 205 comments · 16h ago",
       "also": [],
       "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
       "icon": "https://www.fast.ai/favicon.ico"
-    },
-    {
-      "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
-      "thread": "https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming",
-      "link": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
-      "link_domain": "xpil.eu",
-      "source": "Lobsters",
-      "domain": "xpil.eu",
-      "meta": "Lobsters · 52 points · 28 comments · 21h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://xpil.eu/wp-content/uploads/2016/01/cropped-stork.png"
     },
     {
       "title": "Own Your Phone initiative",
@@ -136,10 +120,22 @@
       "link_domain": "ownyourphone.org",
       "source": "Lobsters",
       "domain": "ownyourphone.org",
-      "meta": "Lobsters · 50 points · 1 comments · 10h ago",
+      "meta": "Lobsters · 65 points · 5 comments · 13h ago",
       "also": [],
       "image": "https://www.ownyourphone.org/hero-phone.png",
       "icon": "https://www.ownyourphone.org/apple-touch-icon.png"
+    },
+    {
+      "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+      "thread": "https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming",
+      "link": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
+      "link_domain": "xpil.eu",
+      "source": "Lobsters",
+      "domain": "xpil.eu",
+      "meta": "Lobsters · 53 points · 29 comments · 23h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://xpil.eu/wp-content/uploads/2016/01/cropped-stork.png"
     },
     {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
@@ -148,7 +144,7 @@
       "link_domain": "redis.io",
       "source": "Hacker News",
       "domain": "redis.io",
-      "meta": "Hacker News · 318 points · 83 comments · 11h ago",
+      "meta": "Hacker News · 347 points · 85 comments · 13h ago",
       "also": [],
       "image": "https://cdn.sanity.io/images/sy1jschh/production/bda4a9c6461b0d88c3f1e02386debdc8627e0725-1200x628.png?w=1200&h=630&fit=crop",
       "icon": "https://redis.io/apple-icon.png?apple-icon.0oi7qb05iiq_i.png"
@@ -174,7 +170,7 @@
           "icon": null,
           "domain": "research.google",
           "hn": null,
-          "score": 0.711,
+          "score": 0.636,
           "coverage": 1
         },
         {
@@ -187,7 +183,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.791,
+          "score": 0.7,
           "coverage": 1
         },
         {
@@ -200,7 +196,7 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.564,
+          "score": 0.516,
           "coverage": 1
         }
       ],
@@ -215,7 +211,20 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.727,
+          "score": 0.649,
+          "coverage": 1
+        },
+        {
+          "title": "AI code review misses 75% of hidden vulnerabilities",
+          "link": "https://leaddev.com/technical-direction/ai-code-review-misses-75-of-hidden-vulnerabilities?utm_source=leaddev&utm_medium=RSS",
+          "excerpt": "Fast, cheap, and easily fooled.",
+          "source": "LeadDev",
+          "date": "Dec 17",
+          "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2024/10/quality-assurance-03.jpg",
+          "icon": null,
+          "domain": "leaddev.com",
+          "hn": null,
+          "score": 1.15,
           "coverage": 1
         },
         {
@@ -228,7 +237,7 @@
           "icon": null,
           "domain": "leaddev.com",
           "hn": null,
-          "score": 0.427,
+          "score": 0.399,
           "coverage": 1
         },
         {
@@ -241,7 +250,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.484,
+          "score": 0.448,
           "coverage": 1
         },
         {
@@ -254,20 +263,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.342,
-          "coverage": 1
-        },
-        {
-          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-          "excerpt": "A Blog post by Multiverse Computing on Hugging Face",
-          "source": "Hugging Face",
-          "date": "Dec 15",
-          "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
-          "icon": "https://huggingface.co/favicon.ico",
-          "domain": "huggingface.co",
-          "hn": null,
-          "score": 0.286,
+          "score": 0.324,
           "coverage": 1
         }
       ]
@@ -285,7 +281,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.954,
+          "score": 0.829,
           "coverage": 1
         },
         {
@@ -298,11 +294,38 @@
           "icon": null,
           "domain": "paloaltonetworks.com",
           "hn": null,
-          "score": 0.533,
+          "score": 0.492,
+          "coverage": 1
+        },
+        {
+          "title": "ARTEX Inside the Enterprise | Less Than the Hype, a Preview of What’s Coming",
+          "link": "https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming/",
+          "excerpt": "Learn how SentinelOne and Incalmo's 168-run test of ARTEX revealed that raw AI models beat the loud, costly framework and why model capability is the risk.",
+          "source": "SentinelOne",
+          "date": "Dec 17",
+          "image": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/bltcf1680e1919cb9c7/6b22fb5758796d607b61d08c/Blog_ARTEX2_1680x520.jpg",
+          "icon": null,
+          "domain": "sentinelone.com",
+          "hn": null,
+          "score": 1.211,
           "coverage": 1
         }
       ],
-      "more": []
+      "more": [
+        {
+          "title": "SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses",
+          "link": "https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/",
+          "excerpt": "Read how SentinelOne and CMU CyLab's Cyber Autonomy Initiative is advancing autonomous cyber defense through realistic testing and human-AI collaboration.",
+          "source": "SentinelOne",
+          "date": "Dec 17",
+          "image": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt5b2b0c8b06e60a33/6b22fb5705d1bb6fe5f38393/Blog_CyLab_1680x520.jpg",
+          "icon": null,
+          "domain": "sentinelone.com",
+          "hn": null,
+          "score": 1.209,
+          "coverage": 1
+        }
+      ]
     },
     {
       "name": "Leadership",
@@ -317,7 +340,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.356,
+          "score": 0.337,
           "coverage": 1
         },
         {
@@ -330,7 +353,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.356,
+          "score": 0.337,
           "coverage": 1
         }
       ],
@@ -349,7 +372,7 @@
           "icon": null,
           "domain": "workos.com",
           "hn": null,
-          "score": 0.548,
+          "score": 0.494,
           "coverage": 1
         }
       ],
@@ -368,7 +391,7 @@
           "icon": "https://aembit.io/wp-content/uploads/2023/08/aembit-favicon-300x300.png",
           "domain": "aembit.io",
           "hn": null,
-          "score": 5.732,
+          "score": 5.218,
           "coverage": 1
         }
       ],
@@ -387,7 +410,7 @@
           "icon": "https://www.chainguard.dev/favicon.ico",
           "domain": "chainguard.dev",
           "hn": null,
-          "score": 0.285,
+          "score": 0.27,
           "coverage": 1
         }
       ],
@@ -406,22 +429,37 @@
           "icon": null,
           "domain": "snyk.io",
           "hn": null,
-          "score": 1.7,
+          "score": 1.601,
           "coverage": 1
         },
         {
-          "title": "Redis recovering after attackers creamed creds, boosted backups",
-          "link": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
-          "excerpt": "Database outfit confident this didn’t escalate to a supply chain attack",
-          "source": "The Register",
+          "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+          "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+          "excerpt": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The…",
+          "source": "The Hacker News",
           "date": "Dec 17",
-          "image": "https://image.theregister.com/?imageId=1624827&width=800",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg",
           "icon": null,
-          "domain": "theregister.com",
+          "domain": "thehackernews.com",
           "hn": null,
-          "score": 2.54,
+          "score": 4.044,
           "coverage": 1
         },
+        {
+          "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+          "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+          "excerpt": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were…",
+          "source": "The Hacker News",
+          "date": "Dec 17",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 3.804,
+          "coverage": 1
+        }
+      ],
+      "more": [
         {
           "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
           "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
@@ -432,11 +470,9 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.318,
+          "score": 0.288,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
           "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
@@ -447,7 +483,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.439,
+          "score": 3.117,
           "coverage": 2
         },
         {
@@ -460,7 +496,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.572,
+          "score": 0.481,
           "coverage": 1
         },
         {
@@ -473,21 +509,8 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 10.657,
-          "coverage": 4
-        },
-        {
-          "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-          "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-          "excerpt": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years.",
-          "source": "SecurityWeek",
-          "date": "Dec 16",
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/10/Oracle.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 0.248,
-          "coverage": 1
+          "score": 7.099,
+          "coverage": 3
         }
       ]
     },
@@ -504,7 +527,20 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 3.498,
+          "score": 3.178,
+          "coverage": 1
+        },
+        {
+          "title": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
+          "link": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Rust Anything is an open-source harness and MCP server that guides coding agents in porting code to Rust. It records existing application behavior and blocks deployment until the Rust version matches every recorded case. Benchmarks show large speedups for CLI and server workloads, but slower…",
+          "source": "InfoQ",
+          "date": "Dec 17",
+          "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 4.954,
           "coverage": 1
         },
         {
@@ -517,9 +553,11 @@
           "icon": null,
           "domain": "blog.argoproj.io",
           "hn": null,
-          "score": 3.592,
+          "score": 3.163,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Kubernetes v1.38: The Lotus of the Heart",
           "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
@@ -530,11 +568,9 @@
           "icon": null,
           "domain": "kubernetes.io",
           "hn": null,
-          "score": 1.767,
+          "score": 1.673,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
           "link": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
@@ -545,7 +581,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 2.211,
+          "score": 2.02,
           "coverage": 1
         },
         {
@@ -558,7 +594,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 1.792,
+          "score": 1.637,
           "coverage": 1
         },
         {
@@ -571,20 +607,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 1.447,
-          "coverage": 1
-        },
-        {
-          "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
-          "link": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
-          "excerpt": "Black Friday and Cyber Monday just wrapped up. If your streaming pipelines hit scaling lag during the surge (or stayed over-provisioned all week to play it safe), there is a better way to handle your next major traffic peak. Running real-time streaming pipelines at scale often forces data…",
-          "source": "Cloud Blog",
-          "date": "Dec 16",
-          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_Hsd66U7.max-1000x1000.jpg",
-          "icon": null,
-          "domain": "cloud.google.com",
-          "hn": null,
-          "score": 0.358,
+          "score": 1.344,
           "coverage": 1
         },
         {
@@ -615,7 +638,7 @@
           "icon": null,
           "domain": "spectrum.ieee.org",
           "hn": null,
-          "score": 2.198,
+          "score": 1.993,
           "coverage": 1
         },
         {
@@ -628,87 +651,87 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 2.536,
+          "score": 2.236,
           "coverage": 1
         },
         {
-          "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-          "link": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-          "excerpt": "An open call to the mathematical community to Condemn Alpöge and Anthropic’s anti-scientific behavior.",
-          "source": "proofsandprompts.com via Hacker News",
-          "date": "Dec 17",
-          "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
-          "icon": "https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/08/cropped-ProofsPrompts-2-e1788104464853.png?fit=180%2C180&ssl=1",
-          "domain": "proofsandprompts.com",
-          "hn": "56 points · 37 comments",
-          "score": 3.846,
+          "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+          "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+          "excerpt": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+          "source": "Ars Technica",
+          "date": "Dec 16",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-500x500.jpg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.364,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "A woman buried in France 23k years ago carried Siberian DNA",
-          "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-          "excerpt": "The result showed that disparate populations of humans mixed at the height of the ice age.",
-          "source": "theconversation.com via Hacker News",
-          "date": "Dec 17",
-          "image": "https://images.theconversation.com/files/777837/original/file-20261210-62-dcp9xy.jpg?ixlib=rb-4.1.1&rect=0%2C1170%2C8192%2C4096&q=45&auto=format&w=1356&h=668&fit=crop",
-          "icon": "https://images.theconversation.com/files/581997/original/9275d5c0-7dd5-4ddf-b50b-98d537e016f4.png",
-          "domain": "theconversation.com",
-          "hn": "48 points · 7 comments",
-          "score": 2.934,
-          "coverage": 1
-        },
-        {
-          "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-          "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-          "excerpt": "112 points · 13 comments",
-          "source": "pgbouncer.org via Hacker News",
-          "date": "Dec 17",
-          "image": null,
-          "icon": "https://www.pgbouncer.org/images/apple-touch-icon.png",
-          "domain": "pgbouncer.org",
-          "hn": "112 points · 13 comments",
-          "score": 3.304,
-          "coverage": 1
-        },
-        {
-          "title": "Linux privilege escalation on every kernel from v4.20",
-          "link": "https://seclists.org/oss-sec/2026/q4/1214",
-          "excerpt": "259 points · 89 comments",
-          "source": "seclists.org via Hacker News",
-          "date": "Dec 17",
-          "image": "https://seclists.org/images/oss-sec-img.png",
-          "icon": "https://seclists.org/shared/images/tiny-eyeicon.png",
-          "domain": "seclists.org",
-          "hn": "259 points · 89 comments",
-          "score": 3.66,
-          "coverage": 1
-        },
-        {
-          "title": "CU scientists discover first new land mammal from the US in 8 decades",
-          "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-          "excerpt": "The identification of a new shrew species in southwestern Colorado suggests that other previously unknown mammal species may still await discovery.",
-          "source": "colorado.edu via Hacker News",
+          "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+          "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+          "excerpt": "US tech firms found Russian recruiters using their AI and social media tools.",
+          "source": "Ars Technica",
           "date": "Dec 16",
-          "image": "https://www.colorado.edu/today/sites/default/files/2026-11/45646963094_2fd73c8ae2_o.jpg",
-          "icon": "https://www.colorado.edu/today/themes/custom/boulder_base/favicon.png",
-          "domain": "colorado.edu",
-          "hn": "63 points · 6 comments",
-          "score": 2.725,
-          "coverage": 1
-        },
-        {
-          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-          "link": "https://news.ycombinator.com/item?id=50927980",
-          "excerpt": "957 points · 391 comments",
-          "source": "Hacker News",
-          "date": "Dec 16",
-          "image": null,
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-500x500.jpg",
           "icon": null,
-          "domain": "news.ycombinator.com",
-          "hn": "957 points · 391 comments",
-          "score": 4.328,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.35,
+          "coverage": 1
+        },
+        {
+          "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "excerpt": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+          "source": "Ars Technica",
+          "date": "Dec 16",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-500x500-1794505063.jpeg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.337,
+          "coverage": 1
+        },
+        {
+          "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+          "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+          "excerpt": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+          "source": "Ars Technica",
+          "date": "Dec 16",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-500x500.jpg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.308,
+          "coverage": 1
+        },
+        {
+          "title": "Everyone's pivoting to military space—except this deep space startup",
+          "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+          "excerpt": "Can one build a profitable space company whose primary purpose is space exploration?",
+          "source": "Ars Technica",
+          "date": "Dec 16",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-500x500.jpeg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.302,
+          "coverage": 1
+        },
+        {
+          "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+          "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+          "excerpt": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+          "source": "Ars Technica",
+          "date": "Dec 16",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-500x500-1797375604.jpg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.279,
           "coverage": 1
         }
       ]
