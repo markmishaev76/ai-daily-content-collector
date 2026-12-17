@@ -1,21 +1,36 @@
 {
   "date": "2026-12-17",
   "lead": {
-    "title": "Can You Stop a Compromised AI Agent in Under an Hour?",
-    "link": "https://aembit.io/blog/can-you-stop-a-compromised-ai-agent-in-under-an-hour/",
-    "excerpt": "3 min readAn AI agent kill switch is an access control that ends one user’s access through a specific AI agent without shutting down the agent for everyone else. New research suggests most organizations cannot pull that lever fast enough. How Long Organizations Take to Stop a Compromised AI Agent…",
-    "source": "Aembit",
-    "date": "Dec 16",
-    "image": "https://aembit.io/wp-content/uploads/2026/12/Compromise.jpg",
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "excerpt": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to…",
+    "source": "The Hacker News",
+    "date": "Dec 17",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg",
     "image_credit": null,
-    "section": "Secrets & NHI",
+    "section": "Security & AppSec",
     "pinned": false,
     "note": null,
     "labels": [
-      "Secrets & NHI",
-      "10h ago"
+      "4 sources",
+      "CVE-2026-142383",
+      "Security & AppSec",
+      "under 1h ago"
     ],
-    "also": []
+    "also": [
+      {
+        "name": "securityweek.com",
+        "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+      },
+      {
+        "name": "bleepingcomputer.com",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+      },
+      {
+        "name": "theregister.com",
+        "link": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
+      }
+    ]
   },
   "pulse": [
     {
@@ -25,7 +40,7 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 1.2k points · 525 comments · 4h ago",
+      "meta": "Hacker News · 1.3k points · 602 comments · 6h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -37,7 +52,7 @@
       "link_domain": "blog.google",
       "source": "Hacker News",
       "domain": "blog.google",
-      "meta": "Hacker News · 661 points · 307 comments · 12h ago",
+      "meta": "Hacker News · 672 points · 310 comments · 14h ago",
       "also": [],
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
       "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
@@ -49,7 +64,7 @@
       "link_domain": "reuters.com",
       "source": "Hacker News",
       "domain": "reuters.com",
-      "meta": "Hacker News · 571 points · 226 comments · 12h ago",
+      "meta": "Hacker News · 584 points · 227 comments · 14h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reuters.com/favicon.ico"
@@ -61,7 +76,7 @@
       "link_domain": "radaibench.org",
       "source": "Hacker News",
       "domain": "radaibench.org",
-      "meta": "Hacker News · 561 points · 340 comments · 17h ago",
+      "meta": "Hacker News · 564 points · 343 comments · 19h ago",
       "also": [],
       "image": "https://radaibench.org/og-card.png",
       "icon": "https://radaibench.org/favicon.svg"
@@ -73,7 +88,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 459 points · 120 comments · 12h ago",
+      "meta": "Hacker News · 479 points · 121 comments · 14h ago",
       "also": [],
       "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -85,7 +100,7 @@
       "link_domain": "allstate.com",
       "source": "Hacker News",
       "domain": "allstate.com",
-      "meta": "Hacker News · 450 points · 343 comments · 11h ago",
+      "meta": "Hacker News · 472 points · 353 comments · 13h ago",
       "also": [],
       "image": null,
       "icon": "https://www.allstate.com/favicon.ico"
@@ -97,7 +112,7 @@
       "link_domain": "fast.ai",
       "source": "Hacker News",
       "domain": "fast.ai",
-      "meta": "Hacker News · 411 points · 183 comments · 11h ago",
+      "meta": "Hacker News · 440 points · 193 comments · 13h ago",
       "also": [],
       "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
       "icon": "https://www.fast.ai/favicon.ico"
@@ -109,7 +124,7 @@
       "link_domain": "xpil.eu",
       "source": "Lobsters",
       "domain": "xpil.eu",
-      "meta": "Lobsters · 50 points · 28 comments · 19h ago",
+      "meta": "Lobsters · 52 points · 28 comments · 21h ago",
       "also": [],
       "image": null,
       "icon": "https://xpil.eu/wp-content/uploads/2016/01/cropped-stork.png"
@@ -121,7 +136,7 @@
       "link_domain": "ownyourphone.org",
       "source": "Lobsters",
       "domain": "ownyourphone.org",
-      "meta": "Lobsters · 46 points · 0 comments · 8h ago",
+      "meta": "Lobsters · 50 points · 1 comments · 10h ago",
       "also": [],
       "image": "https://www.ownyourphone.org/hero-phone.png",
       "icon": "https://www.ownyourphone.org/apple-touch-icon.png"
@@ -133,7 +148,7 @@
       "link_domain": "redis.io",
       "source": "Hacker News",
       "domain": "redis.io",
-      "meta": "Hacker News · 300 points · 79 comments · 9h ago",
+      "meta": "Hacker News · 318 points · 83 comments · 11h ago",
       "also": [],
       "image": "https://cdn.sanity.io/images/sy1jschh/production/bda4a9c6461b0d88c3f1e02386debdc8627e0725-1200x628.png?w=1200&h=630&fit=crop",
       "icon": "https://redis.io/apple-icon.png?apple-icon.0oi7qb05iiq_i.png"
@@ -159,7 +174,7 @@
           "icon": null,
           "domain": "research.google",
           "hn": null,
-          "score": 0.788,
+          "score": 0.711,
           "coverage": 1
         },
         {
@@ -172,7 +187,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.889,
+          "score": 0.791,
           "coverage": 1
         },
         {
@@ -185,7 +200,7 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.612,
+          "score": 0.564,
           "coverage": 1
         }
       ],
@@ -200,7 +215,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.808,
+          "score": 0.727,
           "coverage": 1
         },
         {
@@ -213,7 +228,7 @@
           "icon": null,
           "domain": "leaddev.com",
           "hn": null,
-          "score": 0.454,
+          "score": 0.427,
           "coverage": 1
         },
         {
@@ -226,7 +241,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.519,
+          "score": 0.484,
           "coverage": 1
         },
         {
@@ -239,7 +254,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.359,
+          "score": 0.342,
           "coverage": 1
         },
         {
@@ -252,7 +267,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.298,
+          "score": 0.286,
           "coverage": 1
         }
       ]
@@ -270,7 +285,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 1.093,
+          "score": 0.954,
           "coverage": 1
         },
         {
@@ -283,7 +298,7 @@
           "icon": null,
           "domain": "paloaltonetworks.com",
           "hn": null,
-          "score": 0.574,
+          "score": 0.533,
           "coverage": 1
         }
       ],
@@ -302,7 +317,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.374,
+          "score": 0.356,
           "coverage": 1
         },
         {
@@ -315,7 +330,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.374,
+          "score": 0.356,
           "coverage": 1
         }
       ],
@@ -334,7 +349,26 @@
           "icon": null,
           "domain": "workos.com",
           "hn": null,
-          "score": 0.603,
+          "score": 0.548,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Secrets & NHI",
+      "cards": [
+        {
+          "title": "Can You Stop a Compromised AI Agent in Under an Hour?",
+          "link": "https://aembit.io/blog/can-you-stop-a-compromised-ai-agent-in-under-an-hour/",
+          "excerpt": "3 min readAn AI agent kill switch is an access control that ends one user’s access through a specific AI agent without shutting down the agent for everyone else. New research suggests most organizations cannot pull that lever fast enough. How Long Organizations Take to Stop a Compromised AI Agent…",
+          "source": "Aembit",
+          "date": "Dec 16",
+          "image": "https://aembit.io/wp-content/uploads/2026/12/Compromise.jpg",
+          "icon": "https://aembit.io/wp-content/uploads/2023/08/aembit-favicon-300x300.png",
+          "domain": "aembit.io",
+          "hn": null,
+          "score": 5.732,
           "coverage": 1
         }
       ],
@@ -353,7 +387,7 @@
           "icon": "https://www.chainguard.dev/favicon.ico",
           "domain": "chainguard.dev",
           "hn": null,
-          "score": 0.299,
+          "score": 0.285,
           "coverage": 1
         }
       ],
@@ -372,7 +406,7 @@
           "icon": null,
           "domain": "snyk.io",
           "hn": null,
-          "score": 1.795,
+          "score": 1.7,
           "coverage": 1
         },
         {
@@ -385,7 +419,7 @@
           "icon": null,
           "domain": "theregister.com",
           "hn": null,
-          "score": 2.957,
+          "score": 2.54,
           "coverage": 1
         },
         {
@@ -398,7 +432,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.348,
+          "score": 0.318,
           "coverage": 1
         }
       ],
@@ -413,8 +447,21 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.765,
+          "score": 3.439,
           "coverage": 2
+        },
+        {
+          "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+          "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+          "excerpt": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.",
+          "source": "SecurityWeek",
+          "date": "Dec 17",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-1.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.572,
+          "coverage": 1
         },
         {
           "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
@@ -426,8 +473,8 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 3.656,
-          "coverage": 2
+          "score": 10.657,
+          "coverage": 4
         },
         {
           "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
@@ -439,33 +486,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.267,
-          "coverage": 1
-        },
-        {
-          "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-          "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-          "excerpt": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI.",
-          "source": "SecurityWeek",
-          "date": "Dec 16",
-          "image": "https://www.securityweek.com/wp-content/uploads/2023/03/Cyber-Insurance.jpg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 0.252,
-          "coverage": 1
-        },
-        {
-          "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-          "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-          "excerpt": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems.",
-          "source": "SecurityWeek",
-          "date": "Dec 16",
-          "image": "https://www.securityweek.com/wp-content/uploads/2024/02/SAP.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 1.75,
+          "score": 0.248,
           "coverage": 1
         }
       ]
@@ -483,7 +504,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 3.821,
+          "score": 3.498,
           "coverage": 1
         },
         {
@@ -496,7 +517,7 @@
           "icon": null,
           "domain": "blog.argoproj.io",
           "hn": null,
-          "score": 4.054,
+          "score": 3.592,
           "coverage": 1
         },
         {
@@ -509,7 +530,7 @@
           "icon": null,
           "domain": "kubernetes.io",
           "hn": null,
-          "score": 1.855,
+          "score": 1.767,
           "coverage": 1
         }
       ],
@@ -524,7 +545,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 2.403,
+          "score": 2.211,
           "coverage": 1
         },
         {
@@ -537,7 +558,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 1.947,
+          "score": 1.792,
           "coverage": 1
         },
         {
@@ -550,7 +571,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 1.546,
+          "score": 1.447,
           "coverage": 1
         },
         {
@@ -563,7 +584,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 0.389,
+          "score": 0.358,
           "coverage": 1
         },
         {
@@ -594,7 +615,7 @@
           "icon": null,
           "domain": "spectrum.ieee.org",
           "hn": null,
-          "score": 2.406,
+          "score": 2.198,
           "coverage": 1
         },
         {
@@ -607,9 +628,24 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 2.858,
+          "score": 2.536,
           "coverage": 1
         },
+        {
+          "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+          "link": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+          "excerpt": "An open call to the mathematical community to Condemn Alpöge and Anthropic’s anti-scientific behavior.",
+          "source": "proofsandprompts.com via Hacker News",
+          "date": "Dec 17",
+          "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png",
+          "icon": "https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/08/cropped-ProofsPrompts-2-e1788104464853.png?fit=180%2C180&ssl=1",
+          "domain": "proofsandprompts.com",
+          "hn": "56 points · 37 comments",
+          "score": 3.846,
+          "coverage": 1
+        }
+      ],
+      "more": [
         {
           "title": "A woman buried in France 23k years ago carried Siberian DNA",
           "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
@@ -619,36 +655,34 @@
           "image": "https://images.theconversation.com/files/777837/original/file-20261210-62-dcp9xy.jpg?ixlib=rb-4.1.1&rect=0%2C1170%2C8192%2C4096&q=45&auto=format&w=1356&h=668&fit=crop",
           "icon": "https://images.theconversation.com/files/581997/original/9275d5c0-7dd5-4ddf-b50b-98d537e016f4.png",
           "domain": "theconversation.com",
-          "hn": "14 points · 2 comments",
-          "score": 2.513,
+          "hn": "48 points · 7 comments",
+          "score": 2.934,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
           "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-          "excerpt": "71 points · 9 comments",
+          "excerpt": "112 points · 13 comments",
           "source": "pgbouncer.org via Hacker News",
           "date": "Dec 17",
           "image": null,
           "icon": "https://www.pgbouncer.org/images/apple-touch-icon.png",
           "domain": "pgbouncer.org",
-          "hn": "71 points · 9 comments",
-          "score": 3.451,
+          "hn": "112 points · 13 comments",
+          "score": 3.304,
           "coverage": 1
         },
         {
           "title": "Linux privilege escalation on every kernel from v4.20",
           "link": "https://seclists.org/oss-sec/2026/q4/1214",
-          "excerpt": "189 points · 62 comments",
+          "excerpt": "259 points · 89 comments",
           "source": "seclists.org via Hacker News",
           "date": "Dec 17",
           "image": "https://seclists.org/images/oss-sec-img.png",
           "icon": "https://seclists.org/shared/images/tiny-eyeicon.png",
           "domain": "seclists.org",
-          "hn": "189 points · 62 comments",
-          "score": 3.914,
+          "hn": "259 points · 89 comments",
+          "score": 3.66,
           "coverage": 1
         },
         {
@@ -660,34 +694,21 @@
           "image": "https://www.colorado.edu/today/sites/default/files/2026-11/45646963094_2fd73c8ae2_o.jpg",
           "icon": "https://www.colorado.edu/today/themes/custom/boulder_base/favicon.png",
           "domain": "colorado.edu",
-          "hn": "55 points · 4 comments",
-          "score": 2.964,
+          "hn": "63 points · 6 comments",
+          "score": 2.725,
           "coverage": 1
         },
         {
           "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
           "link": "https://news.ycombinator.com/item?id=50927980",
-          "excerpt": "669 points · 270 comments",
+          "excerpt": "957 points · 391 comments",
           "source": "Hacker News",
           "date": "Dec 16",
           "image": null,
           "icon": null,
           "domain": "news.ycombinator.com",
-          "hn": "669 points · 270 comments",
-          "score": 4.637,
-          "coverage": 1
-        },
-        {
-          "title": "I don't want your goddamn Claude output",
-          "link": "https://news.ycombinator.com/item?id=50927814",
-          "excerpt": "1157 points · 520 comments",
-          "source": "Hacker News",
-          "date": "Dec 16",
-          "image": null,
-          "icon": null,
-          "domain": "news.ycombinator.com",
-          "hn": "1157 points · 520 comments",
-          "score": 4.91,
+          "hn": "957 points · 391 comments",
+          "score": 4.328,
           "coverage": 1
         }
       ]
