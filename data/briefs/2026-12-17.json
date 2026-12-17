@@ -1,32 +1,21 @@
 {
   "date": "2026-12-17",
   "lead": {
-    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-    "excerpt": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to…",
-    "source": "The Hacker News",
+    "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+    "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+    "excerpt": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
+    "source": "Stratechery by Ben Thompson",
     "date": "Dec 17",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg",
+    "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/10/Stripe-wordmark-Blurple-Small.png?resize=330%2C138&ssl=1",
     "image_credit": null,
-    "section": "Security & AppSec",
+    "section": "Leadership",
     "pinned": false,
     "note": null,
     "labels": [
-      "3 sources",
-      "CVE-2026-142383",
-      "Security & AppSec",
-      "3h ago"
+      "Leadership",
+      "under 1h ago"
     ],
-    "also": [
-      {
-        "name": "securityweek.com",
-        "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
-      },
-      {
-        "name": "bleepingcomputer.com",
-        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
-      }
-    ]
+    "also": []
   },
   "pulse": [
     {
@@ -36,7 +25,7 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 1.5k points · 669 comments · 9h ago",
+      "meta": "Hacker News · 1.6k points · 713 comments · 11h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -48,7 +37,7 @@
       "link_domain": "blog.google",
       "source": "Hacker News",
       "domain": "blog.google",
-      "meta": "Hacker News · 700 points · 315 comments · 16h ago",
+      "meta": "Hacker News · 710 points · 326 comments · 19h ago",
       "also": [],
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
       "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
@@ -60,22 +49,10 @@
       "link_domain": "reuters.com",
       "source": "Hacker News",
       "domain": "reuters.com",
-      "meta": "Hacker News · 594 points · 229 comments · 16h ago",
+      "meta": "Hacker News · 599 points · 235 comments · 19h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reuters.com/favicon.ico"
-    },
-    {
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "thread": "https://news.ycombinator.com/item?id=50917761",
-      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "link_domain": "radaibench.org",
-      "source": "Hacker News",
-      "domain": "radaibench.org",
-      "meta": "Hacker News · 566 points · 343 comments · 21h ago",
-      "also": [],
-      "image": "https://radaibench.org/og-card.png",
-      "icon": "https://radaibench.org/favicon.svg"
     },
     {
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
@@ -84,22 +61,10 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 508 points · 122 comments · 17h ago",
+      "meta": "Hacker News · 530 points · 137 comments · 19h ago",
       "also": [],
       "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
-    },
-    {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "thread": "https://news.ycombinator.com/item?id=50921788",
-      "link": "https://www.allstate.com/serviceupdate",
-      "link_domain": "allstate.com",
-      "source": "Hacker News",
-      "domain": "allstate.com",
-      "meta": "Hacker News · 492 points · 362 comments · 16h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://www.allstate.com/favicon.ico"
     },
     {
       "title": "AI undermines decades of research on effective problem solving",
@@ -108,7 +73,7 @@
       "link_domain": "fast.ai",
       "source": "Hacker News",
       "domain": "fast.ai",
-      "meta": "Hacker News · 481 points · 205 comments · 16h ago",
+      "meta": "Hacker News · 525 points · 216 comments · 18h ago",
       "also": [],
       "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
       "icon": "https://www.fast.ai/favicon.ico"
@@ -120,22 +85,22 @@
       "link_domain": "ownyourphone.org",
       "source": "Lobsters",
       "domain": "ownyourphone.org",
-      "meta": "Lobsters · 65 points · 5 comments · 13h ago",
+      "meta": "Lobsters · 78 points · 9 comments · 16h ago",
       "also": [],
       "image": "https://www.ownyourphone.org/hero-phone.png",
       "icon": "https://www.ownyourphone.org/apple-touch-icon.png"
     },
     {
-      "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
-      "thread": "https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming",
-      "link": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
-      "link_domain": "xpil.eu",
-      "source": "Lobsters",
-      "domain": "xpil.eu",
-      "meta": "Lobsters · 53 points · 29 comments · 23h ago",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "thread": "https://news.ycombinator.com/item?id=50921788",
+      "link": "https://www.allstate.com/serviceupdate",
+      "link_domain": "allstate.com",
+      "source": "Hacker News",
+      "domain": "allstate.com",
+      "meta": "Hacker News · 506 points · 376 comments · 18h ago",
       "also": [],
       "image": null,
-      "icon": "https://xpil.eu/wp-content/uploads/2016/01/cropped-stork.png"
+      "icon": "https://www.allstate.com/favicon.ico"
     },
     {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
@@ -144,10 +109,34 @@
       "link_domain": "redis.io",
       "source": "Hacker News",
       "domain": "redis.io",
-      "meta": "Hacker News · 347 points · 85 comments · 13h ago",
+      "meta": "Hacker News · 373 points · 92 comments · 16h ago",
       "also": [],
       "image": "https://cdn.sanity.io/images/sy1jschh/production/bda4a9c6461b0d88c3f1e02386debdc8627e0725-1200x628.png?w=1200&h=630&fit=crop",
       "icon": "https://redis.io/apple-icon.png?apple-icon.0oi7qb05iiq_i.png"
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "thread": "https://news.ycombinator.com/item?id=50925298",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "link_domain": "blog.google",
+      "source": "Hacker News",
+      "domain": "blog.google",
+      "meta": "Hacker News · 323 points · 121 comments · 15h ago",
+      "also": [],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+      "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "thread": "https://news.ycombinator.com/item?id=50927560",
+      "link": "https://wisdomtable.ai/",
+      "link_domain": "wisdomtable.ai",
+      "source": "Hacker News",
+      "domain": "wisdomtable.ai",
+      "meta": "Hacker News · 319 points · 81 comments · 12h ago",
+      "also": [],
+      "image": "https://wisdomtable.ai/og-image-v2.png",
+      "icon": "https://wisdomtable.ai/apple-touch-icon.png"
     }
   ],
   "always": [
@@ -170,7 +159,7 @@
           "icon": null,
           "domain": "research.google",
           "hn": null,
-          "score": 0.636,
+          "score": 0.567,
           "coverage": 1
         },
         {
@@ -183,7 +172,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.7,
+          "score": 0.617,
           "coverage": 1
         },
         {
@@ -196,7 +185,7 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.516,
+          "score": 0.47,
           "coverage": 1
         }
       ],
@@ -211,7 +200,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.649,
+          "score": 0.577,
           "coverage": 1
         },
         {
@@ -224,7 +213,7 @@
           "icon": null,
           "domain": "leaddev.com",
           "hn": null,
-          "score": 1.15,
+          "score": 0.942,
           "coverage": 1
         },
         {
@@ -237,7 +226,7 @@
           "icon": null,
           "domain": "leaddev.com",
           "hn": null,
-          "score": 0.399,
+          "score": 0.37,
           "coverage": 1
         },
         {
@@ -250,7 +239,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.448,
+          "score": 0.413,
           "coverage": 1
         },
         {
@@ -263,7 +252,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 0.324,
+          "score": 0.305,
           "coverage": 1
         }
       ]
@@ -271,6 +260,32 @@
     {
       "name": "AI Agents & Agent Security",
       "cards": [
+        {
+          "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+          "link": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+          "excerpt": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+          "source": "Latent Space",
+          "date": "Dec 17",
+          "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/efad1f7f-48cf-4f46-a41e-e2d87b5d9a62/image.png?t=1797495153",
+          "icon": null,
+          "domain": "latent.space",
+          "hn": null,
+          "score": 5.841,
+          "coverage": 1
+        },
+        {
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "link": "https://openai.com/business/customer-stories/perfectted",
+          "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+          "source": "OpenAI News",
+          "date": "Dec 17",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
+          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+          "domain": "openai.com",
+          "hn": null,
+          "score": 3.363,
+          "coverage": 1
+        },
         {
           "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
           "link": "https://latent.space/p/dyno/",
@@ -281,9 +296,11 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.829,
+          "score": 0.719,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Defender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography",
           "link": "https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/",
@@ -294,7 +311,7 @@
           "icon": null,
           "domain": "paloaltonetworks.com",
           "hn": null,
-          "score": 0.492,
+          "score": 0.451,
           "coverage": 1
         },
         {
@@ -307,11 +324,9 @@
           "icon": null,
           "domain": "sentinelone.com",
           "hn": null,
-          "score": 1.211,
+          "score": 0.99,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses",
           "link": "https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/",
@@ -322,27 +337,33 @@
           "icon": null,
           "domain": "sentinelone.com",
           "hn": null,
-          "score": 1.209,
+          "score": 0.989,
           "coverage": 1
         }
       ]
     },
     {
-      "name": "Leadership",
+      "name": "AI-Native SDLC & Software Factories",
       "cards": [
         {
-          "title": "The future of US consumer credit cards: Competing beyond the rewards race",
-          "link": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
-          "excerpt": "As the rewards-based model reaches saturation, issuers need to evolve the ways in which they compete. Three new models could change the game.",
-          "source": "McKinsey Insights & Publications",
-          "date": "Dec 16",
-          "image": null,
-          "icon": "https://www.mckinsey.com/favicon.ico",
-          "domain": "mckinsey.com",
+          "title": "What is data poisoning? How attackers manipulate AI systems",
+          "link": "https://www.thoughtworks.com/insights/blog/data-strategy/what-is-data-poisoning",
+          "excerpt": "What is data poisoning? How attackers manipulate AI systems",
+          "source": "Thoughtworks",
+          "date": "Dec 17",
+          "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/abstract/insights/blog/abs_blogs_054.jpg",
+          "icon": null,
+          "domain": "thoughtworks.com",
           "hn": null,
-          "score": 0.337,
+          "score": 0.645,
           "coverage": 1
-        },
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Leadership",
+      "cards": [
         {
           "title": "Competing in an escalation era: Six strategies for tech, media, and telecom",
           "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
@@ -353,7 +374,20 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.337,
+          "score": 0.317,
+          "coverage": 1
+        },
+        {
+          "title": "The future of US consumer credit cards: Competing beyond the rewards race",
+          "link": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
+          "excerpt": "As the rewards-based model reaches saturation, issuers need to evolve the ways in which they compete. Three new models could change the game.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 16",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 0.317,
           "coverage": 1
         }
       ],
@@ -362,6 +396,19 @@
     {
       "name": "Agent Identity & Authorization",
       "cards": [
+        {
+          "title": "Bank of Canada chooses FAPI 2.0 for consumer-driven banking",
+          "link": "https://openid.net/bank-of-canada-chooses-fapi-2-0-for-consumer-driven-banking/",
+          "excerpt": "The OpenID Foundation welcomes the Bank of Canada’s decision to choose FAPI 2.0 as the security profile for Canada’s consumer-driven banking framework. This decision was made as part of the Bank of Canada’s responsibilities for security safeguards under the framework. It follows the recent…",
+          "source": "OpenID Foundation",
+          "date": "Dec 17",
+          "image": "https://openid.net/wp-content/uploads/2026/12/Canva-download-300x169.png",
+          "icon": null,
+          "domain": "openid.net",
+          "hn": null,
+          "score": 1.117,
+          "coverage": 1
+        },
         {
           "title": "Agents ignoring your auth.md? How to find out why and fix it",
           "link": "https://workos.com/blog/agents-ignoring-auth-md-troubleshooting",
@@ -372,7 +419,7 @@
           "icon": null,
           "domain": "workos.com",
           "hn": null,
-          "score": 0.494,
+          "score": 0.444,
           "coverage": 1
         }
       ],
@@ -391,7 +438,7 @@
           "icon": "https://aembit.io/wp-content/uploads/2023/08/aembit-favicon-300x300.png",
           "domain": "aembit.io",
           "hn": null,
-          "score": 5.218,
+          "score": 4.725,
           "coverage": 1
         }
       ],
@@ -410,7 +457,7 @@
           "icon": "https://www.chainguard.dev/favicon.ico",
           "domain": "chainguard.dev",
           "hn": null,
-          "score": 0.27,
+          "score": 0.254,
           "coverage": 1
         }
       ],
@@ -429,7 +476,61 @@
           "icon": null,
           "domain": "snyk.io",
           "hn": null,
-          "score": 1.601,
+          "score": 1.498,
+          "coverage": 1
+        },
+        {
+          "title": "Redis recovering after attackers creamed creds, boosted backups",
+          "link": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+          "excerpt": "Database outfit confident this didn’t escalate to a supply chain attack",
+          "source": "The Register",
+          "date": "Dec 17",
+          "image": "https://image.theregister.com/?imageId=1624827&width=800",
+          "icon": null,
+          "domain": "theregister.com",
+          "hn": null,
+          "score": 1.864,
+          "coverage": 1
+        },
+        {
+          "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+          "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+          "excerpt": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week…",
+          "source": "The Hacker News",
+          "date": "Dec 17",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.498,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+          "excerpt": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has…",
+          "source": "The Hacker News",
+          "date": "Dec 17",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.492,
+          "coverage": 1
+        },
+        {
+          "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+          "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+          "excerpt": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work…",
+          "source": "The Hacker News",
+          "date": "Dec 17",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.488,
           "coverage": 1
         },
         {
@@ -442,7 +543,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 4.044,
+          "score": 3.31,
           "coverage": 1
         },
         {
@@ -455,62 +556,21 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.804,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-          "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-          "excerpt": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS,…",
-          "source": "The Hacker News",
-          "date": "Dec 16",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 0.288,
+          "score": 3.148,
           "coverage": 1
         },
         {
-          "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-          "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-          "excerpt": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server,…",
+          "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+          "excerpt": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to…",
           "source": "The Hacker News",
-          "date": "Dec 16",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 3.117,
-          "coverage": 2
-        },
-        {
-          "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-          "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-          "excerpt": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.",
-          "source": "SecurityWeek",
           "date": "Dec 17",
-          "image": "https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-1.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.481,
-          "coverage": 1
-        },
-        {
-          "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-          "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-          "excerpt": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.",
-          "source": "SecurityWeek",
-          "date": "Dec 16",
-          "image": "https://www.securityweek.com/wp-content/uploads/2024/06/fortinet.jpg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 7.099,
-          "coverage": 3
+          "score": 7.61,
+          "coverage": 4
         }
       ]
     },
@@ -527,7 +587,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 3.178,
+          "score": 2.872,
           "coverage": 1
         },
         {
@@ -540,7 +600,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 4.954,
+          "score": 4.156,
           "coverage": 1
         },
         {
@@ -553,7 +613,7 @@
           "icon": null,
           "domain": "blog.argoproj.io",
           "hn": null,
-          "score": 3.163,
+          "score": 2.778,
           "coverage": 1
         }
       ],
@@ -568,7 +628,7 @@
           "icon": null,
           "domain": "kubernetes.io",
           "hn": null,
-          "score": 1.673,
+          "score": 1.575,
           "coverage": 1
         },
         {
@@ -581,7 +641,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 2.02,
+          "score": 1.836,
           "coverage": 1
         },
         {
@@ -594,7 +654,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 1.637,
+          "score": 1.488,
           "coverage": 1
         },
         {
@@ -607,7 +667,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 1.344,
+          "score": 1.241,
           "coverage": 1
         },
         {
@@ -638,7 +698,7 @@
           "icon": null,
           "domain": "spectrum.ieee.org",
           "hn": null,
-          "score": 1.993,
+          "score": 1.798,
           "coverage": 1
         },
         {
@@ -651,87 +711,87 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 2.236,
+          "score": 1.967,
           "coverage": 1
         },
         {
-          "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-          "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-          "excerpt": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-          "source": "Ars Technica",
-          "date": "Dec 16",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-500x500.jpg",
-          "icon": null,
-          "domain": "arstechnica.com",
-          "hn": null,
-          "score": 0.364,
+          "title": "Our buildings have grown uglier",
+          "link": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+          "excerpt": "Cycles of taste cannot explain the unpopularity of postwar building.",
+          "source": "worksinprogress.news via Hacker News",
+          "date": "Dec 17",
+          "image": "https://substackcdn.com/image/fetch/$s_!F4U_!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47a0b1ef-64d6-4914-8030-568f3e35e058_2560x1707.jpeg",
+          "icon": "https://substackcdn.com/image/fetch/$s_!3CgJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1928a761-c368-4a01-adef-68f8656aa6fe%2Fapple-touch-icon-57x57.png",
+          "domain": "worksinprogress.news",
+          "hn": "71 points · 55 comments",
+          "score": 3.707,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-          "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-          "excerpt": "US tech firms found Russian recruiters using their AI and social media tools.",
-          "source": "Ars Technica",
-          "date": "Dec 16",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-500x500.jpg",
+          "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+          "link": "https://news.ycombinator.com/item?id=50933620",
+          "excerpt": "21 points · 25 comments",
+          "source": "Hacker News",
+          "date": "Dec 17",
+          "image": null,
           "icon": null,
-          "domain": "arstechnica.com",
-          "hn": null,
-          "score": 0.35,
+          "domain": "news.ycombinator.com",
+          "hn": "21 points · 25 comments",
+          "score": 3.563,
           "coverage": 1
         },
         {
-          "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-          "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-          "excerpt": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-          "source": "Ars Technica",
-          "date": "Dec 16",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-500x500-1794505063.jpeg",
+          "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+          "link": "https://news.ycombinator.com/item?id=50933107",
+          "excerpt": "68 points · 31 comments",
+          "source": "Hacker News",
+          "date": "Dec 17",
+          "image": null,
           "icon": null,
-          "domain": "arstechnica.com",
-          "hn": null,
-          "score": 0.337,
+          "domain": "news.ycombinator.com",
+          "hn": "68 points · 31 comments",
+          "score": 3.84,
           "coverage": 1
         },
         {
-          "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-          "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-          "excerpt": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-          "source": "Ars Technica",
-          "date": "Dec 16",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-500x500.jpg",
-          "icon": null,
-          "domain": "arstechnica.com",
-          "hn": null,
-          "score": 0.308,
+          "title": "A woman buried in France 23k years ago carried Siberian DNA",
+          "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+          "excerpt": "The result showed that disparate populations of humans mixed at the height of the ice age.",
+          "source": "theconversation.com via Hacker News",
+          "date": "Dec 17",
+          "image": "https://images.theconversation.com/files/777837/original/file-20261210-62-dcp9xy.jpg?ixlib=rb-4.1.1&rect=0%2C1170%2C8192%2C4096&q=45&auto=format&w=1356&h=668&fit=crop",
+          "icon": "https://images.theconversation.com/files/581997/original/9275d5c0-7dd5-4ddf-b50b-98d537e016f4.png",
+          "domain": "theconversation.com",
+          "hn": "92 points · 33 comments",
+          "score": 2.607,
           "coverage": 1
         },
         {
-          "title": "Everyone's pivoting to military space—except this deep space startup",
-          "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-          "excerpt": "Can one build a profitable space company whose primary purpose is space exploration?",
-          "source": "Ars Technica",
-          "date": "Dec 16",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-500x500.jpeg",
-          "icon": null,
-          "domain": "arstechnica.com",
-          "hn": null,
-          "score": 0.302,
+          "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+          "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+          "excerpt": "198 points · 41 comments",
+          "source": "pgbouncer.org via Hacker News",
+          "date": "Dec 17",
+          "image": null,
+          "icon": "https://www.pgbouncer.org/images/apple-touch-icon.png",
+          "domain": "pgbouncer.org",
+          "hn": "198 points · 41 comments",
+          "score": 2.825,
           "coverage": 1
         },
         {
-          "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-          "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-          "excerpt": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-          "source": "Ars Technica",
-          "date": "Dec 16",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-500x500-1797375604.jpg",
-          "icon": null,
-          "domain": "arstechnica.com",
-          "hn": null,
-          "score": 0.279,
+          "title": "Linux privilege escalation on every kernel from v4.20",
+          "link": "https://seclists.org/oss-sec/2026/q4/1214",
+          "excerpt": "448 points · 167 comments",
+          "source": "seclists.org via Hacker News",
+          "date": "Dec 17",
+          "image": "https://seclists.org/images/oss-sec-img.png",
+          "icon": "https://seclists.org/shared/images/tiny-eyeicon.png",
+          "domain": "seclists.org",
+          "hn": "448 points · 167 comments",
+          "score": 3.093,
           "coverage": 1
         }
       ]
