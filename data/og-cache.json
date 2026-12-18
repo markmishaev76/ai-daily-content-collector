@@ -461,6 +461,12 @@
   "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
  },
+ "https://arxiv.org/abs/2612.26424": {
+  "description": "Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software. Here we show that advances in AI-based mathematical reasoning can help overcome this barrier. We introduce AlphaProof Code, a framework in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof assistant, and autonomous agents write machine-checked proofs. We used AlphaProof Code to verify key security properties of the compiled machine code of libsignal, the reference implementation of the Signal messaging protocol. The proofs comprise about 4.0 million lines of Lean and rest on about 15,000 lines of human-vetted, Signal-specific specifications, alongside a reusable 15,000-line formalization of Arm machine-code semantics. These are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation, and show that contemporary AI agents can verify real-world software down to machine code.",
+  "fetched": "2026-12-18",
+  "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+  "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+ },
  "https://asteriskmag.com/issues/15/how-diplomats-see-the-world": {
   "description": "Inside the boring-by-design U.S. fact-checking machine.",
   "fetched": "2026-12-12",
@@ -2411,6 +2417,12 @@
   "icon": "https://github.githubassets.com/favicons/favicon.svg",
   "image": "https://opengraph.githubassets.com/b115b9993b4c1520ea4cb15309e09cef7d04cf54b4ac4d747190b170f68457f6/tamnd/riemann-handbook"
  },
+ "https://github.com/tczajka/slow-sort": {
+  "description": "Bad inputs to sorting routines. Contribute to tczajka/slow-sort development by creating an account on GitHub.",
+  "fetched": "2026-12-18",
+  "icon": "https://github.githubassets.com/favicons/favicon.svg",
+  "image": "https://opengraph.githubassets.com/b4e1072cf21063216890c46d7adb7f2d9d63539d5205aa1359fdacfbda9c315f/tczajka/slow-sort"
+ },
  "https://github.com/tiann/iDroid": {
   "description": "Open an app. You're in iOS. Contribute to tiann/iDroid development by creating an account on GitHub.",
   "fetched": "2026-12-10",
@@ -3413,6 +3425,12 @@
   "icon": null,
   "image": null
  },
+ "https://meet.hn": {
+  "description": "Meet the Hacker News community in your city",
+  "fetched": "2026-12-18",
+  "icon": "https://meet.hn/icon.svg?icon.3z96otz-x6963.svg",
+  "image": "https://meet.hn/og-800-600.png"
+ },
  "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/": {
   "description": "I built an Instagram-to-Bandcamp tool with Claude, but when the API broke, the model refused to help me work around it, while happily downloading from YouTube instead, which pays the artist nothing. That hypocrisy exposed why these models can't be trusted: they work for their parent companies, not for me.",
   "fetched": "2026-11-24",
@@ -4246,6 +4264,12 @@
   "fetched": "2026-11-24",
   "icon": "https://openid.net/wp-content/uploads/2022/11/favicon_23-300x300.jpg",
   "image": "https://openid.net/wp-content/uploads/2022/11/df-l-oix-l-openid_rgb-300dpi.png"
+ },
+ "https://openid.net/notice-of-vote-for-proposed-implementers-draft-of-openid-federation-entity-collection-endpoint/": {
+  "description": "The voting period will be between Friday, January 1, 2027 and Friday, January 15, 2027, following the 45 day review of the specification.The OpenID Connect Working Group page is https://openid.net/wg/connect/. If you’re not already a member, or if your membership has expired, please consider joining to participate in the approval vote. Information on joining the OpenID",
+  "fetched": "2026-12-18",
+  "icon": "https://openid.net/wp-content/uploads/2022/11/favicon_23-300x300.jpg",
+  "image": "https://openid.net/wp-content/uploads/2022/11/favicon_23-e1724099443141.jpg"
  },
  "https://openid.net/oidf-responds-to-australias-cdr-fapi-2-0-consultation/": {
   "description": "The OIDF's FAPI Working Group has responded to the Data Standards Body's consultation on moving Australia's Consumer Data Right to FAPI 2.0.",
@@ -8224,6 +8248,12 @@
   "fetched": "2026-11-23",
   "icon": "https://www.gpupartner.com/apple-icon?7dadfa4265c0ee6c",
   "image": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth/opengraph-image-17m7t5?6653c98c6cd84ba6"
+ },
+ "https://www.gr.inc/releases/relic": {
+  "description": "Relic is a new series of point-in-time language models, pre-trained only on text written before a fixed date.",
+  "fetched": "2026-12-18",
+  "icon": "https://www.gr.inc/apple-touch-icon.png",
+  "image": "https://gr.inc/releases/relic-social.png"
  },
  "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign": {
   "description": "GreyNoise recently discovered an intrusion campaign targeting Check Point Security Management Servers, with confirmed attack activity between October 17th and November 2nd, 2026, impacting at least 22 distinct organizations globally.",
