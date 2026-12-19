@@ -14,7 +14,7 @@
     "labels": [
       "2 sources",
       "Platform, Cloud & Reliability",
-      "5h ago"
+      "7h ago"
     ],
     "also": [
       {
@@ -31,7 +31,7 @@
       "link_domain": "blog.google",
       "source": "Hacker News",
       "domain": "blog.google",
-      "meta": "Hacker News · 655 points · 540 comments · 13h ago",
+      "meta": "Hacker News · 674 points · 551 comments · 15h ago",
       "also": [],
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
       "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
@@ -43,7 +43,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 621 points · 371 comments · 13h ago",
+      "meta": "Hacker News · 639 points · 373 comments · 15h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/1c7a514c7a8009d362ce99adc84df6d8d5e7f56c73848e0309d4c344a61697cb/anthropics/rattle",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -55,7 +55,7 @@
       "link_domain": "hamel.dev",
       "source": "Hacker News",
       "domain": "hamel.dev",
-      "meta": "Hacker News · 514 points · 182 comments · 21h ago",
+      "meta": "Hacker News · 522 points · 186 comments · 23h ago",
       "also": [],
       "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
       "icon": "https://hamel.dev/favicon.ico"
@@ -67,10 +67,27 @@
       "link_domain": "therecord.media",
       "source": "Hacker News",
       "domain": "therecord.media",
-      "meta": "Hacker News · 425 points · 79 comments · 11h ago",
+      "meta": "Hacker News · 443 points · 80 comments · 13h ago",
       "also": [],
       "image": "https://cms.therecord.media/uploads/hm_treasury_uk_8ea4a50221.jpg",
       "icon": "https://therecord.media/favicon-180.png"
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "thread": "https://news.ycombinator.com/item?id=50958822",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "link_domain": "modulovalue.com",
+      "source": "Hacker News",
+      "domain": "modulovalue.com",
+      "meta": "Hacker News · 442 points · 104 comments · 8h ago",
+      "also": [
+        {
+          "source": "Lobsters",
+          "thread": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle"
+        }
+      ],
+      "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
+      "icon": "https://modulovalue.com/favicon.ico"
     },
     {
       "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
@@ -79,7 +96,7 @@
       "link_domain": "knoxcall.com",
       "source": "Hacker News",
       "domain": "knoxcall.com",
-      "meta": "Hacker News · 228 points · 91 comments · 9h ago",
+      "meta": "Hacker News · 250 points · 99 comments · 11h ago",
       "also": [],
       "image": "https://knoxcall.com/blog/images/share/redis-github-breach-package-signing-key.png",
       "icon": "https://knoxcall.com/apple-touch-icon.png"
@@ -91,7 +108,7 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 163 points · 233 comments · 13h ago",
+      "meta": "Hacker News · 170 points · 237 comments · 14h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -103,7 +120,7 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 140 points · 229 comments · 9h ago",
+      "meta": "Hacker News · 145 points · 230 comments · 11h ago",
       "also": [],
       "image": null,
       "icon": "https://twitter.com/favicon.ico"
@@ -115,7 +132,7 @@
       "link_domain": "apnews.com",
       "source": "Hacker News",
       "domain": "apnews.com",
-      "meta": "Hacker News · 112 points · 61 comments · 11h ago",
+      "meta": "Hacker News · 112 points · 62 comments · 13h ago",
       "also": [],
       "image": null,
       "icon": "https://apnews.com/favicon.ico"
@@ -141,7 +158,7 @@
           "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
           "domain": "snorkel.ai",
           "hn": null,
-          "score": 1.338,
+          "score": 1.311,
           "coverage": 1
         },
         {
@@ -154,7 +171,7 @@
           "icon": null,
           "domain": "metr.org",
           "hn": null,
-          "score": 1.735,
+          "score": 1.681,
           "coverage": 1
         },
         {
@@ -167,7 +184,7 @@
           "icon": null,
           "domain": "blog.google",
           "hn": null,
-          "score": 3.648,
+          "score": 3.408,
           "coverage": 1
         }
       ],
@@ -182,7 +199,7 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 4.115,
+          "score": 3.84,
           "coverage": 1
         },
         {
@@ -195,7 +212,7 @@
           "icon": "https://blog.github.com/apple-touch-icon.png",
           "domain": "blog.github.com",
           "hn": null,
-          "score": 0.551,
+          "score": 0.515,
           "coverage": 1
         },
         {
@@ -208,7 +225,7 @@
           "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
           "domain": "s46486.pcdn.co",
           "hn": null,
-          "score": 0.661,
+          "score": 0.609,
           "coverage": 1
         },
         {
@@ -221,7 +238,7 @@
           "icon": null,
           "domain": "research.google",
           "hn": null,
-          "score": 0.719,
+          "score": 0.658,
           "coverage": 1
         },
         {
@@ -234,7 +251,7 @@
           "icon": null,
           "domain": "research.google",
           "hn": null,
-          "score": 0.642,
+          "score": 0.593,
           "coverage": 1
         }
       ]
@@ -252,7 +269,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 2.01,
+          "score": 1.926,
           "coverage": 1
         },
         {
@@ -265,9 +282,24 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 2.043,
+          "score": 1.927,
           "coverage": 1
         },
+        {
+          "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+          "link": "https://latent.space/p/ainews-gpt-live-1-2/",
+          "excerpt": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+          "source": "Latent Space",
+          "date": "Dec 19",
+          "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/37ee8c70-0a4c-4e85-bf1e-cb5c5e6cfe23/image.png?t=1797660282",
+          "icon": null,
+          "domain": "latent.space",
+          "hn": null,
+          "score": 0.878,
+          "coverage": 1
+        }
+      ],
+      "more": [
         {
           "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
           "link": "https://latent.space/p/databricks-unity-ontology/",
@@ -278,11 +310,9 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.497,
+          "score": 0.462,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
           "link": "https://latent.space/p/atlassian/",
@@ -293,7 +323,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.443,
+          "score": 0.414,
           "coverage": 1
         },
         {
@@ -306,7 +336,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.44,
+          "score": 0.417,
           "coverage": 1
         },
         {
@@ -319,7 +349,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.44,
+          "score": 0.417,
           "coverage": 1
         },
         {
@@ -332,20 +362,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.356,
-          "coverage": 1
-        },
-        {
-          "title": "Market beyond your means",
-          "link": "https://openai.com/index/market-beyond-your-means",
-          "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-          "source": "OpenAI News",
-          "date": "Dec 18",
-          "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
-          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
-          "domain": "openai.com",
-          "hn": null,
-          "score": 0.356,
+          "score": 0.341,
           "coverage": 1
         }
       ]
@@ -363,7 +380,7 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 4.911,
+          "score": 4.582,
           "coverage": 1
         },
         {
@@ -376,7 +393,7 @@
           "icon": null,
           "domain": "oreilly.com",
           "hn": null,
-          "score": 0.619,
+          "score": 0.576,
           "coverage": 1
         },
         {
@@ -389,7 +406,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.711,
+          "score": 0.654,
           "coverage": 1
         }
       ],
@@ -404,7 +421,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.627,
+          "score": 0.582,
           "coverage": 1
         },
         {
@@ -417,7 +434,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.622,
+          "score": 0.578,
           "coverage": 1
         },
         {
@@ -430,7 +447,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.597,
+          "score": 0.557,
           "coverage": 1
         },
         {
@@ -443,7 +460,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.579,
+          "score": 0.54,
           "coverage": 1
         },
         {
@@ -456,7 +473,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.574,
+          "score": 0.537,
           "coverage": 1
         }
       ]
@@ -474,7 +491,7 @@
           "icon": null,
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 3.2,
+          "score": 2.967,
           "coverage": 1
         },
         {
@@ -487,7 +504,7 @@
           "icon": null,
           "domain": "stratechery.com",
           "hn": null,
-          "score": 0.622,
+          "score": 0.578,
           "coverage": 1
         },
         {
@@ -500,7 +517,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.356,
+          "score": 0.341,
           "coverage": 1
         }
       ],
@@ -515,7 +532,7 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 0.356,
+          "score": 0.341,
           "coverage": 1
         }
       ]
@@ -533,7 +550,7 @@
           "icon": "https://www.gstatic.com/cgc/supercloud_favicon.ico",
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 6.205,
+          "score": 5.718,
           "coverage": 1
         },
         {
@@ -546,7 +563,7 @@
           "icon": null,
           "domain": "auth0.com",
           "hn": null,
-          "score": 3.854,
+          "score": 3.649,
           "coverage": 1
         },
         {
@@ -559,7 +576,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 1.657,
+          "score": 1.586,
           "coverage": 1
         }
       ],
@@ -574,7 +591,7 @@
           "icon": null,
           "domain": "auth0.com",
           "hn": null,
-          "score": 0.465,
+          "score": 0.44,
           "coverage": 1
         },
         {
@@ -605,7 +622,7 @@
           "icon": "https://cdn-ilbipih.nitrocdn.com/lPkhXAgVvxwQXAVyphjREFMTFMdOYkTi/assets/images/optimized/rev-8f16723/aembit.io/wp-content/uploads/2023/08/aembit-favicon-300x300.png",
           "domain": "aembit.io",
           "hn": null,
-          "score": 7.513,
+          "score": 6.956,
           "coverage": 1
         },
         {
@@ -618,7 +635,7 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 0.43,
+          "score": 0.404,
           "coverage": 1
         }
       ],
@@ -637,7 +654,7 @@
           "icon": "https://www.chainguard.dev/favicon.ico",
           "domain": "chainguard.dev",
           "hn": null,
-          "score": 1.425,
+          "score": 1.365,
           "coverage": 1
         },
         {
@@ -650,7 +667,7 @@
           "icon": "https://www.chainguard.dev/favicon.ico",
           "domain": "chainguard.dev",
           "hn": null,
-          "score": 0.285,
+          "score": 0.273,
           "coverage": 1
         }
       ],
@@ -669,7 +686,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 2.682,
+          "score": 2.477,
           "coverage": 1
         },
         {
@@ -682,7 +699,7 @@
           "icon": null,
           "domain": "snyk.io",
           "hn": null,
-          "score": 1.206,
+          "score": 1.156,
           "coverage": 1
         },
         {
@@ -695,11 +712,37 @@
           "icon": null,
           "domain": "theregister.com",
           "hn": null,
-          "score": 3.309,
+          "score": 3.102,
           "coverage": 1
         }
       ],
       "more": [
+        {
+          "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+          "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+          "excerpt": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads…",
+          "source": "The Hacker News",
+          "date": "Dec 19",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.692,
+          "coverage": 1
+        },
+        {
+          "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+          "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active…",
+          "source": "The Hacker News",
+          "date": "Dec 19",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.685,
+          "coverage": 1
+        },
         {
           "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
           "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
@@ -710,7 +753,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.37,
+          "score": 0.344,
           "coverage": 1
         },
         {
@@ -723,7 +766,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.369,
+          "score": 0.343,
           "coverage": 1
         },
         {
@@ -736,33 +779,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 2.29,
-          "coverage": 1
-        },
-        {
-          "title": "Fake Job Interview Led to 1Password Data Breach",
-          "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-          "excerpt": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.",
-          "source": "SecurityWeek",
-          "date": "Dec 18",
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/11/1password.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 3.588,
-          "coverage": 2
-        },
-        {
-          "title": "Microsoft Security Scan Triggered Major Azure Outage",
-          "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-          "excerpt": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions.",
-          "source": "SecurityWeek",
-          "date": "Dec 18",
-          "image": "https://www.securityweek.com/wp-content/uploads/2024/08/Microsoft-Azure.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 0.308,
+          "score": 2.147,
           "coverage": 1
         }
       ]
@@ -780,7 +797,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 4.916,
+          "score": 4.513,
           "coverage": 1
         },
         {
@@ -793,7 +810,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 3.804,
+          "score": 3.544,
           "coverage": 1
         },
         {
@@ -806,7 +823,7 @@
           "icon": "https://www.datadoghq.com/favicon.ico",
           "domain": "datadoghq.com",
           "hn": null,
-          "score": 2.223,
+          "score": 2.13,
           "coverage": 1
         }
       ],
@@ -821,7 +838,7 @@
           "icon": "https://about.gitlab.com/images/ico/favicon-192x192.png",
           "domain": "about.gitlab.com",
           "hn": null,
-          "score": 2.65,
+          "score": 2.539,
           "coverage": 1
         },
         {
@@ -834,7 +851,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 3.456,
+          "score": 3.22,
           "coverage": 1
         },
         {
@@ -847,7 +864,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 3.403,
+          "score": 3.171,
           "coverage": 1
         },
         {
@@ -860,7 +877,7 @@
           "icon": "https://about.gitlab.com/images/ico/favicon-192x192.png",
           "domain": "about.gitlab.com",
           "hn": null,
-          "score": 2.495,
+          "score": 2.391,
           "coverage": 1
         }
       ]
@@ -878,7 +895,7 @@
           "icon": null,
           "domain": "theverge.com",
           "hn": null,
-          "score": 1.76,
+          "score": 1.63,
           "coverage": 1
         },
         {
@@ -891,7 +908,7 @@
           "icon": null,
           "domain": "spectrum.ieee.org",
           "hn": null,
-          "score": 1.758,
+          "score": 1.629,
           "coverage": 1
         },
         {
@@ -904,7 +921,7 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 0.136,
+          "score": 0.132,
           "coverage": 1
         }
       ],
@@ -919,59 +936,59 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 0.214,
+          "score": 0.205,
+          "coverage": 1
+        },
+        {
+          "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+          "link": "https://opendingo.com/research/2026-11-popular-websites",
+          "excerpt": "On 42% of the sites where OpenDingoâs âReject allâ click was confirmed to work, well-known trackers kept loading after it. Half of the sites loaded trackers before the visitor chose. 1 in 8 used an old jQuery version with an exploited flaw.",
+          "source": "opendingo.com via Hacker News",
+          "date": "Dec 19",
+          "image": "https://opendingo.com/research/img/2026-11-popular-websites-16x9.png",
+          "icon": "https://opendingo.com/apple-touch-icon.png",
+          "domain": "opendingo.com",
+          "hn": "119 points · 47 comments",
+          "score": 3.2,
+          "coverage": 1
+        },
+        {
+          "title": "Gitlab.com now supports post-quantum SSH keys",
+          "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+          "excerpt": "Learn how to protect Git over SSH from future quantum attacks with ML-DSA keys on GitLab.com.",
+          "source": "about.gitlab.com via Hacker News",
+          "date": "Dec 19",
+          "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1797628723/n3zdgzfbw4lxqskgkewj.png",
+          "icon": "https://about.gitlab.com/images/ico/favicon-192x192.png",
+          "domain": "about.gitlab.com",
+          "hn": "41 points · 3 comments",
+          "score": 1.525,
           "coverage": 1
         },
         {
           "title": "Ask HN: How can one help improve open models?",
           "link": "https://news.ycombinator.com/item?id=50960937",
-          "excerpt": "118 points · 36 comments",
+          "excerpt": "179 points · 52 comments",
           "source": "Hacker News",
           "date": "Dec 19",
           "image": null,
           "icon": null,
           "domain": "news.ycombinator.com",
-          "hn": "118 points · 36 comments",
-          "score": 3.091,
+          "hn": "179 points · 52 comments",
+          "score": 2.944,
           "coverage": 1
         },
         {
-          "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-          "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
-          "excerpt": "133 points · 80 comments",
-          "source": "weirdware.io via Hacker News",
+          "title": "Pomona College, once a great academic institution, is now run by zombies",
+          "link": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
+          "excerpt": "33 points · 1 comments",
+          "source": "statmodeling.stat.columbia.edu via Hacker News",
           "date": "Dec 19",
           "image": null,
-          "icon": "https://weirdware.io/favicon.ico",
-          "domain": "weirdware.io",
-          "hn": "133 points · 80 comments",
-          "score": 2.949,
-          "coverage": 1
-        },
-        {
-          "title": "Muse Video 2",
-          "link": "https://dev.meta.ai/models/muse-video",
-          "excerpt": "Turn your ideas, images and footage into finished scenes. Generate something new or rework existing clips, with precise control over the people, products, motion and sound in every shot.",
-          "source": "dev.meta.ai via Hacker News",
-          "date": "Dec 19",
-          "image": "https://dev.meta.ai/social/og-build-with-muse.png",
-          "icon": "https://dev.meta.ai/favicon.ico?favicon.0__pei86aoyzg.ico",
-          "domain": "dev.meta.ai",
-          "hn": "81 points · 65 comments",
-          "score": 2.745,
-          "coverage": 1
-        },
-        {
-          "title": "Three bugs in Anthropic's verified Rattle parser",
-          "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-          "excerpt": "Rattle's parser is formally verified against its grammar. That grammar rejects three kinds of programs it was probably meant to accept.",
-          "source": "modulovalue.com via Hacker News",
-          "date": "Dec 18",
-          "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
-          "icon": "https://modulovalue.com/favicon.ico",
-          "domain": "modulovalue.com",
-          "hn": "394 points · 93 comments",
-          "score": 2.948,
+          "icon": "https://statmodeling.stat.columbia.edu/favicon.ico",
+          "domain": "statmodeling.stat.columbia.edu",
+          "hn": "33 points · 1 comments",
+          "score": 1.964,
           "coverage": 1
         }
       ]
