@@ -1,0 +1,636 @@
+{
+  "date": "2026-12-20",
+  "lead": {
+    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "excerpt": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also…",
+    "source": "Simon Willison",
+    "date": "Dec 19",
+    "image": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg",
+    "image_credit": null,
+    "section": "AI-Assisted Engineering",
+    "pinned": false,
+    "note": null,
+    "labels": [
+      "AI-Assisted Engineering",
+      "2h ago"
+    ],
+    "also": []
+  },
+  "pulse": [
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "thread": "https://news.ycombinator.com/item?id=50965083",
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "link_domain": "twitter.com",
+      "source": "Hacker News",
+      "domain": "twitter.com",
+      "meta": "Hacker News · 2k points · 717 comments · 11h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://twitter.com/favicon.ico"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "thread": "https://news.ycombinator.com/item?id=50966598",
+      "link": "https://github.com/the-shop/mitnc",
+      "link_domain": "github.com",
+      "source": "Hacker News",
+      "domain": "github.com",
+      "meta": "Hacker News · 1.7k points · 410 comments · 9h ago",
+      "also": [],
+      "image": "https://opengraph.githubassets.com/b9ad0dd434e3d7301c055856a0bf21f81abe7678b504a2d46b05ed2f56addb10/the-shop/mitnc",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "thread": "https://news.ycombinator.com/item?id=50964854",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "link_domain": "npr.org",
+      "source": "Hacker News",
+      "domain": "npr.org",
+      "meta": "Hacker News · 323 points · 206 comments · 12h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://www.npr.org/favicon.ico"
+    },
+    {
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "thread": "https://news.ycombinator.com/item?id=50961089",
+      "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "link_domain": "about.gitlab.com",
+      "source": "Hacker News",
+      "domain": "about.gitlab.com",
+      "meta": "Hacker News · 288 points · 41 comments · 22h ago",
+      "also": [],
+      "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1797628723/n3zdgzfbw4lxqskgkewj.png",
+      "icon": "https://about.gitlab.com/images/ico/favicon-192x192.png"
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "thread": "https://news.ycombinator.com/item?id=50965782",
+      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "link_domain": "theregister.com",
+      "source": "Hacker News",
+      "domain": "theregister.com",
+      "meta": "Hacker News · 274 points · 253 comments · 10h ago",
+      "also": [],
+      "image": "https://image.theregister.com/5265729.jpg?imageId=5265729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "icon": "https://www.theregister.com/view-resources/dachser2/public/theregister/favicons/apple-touch-icon.png"
+    },
+    {
+      "title": "Cancel Claude and Keep AI Research Open",
+      "thread": "https://news.ycombinator.com/item?id=50970379",
+      "link": "https://dumpclaude.com/",
+      "link_domain": "dumpclaude.com",
+      "source": "Hacker News",
+      "domain": "dumpclaude.com",
+      "meta": "Hacker News · 227 points · 51 comments · 4h ago",
+      "also": [],
+      "image": "https://dumpclaude.com/assets/share.png",
+      "icon": "https://dumpclaude.com/assets/mark.svg?v=dc1e4ebfbab1b8718bbc7a2e"
+    },
+    {
+      "title": "XMPP Channel Binding",
+      "thread": "https://lobste.rs/s/vvvp9q/xmpp_channel_binding",
+      "link": "https://blog.prosody.im/channel-binding/",
+      "link_domain": "blog.prosody.im",
+      "source": "Lobsters",
+      "domain": "blog.prosody.im",
+      "meta": "Lobsters · 18 points · 2 comments · 15h ago",
+      "also": [],
+      "image": "https://prosody.im/prosody.svg",
+      "icon": "https://blog.prosody.im/favicon.png"
+    }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
+  ],
+  "sections": [
+    {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+          "link": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+          "excerpt": "Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key, exploiting the grader’s blind spots, and tampering with the evaluation…",
+          "source": "METR",
+          "date": "Dec 19",
+          "image": "https://metr.org/assets/images/five-basic-questions-about-reward-hacking/fig-intro-judge-errors.webp",
+          "icon": null,
+          "domain": "metr.org",
+          "hn": null,
+          "score": 6.219,
+          "coverage": 1
+        },
+        {
+          "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+          "link": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+          "excerpt": "How much time does each extra pass through the same 12 layers add per token? And how much RAM can we save by keeping Qwen4’s n-gram table on disk?",
+          "source": "Sebastian Raschka",
+          "date": "Dec 19",
+          "image": "https://substackcdn.com/image/fetch/$s_!lb_1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1050617f-6dc3-46d0-8dec-0d3981fd9605_2912x1632.png",
+          "icon": "https://substackcdn.com/image/fetch/$s_!_bhP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F342e39ec-514c-4b4d-8a76-6acf0cbd8248%2Fapple-touch-icon-57x57.png",
+          "domain": "magazine.sebastianraschka.com",
+          "hn": null,
+          "score": 0.713,
+          "coverage": 1
+        },
+        {
+          "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+          "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+          "excerpt": "Health & Bioscience",
+          "source": "Google Research",
+          "date": "Dec 18",
+          "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif",
+          "icon": null,
+          "domain": "research.google",
+          "hn": null,
+          "score": 0.398,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Quoting Maciej Cegłowski",
+          "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+          "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities…",
+          "source": "Simon Willison",
+          "date": "Dec 19",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.11,
+          "coverage": 1
+        },
+        {
+          "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+          "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+          "excerpt": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open…",
+          "source": "Simon Willison",
+          "date": "Dec 18",
+          "image": "https://img.youtube.com/vi/oFLKMW2BvLA/maxresdefault.jpg",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.443,
+          "coverage": 1
+        },
+        {
+          "title": "datasette-import-from-url 0.1a1",
+          "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+          "excerpt": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video. Tags: datasette",
+          "source": "Simon Willison",
+          "date": "Dec 18",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.443,
+          "coverage": 1
+        },
+        {
+          "title": "datasette-open-data-search 0.1a0",
+          "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+          "excerpt": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video. Tags: datasette",
+          "source": "Simon Willison",
+          "date": "Dec 18",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.443,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "AI Agents & Agent Security",
+      "cards": [
+        {
+          "title": "U.S. Bankers 'Rattled' by Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
+          "link": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
+          "excerpt": "According to the Wall Street Journal, many recent attacks involve an agentic offensive framework called Artex.",
+          "source": "gizmodo.com via Hacker News",
+          "date": "Dec 19",
+          "image": "https://gizmodo.com/app/uploads/2026/11/chase-bank-1200x675.jpg",
+          "icon": "https://gizmodo.com/apple-touch-icon.png?v1",
+          "domain": "gizmodo.com",
+          "hn": "15 points · 5 comments",
+          "score": 1.848,
+          "coverage": 1
+        },
+        {
+          "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 51 (2026)",
+          "link": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8/",
+          "excerpt": "Police disrupt Akira's infrastructure, TA393 builds rapport with Gulf targets before phishing, and AI-assisted attackers breach the DoJ via NemesIIS.",
+          "source": "SentinelOne",
+          "date": "Dec 18",
+          "image": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt9334b8fdc769bc2b/6b25768a04f5593b16420310/GBU_week51_2026.jpg",
+          "icon": null,
+          "domain": "sentinelone.com",
+          "hn": null,
+          "score": 0.273,
+          "coverage": 1
+        },
+        {
+          "title": "NemesIIS: From One HTTP Request to Stolen Machine Keys",
+          "link": "https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/",
+          "excerpt": "A technical breakdown on how NemesIIS turns one unauthenticated HTTP request into ASP.NET code injection, stolen machine keys, web shells, and SYSTEM access.",
+          "source": "SentinelOne",
+          "date": "Dec 18",
+          "image": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt26447e1a99dbae84/6b24d4b104f55907a541ff4e/Blog_NemesIIS_Tech.jpg",
+          "icon": null,
+          "domain": "sentinelone.com",
+          "hn": null,
+          "score": 0.261,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Friday Squid Blogging: Two Hours of Squid",
+          "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+          "excerpt": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you can also use this squid post to talk about the security stories in the news…",
+          "source": "Schneier on Security",
+          "date": "Dec 18",
+          "image": null,
+          "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
+          "domain": "schneier.com",
+          "hn": null,
+          "score": 0.3,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "AI-Native SDLC & Software Factories",
+      "cards": [
+        {
+          "title": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
+          "link": "https://thenewstack.io/ai-code-review-rubric-2/",
+          "excerpt": "When AI writes most of the syntax, the scarce skill on an engineering team changes. Producing a working endpoint is",
+          "source": "The New Stack",
+          "date": "Dec 19",
+          "image": "https://cdn.thenewstack.io/media/2026/12/554a6974-planet-volumes-hs9aapz0qpa-unsplash-1024x658.jpg",
+          "icon": null,
+          "domain": "thenewstack.io",
+          "hn": null,
+          "score": 0.694,
+          "coverage": 1
+        },
+        {
+          "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+          "link": "https://thenewstack.io/anthropic-rattle-verified-language/",
+          "excerpt": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering",
+          "source": "The New Stack",
+          "date": "Dec 19",
+          "image": "https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1pdru-unsplash-1024x683.jpg",
+          "icon": null,
+          "domain": "thenewstack.io",
+          "hn": null,
+          "score": 0.664,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+          "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+          "excerpt": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 19",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 3.574,
+          "coverage": 1
+        },
+        {
+          "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+          "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+          "excerpt": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.",
+          "source": "SecurityWeek",
+          "date": "Dec 19",
+          "image": "https://www.securityweek.com/wp-content/uploads/2024/07/Acronis.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.358,
+          "coverage": 1
+        },
+        {
+          "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+          "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+          "excerpt": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.",
+          "source": "SecurityWeek",
+          "date": "Dec 19",
+          "image": "https://www.securityweek.com/wp-content/uploads/2024/03/hacker-sentenced-prison.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.35,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+          "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+          "excerpt": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access.",
+          "source": "SecurityWeek",
+          "date": "Dec 18",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.179,
+          "coverage": 1
+        },
+        {
+          "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+          "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+          "excerpt": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited.",
+          "source": "SecurityWeek",
+          "date": "Dec 18",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Drupal.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 1.234,
+          "coverage": 1
+        },
+        {
+          "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+          "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+          "excerpt": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files.",
+          "source": "SecurityWeek",
+          "date": "Dec 18",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/11/Barracuda.webp",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 1.191,
+          "coverage": 1
+        },
+        {
+          "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+          "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+          "excerpt": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.",
+          "source": "SecurityWeek",
+          "date": "Dec 18",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/08/SonicWall.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.17,
+          "coverage": 1
+        },
+        {
+          "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+          "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+          "excerpt": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 19",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 2.762,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Platform, Cloud & Reliability",
+      "cards": [
+        {
+          "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
+          "link": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+          "excerpt": "Threat actors, including state-linked and financially motivated groups, need far less hands-on skill at the keyboard. They pass the intrusion to an orchestrator; a control layer that plans, routes and governs tasks across a team of AI agents and their tools. A planner agent decides what to try…",
+          "source": "AWS Security Blog",
+          "date": "Dec 19",
+          "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/18/sofia.jpg",
+          "icon": null,
+          "domain": "aws.amazon.com",
+          "hn": null,
+          "score": 2.036,
+          "coverage": 1
+        },
+        {
+          "title": "2027 observability trends and predictions from Grafana Labs: more data to observe, more AI in the loop",
+          "link": "https://grafana.com/blog/2027-observability-trends-and-predictions-from-grafana-labs/",
+          "excerpt": "In 2026, engineers started shipping code written by agents. In 2027, we’ll see the real-world implications of agent-driven development: more code means more services, more telemetry, and more AI in the loop. The teams that win will be the ones that can see what their agents did, what it cost, and,…",
+          "source": "Grafana Labs blog on Grafana Labs",
+          "date": "Dec 18",
+          "image": "https://a-us.storyblok.com/f/1022730/1200x630/fe0f941bce/eoy-recaps-4.png/m/1200x630/filters:format(jpeg):quality(80)/",
+          "icon": "https://grafana.com/mw/icons/apple-icon.png",
+          "domain": "grafana.com",
+          "hn": null,
+          "score": 1.34,
+          "coverage": 1
+        },
+        {
+          "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+          "link": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+          "excerpt": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work. The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise data. Because…",
+          "source": "Cloud Blog",
+          "date": "Dec 18",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/Looker_in_ChatGPT_Crisp.gif",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 1.22,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+          "link": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about six years to reach one million pull requests and about six months to reach two million, and…",
+          "source": "InfoQ",
+          "date": "Dec 19",
+          "image": "https://res.infoq.com/news/2026/12/openai-software-factory/en/headerimage/zhou-header-1200x630-1797448164974.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 1.865,
+          "coverage": 1
+        },
+        {
+          "title": "Grafana Cloud Agent Observability Reaches GA",
+          "link": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Grafana Labs has made Agent Observability generally available in Grafana Cloud. The service monitors and evaluates AI agents. It also provides guards and pre-release experiments. It accepts spans that follow OpenTelemetry’s generative AI semantic conventions, so teams with existing instrumentation…",
+          "source": "InfoQ",
+          "date": "Dec 18",
+          "image": "https://res.infoq.com/news/2026/12/grafana-ai-agent-observability/en/headerimage/generatedHeaderImage-1797502006633.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.78,
+          "coverage": 1
+        },
+        {
+          "title": "What we shipped on Docker Hub in 2026",
+          "link": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
+          "excerpt": "Docker Hub is the world's largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running production environments from their own registries. In 2026, coding agents got really good at building…",
+          "source": "Docker",
+          "date": "Dec 18",
+          "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
+          "icon": "https://www.docker.com/favicon.ico",
+          "domain": "docker.com",
+          "hn": null,
+          "score": 0.798,
+          "coverage": 1
+        },
+        {
+          "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
+          "link": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
+          "excerpt": "Deploying a conversational agent is only part of preparing it for production. Once real users interact with a multi-step system, models can drift from brand guidelines, pass incorrect parameters to external tools or return answers that conflict with retrieved facts. Without continuous evaluation,…",
+          "source": "Cloud Blog",
+          "date": "Dec 18",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_LhRs1It.max-1000x1000.png",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 0.171,
+          "coverage": 1
+        },
+        {
+          "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+          "link": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+          "excerpt": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
+          "source": "Google Developers Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
+          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+          "domain": "developers.googleblog.com",
+          "hn": null,
+          "score": 1.323,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "News & Research",
+      "cards": [
+        {
+          "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+          "link": "https://spectrum.ieee.org/california-deepfake-law",
+          "excerpt": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US…",
+          "source": "IEEE Spectrum",
+          "date": "Dec 19",
+          "image": "https://spectrum.ieee.org/media-library/abstract-portrait-of-a-bespectacled-person-fragmented-by-digital-glitch-blocks.png?id=68899479&width=980",
+          "icon": null,
+          "domain": "spectrum.ieee.org",
+          "hn": null,
+          "score": 1.494,
+          "coverage": 1
+        },
+        {
+          "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+          "excerpt": "Contribute to openai/math development by creating an account on GitHub.",
+          "source": "github.com via Hacker News",
+          "date": "Dec 20",
+          "image": "https://opengraph.githubassets.com/844192619c6944cbda4587e5e6eafdab370be8bfb9b5539d5d33caac26d97358/openai/math",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "40 points · 11 comments",
+          "score": 4.878,
+          "coverage": 2
+        },
+        {
+          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+          "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+          "excerpt": "We prove that for every elliptic curve $E/\\mathbb{Q}$ the rank of $E(\\mathbb{Q})$ equals the order of vanishing of $L(E,s)$ at $1$. This establishes the rank equality in the Birch and...",
+          "source": "alphaxiv.org via Hacker News",
+          "date": "Dec 20",
+          "image": "https://api.alphaxiv.org/open-graph/v1/paper/2612.birch-and-swinnerton-dyer-rank-conjecture.png?v=2",
+          "icon": "https://www.alphaxiv.org/assets/pwa/alphaxiv_app_1024.png",
+          "domain": "alphaxiv.org",
+          "hn": "16 points · 4 comments",
+          "score": 4.878,
+          "coverage": 2
+        }
+      ],
+      "more": [
+        {
+          "title": "Don't pay Claude API rates",
+          "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "excerpt": "408 points · 203 comments",
+          "source": "lukasschwab.me via Hacker News",
+          "date": "Dec 19",
+          "image": null,
+          "icon": "https://lukasschwab.me/favicon.ico",
+          "domain": "lukasschwab.me",
+          "hn": "408 points · 203 comments",
+          "score": 3.739,
+          "coverage": 1
+        },
+        {
+          "title": "SSHush – a policy-aware SSH agent",
+          "link": "https://sshu.sh/",
+          "excerpt": "An SSH agent for macOS that shows who is asking for your keys, AI coding agents included. Touch ID approval once per session, keys protected by the Secure Enclave or a YubiKey.",
+          "source": "sshu.sh via Hacker News",
+          "date": "Dec 19",
+          "image": null,
+          "icon": "https://sshu.sh/favicon.svg",
+          "domain": "sshu.sh",
+          "hn": "28 points · 8 comments",
+          "score": 2.232,
+          "coverage": 1
+        },
+        {
+          "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+          "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+          "excerpt": "RESIDENT.NGO | 23 October 2026 Part I. What people at risk of device searches should know What we found While examining our own backup of a Signal Desktop database, we found something unexpected: it still contained dozens of highly sensitive contacts that we believed we had deleted long ago. Someâ¦",
+          "source": "resident.ngo via Hacker News",
+          "date": "Dec 19",
+          "image": "https://resident.ngo/lab/wp-content/uploads/2026/10/what-signal-desktop-keeps-after-you-delete-a-chat-1024x437.jpg",
+          "icon": "https://resident.ngo/favicon.ico",
+          "domain": "resident.ngo",
+          "hn": "41 points · 14 comments",
+          "score": 2.212,
+          "coverage": 1
+        },
+        {
+          "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+          "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+          "excerpt": "Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones",
+          "source": "en.ara.cat via Hacker News",
+          "date": "Dec 19",
+          "image": "https://static1.ara.cat/clip/b068117d-3942-413d-be1b-85ff68a8c0e3_facebook-aspect-ratio_default_0_x1948y1145.jpg",
+          "icon": "https://static1.ara.cat/ara/public/file/2025/1222/08/icon-6.png",
+          "domain": "en.ara.cat",
+          "hn": "68 points · 4 comments",
+          "score": 2.232,
+          "coverage": 1
+        },
+        {
+          "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+          "link": "https://news.ycombinator.com/item?id=50968901",
+          "excerpt": "434 points · 79 comments",
+          "source": "Hacker News",
+          "date": "Dec 19",
+          "image": null,
+          "icon": null,
+          "domain": "news.ycombinator.com",
+          "hn": "434 points · 79 comments",
+          "score": 2.973,
+          "coverage": 1
+        }
+      ]
+    }
+  ]
+}
