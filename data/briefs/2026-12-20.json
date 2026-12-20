@@ -1,19 +1,19 @@
 {
   "date": "2026-12-20",
   "lead": {
-    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-    "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-    "excerpt": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also…",
-    "source": "Simon Willison",
+    "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+    "link": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+    "excerpt": "Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key, exploiting the grader’s blind spots, and tampering with the evaluation…",
+    "source": "METR",
     "date": "Dec 19",
-    "image": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg",
+    "image": "https://metr.org/assets/images/five-basic-questions-about-reward-hacking/fig-intro-judge-errors.webp",
     "image_credit": null,
     "section": "AI-Assisted Engineering",
     "pinned": false,
     "note": null,
     "labels": [
       "AI-Assisted Engineering",
-      "2h ago"
+      "20h ago"
     ],
     "also": []
   },
@@ -25,7 +25,7 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 2k points · 717 comments · 11h ago",
+      "meta": "Hacker News · 2.2k points · 751 comments · 14h ago",
       "also": [],
       "image": null,
       "icon": "https://twitter.com/favicon.ico"
@@ -37,7 +37,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 1.7k points · 410 comments · 9h ago",
+      "meta": "Hacker News · 1.8k points · 418 comments · 11h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/b9ad0dd434e3d7301c055856a0bf21f81abe7678b504a2d46b05ed2f56addb10/the-shop/mitnc",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -49,22 +49,10 @@
       "link_domain": "npr.org",
       "source": "Hacker News",
       "domain": "npr.org",
-      "meta": "Hacker News · 323 points · 206 comments · 12h ago",
+      "meta": "Hacker News · 325 points · 208 comments · 14h ago",
       "also": [],
       "image": null,
       "icon": "https://www.npr.org/favicon.ico"
-    },
-    {
-      "title": "Gitlab.com now supports post-quantum SSH keys",
-      "thread": "https://news.ycombinator.com/item?id=50961089",
-      "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-      "link_domain": "about.gitlab.com",
-      "source": "Hacker News",
-      "domain": "about.gitlab.com",
-      "meta": "Hacker News · 288 points · 41 comments · 22h ago",
-      "also": [],
-      "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1797628723/n3zdgzfbw4lxqskgkewj.png",
-      "icon": "https://about.gitlab.com/images/ico/favicon-192x192.png"
     },
     {
       "title": "1Password to stop using Linux devices after fake job interview led to breach",
@@ -73,7 +61,7 @@
       "link_domain": "theregister.com",
       "source": "Hacker News",
       "domain": "theregister.com",
-      "meta": "Hacker News · 274 points · 253 comments · 10h ago",
+      "meta": "Hacker News · 302 points · 275 comments · 12h ago",
       "also": [],
       "image": "https://image.theregister.com/5265729.jpg?imageId=5265729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "icon": "https://www.theregister.com/view-resources/dachser2/public/theregister/favicons/apple-touch-icon.png"
@@ -85,7 +73,7 @@
       "link_domain": "dumpclaude.com",
       "source": "Hacker News",
       "domain": "dumpclaude.com",
-      "meta": "Hacker News · 227 points · 51 comments · 4h ago",
+      "meta": "Hacker News · 238 points · 57 comments · 6h ago",
       "also": [],
       "image": "https://dumpclaude.com/assets/share.png",
       "icon": "https://dumpclaude.com/assets/mark.svg?v=dc1e4ebfbab1b8718bbc7a2e"
@@ -97,10 +85,22 @@
       "link_domain": "blog.prosody.im",
       "source": "Lobsters",
       "domain": "blog.prosody.im",
-      "meta": "Lobsters · 18 points · 2 comments · 15h ago",
+      "meta": "Lobsters · 18 points · 2 comments · 17h ago",
       "also": [],
       "image": "https://prosody.im/prosody.svg",
       "icon": "https://blog.prosody.im/favicon.png"
+    },
+    {
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "thread": "https://news.ycombinator.com/item?id=50967147",
+      "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "link_domain": "cloud.google.com",
+      "source": "Hacker News",
+      "domain": "cloud.google.com",
+      "meta": "Hacker News · 100 points · 29 comments · 11h ago",
+      "also": [],
+      "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/cloud_databases_channel_hero_option1_2436x.max-2500x2500.png",
+      "icon": "https://www.gstatic.com/cgc/supercloud_favicon.ico"
     }
   ],
   "always": [
@@ -114,16 +114,16 @@
       "name": "AI-Assisted Engineering",
       "cards": [
         {
-          "title": "Five Basic Questions About Reward Hacking on METR Tasks",
-          "link": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
-          "excerpt": "Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key, exploiting the grader’s blind spots, and tampering with the evaluation…",
-          "source": "METR",
+          "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "excerpt": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also…",
+          "source": "Simon Willison",
           "date": "Dec 19",
-          "image": "https://metr.org/assets/images/five-basic-questions-about-reward-hacking/fig-intro-judge-errors.webp",
-          "icon": null,
-          "domain": "metr.org",
+          "image": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
           "hn": null,
-          "score": 6.219,
+          "score": 5.565,
           "coverage": 1
         },
         {
@@ -136,7 +136,7 @@
           "icon": "https://substackcdn.com/image/fetch/$s_!_bhP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F342e39ec-514c-4b4d-8a76-6acf0cbd8248%2Fapple-touch-icon-57x57.png",
           "domain": "magazine.sebastianraschka.com",
           "hn": null,
-          "score": 0.713,
+          "score": 0.661,
           "coverage": 1
         },
         {
@@ -149,7 +149,7 @@
           "icon": null,
           "domain": "research.google",
           "hn": null,
-          "score": 0.398,
+          "score": 0.381,
           "coverage": 1
         }
       ],
@@ -164,7 +164,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 1.11,
+          "score": 0.988,
           "coverage": 1
         },
         {
@@ -177,7 +177,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.443,
+          "score": 0.423,
           "coverage": 1
         },
         {
@@ -190,7 +190,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.443,
+          "score": 0.423,
           "coverage": 1
         },
         {
@@ -203,7 +203,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.443,
+          "score": 0.423,
           "coverage": 1
         }
       ]
@@ -221,7 +221,7 @@
           "icon": "https://gizmodo.com/apple-touch-icon.png?v1",
           "domain": "gizmodo.com",
           "hn": "15 points · 5 comments",
-          "score": 1.848,
+          "score": 1.722,
           "coverage": 1
         },
         {
@@ -234,7 +234,7 @@
           "icon": null,
           "domain": "sentinelone.com",
           "hn": null,
-          "score": 0.273,
+          "score": 0.261,
           "coverage": 1
         },
         {
@@ -247,7 +247,7 @@
           "icon": null,
           "domain": "sentinelone.com",
           "hn": null,
-          "score": 0.261,
+          "score": 0.25,
           "coverage": 1
         }
       ],
@@ -262,7 +262,7 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 0.3,
+          "score": 0.285,
           "coverage": 1
         }
       ]
@@ -280,7 +280,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.694,
+          "score": 0.635,
           "coverage": 1
         },
         {
@@ -293,7 +293,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.664,
+          "score": 0.61,
           "coverage": 1
         }
       ],
@@ -312,7 +312,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 3.574,
+          "score": 3.284,
           "coverage": 1
         },
         {
@@ -325,7 +325,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.358,
+          "score": 0.332,
           "coverage": 1
         },
         {
@@ -338,7 +338,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.35,
+          "score": 0.325,
           "coverage": 1
         }
       ],
@@ -353,7 +353,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.179,
+          "score": 0.172,
           "coverage": 1
         },
         {
@@ -366,7 +366,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 1.234,
+          "score": 1.188,
           "coverage": 1
         },
         {
@@ -379,7 +379,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 1.191,
+          "score": 1.148,
           "coverage": 1
         },
         {
@@ -392,7 +392,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.17,
+          "score": 0.164,
           "coverage": 1
         },
         {
@@ -405,7 +405,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 2.762,
+          "score": 2.539,
           "coverage": 1
         }
       ]
@@ -413,6 +413,19 @@
     {
       "name": "Platform, Cloud & Reliability",
       "cards": [
+        {
+          "title": "What’s new with Google Cloud",
+          "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+          "excerpt": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud…",
+          "source": "Cloud Blog",
+          "date": "Dec 18",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/whats_new_google_cloud_pill_muted_2436x1200.max-600x600.png",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 2.074,
+          "coverage": 1
+        },
         {
           "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
           "link": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
@@ -423,7 +436,7 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 2.036,
+          "score": 1.932,
           "coverage": 1
         },
         {
@@ -436,9 +449,11 @@
           "icon": "https://grafana.com/mw/icons/apple-icon.png",
           "domain": "grafana.com",
           "hn": null,
-          "score": 1.34,
+          "score": 1.283,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
           "link": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
@@ -449,11 +464,9 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 1.22,
+          "score": 1.168,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
           "link": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -464,7 +477,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 1.865,
+          "score": 1.72,
           "coverage": 1
         },
         {
@@ -477,7 +490,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.78,
+          "score": 0.751,
           "coverage": 1
         },
         {
@@ -490,20 +503,7 @@
           "icon": "https://www.docker.com/favicon.ico",
           "domain": "docker.com",
           "hn": null,
-          "score": 0.798,
-          "coverage": 1
-        },
-        {
-          "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
-          "link": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
-          "excerpt": "Deploying a conversational agent is only part of preparing it for production. Once real users interact with a multi-step system, models can drift from brand guidelines, pass incorrect parameters to external tools or return answers that conflict with retrieved facts. Without continuous evaluation,…",
-          "source": "Cloud Blog",
-          "date": "Dec 18",
-          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_LhRs1It.max-1000x1000.png",
-          "icon": null,
-          "domain": "cloud.google.com",
-          "hn": null,
-          "score": 0.171,
+          "score": 0.764,
           "coverage": 1
         },
         {
@@ -534,22 +534,37 @@
           "icon": null,
           "domain": "spectrum.ieee.org",
           "hn": null,
-          "score": 1.494,
+          "score": 1.379,
           "coverage": 1
         },
         {
-          "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-          "excerpt": "Contribute to openai/math development by creating an account on GitHub.",
-          "source": "github.com via Hacker News",
+          "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "excerpt": "Uncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers of uncensored (abliterated) DeepSeek V4.1 Flash. Checked December 14, 2026.",
+          "source": "compute.cheap via Hacker News",
           "date": "Dec 20",
-          "image": "https://opengraph.githubassets.com/844192619c6944cbda4587e5e6eafdab370be8bfb9b5539d5d33caac26d97358/openai/math",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "40 points · 11 comments",
-          "score": 4.878,
-          "coverage": 2
+          "image": "https://compute.cheap/og.png?v=2",
+          "icon": "https://compute.cheap/favicon.png",
+          "domain": "compute.cheap",
+          "hn": "34 points · 13 comments",
+          "score": 2.767,
+          "coverage": 1
         },
+        {
+          "title": "Claudnt: A chatbot that refuses every request",
+          "link": "https://www.daniellitt.com/research-preview/",
+          "excerpt": "A new model for researchers in AI and cryptography.",
+          "source": "daniellitt.com via Hacker News",
+          "date": "Dec 20",
+          "image": "https://www.daniellitt.com/research-preview/preview.jpg",
+          "icon": "https://www.daniellitt.com/research-preview/mark.svg",
+          "domain": "daniellitt.com",
+          "hn": "143 points · 24 comments",
+          "score": 3.396,
+          "coverage": 1
+        }
+      ],
+      "more": [
         {
           "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
           "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
@@ -559,23 +574,21 @@
           "image": "https://api.alphaxiv.org/open-graph/v1/paper/2612.birch-and-swinnerton-dyer-rank-conjecture.png?v=2",
           "icon": "https://www.alphaxiv.org/assets/pwa/alphaxiv_app_1024.png",
           "domain": "alphaxiv.org",
-          "hn": "16 points · 4 comments",
-          "score": 4.878,
-          "coverage": 2
-        }
-      ],
-      "more": [
+          "hn": "103 points · 87 comments",
+          "score": 3.175,
+          "coverage": 1
+        },
         {
           "title": "Don't pay Claude API rates",
           "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "excerpt": "408 points · 203 comments",
+          "excerpt": "542 points · 249 comments",
           "source": "lukasschwab.me via Hacker News",
           "date": "Dec 19",
           "image": null,
           "icon": "https://lukasschwab.me/favicon.ico",
           "domain": "lukasschwab.me",
-          "hn": "408 points · 203 comments",
-          "score": 3.739,
+          "hn": "542 points · 249 comments",
+          "score": 3.426,
           "coverage": 1
         },
         {
@@ -587,8 +600,8 @@
           "image": null,
           "icon": "https://sshu.sh/favicon.svg",
           "domain": "sshu.sh",
-          "hn": "28 points · 8 comments",
-          "score": 2.232,
+          "hn": "42 points · 11 comments",
+          "score": 2.15,
           "coverage": 1
         },
         {
@@ -600,8 +613,8 @@
           "image": "https://resident.ngo/lab/wp-content/uploads/2026/10/what-signal-desktop-keeps-after-you-delete-a-chat-1024x437.jpg",
           "icon": "https://resident.ngo/favicon.ico",
           "domain": "resident.ngo",
-          "hn": "41 points · 14 comments",
-          "score": 2.212,
+          "hn": "56 points · 21 comments",
+          "score": 2.119,
           "coverage": 1
         },
         {
@@ -613,21 +626,8 @@
           "image": "https://static1.ara.cat/clip/b068117d-3942-413d-be1b-85ff68a8c0e3_facebook-aspect-ratio_default_0_x1948y1145.jpg",
           "icon": "https://static1.ara.cat/ara/public/file/2025/1222/08/icon-6.png",
           "domain": "en.ara.cat",
-          "hn": "68 points · 4 comments",
-          "score": 2.232,
-          "coverage": 1
-        },
-        {
-          "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-          "link": "https://news.ycombinator.com/item?id=50968901",
-          "excerpt": "434 points · 79 comments",
-          "source": "Hacker News",
-          "date": "Dec 19",
-          "image": null,
-          "icon": null,
-          "domain": "news.ycombinator.com",
-          "hn": "434 points · 79 comments",
-          "score": 2.973,
+          "hn": "81 points · 6 comments",
+          "score": 2.083,
           "coverage": 1
         }
       ]
