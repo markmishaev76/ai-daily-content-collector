@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-21",
+  "lead": {
+    "title": "Your AI agent finished the job. Why does it still have access?",
+    "link": "https://thenewstack.io/1password-agents-standing-access/",
+    "excerpt": "As the current chief product officer at 1Password and former longtime employee at Amazon and Amazon Web Services (AWS), Aashish",
+    "source": "The New Stack",
+    "date": "Dec 20",
+    "image": "https://cdn.thenewstack.io/media/2026/12/1ca2a0fe-eva-wahyuni-jq1f2wl_lxa-unsplash-1024x768.jpg",
+    "image_credit": null,
+    "section": "AI-Native SDLC & Software Factories",
+    "pinned": false,
+    "note": null,
+    "labels": [
+      "AI-Native SDLC & Software Factories",
+      "8h ago"
+    ],
+    "also": []
+  },
+  "pulse": [
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "thread": "https://news.ycombinator.com/item?id=50976255",
+      "link": "https://github.com/LEXUGE/robotic",
+      "link_domain": "github.com",
+      "source": "Hacker News",
+      "domain": "github.com",
+      "meta": "Hacker News · 1.4k points · 602 comments · 13h ago",
+      "also": [],
+      "image": "https://opengraph.githubassets.com/8c0c88055e2946c69edfc82131bffe8505e525bbfbcbd7de3a0392e5a2daaa7a/LEXUGE/robotic",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "thread": "https://news.ycombinator.com/item?id=50980867",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "link_domain": "paul.koeck.dev",
+      "source": "Hacker News",
+      "domain": "paul.koeck.dev",
+      "meta": "Hacker News · 484 points · 153 comments · 6h ago",
+      "also": [],
+      "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+      "icon": "https://paul.koeck.dev/apple-touch-icon.png"
+    },
+    {
+      "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+      "thread": "https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks",
+      "link": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+      "link_domain": "patreon.com",
+      "source": "Lobsters",
+      "domain": "patreon.com",
+      "meta": "Lobsters · 36 points · 2 comments · 10h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://www.patreon.com/favicon.ico"
+    },
+    {
+      "title": "Pwning the Wii: Contentbomb",
+      "thread": "https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb",
+      "link": "https://layle.me/posts/contentbomb/",
+      "link_domain": "layle.me",
+      "source": "Lobsters",
+      "domain": "layle.me",
+      "meta": "Lobsters · 26 points · 0 comments · 17h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://layle.me/favicon.png"
+    },
+    {
+      "title": "Ask HN: Future of AI?",
+      "thread": "https://news.ycombinator.com/item?id=50977135",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 162 points · 341 comments · 11h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "Is this a pigeon? (×300)",
+      "thread": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300",
+      "link": "https://johnlian.net/posts/wingdex/",
+      "link_domain": "johnlian.net",
+      "source": "Lobsters",
+      "domain": "johnlian.net",
+      "meta": "Lobsters · 23 points · 1 comments · 23h ago",
+      "also": [],
+      "image": "https://johnlian.net/posts/wingdex/featured-collage.jpg",
+      "icon": "https://johnlian.net/apple-touch-icon.png"
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "thread": "https://news.ycombinator.com/item?id=50982847",
+      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "link_domain": "openai.com",
+      "source": "Hacker News",
+      "domain": "openai.com",
+      "meta": "Hacker News · 103 points · 98 comments · 3h ago",
+      "also": [],
+      "image": "https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png",
+      "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+    }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
+  ],
+  "sections": [
+    {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "Muse Glimmer 1.5 vs. Qwen4",
+          "link": "https://sebastianraschka.com/blog/2026/muse-glimmer-1-5-vs-qwen4.html",
+          "excerpt": "I compared Meta’s Muse Glimmer 1.5 and Qwen4-35B-A3B on my DGX Spark using 4-bit weights in llama.cpp. How fast are they, and how much memory do they use?",
+          "source": "Sebastian Raschka",
+          "date": "Dec 20",
+          "image": "https://sebastianraschka.com/llm-architecture-gallery/images/architectures/muse-glimmer-1-5-30b.webp",
+          "icon": null,
+          "domain": "sebastianraschka.com",
+          "hn": null,
+          "score": 0.552,
+          "coverage": 1
+        },
+        {
+          "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+          "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+          "excerpt": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and…",
+          "source": "Simon Willison",
+          "date": "Dec 20",
+          "image": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.943,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "AI-Native SDLC & Software Factories",
+      "cards": [
+        {
+          "title": "Remediation as a service: turning security findings into changes teams can ship",
+          "link": "https://www.thoughtworks.com/insights/blog/security/remediation-as-a-service-turning-security-findings-changes-teams-can-ship",
+          "excerpt": "Remediation as a service: turning security findings into changes teams can ship",
+          "source": "Thoughtworks",
+          "date": "Dec 20",
+          "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/abstract/insights/blog/abs_blogs_054.jpg",
+          "icon": null,
+          "domain": "thoughtworks.com",
+          "hn": null,
+          "score": 0.394,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+          "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+          "excerpt": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 20",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/10/08/Hacker_prison.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 0.397,
+          "coverage": 1
+        },
+        {
+          "title": "Never-before-seen cyberweapon used in US water system attacks",
+          "link": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+          "excerpt": "Turntag is the tenth known strain of ICS malware",
+          "source": "The Register",
+          "date": "Dec 19",
+          "image": "https://image.theregister.com/?imageId=5294407&width=800",
+          "icon": null,
+          "domain": "theregister.com",
+          "hn": null,
+          "score": 0.175,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Platform, Cloud & Reliability",
+      "cards": [
+        {
+          "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+          "link": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub. By Sergio De Simone",
+          "source": "InfoQ",
+          "date": "Dec 20",
+          "image": "https://res.infoq.com/news/2026/12/copilot-fusion-orchestration/en/headerimage/openssf-consumption-manifesto-1797787701353.jpeg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 3.009,
+          "coverage": 1
+        },
+        {
+          "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+          "link": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+          "excerpt": "Spin up a full-stack, GPU-backed GDC Sandbox in ~45 minutes to accelerate low-to-high CI/CD and sovereign AI behind the air gap.",
+          "source": "Cloud Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Hybrid__Multicloud.max-2500x2500.jpg",
+          "icon": "https://www.gstatic.com/cgc/supercloud_favicon.ico",
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 0.2,
+          "coverage": 1
+        },
+        {
+          "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+          "link": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+          "excerpt": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like…",
+          "source": "Google Developers Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Transition_to_LiteRT.2e16d0ba.fill-1200x600.png",
+          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+          "domain": "developers.googleblog.com",
+          "hn": null,
+          "score": 0.2,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+          "link": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+          "excerpt": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a…",
+          "source": "Google Developers Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/gemma_rlft_pareto_headline_light.2e16d0ba.fill-1200x600.png",
+          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+          "domain": "developers.googleblog.com",
+          "hn": null,
+          "score": 0.2,
+          "coverage": 1
+        },
+        {
+          "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+          "link": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+          "excerpt": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering…",
+          "source": "Google Developers Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/00_banner_project_chrysalis_part2.2e16d0ba.fill-1200x600.png",
+          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+          "domain": "developers.googleblog.com",
+          "hn": null,
+          "score": 0.2,
+          "coverage": 1
+        },
+        {
+          "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+          "link": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+          "excerpt": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture,…",
+          "source": "Google Developers Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta-social-1200x630.2e16d0ba.fill-1200x600.png",
+          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+          "domain": "developers.googleblog.com",
+          "hn": null,
+          "score": 0.2,
+          "coverage": 1
+        },
+        {
+          "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+          "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+          "excerpt": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack. Read on for hardware benchmarks and demos in the…",
+          "source": "Google Developers Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_86eb2a6757.2e16d0ba.fill-1200x600.jpg",
+          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+          "domain": "developers.googleblog.com",
+          "hn": null,
+          "score": 0.2,
+          "coverage": 1
+        },
+        {
+          "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+          "link": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+          "excerpt": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in…",
+          "source": "Google Developers Blog",
+          "date": null,
+          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Figure-0-Social-1200x630.2e16d0ba.fill-1200x600.png",
+          "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+          "domain": "developers.googleblog.com",
+          "hn": null,
+          "score": 0.2,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "News & Research",
+      "cards": [
+        {
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+          "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+          "excerpt": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+          "source": "TechCrunch",
+          "date": "Dec 20",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
+          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+          "domain": "techcrunch.com",
+          "hn": null,
+          "score": 2.316,
+          "coverage": 1
+        },
+        {
+          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+          "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+          "excerpt": "In a survey by Japan's competition watchdog, 4.1% of 410 iPhone respondents and 5.0% of 322 Android respondents said they chose a different default browser when prompted.",
+          "source": "tokyobrief.com via Hacker News",
+          "date": "Dec 21",
+          "image": "https://tokyobrief.com/media/tokyo-brief-2026-12-21-japan-smartphone-act-one-year-app-fees-choice-screens-66b13457145344604edf9c5584fa200f153493a5a822aa7b0e36a141d8b8e4a3.png",
+          "icon": "https://tokyobrief.com/apple-touch-icon.png",
+          "domain": "tokyobrief.com",
+          "hn": "38 points · 8 comments",
+          "score": 3.352,
+          "coverage": 1
+        },
+        {
+          "title": "Goodbye, Anthropic",
+          "link": "https://verne.sh/goodbye-anthropic/",
+          "excerpt": "Since March of 2024 I've spent $5,945.90 and hundreds of hours with Claude. Today I'm canceling all of my subscriptions, exporting my data, and deleting the app.",
+          "source": "verne.sh via Hacker News",
+          "date": "Dec 20",
+          "image": "https://verne.sh/goodbye-anthropic/og.png",
+          "icon": "https://verne.sh/apple-touch-icon.png",
+          "domain": "verne.sh",
+          "hn": "15 points · 11 comments",
+          "score": 2.84,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Anthropic's developer backlash has officially broken a GitHub record",
+          "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+          "excerpt": "78 points · 39 comments",
+          "source": "twitter.com via Hacker News",
+          "date": "Dec 21",
+          "image": null,
+          "icon": "https://twitter.com/favicon.ico",
+          "domain": "twitter.com",
+          "hn": "78 points · 39 comments",
+          "score": 4.161,
+          "coverage": 1
+        },
+        {
+          "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+          "link": "https://news.ycombinator.com/item?id=50983558",
+          "excerpt": "39 points · 2 comments",
+          "source": "Hacker News",
+          "date": "Dec 21",
+          "image": null,
+          "icon": null,
+          "domain": "news.ycombinator.com",
+          "hn": "39 points · 2 comments",
+          "score": 3.301,
+          "coverage": 1
+        },
+        {
+          "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+          "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+          "excerpt": "Ten years of public data (2016 to 2026) split the answer in two. Hacks went exponential in 2026 — published CVEs hit a 32x monthly pace, Q3 US compromises jumped 50% year over year (3,064 YTD), and Q3 ransomware rose 61%. Per-site data-center outages fell from 78% of operators in 2020 to 50% in…",
+          "source": "petervijeh.com via Hacker News",
+          "date": "Dec 20",
+          "image": "https://petervijeh.com/projects/hacks-and-outages/opengraph-image?9bba3c7e651d00a4",
+          "icon": "https://www.petervijeh.com/favicon.ico?favicon.2vob68tjqpejf.ico?dpl=dpl_2jEMNiNyVmpkgURMPoFSUzvQLmw1",
+          "domain": "petervijeh.com",
+          "hn": "122 points · 72 comments",
+          "score": 4.07,
+          "coverage": 1
+        },
+        {
+          "title": "Mixture-of-Loops Transformer",
+          "link": "https://arxiv.org/abs/2611.34923",
+          "excerpt": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops…",
+          "source": "arxiv.org via Hacker News",
+          "date": "Dec 20",
+          "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+          "domain": "arxiv.org",
+          "hn": "36 points · 2 comments",
+          "score": 2.852,
+          "coverage": 1
+        },
+        {
+          "title": "Iskierka – programming language for synthetic data generation",
+          "link": "https://github.com/wojfil/iskierka",
+          "excerpt": "The Iskierka Programming Language. Contribute to wojfil/iskierka development by creating an account on GitHub.",
+          "source": "github.com via Hacker News",
+          "date": "Dec 20",
+          "image": "https://opengraph.githubassets.com/6697dbd956986fb76ba982cf7e5b179fd7072406e39ef11756f169a6cf718dc3/wojfil/iskierka",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "56 points · 3 comments",
+          "score": 2.815,
+          "coverage": 1
+        }
+      ]
+    }
+  ]
+}
