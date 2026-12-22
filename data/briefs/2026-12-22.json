@@ -1,21 +1,27 @@
 {
   "date": "2026-12-22",
   "lead": {
-    "title": "Ask HN: Where did you move to from Claude Code",
-    "link": "https://news.ycombinator.com/item?id=51002896",
-    "excerpt": "",
-    "source": "Hacker News",
+    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "excerpt": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+    "source": "BleepingComputer",
     "date": "Dec 22",
-    "image": null,
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/apple.jpg",
     "image_credit": null,
-    "section": "News & Research",
+    "section": "Security & AppSec",
     "pinned": false,
     "note": null,
     "labels": [
-      "News & Research",
+      "2 sources",
+      "Security & AppSec",
       "1h ago"
     ],
-    "also": []
+    "also": [
+      {
+        "name": "thehackernews.com",
+        "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+      }
+    ]
   },
   "pulse": [
     {
@@ -25,7 +31,7 @@
       "link_domain": "simmsreeve.com",
       "source": "Hacker News",
       "domain": "simmsreeve.com",
-      "meta": "Hacker News · 887 points · 461 comments · 18h ago",
+      "meta": "Hacker News · 897 points · 467 comments · 21h ago",
       "also": [],
       "image": "https://simmsreeve.com/og/lucky.png?v=e47b369d65",
       "icon": "https://simmsreeve.com/apple-icon.png"
@@ -37,46 +43,10 @@
       "link_domain": "commontraces.org",
       "source": "Hacker News",
       "domain": "commontraces.org",
-      "meta": "Hacker News · 702 points · 247 comments · 13h ago",
+      "meta": "Hacker News · 797 points · 252 comments · 16h ago",
       "also": [],
       "image": "https://commontraces.org/static/card.png?v=5955f6bf85",
       "icon": "https://commontraces.org/static/favicon.svg?v=5955f6bf85"
-    },
-    {
-      "title": "OpenAI Voyager",
-      "thread": "https://news.ycombinator.com/item?id=50990681",
-      "link": "https://openai.com/index/voyager/",
-      "link_domain": "openai.com",
-      "source": "Hacker News",
-      "domain": "openai.com",
-      "meta": "Hacker News · 623 points · 409 comments · 18h ago",
-      "also": [],
-      "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
-      "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
-    },
-    {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "thread": "https://news.ycombinator.com/item?id=51000839",
-      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "link_domain": "mutable.cc",
-      "source": "Hacker News",
-      "domain": "mutable.cc",
-      "meta": "Hacker News · 598 points · 237 comments · 6h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://mutable.cc/favicon.ico"
-    },
-    {
-      "title": "I want to write good documentation, how do I become a better technical writer?",
-      "thread": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
-      "link": null,
-      "link_domain": "",
-      "source": "Lobsters",
-      "domain": "Lobsters",
-      "meta": "Lobsters · 83 points · 41 comments · 22h ago",
-      "also": [],
-      "image": null,
-      "icon": null
     },
     {
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
@@ -85,22 +55,34 @@
       "link_domain": "comentr.com",
       "source": "Hacker News",
       "domain": "comentr.com",
-      "meta": "Hacker News · 427 points · 126 comments · 2h ago",
+      "meta": "Hacker News · 794 points · 210 comments · 5h ago",
       "also": [],
       "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
       "icon": "https://www.comentr.com/apple-touch-icon.png"
     },
     {
-      "title": "Claude sabotaged latest Strata release?",
-      "thread": "https://news.ycombinator.com/item?id=50994725",
-      "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-      "link_domain": "nitter.ip6arpa.uk",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "thread": "https://news.ycombinator.com/item?id=51000839",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "link_domain": "mutable.cc",
       "source": "Hacker News",
-      "domain": "nitter.ip6arpa.uk",
-      "meta": "Hacker News · 404 points · 89 comments · 14h ago",
+      "domain": "mutable.cc",
+      "meta": "Hacker News · 773 points · 349 comments · 9h ago",
       "also": [],
       "image": null,
-      "icon": "https://nitter.ip6arpa.uk/favicon.ico"
+      "icon": "https://mutable.cc/favicon.ico"
+    },
+    {
+      "title": "OpenAI Voyager",
+      "thread": "https://news.ycombinator.com/item?id=50990681",
+      "link": "https://openai.com/index/voyager/",
+      "link_domain": "openai.com",
+      "source": "Hacker News",
+      "domain": "openai.com",
+      "meta": "Hacker News · 627 points · 414 comments · 22h ago",
+      "also": [],
+      "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+      "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
     },
     {
       "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
@@ -109,10 +91,46 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 363 points · 59 comments · 6h ago",
+      "meta": "Hacker News · 538 points · 83 comments · 9h ago",
       "also": [],
       "image": null,
       "icon": null
+    },
+    {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "thread": "https://news.ycombinator.com/item?id=51002983",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 490 points · 127 comments · 4h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "thread": "https://news.ycombinator.com/item?id=51002896",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 466 points · 233 comments · 4h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "Claude sabotaged latest Strata release?",
+      "thread": "https://news.ycombinator.com/item?id=50994725",
+      "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "link_domain": "nitter.ip6arpa.uk",
+      "source": "Hacker News",
+      "domain": "nitter.ip6arpa.uk",
+      "meta": "Hacker News · 404 points · 92 comments · 17h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://nitter.ip6arpa.uk/favicon.ico"
     },
     {
       "title": "GPT‑Ada helps physicists make progress on decades-old problems",
@@ -121,22 +139,10 @@
       "link_domain": "openai.com",
       "source": "Hacker News",
       "domain": "openai.com",
-      "meta": "Hacker News · 356 points · 167 comments · 19h ago",
+      "meta": "Hacker News · 357 points · 167 comments · 22h ago",
       "also": [],
       "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
       "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
-    },
-    {
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "thread": "https://news.ycombinator.com/item?id=50992330",
-      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "link_domain": "research.jfrog.com",
-      "source": "Hacker News",
-      "domain": "research.jfrog.com",
-      "meta": "Hacker News · 309 points · 91 comments · 17h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://research.jfrog.com/assets/static/favicon.f22e9f3.ebe1c983be3d8af04d6186b36f13b87c.png"
     }
   ],
   "always": [
@@ -159,7 +165,7 @@
           "icon": "https://martinfowler.com/favicon.ico",
           "domain": "martinfowler.com",
           "hn": null,
-          "score": 5.102,
+          "score": 4.523,
           "coverage": 1
         },
         {
@@ -172,7 +178,7 @@
           "icon": null,
           "domain": "bair.berkeley.edu",
           "hn": null,
-          "score": 3.961,
+          "score": 3.507,
           "coverage": 1
         },
         {
@@ -185,7 +191,7 @@
           "icon": "https://huggingface.co/favicon.ico",
           "domain": "huggingface.co",
           "hn": null,
-          "score": 3.426,
+          "score": 3.081,
           "coverage": 1
         }
       ],
@@ -200,7 +206,7 @@
           "icon": null,
           "domain": "newsletter.kentbeck.com",
           "hn": null,
-          "score": 0.793,
+          "score": 0.677,
           "coverage": 1
         },
         {
@@ -213,7 +219,7 @@
           "icon": "https://blog.github.com/apple-touch-icon.png",
           "domain": "blog.github.com",
           "hn": null,
-          "score": 0.525,
+          "score": 0.471,
           "coverage": 1
         },
         {
@@ -226,7 +232,7 @@
           "icon": null,
           "domain": "bair.berkeley.edu",
           "hn": null,
-          "score": 0.614,
+          "score": 0.542,
           "coverage": 1
         },
         {
@@ -239,7 +245,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.687,
+          "score": 0.598,
           "coverage": 1
         },
         {
@@ -252,7 +258,7 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 4.254,
+          "score": 3.709,
           "coverage": 2
         }
       ]
@@ -270,7 +276,7 @@
           "icon": "https://latent.space/favicon.png",
           "domain": "latent.space",
           "hn": null,
-          "score": 0.85,
+          "score": 0.723,
           "coverage": 1
         },
         {
@@ -283,7 +289,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.601,
+          "score": 0.534,
           "coverage": 1
         },
         {
@@ -296,7 +302,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.417,
+          "score": 0.39,
           "coverage": 1
         }
       ],
@@ -311,7 +317,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.417,
+          "score": 0.39,
           "coverage": 1
         }
       ]
@@ -329,7 +335,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 3.895,
+          "score": 3.505,
           "coverage": 1
         }
       ],
@@ -348,20 +354,7 @@
           "icon": "https://cdn-ilbipih.nitrocdn.com/lPkhXAgVvxwQXAVyphjREFMTFMdOYkTi/assets/images/optimized/rev-bd6249b/aembit.io/wp-content/uploads/2023/08/aembit-favicon-300x300.png",
           "domain": "aembit.io",
           "hn": null,
-          "score": 5.172,
-          "coverage": 1
-        },
-        {
-          "title": "'An Insane Gamble': Google Researcher Quits, Citing Danger of A.I. Race",
-          "link": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
-          "excerpt": "27 points · 11 comments",
-          "source": "nytimes.com via Hacker News",
-          "date": "Dec 21",
-          "image": null,
-          "icon": "https://www.nytimes.com/favicon.ico",
-          "domain": "nytimes.com",
-          "hn": "27 points · 11 comments",
-          "score": 2.145,
+          "score": 4.591,
           "coverage": 1
         }
       ],
@@ -370,6 +363,19 @@
     {
       "name": "Security & AppSec",
       "cards": [
+        {
+          "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+          "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+          "excerpt": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt…",
+          "source": "The Hacker News",
+          "date": "Dec 22",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.592,
+          "coverage": 1
+        },
         {
           "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
           "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
@@ -380,7 +386,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.672,
+          "score": 0.545,
           "coverage": 1
         },
         {
@@ -393,9 +399,11 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.445,
-          "coverage": 1
-        },
+          "score": 7.083,
+          "coverage": 2
+        }
+      ],
+      "more": [
         {
           "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
           "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
@@ -406,11 +414,9 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.487,
+          "score": 0.417,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
           "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
@@ -421,7 +427,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.486,
+          "score": 0.416,
           "coverage": 1
         },
         {
@@ -434,7 +440,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 2.981,
+          "score": 3.563,
           "coverage": 2
         },
         {
@@ -447,7 +453,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.341,
+          "score": 0.305,
           "coverage": 1
         },
         {
@@ -460,20 +466,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.336,
-          "coverage": 1
-        },
-        {
-          "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-          "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-          "excerpt": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka…",
-          "source": "The Hacker News",
-          "date": "Dec 21",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1bqJZ-7-FIb9gACgdCcFe3bmr7vyI1WWu9IJzrTQ19PsDBJX_jQLuh0nSm9xbLbh7hrwjLkwUFh4mWckQAudlhpq8jvwttj9AsJDQ-DFerNvVVhP0WJkreMGszlPmun92GKRZhiyu4CYY1yIjEDwzerJurVP7wrsrjyvZqdYfw35wu_F_94WfsEXjBHgB/s1600/trle.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 0.333,
+          "score": 0.301,
           "coverage": 1
         }
       ]
@@ -491,7 +484,7 @@
           "icon": null,
           "domain": "cloud.google.com",
           "hn": null,
-          "score": 3.053,
+          "score": 2.747,
           "coverage": 1
         },
         {
@@ -504,7 +497,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 2.659,
+          "score": 2.339,
           "coverage": 1
         },
         {
@@ -517,7 +510,7 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 2.621,
+          "score": 2.343,
           "coverage": 1
         }
       ],
@@ -532,7 +525,7 @@
           "icon": "https://www.docker.com/favicon.ico",
           "domain": "docker.com",
           "hn": null,
-          "score": 2.304,
+          "score": 2.039,
           "coverage": 1
         },
         {
@@ -545,7 +538,7 @@
           "icon": null,
           "domain": "cncf.io",
           "hn": null,
-          "score": 2.042,
+          "score": 1.831,
           "coverage": 1
         },
         {
@@ -558,20 +551,20 @@
           "icon": "https://about.gitlab.com/images/ico/favicon-192x192.png",
           "domain": "about.gitlab.com",
           "hn": null,
-          "score": 1.13,
+          "score": 1.057,
           "coverage": 1
         },
         {
-          "title": "Building a Real-Time Ads Entity Graph",
-          "link": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
-          "excerpt": "By: Gerard Taylor, George Pesmazoglou, Alejandro Quesada and Nathaniel NavarroEverything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts, each account holds campaigns (the contracts…",
-          "source": "Netflix TechBlog - Medium",
-          "date": "Dec 21",
-          "image": "https://cdn-images-1.medium.com/max/1024/1*nYYOGO6f_et4tF7_Q3IQ4g.png",
+          "title": "Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz",
+          "link": "https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Modernizing legacy systems starts with discovery - and AI agents can speed it up without replacing human judgment. This Apache OFBiz case study covers anchoring scope to business goals, having agents write repeatable scanners instead of reading code directly, uncovering hidden ECA and shared-data…",
+          "source": "InfoQ",
+          "date": "Dec 22",
+          "image": "https://res.infoq.com/articles/ai-legacy-system-discovery-ofbiz/en/headerimage/ai-legacy-system-discovery-ofbiz-header-1797590268396.jpg",
           "icon": null,
-          "domain": "netflixtechblog.com",
+          "domain": "infoq.com",
           "hn": null,
-          "score": 1.353,
+          "score": 2.698,
           "coverage": 1
         },
         {
@@ -593,19 +586,6 @@
       "name": "News & Research",
       "cards": [
         {
-          "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-          "link": "https://github.com/day50-dev/unrefuse",
-          "excerpt": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation. - day50-dev/unrefuse",
-          "source": "github.com via Hacker News",
-          "date": "Dec 22",
-          "image": "https://opengraph.githubassets.com/b8434140e35fb614e9640a5bcb8ec33db49198574e419df91860c6200ffd4d69/day50-dev/unrefuse",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "64 points · 5 comments",
-          "score": 5.375,
-          "coverage": 1
-        },
-        {
           "title": "How AI is changing AI research",
           "link": "https://www.anthropic.com/research/ai-changing-ai-research",
           "excerpt": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
@@ -615,7 +595,7 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 1.413,
+          "score": 1.321,
           "coverage": 1
         },
         {
@@ -628,11 +608,9 @@
           "icon": null,
           "domain": "spectrum.ieee.org",
           "hn": null,
-          "score": 1.958,
+          "score": 1.748,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Sharing our current approach to aligning Claude",
           "link": "https://www.anthropic.com/research/aligning-claude",
@@ -643,7 +621,22 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 0.25,
+          "score": 0.234,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Ask HN: Where did you move to from Claude Code",
+          "link": "https://news.ycombinator.com/item?id=51002896",
+          "excerpt": "455 points · 227 comments",
+          "source": "Hacker News",
+          "date": "Dec 22",
+          "image": null,
+          "icon": null,
+          "domain": "news.ycombinator.com",
+          "hn": "455 points · 227 comments",
+          "score": 6.924,
           "coverage": 1
         },
         {
@@ -656,7 +649,7 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 0.25,
+          "score": 0.234,
           "coverage": 1
         },
         {
@@ -669,7 +662,7 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 0.25,
+          "score": 0.234,
           "coverage": 1
         },
         {
@@ -682,8 +675,21 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 4.254,
+          "score": 3.709,
           "coverage": 2
+        },
+        {
+          "title": "A Little Gift: Inboxctl",
+          "link": "https://xlii.space/eng/little-gift-inboxctl/",
+          "excerpt": "20 points · 11 comments",
+          "source": "xlii.space via Hacker News",
+          "date": "Dec 22",
+          "image": null,
+          "icon": "https://xlii.space/",
+          "domain": "xlii.space",
+          "hn": "20 points · 11 comments",
+          "score": 3.102,
+          "coverage": 1
         }
       ]
     }
