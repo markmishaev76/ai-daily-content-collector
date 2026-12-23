@@ -1,19 +1,19 @@
 {
   "date": "2026-12-23",
   "lead": {
-    "title": "Things MCP — Now We’re Cooking",
-    "link": "https://randsinrepose.com/archives/things-mcp-now-were-cooking/",
-    "excerpt": "In the time of robots, for me, it’s now required that the applications I use most have a programmatic way to access my data. The last holdout was my to-do system, Things. I went as far as to have Claude Code clone Things for me a few weeks back because I was using AppleScript to… more",
-    "source": "Rands in Repose",
-    "date": "Dec 23",
-    "image": null,
+    "title": "No Receipt, No Deploy in an Agentic Software Factory",
+    "link": "https://tessl.io/blog/no-receipt-no-deploy",
+    "excerpt": "Agents write the code, but only a change with a signed receipt deploys. What the receipt records, how admission checks it, and where to start.",
+    "source": "Tessl",
+    "date": "Dec 24",
+    "image": "https://cdn.sanity.io/images/ojuglg5y/production/b721e49e49444f8c6e729f44c31d2d50420d62d7-3840x2160.png?w=450",
     "image_credit": null,
-    "section": "Leadership",
+    "section": "AI-Native SDLC & Software Factories",
     "pinned": false,
     "note": null,
     "labels": [
-      "Leadership",
-      "2h ago"
+      "AI-Native SDLC & Software Factories",
+      "under 1h ago"
     ],
     "also": []
   },
@@ -25,22 +25,10 @@
       "link_domain": "mistral.ai",
       "source": "Hacker News",
       "domain": "mistral.ai",
-      "meta": "Hacker News · 1.5k points · 304 comments · 16h ago",
+      "meta": "Hacker News · 1.5k points · 311 comments · 19h ago",
       "also": [],
       "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
       "icon": "https://mistral.ai/favicon.ico"
-    },
-    {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "thread": "https://news.ycombinator.com/item?id=51004044",
-      "link": null,
-      "link_domain": "",
-      "source": "Hacker News",
-      "domain": "Hacker News",
-      "meta": "Hacker News · 1.3k points · 568 comments · 23h ago",
-      "also": [],
-      "image": null,
-      "icon": null
     },
     {
       "title": "Claude Opus 5.6 requires data retention by default",
@@ -49,22 +37,10 @@
       "link_domain": "claude.com",
       "source": "Hacker News",
       "domain": "claude.com",
-      "meta": "Hacker News · 650 points · 273 comments · 15h ago",
+      "meta": "Hacker News · 652 points · 273 comments · 18h ago",
       "also": [],
       "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
       "icon": "https://claude.com/icon.png"
-    },
-    {
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "thread": "https://news.ycombinator.com/item?id=51010756",
-      "link": null,
-      "link_domain": "",
-      "source": "Hacker News",
-      "domain": "Hacker News",
-      "meta": "Hacker News · 506 points · 507 comments · 14h ago",
-      "also": [],
-      "image": null,
-      "icon": null
     },
     {
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
@@ -73,7 +49,31 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 478 points · 53 comments · 8h ago",
+      "meta": "Hacker News · 577 points · 63 comments · 11h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "The Rising Cost of Securing hyper",
+      "thread": "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper",
+      "link": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+      "link_domain": "seanmonstar.com",
+      "source": "Lobsters",
+      "domain": "seanmonstar.com",
+      "meta": "Lobsters · 83 points · 24 comments · 17h ago",
+      "also": [],
+      "image": "https://seanmonstar.com/favicon.jpg",
+      "icon": "https://seanmonstar.com/favicon.jpg"
+    },
+    {
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "thread": "https://news.ycombinator.com/item?id=51010756",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 508 points · 514 comments · 17h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -85,7 +85,7 @@
       "link_domain": "humanparadox.org",
       "source": "Hacker News",
       "domain": "humanparadox.org",
-      "meta": "Hacker News · 446 points · 215 comments · 13h ago",
+      "meta": "Hacker News · 454 points · 226 comments · 16h ago",
       "also": [],
       "image": "https://bearblog.dev/static/og-image.png",
       "icon": "https://humanparadox.org/favicon.ico"
@@ -97,10 +97,22 @@
       "link_domain": "blog.google",
       "source": "Hacker News",
       "domain": "blog.google",
-      "meta": "Hacker News · 402 points · 192 comments · 13h ago",
+      "meta": "Hacker News · 438 points · 218 comments · 16h ago",
       "also": [],
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
       "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+    },
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "thread": "https://news.ycombinator.com/item?id=51019938",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 337 points · 124 comments · 3h ago",
+      "also": [],
+      "image": null,
+      "icon": null
     },
     {
       "title": "Anthropic is speedrunning the \"trust\" problem",
@@ -109,22 +121,10 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 323 points · 169 comments · 14h ago",
+      "meta": "Hacker News · 325 points · 171 comments · 17h ago",
       "also": [],
       "image": null,
       "icon": null
-    },
-    {
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "thread": "https://news.ycombinator.com/item?id=51010508",
-      "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "link_domain": "garygitton.com",
-      "source": "Hacker News",
-      "domain": "garygitton.com",
-      "meta": "Hacker News · 235 points · 93 comments · 14h ago",
-      "also": [],
-      "image": "https://www.garygitton.com/assets/card_rattle_audit_og.png",
-      "icon": "https://www.garygitton.com/favicon.svg"
     },
     {
       "title": "AI is worse for the climate than previously known",
@@ -133,7 +133,7 @@
       "link_domain": "skepticalscience.com",
       "source": "Hacker News",
       "domain": "skepticalscience.com",
-      "meta": "Hacker News · 233 points · 159 comments · 11h ago",
+      "meta": "Hacker News · 235 points · 159 comments · 14h ago",
       "also": [],
       "image": "https://skepticalscience.com/public/assets/images/og/button_sks_200.jpg",
       "icon": "https://skepticalscience.com/favicon.ico"
@@ -159,7 +159,7 @@
           "icon": null,
           "domain": "metr.org",
           "hn": null,
-          "score": 7.465,
+          "score": 7.122,
           "coverage": 1
         },
         {
@@ -172,7 +172,7 @@
           "icon": null,
           "domain": "metr.org",
           "hn": null,
-          "score": 7.465,
+          "score": 7.122,
           "coverage": 1
         },
         {
@@ -185,7 +185,7 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 3.22,
+          "score": 2.925,
           "coverage": 1
         }
       ],
@@ -200,7 +200,20 @@
           "icon": null,
           "domain": "newsletter.pragmaticengineer.com",
           "hn": null,
-          "score": 3.038,
+          "score": 2.757,
+          "coverage": 1
+        },
+        {
+          "title": "Quoting Boris Cherny",
+          "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+          "excerpt": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built…",
+          "source": "Simon Willison",
+          "date": "Dec 23",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 5.407,
           "coverage": 1
         },
         {
@@ -213,7 +226,7 @@
           "icon": null,
           "domain": "blog.github.com",
           "hn": null,
-          "score": 0.5,
+          "score": 0.453,
           "coverage": 1
         },
         {
@@ -226,7 +239,7 @@
           "icon": "https://sebastianraschka.com/images/favicons/favicon-32x32.png",
           "domain": "sebastianraschka.com",
           "hn": null,
-          "score": 0.479,
+          "score": 0.436,
           "coverage": 1
         },
         {
@@ -239,20 +252,7 @@
           "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
           "domain": "s46486.pcdn.co",
           "hn": null,
-          "score": 0.626,
-          "coverage": 1
-        },
-        {
-          "title": "Embedding-free topic discovery in Google Shopping",
-          "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-          "excerpt": "Machine Intelligence",
-          "source": "Google Research",
-          "date": "Dec 22",
-          "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png",
-          "icon": null,
-          "domain": "research.google",
-          "hn": null,
-          "score": 0.499,
+          "score": 0.554,
           "coverage": 1
         }
       ]
@@ -270,7 +270,7 @@
           "icon": "https://latent.space/favicon.png",
           "domain": "latent.space",
           "hn": null,
-          "score": 1.146,
+          "score": 0.933,
           "coverage": 1
         },
         {
@@ -283,7 +283,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.726,
+          "score": 0.651,
           "coverage": 1
         },
         {
@@ -296,25 +296,11 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.571,
+          "score": 0.524,
           "coverage": 1
         }
       ],
-      "more": [
-        {
-          "title": "Microsoft's 1.4B Buildings",
-          "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-          "excerpt": "Benchmarks & Tips for Big Data, Hadoop, AWS, Google Cloud, PostgreSQL, Spark, Python & More...",
-          "source": "tech.marksblogg.com via Hacker News",
-          "date": "Dec 23",
-          "image": null,
-          "icon": "https://tech.marksblogg.com/theme/images/mark.jpg",
-          "domain": "tech.marksblogg.com",
-          "hn": "18 points · 4 comments",
-          "score": 4.952,
-          "coverage": 1
-        }
-      ]
+      "more": []
     },
     {
       "name": "AI-Native SDLC & Software Factories",
@@ -329,7 +315,20 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 4.663,
+          "score": 4.199,
+          "coverage": 1
+        },
+        {
+          "title": "Everyone has AI. Nobody can price it",
+          "link": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/everyone-has-ai-nobody-can-price-it",
+          "excerpt": "Everyone has AI. Nobody can price it",
+          "source": "Thoughtworks",
+          "date": "Dec 23",
+          "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/abstract/insights/blog/abs_blogs_054.jpg",
+          "icon": null,
+          "domain": "thoughtworks.com",
+          "hn": null,
+          "score": 0.63,
           "coverage": 1
         },
         {
@@ -342,7 +341,26 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 0.511,
+          "score": 0.464,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Leadership",
+      "cards": [
+        {
+          "title": "Things MCP — Now We’re Cooking",
+          "link": "https://randsinrepose.com/archives/things-mcp-now-were-cooking/",
+          "excerpt": "In the time of robots, for me, it’s now required that the applications I use most have a programmatic way to access my data. The last holdout was my to-do system, Things. I went as far as to have Claude Code clone Things for me a few weeks back because I was using AppleScript to… more",
+          "source": "Rands in Repose",
+          "date": "Dec 23",
+          "image": null,
+          "icon": "https://randsinrepose.com/nitropack_static/pYcrXSmzMTYaBCajyDlByLkiWOiRWpVF/assets/images/optimized/rev-6e88683/randsinrepose.com/wp-content/uploads/2025/08/cropped-rands-favicon-1-180x180.png",
+          "domain": "randsinrepose.com",
+          "hn": null,
+          "score": 7.003,
           "coverage": 1
         }
       ],
@@ -361,7 +379,7 @@
           "icon": "https://static.ietf.org/dt/12.86.0/ietf/images/ietf-logo-nor-180.png",
           "domain": "datatracker.ietf.org",
           "hn": null,
-          "score": 5.528,
+          "score": 4.894,
           "coverage": 1
         },
         {
@@ -374,7 +392,7 @@
           "icon": null,
           "domain": "auth0.com",
           "hn": null,
-          "score": 2.542,
+          "score": 2.383,
           "coverage": 1
         },
         {
@@ -387,7 +405,7 @@
           "icon": null,
           "domain": "auth0.com",
           "hn": null,
-          "score": 1.338,
+          "score": 1.255,
           "coverage": 1
         }
       ],
@@ -402,7 +420,7 @@
           "icon": "https://static.ietf.org/dt/12.86.0/ietf/images/ietf-logo-nor-180.png",
           "domain": "datatracker.ietf.org",
           "hn": null,
-          "score": 5.528,
+          "score": 4.894,
           "coverage": 1
         },
         {
@@ -415,7 +433,7 @@
           "icon": "https://static.ietf.org/dt/12.86.0/ietf/images/ietf-logo-nor-180.png",
           "domain": "datatracker.ietf.org",
           "hn": null,
-          "score": 5.528,
+          "score": 4.894,
           "coverage": 1
         },
         {
@@ -428,7 +446,7 @@
           "icon": "https://static.ietf.org/dt/12.86.0/ietf/images/ietf-logo-nor-180.png",
           "domain": "datatracker.ietf.org",
           "hn": null,
-          "score": 5.528,
+          "score": 4.894,
           "coverage": 1
         }
       ]
@@ -446,7 +464,20 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 0.416,
+          "score": 0.377,
+          "coverage": 1
+        },
+        {
+          "title": "Secret Arrests Have Been Rare in the U.S. – Until Now",
+          "link": "https://www.themarshallproject.org/2026/12/19/ice-public-police-jail-arrest",
+          "excerpt": "80 points · 18 comments",
+          "source": "themarshallproject.org via Hacker News",
+          "date": "Dec 22",
+          "image": null,
+          "icon": "https://www.themarshallproject.org/favicon.ico",
+          "domain": "themarshallproject.org",
+          "hn": "80 points · 18 comments",
+          "score": 1.994,
           "coverage": 1
         }
       ],
@@ -465,7 +496,7 @@
           "icon": "https://www.chainguard.dev/favicon.ico",
           "domain": "chainguard.dev",
           "hn": null,
-          "score": 1.874,
+          "score": 1.757,
           "coverage": 1
         }
       ],
@@ -484,7 +515,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 1.564,
+          "score": 1.403,
           "coverage": 1
         },
         {
@@ -497,7 +528,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 1.436,
+          "score": 1.299,
           "coverage": 1
         },
         {
@@ -510,11 +541,24 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 1.203,
+          "score": 1.094,
           "coverage": 1
         }
       ],
       "more": [
+        {
+          "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+          "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+          "excerpt": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those…",
+          "source": "The Hacker News",
+          "date": "Dec 23",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.522,
+          "coverage": 1
+        },
         {
           "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
           "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
@@ -525,7 +569,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.578,
+          "score": 0.466,
           "coverage": 1
         },
         {
@@ -538,8 +582,8 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 6.23,
-          "coverage": 2
+          "score": 3.211,
+          "coverage": 1
         },
         {
           "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
@@ -551,7 +595,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 1.859,
+          "score": 1.674,
           "coverage": 1
         },
         {
@@ -564,20 +608,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.264,
-          "coverage": 1
-        },
-        {
-          "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-          "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-          "excerpt": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.",
-          "source": "SecurityWeek",
-          "date": "Dec 23",
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Trellix.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 3.59,
+          "score": 0.238,
           "coverage": 1
         }
       ]
@@ -585,6 +616,32 @@
     {
       "name": "Platform, Cloud & Reliability",
       "cards": [
+        {
+          "title": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
+          "link": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Viktor Petersson shares strategies for operationalizing Software Bills of Materials (SBOMs) ahead of EU Cyber Resilience Act deadlines. He covers building high-quality SBOMs in CI pipelines through creation, augmentation, enrichment, and Cosign attestation, avoiding monolithic container pitfalls,…",
+          "source": "InfoQ",
+          "date": "Dec 23",
+          "image": "https://res.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/en/mediumimage/medium-1795610013967.jpeg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 5.901,
+          "coverage": 1
+        },
+        {
+          "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
+          "link": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experiments that expose…",
+          "source": "InfoQ",
+          "date": "Dec 23",
+          "image": "https://res.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/en/headerimage/header-1797415407218.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 3.749,
+          "coverage": 1
+        },
         {
           "title": "Introducing Autonomous WAF: The attack is in the pattern",
           "link": "https://blog.cloudflare.com/autonomous-waf/",
@@ -595,9 +652,11 @@
           "icon": null,
           "domain": "blog.cloudflare.com",
           "hn": null,
-          "score": 2.648,
+          "score": 2.355,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
           "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
@@ -608,24 +667,9 @@
           "icon": null,
           "domain": "blog.cloudflare.com",
           "hn": null,
-          "score": 2.034,
+          "score": 1.836,
           "coverage": 1
         },
-        {
-          "title": "Inside the new architecture behind AWS Continuum for Penetration Testing",
-          "link": "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
-          "excerpt": "AWS Continuum for Penetration Testing helps you find security issues in your application at machine speed by testing it as an attacker would. It signs in with the roles you provide, maps the application, and tests hypotheses about how those roles could cross security boundaries. It is designed to…",
-          "source": "AWS Security Blog",
-          "date": "Dec 22",
-          "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/21/continuum-benchmark-calibrated-Figure-1.png",
-          "icon": null,
-          "domain": "aws.amazon.com",
-          "hn": null,
-          "score": 0.473,
-          "coverage": 1
-        }
-      ],
-      "more": [
         {
           "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
           "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
@@ -636,33 +680,20 @@
           "icon": "https://kubernetes.io/icons/favicon-64.png",
           "domain": "kubernetes.io",
           "hn": null,
-          "score": 1.782,
+          "score": 1.6,
           "coverage": 1
         },
         {
-          "title": "Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope",
-          "link": "https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/",
-          "excerpt": "Amazon Web Services (AWS) is pleased to announce that the Fall 2026 System and Organization Controls (SOC) 1, 2, and 3 reports are now available. The reports cover 188 services over the 12-month period from October 1, 2025 – September 30, 2026, giving customers a full year of assurance. These…",
-          "source": "AWS Security Blog",
-          "date": "Dec 22",
-          "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2025/09/12/noahmiller.nolomill.jpg",
+          "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+          "link": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp has restricted releases, rotated credentials and, following a separate…",
+          "source": "InfoQ",
+          "date": "Dec 23",
+          "image": "https://res.infoq.com/news/2026/12/hashicorp-ci-credential-theft/en/headerimage/generatedHeaderImage-1797815119809.jpg",
           "icon": null,
-          "domain": "aws.amazon.com",
+          "domain": "infoq.com",
           "hn": null,
-          "score": 0.434,
-          "coverage": 1
-        },
-        {
-          "title": "Introducing the new rule management experience in the AWS WAF console",
-          "link": "https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/",
-          "excerpt": "Protection packs are only as effective as the rules inside them and the order those rules run in. In this post, protection pack and web ACL mean the same thing. As your protections grow to include managed rule groups, rate-based rules, IP set and geographic match rules, and custom rules with…",
-          "source": "AWS Security Blog",
-          "date": "Dec 21",
-          "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/17/Figure-1.png",
-          "icon": null,
-          "domain": "aws.amazon.com",
-          "hn": null,
-          "score": 0.217,
+          "score": 2.534,
           "coverage": 1
         },
         {
@@ -706,7 +737,7 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 3.138,
+          "score": 2.792,
           "coverage": 1
         },
         {
@@ -719,7 +750,7 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 2.688,
+          "score": 2.43,
           "coverage": 1
         },
         {
@@ -732,11 +763,24 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 1.747,
+          "score": 1.584,
           "coverage": 1
         }
       ],
       "more": [
+        {
+          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "link": "https://news.ycombinator.com/item?id=51020354",
+          "excerpt": "114 points · 72 comments",
+          "source": "Hacker News",
+          "date": "Dec 23",
+          "image": null,
+          "icon": null,
+          "domain": "news.ycombinator.com",
+          "hn": "114 points · 72 comments",
+          "score": 6.919,
+          "coverage": 1
+        },
         {
           "title": "Will Claude discover dark matter? No, but it can help (a lot)",
           "link": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
@@ -747,59 +791,46 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 0.251,
+          "score": 0.235,
           "coverage": 1
         },
         {
-          "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
-          "link": "https://github.com/otthe/elda",
-          "excerpt": "Elda - Erlang with simpler syntax and a live-reloading toolchain - otthe/elda",
-          "source": "github.com via Hacker News",
-          "date": "Dec 23",
-          "image": "https://opengraph.githubassets.com/3321b2f24df0810997f641588ea170f6359dd93cacd40a40192260c42f9b31f7/otthe/elda",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "10 points · 0 comments",
-          "score": 2.319,
-          "coverage": 1
-        },
-        {
-          "title": "Baldur's Gate II",
-          "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-          "excerpt": "28 points · 8 comments",
-          "source": "filfre.net via Hacker News",
+          "title": "Are We Starting to Talk Like Chatbots?",
+          "link": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+          "excerpt": "16 points · 6 comments",
+          "source": "nytimes.com via Hacker News",
           "date": "Dec 23",
           "image": null,
-          "icon": "https://www.filfre.net/favicon.ico",
-          "domain": "filfre.net",
-          "hn": "28 points · 8 comments",
-          "score": 3.196,
+          "icon": "https://www.nytimes.com/favicon.ico",
+          "domain": "nytimes.com",
+          "hn": "16 points · 6 comments",
+          "score": 2.982,
           "coverage": 1
         },
         {
-          "title": "Using GitHub from IPv6-only hosts",
-          "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-          "excerpt": "27 points · 7 comments",
-          "source": "bitblueten.de via Hacker News",
+          "title": "The PhD System in Mathematics",
+          "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+          "excerpt": "The PhD system in mathematics So it’s an open secret that the PhD system in pure mathematics is going to have to be seriously re-thought. Furthermore there is no end of people saying this, an…",
+          "source": "xenaproject.wordpress.com via Hacker News",
+          "date": "Dec 23",
+          "image": "https://xenaproject.wordpress.com/wp-content/uploads/2020/05/cropped-twitchpfc.png?w=200",
+          "icon": "https://xenaproject.wordpress.com/wp-content/uploads/2020/05/cropped-twitchpfc.png?w=180",
+          "domain": "xenaproject.wordpress.com",
+          "hn": "41 points · 12 comments",
+          "score": 3.339,
+          "coverage": 1
+        },
+        {
+          "title": "Tell HN: Claude Is Stopping My Everything",
+          "link": "https://news.ycombinator.com/item?id=51019938",
+          "excerpt": "307 points · 105 comments",
+          "source": "Hacker News",
           "date": "Dec 23",
           "image": null,
-          "icon": "https://bitblueten.de/favicon.ico",
-          "domain": "bitblueten.de",
-          "hn": "27 points · 7 comments",
-          "score": 3.124,
-          "coverage": 1
-        },
-        {
-          "title": "Targeted model compression leads to compute multipliers",
-          "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-          "excerpt": "doubleAI compresses trained networks by mechanistic intervention: a 19M-parameter ARC-AGI-1 transformer shrinks to 305K parameters at 74.38%, and Qwen4-35B-A3B decodes over 2× faster.",
-          "source": "doubleai.com via Hacker News",
-          "date": "Dec 23",
-          "image": "https://www.doubleai.com/api/media/file/compression-mechanistic-intervention-doubleai.png",
-          "icon": "https://www.doubleai.com/apple-icon.png?apple-icon.335aw1sydyj3y.png",
-          "domain": "doubleai.com",
-          "hn": "23 points · 4 comments",
-          "score": 2.874,
+          "icon": null,
+          "domain": "news.ycombinator.com",
+          "hn": "307 points · 105 comments",
+          "score": 4.313,
           "coverage": 1
         }
       ]
