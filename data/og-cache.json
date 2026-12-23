@@ -575,12 +575,6 @@
   "icon": "https://bencane.com/favicon.ico",
   "image": "https://bencane.com/assets/images/posts/2026-11-25-failover-often.png"
  },
- "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/": {
-  "description": "A case study of Anthropic’s total power use and emissions. We find the company could emit 32 million metric tons of carbon dioxide in 2028.",
-  "fetched": "2026-11-22",
-  "icon": "https://i0.wp.com/betterdatacenterproject.com/wp-content/uploads/2025/09/bdcp_logo.png?fit=180%2C180&ssl=1",
-  "image": "https://i0.wp.com/betterdatacenterproject.com/wp-content/uploads/2026/11/anthropic-total-co2.png?fit=1200%2C1065&ssl=1"
- },
  "https://betterstack.com/blog/hetzner-locks-our-servers/": {
   "description": "Hetzner threatened to shut down our 1000+ servers, so we launched a cloud provider.",
   "fetched": "2026-12-09",
@@ -1055,6 +1049,12 @@
   "icon": null,
   "image": "https://claude.ai/images/artifact-icons/cards/artifact.png"
  },
+ "https://claude.com/changelog/claude-opus-5-6-data-retention": {
+  "description": "How data retention works with Opus 5.6 for businesses. Consumer plans don't change.",
+  "fetched": "2026-12-23",
+  "icon": "https://claude.com/icon.png",
+  "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop"
+ },
  "https://claude.com/changelog/cyber-safeguards-cryptanalysis": {
   "description": "We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.",
   "fetched": "2026-12-09",
@@ -1319,6 +1319,30 @@
   "icon": "https://darrelherbst.com/apple-touch-icon.png",
   "image": null
  },
+ "https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/history/#history-1259369": {
+  "description": null,
+  "fetched": "2026-12-23",
+  "icon": "https://static.ietf.org/dt/12.86.0/ietf/images/ietf-logo-nor-180.png",
+  "image": null
+ },
+ "https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/history/#history-1259370": {
+  "description": null,
+  "fetched": "2026-12-23",
+  "icon": "https://static.ietf.org/dt/12.86.0/ietf/images/ietf-logo-nor-180.png",
+  "image": null
+ },
+ "https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/history/#history-1259371": {
+  "description": null,
+  "fetched": "2026-12-23",
+  "icon": "https://static.ietf.org/dt/12.86.0/ietf/images/ietf-logo-nor-180.png",
+  "image": null
+ },
+ "https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/history/#history-1259372": {
+  "description": null,
+  "fetched": "2026-12-23",
+  "icon": "https://static.ietf.org/dt/12.86.0/ietf/images/ietf-logo-nor-180.png",
+  "image": null
+ },
  "https://datatracker.ietf.org/doc/draft-wzdk-scim-agent-resource/history/#history-1254985": {
   "description": null,
   "fetched": "2026-12-08",
@@ -1433,12 +1457,6 @@
   "icon": "https://developers.cloudflare.com/favicon.ico",
   "image": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/og.png?v=18f25958540ef033"
  },
- "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/": {
-  "description": "Learn how Agent Anomaly Detection safeguards AI agents running on AWS, Azure, or on-premises by analyzing telemetry and detecting behavioral drift across multi-cloud environments.",
-  "fetched": "2026-11-22",
-  "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
-  "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/00-hero-banner.2e16d0ba.fill-1200x600.png"
- },
  "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/": {
   "description": "Announcing ADK for Java 2.0: build production-ready Java AI agents with graph-based workflows, typed nodes, ClassifierNode, retries, human-in-the-loop, and Spring Boot.",
   "fetched": "2026-12-17",
@@ -1505,6 +1523,12 @@
   "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/intent-hijacking-header-fullname-.2e16d0ba.fill-1200x600.png"
  },
+ "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/": {
+  "description": "Explore disaggregated serving for GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU, optimizing kernels, P/D ratios, and prefill/decode topologies for peak throughput.",
+  "fetched": "2026-12-23",
+  "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+  "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Header_Image_ZRBMWft.2e16d0ba.fill-1200x600.jpg"
+ },
  "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/": {
   "description": "Discover how Streaming DiLoCo in MaxText enables resilient, low-communication LLM training across geographically distributed TPU slices and datacenters without compromising model quality.",
   "fetched": "2026-11-23",
@@ -1534,6 +1558,12 @@
   "fetched": "2026-12-20",
   "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png"
+ },
+ "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/": {
+  "description": "How Google built a governed data center supply chain AI platform using ADK, Gemini, Spanner, BigQuery, and Remote MCP for operators and IDE builders.",
+  "fetched": "2026-12-23",
+  "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+  "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta_hydrogen_1200x630.2e16d0ba.fill-1200x600.jpg"
  },
  "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/": {
   "description": "Learn how PayerMax boosted checkout conversion by 6.3% and Payment Success Rate by 3.8% using the dynamic Google Pay button with card previews, and see how to implement it on Android and Web.",
@@ -1713,12 +1743,6 @@
   "description": "Notes on mathematics and puzzles.",
   "fetched": "2026-12-05",
   "icon": "https://echo.ls/favicon.svg",
-  "image": null
- },
- "https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/": {
-  "description": null,
-  "fetched": "2026-11-22",
-  "icon": "https://eli.thegreenplace.net/favicon.ico",
   "image": null
  },
  "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html": {
@@ -1973,12 +1997,6 @@
   "icon": "https://github.githubassets.com/favicons/favicon.svg",
   "image": "https://opengraph.githubassets.com/2c4b54a098b297760fb38fad3416ecfec9bee37cd635a1163ba3ed6b1b7629bc/BaaRai/ARTEX"
  },
- "https://github.com/EL4CTEO/fast-anything": {
-  "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same. - EL4CTEO/fast-anything",
-  "fetched": "2026-11-22",
-  "icon": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/9c341cda6c2eb305d492e395f3159cc33dca367fc8b96c6cebd1771410ffe146/EL4CTEO/fast-anything"
- },
  "https://github.com/EspressoSystems/PQSB": {
   "description": "Contribute to EspressoSystems/PQSB development by creating an account on GitHub.",
   "fetched": "2026-12-06",
@@ -2002,12 +2020,6 @@
   "fetched": "2026-12-08",
   "icon": "https://github.githubassets.com/favicons/favicon.svg",
   "image": "https://opengraph.githubassets.com/a4a8854478ab8e8d83ef8ab253aed1f1c1f2384f0e035370c3afe42af775b9d0/FrickHazard/typescript-riemann-hypothesis"
- },
- "https://github.com/ItsNotRexed/Leonida": {
-  "description": "Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6 - ItsNotRexed/Leonida",
-  "fetched": "2026-11-22",
-  "icon": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/8ed64df0cfa16e96ed778513d12e6dfbfe8b4c2f50fe18a8e57e26f082aabe89/ItsNotRexed/Leonida"
  },
  "https://github.com/LEXUGE/robotic": {
   "description": "Block known Anthropic source networks. Contribute to LEXUGE/robotic development by creating an account on GitHub.",
@@ -2201,12 +2213,6 @@
   "icon": "https://github.githubassets.com/favicons/favicon.svg",
   "image": "https://opengraph.githubassets.com/5f7898d2d5f3faffaf55b6ed4a57b83d2e88158fa19569bf6abffe2dcaa5dc1a/google/anneal"
  },
- "https://github.com/gulivan/worker755": {
-  "description": "A browser game where an AI manager thinks you are its subagent. Play at worker755.com - gulivan/worker755",
-  "fetched": "2026-11-22",
-  "icon": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/17a508e9e1cd67e485b6a06bb005b063110205455e3967d7ab4cd91f35b58e5b/gulivan/worker755"
- },
  "https://github.com/intel/intel-one-mono": {
   "description": "Intel One Mono font repository. Contribute to intel/intel-one-mono development by creating an account on GitHub.",
   "fetched": "2026-11-26",
@@ -2393,12 +2399,6 @@
   "icon": "https://github.githubassets.com/favicons/favicon.svg",
   "image": "https://opengraph.githubassets.com/d97df5b9507a0cf4ef720cd7931fadf0ac0f24a4d85ea5c9342f42acedd60667/samueleverett01/bss-permanent-separations"
  },
- "https://github.com/sebaandrada-cell/PcapAnalyzer": {
-  "description": "Free, self-hosted pcap analyzer with 27 problem detectors and AI investigation - sebaandrada-cell/PcapAnalyzer",
-  "fetched": "2026-11-22",
-  "icon": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/5aacfd5b469e460b8519c744c121b08ad0d457404c537c829713a442cf3d4f04/sebaandrada-cell/PcapAnalyzer"
- },
  "https://github.com/skeeto/prospero": {
   "description": "Prospero coding harness. Contribute to skeeto/prospero development by creating an account on GitHub.",
   "fetched": "2026-11-28",
@@ -2410,12 +2410,6 @@
   "fetched": "2026-12-02",
   "icon": "https://github.githubassets.com/favicons/favicon.svg",
   "image": "https://opengraph.githubassets.com/93e4c561a4913306d4dec996f174a90df96be3fcb0026f97d55fb1e90cb20daf/summationai/sandprobe"
- },
- "https://github.com/tamnd/riemann-handbook": {
-  "description": "The Riemann Handbook: the proof of the Riemann Hypothesis in tamnd/riemann-lean, written as mathematics, as PDF and EPUB - tamnd/riemann-handbook",
-  "fetched": "2026-11-22",
-  "icon": "https://github.githubassets.com/favicons/favicon.svg",
-  "image": "https://opengraph.githubassets.com/b115b9993b4c1520ea4cb15309e09cef7d04cf54b4ac4d747190b170f68457f6/tamnd/riemann-handbook"
  },
  "https://github.com/tczajka/slow-sort": {
   "description": "Bad inputs to sorting routines. Contribute to tczajka/slow-sort development by creating an account on GitHub.",
@@ -3077,6 +3071,12 @@
   "icon": "https://kubernetes.io/icons/favicon-64.png",
   "image": null
  },
+ "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/": {
+  "description": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref at a profile that you published to a registry. The container runtime merges the pulled profile with a base profile on the node, so a profile from a registry can make a workload stricter, but never looser.",
+  "fetched": "2026-12-23",
+  "icon": "https://kubernetes.io/icons/favicon-64.png",
+  "image": null
+ },
  "https://kudmitry.com/articles/self-hosted-software-development-factory/": {
   "description": "How I vibe-coded a remote, agentic, fully self-hosted, software development factory.",
   "fetched": "2026-11-30",
@@ -3202,12 +3202,6 @@
   "fetched": "2026-11-30",
   "icon": "https://lieber.westpoint.edu/wp-content/uploads/2020/03/cropped-lieber-logo-clear-black-1-1.png?w=180",
   "image": "https://lieber.westpoint.edu/wp-content/uploads/2025/06/БпЛА_мультироторного_типу_на_озброєнні_підрозділу_Тайфун.jpg"
- },
- "https://linebender.org/blog/next-100-guis/": {
-  "description": "Advice for the next 100 Rust GUIs",
-  "fetched": "2026-11-22",
-  "icon": null,
-  "image": null
  },
  "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html": {
   "description": null,
@@ -3413,6 +3407,12 @@
   "icon": "https://microsoft.github.io/FreeHand/apple-touch-icon.png",
   "image": "https://microsoft.github.io/FreeHand/social-preview.png"
  },
+ "https://mistral.ai/news/mistral-discovery/": {
+  "description": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+  "fetched": "2026-12-23",
+  "icon": null,
+  "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png"
+ },
  "https://mistral.ai/products/vibe/": {
   "description": "Vibe (formerly Le Chat) is Mistral's AI chat and agent for work and code. Chat, think, search, write, code, and automate your most meaningful work.",
   "fetched": "2026-12-06",
@@ -3514,12 +3514,6 @@
   "fetched": "2026-11-30",
   "icon": null,
   "image": null
- },
- "https://newrepublic.com/post/218245/rfk-jr-measles-trump-outbreak": {
-  "description": "Thanks to the Trump administration, America has seemed broken lately. But Kennedy’s malfeasance deserves more attention.",
-  "fetched": "2026-11-22",
-  "icon": "https://assets.newrepublic.com/assets/favicons/apple-touch-icon-57x57.png",
-  "image": "https://images.newrepublic.com/d718e6c472353bdc5c1f9f871e8c35f7cca046a4.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg"
  },
  "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/": {
   "description": "A study of more than 300,000 Vietnam veterans links Agent Orange exposure to 30% higher odds of developing myelodysplastic syndromes.",
@@ -3857,6 +3851,12 @@
   "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill"
  },
+ "https://openai.com/index/chatgpt-financial-services-updates": {
+  "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+  "fetched": "2026-12-23",
+  "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill"
+ },
  "https://openai.com/index/dynamic-weird-machine-programming": {
   "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
   "fetched": "2026-12-15",
@@ -4067,6 +4067,12 @@
   "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill"
  },
+ "https://openai.com/index/openai-safety-cases-update": {
+  "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+  "fetched": "2026-12-23",
+  "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill"
+ },
  "https://openai.com/index/opening-an-openai-office-in-canada": {
   "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
   "fetched": "2026-12-22",
@@ -4234,12 +4240,6 @@
   "fetched": "2026-12-02",
   "icon": "https://openmono.com/apple-touch-icon-v3.png",
   "image": "https://openmono.com/og/en.png?v=3ad14120"
- },
- "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/": {
-  "description": "OpenRouter off-boarded three providers, removed 125 endpoints from Zero Data Retention eligibility, and notified potentially affected customers after canary token research on inference providers.",
-  "fetched": "2026-11-22",
-  "icon": "https://openrouter.ai/blog/brand/openrouter-favicon.svg",
-  "image": "https://openrouter.ai/og.png"
  },
  "https://openrouter.ai/state-of-ai/2026": {
   "description": "A study of 3.1 quadrillion tokens",
@@ -4409,12 +4409,6 @@
   "icon": "https://publicseminar.org/wp-content/themes/publicseminar/img/favicons/apple-touch-icon.png?v=GvmpA7dpxL",
   "image": "https://publicseminar.org/wp-content/uploads/2026/11/MG_0237.jpg"
  },
- "https://pwn.ai/upload2shell": {
-  "description": null,
-  "fetched": "2026-11-22",
-  "icon": null,
-  "image": "https://pwn.ai/upload2shell-share.png?v=2"
- },
  "https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/": {
   "description": "I own an old, cheap TV. It has no Internet connection, no fancy smart features that make you want to install a Pi-hole, and no ask-me-again-later updates. Quite basic, but it does its job well However, it is connected to my own desktop computer through an HDMI cable, so I can watch movies and TV…",
   "fetched": "2026-11-24",
@@ -4505,6 +4499,12 @@
   "icon": "https://research.jfrog.com/assets/static/favicon.f22e9f3.ebe1c983be3d8af04d6186b36f13b87c.png",
   "image": null
  },
+ "https://research.nvidia.com/labs/nemotron/dory2.0/": {
+  "description": "We introduce Nemotron-Labs Dory2.0 4B, a looped language model whose accuracy improves with inference compute as the loop count increases, allowing a single checkpoint to serve multiple compute budgets.",
+  "fetched": "2026-12-23",
+  "icon": "https://research.nvidia.com/labs/nemotron/images/apple-touch-icon-57x57.png?v=M44lzPylqQ",
+  "image": null
+ },
  "https://research.snorkel.ai/thoughts/agent-swarms-task-structure/": {
   "description": "Agent swarms often fail to exploit task structure. We tested 4- and 8-agent teams on five Terminal-Bench-Science tasks to see when swarms beat one agent.",
   "fetched": "2026-12-05",
@@ -4577,6 +4577,12 @@
   "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
   "image": "https://s46486.pcdn.co/wp-content/uploads/2026/12/Collusion-Bench-Featured-Image-1024x538.png"
  },
+ "https://s46486.pcdn.co/blog/expert-data-quality-monitoring/": {
+  "description": "Expert data quality at scale: how we monitor experts, reviewers and error patterns to keep coding and agent evaluation datasets reliable.",
+  "fetched": "2026-12-23",
+  "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
+  "image": "https://s46486.pcdn.co/wp-content/uploads/2026/12/expert-data-quality-monitoring-cover.jpg"
+ },
  "https://s46486.pcdn.co/blog/inside-agents-last-exam/": {
   "description": "Agents’ Last Exam co-leads Yiyou Sun and David Han on building an AI agent benchmark, from expert interviews to grading professional work.",
   "fetched": "2026-12-16",
@@ -4648,6 +4654,18 @@
   "fetched": "2026-11-28",
   "icon": null,
   "image": null
+ },
+ "https://seanmonstar.com/blog/rising-cost-of-hyper-security/": {
+  "description": "Security reports are up, up, up. I’ve been watching it happen to the world. This past quarter, I got to feel it with hyper. I’m no longer missing out.",
+  "fetched": "2026-12-23",
+  "icon": "https://seanmonstar.com/favicon.jpg",
+  "image": "https://seanmonstar.com/favicon.jpg"
+ },
+ "https://sebastianraschka.com/blog/2026/ahead-of-ai-to-go.html": {
+  "description": "I started a podcast called Ahead of AI to Go. The first 2 episodes cover looped transformers, Qwen4 on my DGX Spark, and whether itâs still worth learning to code.",
+  "fetched": "2026-12-23",
+  "icon": "https://sebastianraschka.com/images/favicons/favicon-32x32.png",
+  "image": "https://sebastianraschka.com/images/blog/2026/ahead-of-ai-to-go/podcast.png"
  },
  "https://sebastianraschka.com/blog/2026/algorithmic-secrets-in-llm-research.html": {
   "description": "My take on Dario Amodeiâs call to protect algorithmic secrets and how frontier LLMs benefit from publicly shared research.",
@@ -4997,6 +5015,12 @@
   "icon": null,
   "image": "https://img.youtube.com/vi/m_CXDoCtn1Q/maxresdefault.jpg"
  },
+ "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/": {
+  "description": "Testing safehttpx 0.2.3 found that its GET helpers validate and pin public IPs, mitigating DNS rebinding, but buffer entire responses and may send locally private hostnames to Google DNS when …",
+  "fetched": "2026-12-23",
+  "icon": null,
+  "image": null
+ },
  "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
   "description": "Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the …",
   "fetched": "2026-12-04",
@@ -5111,12 +5135,6 @@
   "icon": null,
   "image": "https://img.youtube.com/vi/_cUd4W6HMXI/maxresdefault.jpg"
  },
- "https://simonwillison.net/2026/Nov/21/muru/": {
-  "description": "Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since. Muru is his new, AI-assisted Rust …",
-  "fetched": "2026-11-22",
-  "icon": null,
-  "image": null
- },
  "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/": {
   "description": "Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of …",
   "fetched": "2026-11-25",
@@ -5186,6 +5204,12 @@
  "https://simonwillison.net/2026/Nov/29/sqlite-utils/": {
   "description": "Python CLI utility and library for manipulating SQLite databases",
   "fetched": "2026-11-30",
+  "icon": null,
+  "image": null
+ },
+ "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf": {
+  "description": null,
+  "fetched": "2026-12-23",
   "icon": null,
   "image": null
  },
@@ -5423,6 +5447,12 @@
   "icon": "https://stackoverflow.blog/apple-touch-icon.png",
   "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/f1eaeb7033473c3cb15daf4abd4560630f1c5393-1200x627.png?rect=3,0,1194,627&w=1200&h=630&auto=format"
  },
+ "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/": {
+  "description": "With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. Can AI solve the problems it's causing?",
+  "fetched": "2026-12-23",
+  "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+  "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/b68262988e3144def869d06ea659851286e4ffda-12000x6300.jpg?w=1200&h=630&auto=format"
+ },
  "https://stalw.art/blog/microsoft-exchange-replacement/": {
   "description": "Stalwart 1.2.0 speaks MAPI over HTTP, Exchange Web Services, ActiveSync and Autodiscover, so Outlook, Apple Mail and mobile devices connect to it as they would to an Exchange server. Also in this release: mail rules, read receipts, working hours, room and equipment booking, and the new Stalwart CLI 2.0 with an interactive console.",
   "fetched": "2026-11-24",
@@ -5536,12 +5566,6 @@
   "fetched": "2026-12-07",
   "icon": "https://studybolt.ai/brand/app-icon-180.png?v=6",
   "image": "https://studybolt.ai/brand/og-image.jpg"
- },
- "https://stulle.app/": {
-  "description": "Schmier eine Scheibe Brot, leg was drauf und mach ein Foto. Es bekommt eine Nummer und einen Link.",
-  "fetched": "2026-11-22",
-  "icon": "https://stulle.app/apple-touch-icon.png",
-  "image": "https://stulle.app/og.jpg"
  },
  "https://superspl.at/scene/5a0f9818": {
   "description": "This blue morpho is another beautiful classic. This one was trained in Postshot. Shot from 178 perspectives, around 60 focus stacked images each, stacked in ...",
@@ -5873,6 +5897,24 @@
   "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024"
  },
+ "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/": {
+  "description": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+  "fetched": "2026-12-23",
+  "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675"
+ },
+ "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/": {
+  "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+  "fetched": "2026-12-23",
+  "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004"
+ },
+ "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/": {
+  "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+  "fetched": "2026-12-23",
+  "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+ },
  "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer": {
   "description": "The agent reads the diff. I make the calls.",
   "fetched": "2026-12-04",
@@ -5914,12 +5956,6 @@
   "fetched": "2026-11-28",
   "icon": "https://thesoapbox.email/apple-touch-icon.png",
   "image": "https://thesoapbox.email/og.png"
- },
- "https://tianyin.github.io/misc/pir_microsoft_365_11-12-2026.pdf": {
-  "description": null,
-  "fetched": "2026-11-22",
-  "icon": null,
-  "image": null
  },
  "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/": {
   "description": "Rumours that AI labs have cracked RSA-2048 encryption are unverified. No breakthroughs confirmed. Financial systems remain secure, say cryptographers.",
@@ -6779,6 +6815,12 @@
   "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
   "image": "https://assets.claude.com/88a06e9ee9e95995aae05ded4557170f752e69de.jpg"
  },
+ "https://www.anthropic.com/research/will-claude-discover-dark-matter": {
+  "description": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+  "fetched": "2026-12-23",
+  "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+  "image": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg"
+ },
  "https://www.anthropic.com/research/working-with-ai": {
   "description": "We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.",
   "fetched": "2026-11-24",
@@ -6844,6 +6886,12 @@
   "fetched": "2026-11-27",
   "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
   "image": "https://www.bleepstatic.com/content/hl-images/2023/04/11/OpenAI-headpic.jpg"
+ },
+ "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/": {
+  "description": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents.",
+  "fetched": "2026-12-23",
+  "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/robot.jpg"
  },
  "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-printing-issues-after-kb5132043-windows-hotpatch/": {
   "description": "Microsoft confirmed printing issues on systems running Forcepoint DLP software after installing the KB5132043 November 2026 Windows 11 hotpatch.",
@@ -6922,12 +6970,6 @@
   "fetched": "2026-12-07",
   "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/artexpot.jpg"
- },
- "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/": {
-  "description": "The BADBOX malware found in a broad range of generic Android TV boxes has returned to large-scale ad-fraud operations following last year's disruptions.",
-  "fetched": "2026-11-22",
-  "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-  "image": "https://www.bleepstatic.com/content/hl-images/2024/12/19/android-malware-botnet.jpg"
  },
  "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/": {
   "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned federal agencies that attackers are now exploiting a recently patched critical Cisco Expressway vulnerability in the wild.",
@@ -7211,12 +7253,6 @@
   "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/08/21/Microsoft.jpg"
  },
- "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/": {
-  "description": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant configuration information.",
-  "fetched": "2026-11-22",
-  "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-  "image": "https://www.bleepstatic.com/content/hl-images/2024/01/26/microsoft-red-header.jpg"
- },
  "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/": {
   "description": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.",
   "fetched": "2026-12-06",
@@ -7319,12 +7355,6 @@
   "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
   "image": "https://www.bleepstatic.com/content/hl-images/2022/12/09/Rackspace.jpg"
  },
- "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/": {
-  "description": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters.",
-  "fetched": "2026-11-22",
-  "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-  "image": "https://www.bleepstatic.com/content/hl-images/2022/12/09/Rackspace.jpg"
- },
  "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/": {
   "description": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service.",
   "fetched": "2026-11-27",
@@ -7354,12 +7384,6 @@
   "fetched": "2026-12-19",
   "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1password.jpg"
- },
- "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/": {
-  "description": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices.",
-  "fetched": "2026-11-22",
-  "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-  "image": "https://www.bleepstatic.com/content/hl-images/2025/09/08/Signal.jpg"
  },
  "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/": {
   "description": "A threat actor breached the internal network of Korea Electric Power Corporation (KEPCO) and accessed two systems containing customer, employee, and contractor data.",
@@ -7402,6 +7426,12 @@
   "fetched": "2026-11-27",
   "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/air-force-red-blue-2.jpg"
+ },
+ "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/": {
+  "description": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions.",
+  "fetched": "2026-12-23",
+  "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/crates.jpg"
  },
  "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/": {
   "description": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute.",
@@ -7474,12 +7504,6 @@
   "fetched": "2026-11-27",
   "icon": null,
   "image": null
- },
- "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/": {
-  "description": "Japan’s automakers will work together to lower production costs as they band together to compete against China’s growing automotive sector.",
-  "fetched": "2026-11-22",
-  "icon": "https://www.caranddriver.com/_assets/design-tokens/caranddriver/static/images/apple-touch-icon.57b92b6.png",
-  "image": "https://hips.hearstapps.com/hmg-prod/images/d8009593-6fd1-4860-b42e-c59e9945155a.jpeg?crop=1xw:0.75xh;0xw,0.184xh&resize=1200:*"
  },
  "https://www.cbc.ca/lite/story/9.7438910": {
   "description": null,
@@ -7582,6 +7606,12 @@
   "fetched": "2026-11-25",
   "icon": null,
   "image": "https://images.ctfassets.net/l47ir7rfykkn/60OL1Iz7WvC15nlkyUdvMl/4317b1c2144dee28ccec06236e758386/Project_Theseus_-_Introducing_Thwart.png"
+ },
+ "https://www.chainguard.dev/unchained/pymilvus-3-0-6-compromised-on-pypi-chainguard-blocked-it-64-seconds-after-publish-december-2026": {
+  "description": "A malicious release of pymilvus was published to PyPI on December 22, 2026. Chainguard Libraries were protected.",
+  "fetched": "2026-12-23",
+  "icon": null,
+  "image": "https://images.ctfassets.net/l47ir7rfykkn/3vJMyZhNNA8RAE3w0Ueom1/fb28891c859aa887677d8a31245a71fd/PYMILVUS_3.0.6.png"
  },
  "https://www.chainguard.dev/unchained/the-best-security-alert-is-the-one-you-never-need-to-get": {
   "description": "Discover the hidden cost of malware alerts and how upstream prevention reduces developer friction while strengthening software supply chain security.",
@@ -8243,12 +8273,6 @@
   "icon": "https://www.ipd.uw.edu/wp-content/uploads/2015/01/cropped-P-icon-color-180x180.jpg",
   "image": null
  },
- "https://www.iseecars.com/most-popular-car-colors-study": {
-  "description": "White, black, gray and silver dominate the car market, while red and green are far less common than 30 years ago and sports cars are the most colorful...",
-  "fetched": "2026-11-22",
-  "icon": "https://cdn2.iseecars.com/site/a66dcbcb963658ce40b2a0501996d6ef53068aa4/img/iseecars_icon_48x48.png",
-  "image": null
- },
  "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/": {
   "description": "For the past few days, I've been building €1, fully European email inboxes for Magic Pages customers. It works. I can't sell it, because NIS2 would make me register it in 25 countries.",
   "fetched": "2026-11-29",
@@ -8259,12 +8283,6 @@
   "description": "I started submitting my blog posts to Hacker News around 2016, but only ones I thought relevant to the HN community. Until 2020, I would do this about once a week, and most submissions would fall off /newest within an hour, never to be seen again. But a problem arose (well, 'problem' depends on your perspective ð): over time, more of my posts started hitting HN's front page.",
   "fetched": "2026-12-18",
   "icon": null,
-  "image": null
- },
- "https://www.jna.uni-kiel.de/index.php/jna/article/view/1560/1746": {
-  "description": "Journal of Neolithic Archaeology",
-  "fetched": "2026-11-22",
-  "icon": "https://www.jna.uni-kiel.de/public/journals/1/favicon_en_US.png",
   "image": null
  },
  "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": {
@@ -8356,12 +8374,6 @@
   "fetched": "2026-11-24",
   "icon": "https://www.macquariedictionary.com.au/wp-content/uploads/2024/11/gum-leavesV3-1.svg",
   "image": "https://www.macquariedictionary.com.au/wp-content/uploads/2026/11/pervglasses_c.png"
- },
- "https://www.manager.dev/newsletter/the-engineering-manager-s-role-is-under-attack-again": {
-  "description": "The erosion of the EM role",
-  "fetched": "2026-11-22",
-  "icon": "https://www.manager.dev/favicon.ico?favicon.b9ffc721.ico",
-  "image": "https://www.manager.dev/newsletter/the-engineering-manager-s-role-is-under-attack-again/opengraph-image-2tlwqw?4d5311a4b9e31221"
  },
  "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks": {
   "description": null,
@@ -8921,12 +8933,6 @@
   "icon": "https://www.noemamag.com/wp-content/uploads/2020/06/cropped-ms-icon-310x310-1-180x180.png",
   "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0"
  },
- "https://www.noemamag.com/the-mythology-of-conscious-ai/": {
-  "description": "Why consciousness is more likely a property of life than of computation and why creating conscious, or even conscious-seeming AI, is a bad idea.",
-  "fetched": "2026-11-22",
-  "icon": "https://www.noemamag.com/wp-content/uploads/2020/06/cropped-ms-icon-310x310-1-180x180.png",
-  "image": "https://noemamag.imgix.net/2026/01/The-Mythology-of-Conscious-AI-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=ac64b80d34a8583e44429565e7df4a07"
- },
  "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings": {
   "description": null,
   "fetched": "2026-12-03",
@@ -8951,12 +8957,6 @@
   "icon": "https://www.nsf.gov/themes/custom/nsf_theme/favicons/favicon-32x32.png",
   "image": "https://www.nsf.gov/themes/custom/nsf_theme/logo-200x200.png"
  },
- "https://www.nytimes.com/2026/11/22/climate/cop31-climate-summit-ends-climate.html": {
-  "description": null,
-  "fetched": "2026-11-22",
-  "icon": null,
-  "image": null
- },
  "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ": {
   "description": null,
   "fetched": "2026-12-09",
@@ -8978,6 +8978,12 @@
  "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html": {
   "description": null,
   "fetched": "2026-12-22",
+  "icon": null,
+  "image": null
+ },
+ "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html": {
+  "description": null,
+  "fetched": "2026-12-23",
   "icon": null,
   "image": null
  },
@@ -9016,12 +9022,6 @@
   "fetched": "2026-12-13",
   "icon": "https://i0.wp.com/www.padoka.org/wp-content/uploads/2021/05/cropped-avatar_svg_2_png_huge-1.png?fit=180%2C180&ssl=1",
   "image": "https://i0.wp.com/www.padoka.org/wp-content/uploads/2021/05/cropped-avatar_svg_2_png_huge-1.png?fit=512%2C512&ssl=1"
- },
- "https://www.pandex.io": {
-  "description": "Legislation and highest-court decisions of the EU, seven European countries and the European Court of Human Rights, from the institutions that publish them, in one API and MCP server built for search and AI.",
-  "fetched": "2026-11-22",
-  "icon": "https://www.pandex.io/icon.svg?icon.11273l3_3jrqf.svg",
-  "image": "https://www.pandex.io/opengraph-image?6367cd8c0b666bc6"
  },
  "https://www.parl.ca/legisinfo/en/bill/45-1/c-22": {
   "description": "C-22 (45-1) - LEGISinfo - Parliament of Canada",
@@ -9118,6 +9118,12 @@
   "fetched": "2026-12-02",
   "icon": "https://www.quantamagazine.org/wp-content/themes/quanta2024/frontend/images/apple-touch-icon.png",
   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Social.webp"
+ },
+ "https://www.reddit.com/r/Anthropic/comments/1yqny7n/do_not_use_opus_56_for_science/": {
+  "description": null,
+  "fetched": "2026-12-23",
+  "icon": null,
+  "image": null
  },
  "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/": {
   "description": null,
@@ -9749,12 +9755,6 @@
   "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
   "image": "https://www.securityweek.com/wp-content/uploads/2025/03/sanctions.jpeg"
  },
- "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/": {
-  "description": "The European Commission has confirmed falling victim to an AI-assisted cyberattack and has no evidence of a data breach.",
-  "fetched": "2026-11-22",
-  "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-  "image": "https://www.securityweek.com/wp-content/uploads/2026/06/EU-Europe-European-Union-.jpeg"
- },
  "https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/": {
   "description": "The European Commission has suspended access to EU Academy after finding that the AI-assisted cyberattack exposed users’ personal data.",
   "fetched": "2026-11-25",
@@ -9779,12 +9779,6 @@
   "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
   "image": "https://www.securityweek.com/wp-content/uploads/2026/11/1password.jpeg"
  },
- "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/": {
-  "description": "The FBI is investigating a possible hack of NCIC law enforcement database that it maintains.",
-  "fetched": "2026-11-22",
-  "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-  "image": "https://www.securityweek.com/wp-content/uploads/2024/04/FBI-Surveillance.jpg"
- },
  "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/": {
   "description": "FIFA was the victim of a cyberattack that saw hackers gaining access to personal and business information.",
   "fetched": "2026-11-27",
@@ -9796,6 +9790,12 @@
   "fetched": "2026-12-20",
   "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
   "image": "https://www.securityweek.com/wp-content/uploads/2024/07/Acronis.jpeg"
+ },
+ "https://www.securityweek.com/game-over-continue/": {
+  "description": "We can't keep running on months-long discover-patch-release cycles. Speedrunning is the name of the game right now, and figuring out our attack surface is crucial for keeping afloat in the deluge of bugs.",
+  "fetched": "2026-12-23",
+  "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+  "image": "https://www.securityweek.com/wp-content/uploads/2026/10/cyberattack-vulnerability-exploited.jpeg"
  },
  "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/": {
   "description": "GitHub has notified enterprise customers whose information was found in internal repositories stolen in a May supply chain attack.",
@@ -9826,6 +9826,12 @@
   "fetched": "2026-12-21",
   "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
   "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Guitar-Center.jpeg"
+ },
+ "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/": {
+  "description": "Hackers breached Yazio and accessed the names, email addresses, and nutrition and fitness profile information of 26.5 million users.",
+  "fetched": "2026-12-23",
+  "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+  "image": "https://www.securityweek.com/wp-content/uploads/2026/07/data-tracking-report.jpeg"
  },
  "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library/": {
   "description": "Threat actors are exploiting CVE-2026-131914, a remote code execution vulnerability in the defunct open source library Idunno AntiCsrf.",
@@ -9896,12 +9902,6 @@
  "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/": {
   "description": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s lattice research, and crypto agility.",
   "fetched": "2026-12-05",
-  "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-  "image": "https://www.securityweek.com/wp-content/uploads/2026/06/Feedback-Friday.jpeg"
- },
- "https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday/": {
-  "description": "Cybersecurity industry experts comment on whether AI-accelerated patching played a role in recent technology outages.",
-  "fetched": "2026-11-22",
   "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
   "image": "https://www.securityweek.com/wp-content/uploads/2026/06/Feedback-Friday.jpeg"
  },
@@ -10061,6 +10061,12 @@
   "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
   "image": "https://www.securityweek.com/wp-content/uploads/2025/02/Agentic-AI-Hacking.jpg"
  },
+ "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/": {
+  "description": "OpenAI has released GPT-6.2 Cyber, a model that finds, exploits, and patches flaws in compiled software, to select Daybreak Red members.",
+  "fetched": "2026-12-23",
+  "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+  "image": "https://www.securityweek.com/wp-content/uploads/2026/06/OpenAI.jpeg"
+ },
  "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/": {
   "description": "Oracle has released 305 new security patches in its December 2026 CSPU, addressing 797 unique CVEs across 23 products.",
   "fetched": "2026-12-17",
@@ -10115,12 +10121,6 @@
   "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
   "image": "https://www.securityweek.com/wp-content/uploads/2024/06/Hacker-Log-files.jpg"
  },
- "https://www.securityweek.com/president-trump-taps-kirsten-davies-as-national-cyber-director/": {
-  "description": "Kirsten Davies, CIO at the Department of War, has been appointed as the new National Cyber Director.",
-  "fetched": "2026-11-22",
-  "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-  "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg"
- },
  "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/": {
   "description": "Experts explain how quantum computers work, when Q-Day may arrive, the harvest now, decrypt later threat, and the move to PQC.",
   "fetched": "2026-11-30",
@@ -10163,12 +10163,6 @@
   "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
   "image": "https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-3.jpeg"
  },
- "https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce/": {
-  "description": "Ruby has patched seven vulnerabilities, including Ruby2Shell (CVE-2026-132825), a heap-based buffer overflow potentially leading to RCE.",
-  "fetched": "2026-11-22",
-  "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-  "image": "https://www.securityweek.com/wp-content/uploads/2024/04/Vulnerability-Databases.jpg"
- },
  "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/": {
   "description": "Russian national Artem Revenskii was sentenced to prison in the US for hacking operations targeting oil and gas organizations.",
   "fetched": "2026-12-20",
@@ -10198,12 +10192,6 @@
   "fetched": "2026-12-01",
   "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
   "image": "https://www.securityweek.com/wp-content/uploads/2025/10/bank-finance-lender-credit-union-hack.jpeg"
- },
- "https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million/": {
-  "description": "Hackers compromised an SBC Medical Group online platform and accessed databases containing customer information.",
-  "fetched": "2026-11-22",
-  "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-  "image": "https://www.securityweek.com/wp-content/uploads/2026/03/healthcare-medical.jpeg"
  },
  "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/": {
   "description": "Drupal is warning users that CVE-2026-154269, another vulnerability discovered by Anthropic’s OSS Scanner, is being exploited in the wild.",
@@ -10457,6 +10445,12 @@
   "icon": null,
   "image": null
  },
+ "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/": {
+  "description": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the f…",
+  "fetched": "2026-12-23",
+  "icon": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2021/10/cropped-tm_site_icon-1.png?fit=180%2C180&ssl=1",
+  "image": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1"
+ },
  "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/": {
   "description": "Four years after ChatGPT arrived as a free research preview, OpenAI has introduced a computer assistant that could consume $18 to $20 in purchased credits",
   "fetched": "2026-12-16",
@@ -10528,12 +10522,6 @@
   "fetched": "2026-12-08",
   "icon": "https://substackcdn.com/image/fetch/$s_!xSjQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fec16382a-dbac-47b4-a7b4-f00327c0a846%2Fapple-touch-icon-57x57.png",
   "image": "https://substackcdn.com/image/fetch/$s_!qnOz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26e9b47b-600c-49b2-baef-ce5c8d618484_1920x1280.webp"
- },
- "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026": {
-  "description": "We are notifying customers about a security incident involving a subset of prompts submitted to Together AI’s serverless inference service in June and July 2026.",
-  "fetched": "2026-11-22",
-  "icon": "https://cdn.prod.website-files.com/69654e88dce9154b5f1206dd/69a59cff65ed0f267dd2fbe8_touchicon.png",
-  "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b022ac06b3b148585570c47_OG-image_20261121-security-event-prompt-leakage2.png"
  },
  "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage": {
   "description": "Seagate has already committed the HDD capacity it expects to produce over the next four quarters, but it continues to offer additional production at higher prices to gauge customer demands.",
