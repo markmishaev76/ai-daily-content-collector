@@ -1,59 +1,41 @@
 {
   "date": "2026-12-24",
   "lead": {
-    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-    "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-    "excerpt": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.",
-    "source": "e2b.dev via Hacker News",
-    "date": "Dec 23",
-    "image": "https://e2b.dev/api/og?title=Firecracker%20vs.%20gVisor%20for%20AI%20Agent%20Sandboxes",
+    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+    "excerpt": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to…",
+    "source": "The Verge",
+    "date": "Dec 24",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
     "image_credit": null,
-    "section": "AI Agents & Agent Security",
+    "section": "News & Research",
     "pinned": false,
     "note": null,
     "labels": [
-      "AI Agents & Agent Security",
-      "15h ago"
+      "5 sources",
+      "News & Research",
+      "2h ago"
     ],
-    "also": []
+    "also": [
+      {
+        "name": "uitspraken.rechtspraak.nl",
+        "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"
+      },
+      {
+        "name": "thefirewall.eu",
+        "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+      },
+      {
+        "name": "rechtspraak.nl",
+        "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden"
+      },
+      {
+        "name": "reuters.com",
+        "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+      }
+    ]
   },
   "pulse": [
-    {
-      "title": "Please just email me security reports",
-      "thread": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
-      "link": null,
-      "link_domain": "",
-      "source": "Lobsters",
-      "domain": "Lobsters",
-      "meta": "Lobsters · 152 points · 28 comments · 21h ago",
-      "also": [],
-      "image": null,
-      "icon": null
-    },
-    {
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "thread": "https://news.ycombinator.com/item?id=51022703",
-      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "link_domain": "notebookcheck.net",
-      "source": "Hacker News",
-      "domain": "notebookcheck.net",
-      "meta": "Hacker News · 586 points · 186 comments · 22h ago",
-      "also": [],
-      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
-      "icon": "https://www.notebookcheck.net/logo_nbc_small_shaded_interior_white_rectangular_180px.png"
-    },
-    {
-      "title": "Undocumented Hacker News Features",
-      "thread": "https://news.ycombinator.com/item?id=51022690",
-      "link": "https://github.com/minimaxir/hacker-news-undocumented",
-      "link_domain": "github.com",
-      "source": "Hacker News",
-      "domain": "github.com",
-      "meta": "Hacker News · 580 points · 167 comments · 22h ago",
-      "also": [],
-      "image": "https://opengraph.githubassets.com/47718c43eae7fa9b3711e9cd8debdb8a4ca2f8a2b233f63973b92d22b0bd01e4/minimaxir/hacker-news-undocumented",
-      "icon": "https://github.githubassets.com/favicons/favicon.svg"
-    },
     {
       "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "thread": "https://news.ycombinator.com/item?id=51027707",
@@ -61,7 +43,7 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 542 points · 213 comments · 16h ago",
+      "meta": "Hacker News · 547 points · 214 comments · 19h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -73,22 +55,22 @@
       "link_domain": "adriankrebs.ch",
       "source": "Hacker News",
       "domain": "adriankrebs.ch",
-      "meta": "Hacker News · 451 points · 206 comments · 18h ago",
+      "meta": "Hacker News · 467 points · 217 comments · 21h ago",
       "also": [],
       "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
       "icon": "https://www.adriankrebs.ch/favicon.svg?v=2"
     },
     {
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "thread": "https://news.ycombinator.com/item?id=51022963",
-      "link": "https://github.com/erfanzar/inferrex",
-      "link_domain": "github.com",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "thread": "https://news.ycombinator.com/item?id=51036170",
+      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "link_domain": "vectorwire.ai",
       "source": "Hacker News",
-      "domain": "github.com",
-      "meta": "Hacker News · 322 points · 97 comments · 22h ago",
+      "domain": "vectorwire.ai",
+      "meta": "Hacker News · 463 points · 278 comments · 3h ago",
       "also": [],
-      "image": "https://opengraph.githubassets.com/33f1e2caa2b844bb768e0ac676f25519552f950484a8c21158997561081ac9ed/erfanzar/inferrex",
-      "icon": "https://github.githubassets.com/favicons/favicon.svg"
+      "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+      "icon": "https://vectorwire.ai/apple-icon.png"
     },
     {
       "title": "Tell HN: Anthropic doesn't need you forever",
@@ -97,22 +79,10 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 255 points · 354 comments · 19h ago",
+      "meta": "Hacker News · 256 points · 356 comments · 22h ago",
       "also": [],
       "image": null,
       "icon": null
-    },
-    {
-      "title": "The great AI freakout is coming",
-      "thread": "https://news.ycombinator.com/item?id=51022760",
-      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "link_domain": "fortressofdoors.com",
-      "source": "Hacker News",
-      "domain": "fortressofdoors.com",
-      "meta": "Hacker News · 200 points · 331 comments · 22h ago",
-      "also": [],
-      "image": "https://images.unsplash.com/photo-1517594422361-5eeb8ae275a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGZpcmV8ZW58MHx8fHwxNzk4MDA1NjEwfDA&ixlib=rb-4.1.0&q=80&w=2000",
-      "icon": "https://www.fortressofdoors.com/favicon.ico"
     },
     {
       "title": "Paged Out! Issue #10",
@@ -121,10 +91,22 @@
       "link_domain": "pagedout.institute",
       "source": "Lobsters",
       "domain": "pagedout.institute",
-      "meta": "Lobsters · 23 points · 6 comments · 15h ago",
+      "meta": "Lobsters · 28 points · 6 comments · 19h ago",
       "also": [],
       "image": null,
       "icon": "https://pagedout.institute/favicon.ico"
+    },
+    {
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "thread": "https://news.ycombinator.com/item?id=51033607",
+      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "link_domain": "reddit.com",
+      "source": "Hacker News",
+      "domain": "reddit.com",
+      "meta": "Hacker News · 162 points · 61 comments · 9h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://www.reddit.com/favicon.ico"
     },
     {
       "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
@@ -133,7 +115,7 @@
       "link_domain": "theatlantic.com",
       "source": "Hacker News",
       "domain": "theatlantic.com",
-      "meta": "Hacker News · 137 points · 137 comments · 16h ago",
+      "meta": "Hacker News · 139 points · 139 comments · 19h ago",
       "also": [],
       "image": null,
       "icon": "https://www.theatlantic.com/favicon.ico"
@@ -159,7 +141,20 @@
           "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
           "domain": "s46486.pcdn.co",
           "hn": null,
-          "score": 3.58,
+          "score": 3.189,
+          "coverage": 1
+        },
+        {
+          "title": "Three Great Local LLMs Right Now: Nemotron Cascade, Qwen4, and Muse Glimmer 1.5",
+          "link": "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html",
+          "excerpt": "I ran all 3 models at 4 bits in llama.cpp on my DGX Spark and measured memory use and speculative decoding speed for up to 1M tokens.",
+          "source": "Sebastian Raschka",
+          "date": "Dec 24",
+          "image": "https://sebastianraschka.com/images/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer/figure-01-local-llm-architectures.webp",
+          "icon": null,
+          "domain": "sebastianraschka.com",
+          "hn": null,
+          "score": 1.41,
           "coverage": 1
         },
         {
@@ -172,9 +167,11 @@
           "icon": "https://s49867.pcdn.co/wp-content/uploads/2026/11/cropped-Favicon-180x180.png",
           "domain": "research.snorkel.ai",
           "hn": null,
-          "score": 0.624,
+          "score": 0.563,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Quality at scale: how we monitor expert-built datasets",
           "link": "https://snorkel.ai/blog/expert-data-quality-monitoring/",
@@ -185,11 +182,9 @@
           "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
           "domain": "snorkel.ai",
           "hn": null,
-          "score": 0.359,
+          "score": 0.339,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Transforming raw NMR spectra into precise molecular structures",
           "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
@@ -200,7 +195,7 @@
           "icon": null,
           "domain": "research.google",
           "hn": null,
-          "score": 0.552,
+          "score": 0.505,
           "coverage": 1
         },
         {
@@ -213,7 +208,7 @@
           "icon": null,
           "domain": "newsletter.pragmaticengineer.com",
           "hn": null,
-          "score": 0.516,
+          "score": 0.474,
           "coverage": 1
         },
         {
@@ -226,7 +221,7 @@
           "icon": null,
           "domain": "newsletter.getdx.com",
           "hn": null,
-          "score": 0.488,
+          "score": 0.451,
           "coverage": 1
         },
         {
@@ -239,20 +234,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.75,
-          "coverage": 1
-        },
-        {
-          "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-          "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-          "excerpt": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with…",
-          "source": "Simon Willison",
-          "date": "Dec 22",
-          "image": "https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg",
-          "icon": "https://simonwillison.net/favicon.ico",
-          "domain": "simonwillison.net",
-          "hn": null,
-          "score": 0.375,
+          "score": 0.664,
           "coverage": 1
         }
       ]
@@ -260,6 +242,19 @@
     {
       "name": "AI Agents & Agent Security",
       "cards": [
+        {
+          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "excerpt": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.",
+          "source": "e2b.dev via Hacker News",
+          "date": "Dec 23",
+          "image": "https://e2b.dev/api/og?title=Firecracker%20vs.%20gVisor%20for%20AI%20Agent%20Sandboxes",
+          "icon": "https://e2b.dev/apple-icon.png?apple-icon.2h_70q4cu8mj-.png",
+          "domain": "e2b.dev",
+          "hn": "193 points · 93 comments",
+          "score": 6.037,
+          "coverage": 1
+        },
         {
           "title": "A Sonnet for Another Machine",
           "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
@@ -270,7 +265,7 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 2.208,
+          "score": 2.074,
           "coverage": 1
         },
         {
@@ -283,9 +278,11 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.951,
+          "score": 0.795,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Animating worlds",
           "link": "https://openai.com/index/animating-worlds",
@@ -296,15 +293,40 @@
           "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
           "domain": "openai.com",
           "hn": null,
-          "score": 0.391,
+          "score": 0.368,
+          "coverage": 1
+        },
+        {
+          "title": "Anthropic’s 222 Cryptography Research Results",
+          "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+          "excerpt": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in…",
+          "source": "Schneier on Security",
+          "date": "Dec 24",
+          "image": null,
+          "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
+          "domain": "schneier.com",
+          "hn": null,
+          "score": 1.008,
           "coverage": 1
         }
-      ],
-      "more": []
+      ]
     },
     {
       "name": "AI-Native SDLC & Software Factories",
       "cards": [
+        {
+          "title": "Making AI-Generated Code Production-Ready",
+          "link": "https://tessl.io/blog/making-ai-generated-code-production-ready",
+          "excerpt": "AI gives you aggressively average code for free. Getting it to production still takes engineering judgment, constraints and review.",
+          "source": "Tessl",
+          "date": "Dec 24",
+          "image": "https://cdn.sanity.io/images/ojuglg5y/production/5484ba017053041a475caf90ead59a31868b3042-3840x2160.png?w=450",
+          "icon": null,
+          "domain": "tessl.io",
+          "hn": null,
+          "score": 0.666,
+          "coverage": 1
+        },
         {
           "title": "Expedition debrief: Anthropic partner basecamp",
           "link": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/expedition-debrief-anthropic-partner-basecamp",
@@ -315,7 +337,7 @@
           "icon": null,
           "domain": "thoughtworks.com",
           "hn": null,
-          "score": 0.501,
+          "score": 0.444,
           "coverage": 1
         }
       ],
@@ -334,7 +356,26 @@
           "icon": null,
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 0.499,
+          "score": 0.453,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Secrets & NHI",
+      "cards": [
+        {
+          "title": "Docker Security Best Practices: A Checklist for Secure Containers",
+          "link": "https://blog.gitguardian.com/how-to-improve-your-docker-containers-security-cheat-sheet/",
+          "excerpt": "Docker security best practices for images, Dockerfiles, runtime, hosts, networks, and registries. Get the commands to apply and a checklist mapped to OWASP, and learn how to keep secrets out of every image layer.",
+          "source": "GitGuardian",
+          "date": "Dec 24",
+          "image": "https://storage.ghost.io/c/42/5d/425d266f-cf99-406e-9436-597a19bed011/content/images/2026/12/docker-security-best-practices-thumbnail--1-.png",
+          "icon": null,
+          "domain": "blog.gitguardian.com",
+          "hn": null,
+          "score": 0.856,
           "coverage": 1
         }
       ],
@@ -343,6 +384,19 @@
     {
       "name": "Security & AppSec",
       "cards": [
+        {
+          "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+          "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+          "excerpt": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments.",
+          "source": "SecurityWeek",
+          "date": "Dec 24",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 4.983,
+          "coverage": 1
+        },
         {
           "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
           "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
@@ -353,7 +407,35 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 2.01,
+          "score": 1.667,
+          "coverage": 1
+        },
+        {
+          "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+          "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+          "excerpt": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News…",
+          "source": "The Hacker News",
+          "date": "Dec 24",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.56,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+          "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+          "excerpt": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea…",
+          "source": "The Hacker News",
+          "date": "Dec 24",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.558,
           "coverage": 1
         },
         {
@@ -366,7 +448,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.496,
+          "score": 0.409,
           "coverage": 1
         },
         {
@@ -379,11 +461,9 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.496,
+          "score": 0.409,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
           "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
@@ -394,7 +474,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 2.75,
+          "score": 2.226,
           "coverage": 2
         },
         {
@@ -407,46 +487,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.397,
-          "coverage": 1
-        },
-        {
-          "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-          "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-          "excerpt": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports…",
-          "source": "The Hacker News",
-          "date": "Dec 23",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 2.064,
-          "coverage": 2
-        },
-        {
-          "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-          "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-          "excerpt": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp…",
-          "source": "The Hacker News",
-          "date": "Dec 23",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 0.232,
-          "coverage": 1
-        },
-        {
-          "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-          "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-          "excerpt": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations…",
-          "source": "The Hacker News",
-          "date": "Dec 23",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 2.553,
+          "score": 2.493,
           "coverage": 2
         }
       ]
@@ -464,7 +505,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 3.57,
+          "score": 3.191,
           "coverage": 1
         },
         {
@@ -477,7 +518,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 5.995,
+          "score": 4.842,
           "coverage": 1
         },
         {
@@ -490,7 +531,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 2.21,
+          "score": 1.984,
           "coverage": 1
         }
       ],
@@ -505,7 +546,7 @@
           "icon": "https://kubernetes.io/icons/favicon-64.png",
           "domain": "kubernetes.io",
           "hn": null,
-          "score": 2.528,
+          "score": 2.289,
           "coverage": 1
         },
         {
@@ -518,7 +559,7 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 0.345,
+          "score": 0.308,
           "coverage": 1
         },
         {
@@ -531,7 +572,7 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 0.177,
+          "score": 0.167,
           "coverage": 1
         },
         {
@@ -544,7 +585,7 @@
           "icon": "https://www.docker.com/favicon.ico",
           "domain": "docker.com",
           "hn": null,
-          "score": 0.164,
+          "score": 0.155,
           "coverage": 1
         },
         {
@@ -557,7 +598,7 @@
           "icon": null,
           "domain": "cncf.io",
           "hn": null,
-          "score": 0.275,
+          "score": 0.251,
           "coverage": 1
         }
       ]
@@ -575,7 +616,7 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 2.272,
+          "score": 2.054,
           "coverage": 1
         },
         {
@@ -588,24 +629,9 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 2.325,
+          "score": 2.075,
           "coverage": 1
         },
-        {
-          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-          "excerpt": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing…",
-          "source": "The Verge",
-          "date": "Dec 23",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "icon": null,
-          "domain": "theverge.com",
-          "hn": null,
-          "score": 1.415,
-          "coverage": 1
-        }
-      ],
-      "more": [
         {
           "title": "Tools for building a golden library for all of mathematics",
           "link": "https://www.anthropic.com/research/tools-for-a-golden-library",
@@ -616,60 +642,75 @@
           "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
           "domain": "anthropic.com",
           "hn": null,
-          "score": 0.235,
+          "score": 0.221,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
-          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-          "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-          "excerpt": "13 points · 2 comments",
-          "source": "reuters.com via Hacker News",
+          "title": "OpenAI has banned composing music in Codex",
+          "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+          "excerpt": "122 points · 54 comments",
+          "source": "reddit.com via Hacker News",
           "date": "Dec 24",
           "image": null,
-          "icon": "https://www.reuters.com/favicon.ico",
-          "domain": "reuters.com",
-          "hn": "13 points · 2 comments",
-          "score": 2.813,
+          "icon": "https://www.reddit.com/favicon.ico",
+          "domain": "reddit.com",
+          "hn": "122 points · 54 comments",
+          "score": 6.666,
           "coverage": 1
         },
         {
-          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-          "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-          "excerpt": "A new test developed by Notre Dame researchers can detect early markers of pancreatic cancer, glioblastoma, colorectal cancer, and Alzheimer&rsquo;s dis...",
-          "source": "conductorshare.nd.edu via Hacker News",
+          "title": "Rust 1.101.0",
+          "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+          "excerpt": "Empowering everyone to build reliable and efficient software.",
+          "source": "blog.rust-lang.org via Hacker News",
           "date": "Dec 24",
-          "image": "https://conductorshare.nd.edu/assets/688182/1600x900/chia_chang_1200.jpg",
-          "icon": "https://static.nd.edu/images/webclips/default/webclip-180.png",
-          "domain": "conductorshare.nd.edu",
-          "hn": "29 points · 17 comments",
-          "score": 3.388,
+          "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
+          "icon": "https://blog.rust-lang.org/images/apple-touch-icon.png",
+          "domain": "blog.rust-lang.org",
+          "hn": "35 points · 3 comments",
+          "score": 3.44,
           "coverage": 1
         },
         {
-          "title": "Samsung moves SmartThings API access behind paywall",
-          "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-          "excerpt": "Hi everyone, If you use the SmartThings integration with Home Assistant, please read this post. The integration is changing, and you’ll need to take action to keep your devices connected. What’s happening We’re replacing the current Home Assistant integration with a new one in Home Assistant’s…",
-          "source": "community.smartthings.com via Hacker News",
+          "title": "Loyal Puli 1.5",
+          "link": "https://loyal.ai/puli1.5",
+          "excerpt": "Loyal Puli 1.5 is our 30B ternary model for local AI and personal assistants, in one 6.9 GB download. It is built on Muse Glimmer 1.5 30B, keeps the 131K context, thinks before it answers and calls tools.",
+          "source": "loyal.ai via Hacker News",
           "date": "Dec 24",
-          "image": "https://global.discourse-cdn.com/smartthings/original/3X/d/d/ddf65f5ce096bc68f7afd8443a8ab6e491f00268.png",
-          "icon": "https://global.discourse-cdn.com/smartthings/optimized/3X/5/3/53b4b2c197e63da043419923e1433ac32f4e1d97_2_180x180.svg",
-          "domain": "community.smartthings.com",
-          "hn": "80 points · 22 comments",
-          "score": 3.424,
+          "image": "https://loyal.ai/puli1.5/preview-og-v2.png",
+          "icon": "https://loyal.ai/apple-icon.png?4b0c4b3c207e3dad",
+          "domain": "loyal.ai",
+          "hn": "45 points · 13 comments",
+          "score": 3.589,
           "coverage": 1
         },
         {
-          "title": "Derek Lowe: A Clinical Trial Nightmare",
-          "link": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-          "excerpt": "45 points · 8 comments",
-          "source": "science.org via Hacker News",
+          "title": "Show HN: BUSE – Block Devices in Userspace",
+          "link": "https://github.com/guilt/buse",
+          "excerpt": "Cross-platform userspace block device framework (Linux ublk / macOS DiskImages / Windows Virtual Disk API / BSD vnode disks + NBD + iSCSI) - guilt/buse",
+          "source": "github.com via Hacker News",
+          "date": "Dec 24",
+          "image": "https://opengraph.githubassets.com/50cb9bdc0d52c79a4bb0e4902097ee55841da6e43df1c601dab47a26cdf705bc/guilt/buse",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "11 points · 3 comments",
+          "score": 2.51,
+          "coverage": 1
+        },
+        {
+          "title": "Meta Glasses Banned in the Netherlands",
+          "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+          "excerpt": "Zoeken in uitspraken",
+          "source": "uitspraken.rechtspraak.nl via Hacker News",
           "date": "Dec 24",
           "image": null,
-          "icon": "https://www.science.org/favicon.ico",
-          "domain": "science.org",
-          "hn": "45 points · 8 comments",
-          "score": 2.85,
-          "coverage": 1
+          "icon": "https://uitspraken.rechtspraak.nl/favicon.ico",
+          "domain": "uitspraken.rechtspraak.nl",
+          "hn": "404 points · 60 comments",
+          "score": 16.291,
+          "coverage": 5
         }
       ]
     }
