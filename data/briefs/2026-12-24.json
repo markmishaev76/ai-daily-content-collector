@@ -1,0 +1,664 @@
+{
+  "date": "2026-12-24",
+  "lead": {
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "excerpt": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.",
+    "source": "e2b.dev via Hacker News",
+    "date": "Dec 23",
+    "image": "https://e2b.dev/api/og?title=Firecracker%20vs.%20gVisor%20for%20AI%20Agent%20Sandboxes",
+    "image_credit": null,
+    "section": "AI Agents & Agent Security",
+    "pinned": false,
+    "note": null,
+    "labels": [
+      "AI Agents & Agent Security",
+      "6h ago"
+    ],
+    "also": []
+  },
+  "pulse": [
+    {
+      "title": "Tell HN: Claude is stopping my everything",
+      "thread": "https://news.ycombinator.com/item?id=51019938",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 1.6k points · 711 comments · 17h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "Please just email me security reports",
+      "thread": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
+      "link": null,
+      "link_domain": "",
+      "source": "Lobsters",
+      "domain": "Lobsters",
+      "meta": "Lobsters · 133 points · 26 comments · 11h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "thread": "https://news.ycombinator.com/item?id=51022703",
+      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "link_domain": "notebookcheck.net",
+      "source": "Hacker News",
+      "domain": "notebookcheck.net",
+      "meta": "Hacker News · 568 points · 185 comments · 12h ago",
+      "also": [],
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
+      "icon": "https://www.notebookcheck.net/logo_nbc_small_shaded_interior_white_rectangular_180px.png"
+    },
+    {
+      "title": "Undocumented Hacker News Features",
+      "thread": "https://news.ycombinator.com/item?id=51022690",
+      "link": "https://github.com/minimaxir/hacker-news-undocumented",
+      "link_domain": "github.com",
+      "source": "Hacker News",
+      "domain": "github.com",
+      "meta": "Hacker News · 544 points · 160 comments · 12h ago",
+      "also": [],
+      "image": "https://opengraph.githubassets.com/47718c43eae7fa9b3711e9cd8debdb8a4ca2f8a2b233f63973b92d22b0bd01e4/minimaxir/hacker-news-undocumented",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
+    },
+    {
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "thread": "https://news.ycombinator.com/item?id=51020354",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 515 points · 418 comments · 17h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "thread": "https://news.ycombinator.com/item?id=51027707",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 431 points · 178 comments · 6h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "thread": "https://news.ycombinator.com/item?id=51026332",
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "link_domain": "adriankrebs.ch",
+      "source": "Hacker News",
+      "domain": "adriankrebs.ch",
+      "meta": "Hacker News · 349 points · 165 comments · 8h ago",
+      "also": [],
+      "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
+      "icon": "https://www.adriankrebs.ch/favicon.svg?v=2"
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "thread": "https://news.ycombinator.com/item?id=51022963",
+      "link": "https://github.com/erfanzar/inferrex",
+      "link_domain": "github.com",
+      "source": "Hacker News",
+      "domain": "github.com",
+      "meta": "Hacker News · 308 points · 90 comments · 12h ago",
+      "also": [],
+      "image": "https://opengraph.githubassets.com/33f1e2caa2b844bb768e0ac676f25519552f950484a8c21158997561081ac9ed/erfanzar/inferrex",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
+    },
+    {
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "thread": "https://news.ycombinator.com/item?id=51025030",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 246 points · 324 comments · 9h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "thread": "https://news.ycombinator.com/item?id=51019266",
+      "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "link_domain": "metr.org",
+      "source": "Hacker News",
+      "domain": "metr.org",
+      "meta": "Hacker News · 206 points · 171 comments · 19h ago",
+      "also": [],
+      "image": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png",
+      "icon": "https://metr.org/assets/images/favicon/apple-touch-icon.png"
+    }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
+  ],
+  "sections": [
+    {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "DeepSeek V4.1 Flash on Senior SWE-Bench",
+          "link": "https://s46486.pcdn.co/blog/deepseek-v4-1-flash-senior-swe-bench/",
+          "excerpt": "Snorkel AI, in partnership with Fireworks, evaluated DeepSeek V4.1-Flash-1214 on Senior SWE-Bench, a benchmark for measuring whether coding agents work like senior engineers. It reaches a tasteful pass@1 of 17.4%, compared with 23.4% for Kimi K3.1 Pro and 19.6% for Claude Haiku 5.5, at $2.99 per…",
+          "source": "Snorkel AI",
+          "date": "Dec 23",
+          "image": "https://s46486.pcdn.co/wp-content/uploads/2026/12/DeepSeek-V4.1-Flash-cover-1024x576.png",
+          "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
+          "domain": "s46486.pcdn.co",
+          "hn": null,
+          "score": 5.877,
+          "coverage": 1
+        },
+        {
+          "title": "Swarms4Sci: How swarms act on scientific tasks",
+          "link": "https://research.snorkel.ai/thoughts/swarms4sci-agent-swarms-scientific-tasks/",
+          "excerpt": "Swarms have taken over the AI community by storm. Much of frontier lab work is now done by agent teams (Anthropic, 2026). The research community is also rapidly developing tools and methods such as environment harnesses (Chen et al., 2026; Patiño et al., 2026), post-training methods (Allal et al.,…",
+          "source": "Snorkel AI",
+          "date": "Dec 23",
+          "image": "https://research.snorkel.ai/social-image/20135/?v=1b08aa291d",
+          "icon": "https://s49867.pcdn.co/wp-content/uploads/2026/11/cropped-Favicon-180x180.png",
+          "domain": "research.snorkel.ai",
+          "hn": null,
+          "score": 0.945,
+          "coverage": 1
+        },
+        {
+          "title": "Quality at scale: how we monitor expert-built datasets",
+          "link": "https://snorkel.ai/blog/expert-data-quality-monitoring/",
+          "excerpt": "How we monitor experts, reviewers and error patterns to keep coding and agent datasets high quality.",
+          "source": "Snorkel AI",
+          "date": "Dec 22",
+          "image": "https://s46486.pcdn.co/wp-content/uploads/2026/12/expert-data-quality-monitoring-cover.jpg",
+          "icon": "https://s46486.pcdn.co/wp-content/uploads/2022/11/android-chrome-192x192-1.png",
+          "domain": "snorkel.ai",
+          "hn": null,
+          "score": 0.447,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Transforming raw NMR spectra into precise molecular structures",
+          "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+          "excerpt": "General Science",
+          "source": "Google Research",
+          "date": "Dec 23",
+          "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/NMR1_Banner.gif",
+          "icon": null,
+          "domain": "research.google",
+          "hn": null,
+          "score": 0.791,
+          "coverage": 1
+        },
+        {
+          "title": "The Pragmatic Engineer in 2026",
+          "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+          "excerpt": "This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
+          "source": "The Pragmatic Engineer",
+          "date": "Dec 23",
+          "image": "https://substack-post-media.s3.amazonaws.com/public/images/fa009ad4-5689-4953-a31d-0ad3621bfeb4_2048x1152.png",
+          "icon": null,
+          "domain": "newsletter.pragmaticengineer.com",
+          "hn": null,
+          "score": 0.718,
+          "coverage": 1
+        },
+        {
+          "title": "Where to draw meaningful boundaries for AI",
+          "link": "https://newsletter.getdx.com/p/where-to-draw-meaningful-boundaries",
+          "excerpt": "Lessons from 1,100 developers about how to turn AI strategy into daily engineering practice.",
+          "source": "DX",
+          "date": "Dec 23",
+          "image": "https://substack-post-media.s3.amazonaws.com/public/images/682f4b46-b6b8-4a6e-a084-89949d8438e9_2400x1260.png",
+          "icon": null,
+          "domain": "newsletter.getdx.com",
+          "hn": null,
+          "score": 0.666,
+          "coverage": 1
+        },
+        {
+          "title": "Datasette Edit (Datasette Advent Day 23)",
+          "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+          "excerpt": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but…",
+          "source": "Simon Willison",
+          "date": "Dec 23",
+          "image": "https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.269,
+          "coverage": 1
+        },
+        {
+          "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+          "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+          "excerpt": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with…",
+          "source": "Simon Willison",
+          "date": "Dec 22",
+          "image": "https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.472,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "AI Agents & Agent Security",
+      "cards": [
+        {
+          "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+          "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "excerpt": "An investigation into unexpected creative and social behaviors in teams of AI agents.",
+          "source": "OpenAI News",
+          "date": "Dec 23",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/mmYBK8LtCWE9RTlErW23H/44fc9cd8c19774ed1a258c891602f145/option-1-peach-violet-share-current-title.png?w=1600&h=900&fit=fill",
+          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+          "domain": "openai.com",
+          "hn": null,
+          "score": 2.777,
+          "coverage": 1
+        },
+        {
+          "title": "Animating worlds",
+          "link": "https://openai.com/index/animating-worlds",
+          "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+          "source": "OpenAI News",
+          "date": "Dec 23",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+          "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+          "domain": "openai.com",
+          "hn": null,
+          "score": 0.492,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "AI-Native SDLC & Software Factories",
+      "cards": [
+        {
+          "title": "Show HN: Kitbash-UI, UI component library for your software dev factories",
+          "link": "https://github.com/plattegruber/kitbash-ui",
+          "excerpt": "UI components for your software development factory. All the basics plus iso factory tiles and character generation. Agent optimized context included; shadcn cli copyable. - plattegruber/kitbash-ui",
+          "source": "github.com via Hacker News",
+          "date": "Dec 23",
+          "image": "https://opengraph.githubassets.com/7435ceb5d14981be733f8ea8eb1872cf3a5173a68ed083ab58871503836fcd14/plattegruber/kitbash-ui",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "31 points · 4 comments",
+          "score": 1.641,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Leadership",
+      "cards": [
+        {
+          "title": "Absolute Batman",
+          "link": "https://randsinrepose.com/archives/absolute-batman/",
+          "excerpt": "When the Absolute DC universe launched, I gave the DC Trinity equal attention, but Wonder Woman emerged as the series that captured my attention. They gave their writers a lot of room to reimagine these characters from both an artwork and a story perspective; my impression was that Wonder Woman…",
+          "source": "Rands in Repose",
+          "date": "Dec 23",
+          "image": "https://randsinrepose.com/wp-content/uploads/2026/12/absolute-batman-vol-2-abomination-cover.jpg",
+          "icon": null,
+          "domain": "randsinrepose.com",
+          "hn": null,
+          "score": 0.741,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+          "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+          "excerpt": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports…",
+          "source": "The Hacker News",
+          "date": "Dec 23",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.389,
+          "coverage": 1
+        },
+        {
+          "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+          "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+          "excerpt": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp…",
+          "source": "The Hacker News",
+          "date": "Dec 23",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.339,
+          "coverage": 1
+        },
+        {
+          "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+          "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+          "excerpt": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations…",
+          "source": "The Hacker News",
+          "date": "Dec 23",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.328,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+          "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+          "excerpt": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role,…",
+          "source": "The Hacker News",
+          "date": "Dec 23",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.322,
+          "coverage": 1
+        },
+        {
+          "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+          "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+          "excerpt": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker…",
+          "source": "The Hacker News",
+          "date": "Dec 23",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.318,
+          "coverage": 1
+        },
+        {
+          "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+          "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+          "excerpt": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions.",
+          "source": "SecurityWeek",
+          "date": "Dec 23",
+          "image": "https://www.securityweek.com/wp-content/uploads/2023/11/AI_Risks.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.297,
+          "coverage": 1
+        },
+        {
+          "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+          "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+          "excerpt": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications.",
+          "source": "SecurityWeek",
+          "date": "Dec 23",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Sompo.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 4.614,
+          "coverage": 2
+        },
+        {
+          "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+          "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+          "excerpt": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.",
+          "source": "SecurityWeek",
+          "date": "Dec 23",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/06/ServiceNow.webp",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 1.754,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Platform, Cloud & Reliability",
+      "cards": [
+        {
+          "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+          "link": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codebase readiness as the main bottleneck. By Mark Silvester",
+          "source": "InfoQ",
+          "date": "Dec 23",
+          "image": "https://res.infoq.com/news/2026/12/databricks-software-factory/en/headerimage/header-1797977264978.jpeg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 5.748,
+          "coverage": 1
+        },
+        {
+          "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+          "link": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platforms from a single source. By Sergio De Simone",
+          "source": "InfoQ",
+          "date": "Dec 23",
+          "image": "https://res.infoq.com/news/2026/12/exact-cross-platform-apps/en/headerimage/google-gemma-scope-2-1798058309810.jpeg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 3.48,
+          "coverage": 1
+        },
+        {
+          "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
+          "link": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+          "excerpt": "Build one CDK or Terraform codebase and one pipeline that deploy the same workload to AWS Regions and to the AWS European Sovereign Cloud. This post covers four principles for partition-aware infrastructure as code and introduces esc-preflight, an open source CLI that scans your templates, CDK…",
+          "source": "AWS Architecture Blog",
+          "date": "Dec 23",
+          "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/21/ARCHBLOG-1777-1.png",
+          "icon": null,
+          "domain": "aws.amazon.com",
+          "hn": null,
+          "score": 0.553,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+          "link": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+          "excerpt": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown…",
+          "source": "Kubernetes Blog",
+          "date": "Dec 23",
+          "image": null,
+          "icon": "https://kubernetes.io/icons/favicon-64.png",
+          "domain": "kubernetes.io",
+          "hn": null,
+          "score": 3.795,
+          "coverage": 1
+        },
+        {
+          "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
+          "link": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
+          "excerpt": "QyrusAI built AI Session on Amazon Bedrock AgentCore and AWS Device Farm and estimates it lowers mobile testing costs by 79%, with reviewable evidence from real Android and iOS devices. See how QyrusAI turns a natural-language test objective into a managed, auditable agent run on AWS.",
+          "source": "AWS Architecture Blog",
+          "date": "Dec 22",
+          "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/21/ARCHBLOG-1709-1.png",
+          "icon": null,
+          "domain": "aws.amazon.com",
+          "hn": null,
+          "score": 0.22,
+          "coverage": 1
+        },
+        {
+          "title": "My 2026 in Agents",
+          "link": "https://www.docker.com/blog/my-2026-in-agents/",
+          "excerpt": "In March, I told a colleague: \"We won't give AI write access to our GitHub repos. Full stop.\" Now, in December, my team of agents pushes signed commits to my repos every day, and my part is mostly decisions. I changed my mind. In March, the only way I knew to keep an agent in...",
+          "source": "Docker",
+          "date": "Dec 22",
+          "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
+          "icon": "https://www.docker.com/favicon.ico",
+          "domain": "docker.com",
+          "hn": null,
+          "score": 0.2,
+          "coverage": 1
+        },
+        {
+          "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
+          "link": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/",
+          "excerpt": "AI made writing code cheap, and open source is feeling it: anyone can turn an issue into a pull request in minutes, and projects are seeing a flood of PRs, issues and security reports as a...",
+          "source": "Blog – Cloud Native Computing Foundation",
+          "date": "Dec 23",
+          "image": "https://www.cncf.io/wp-content/uploads/2026/12/image-12530aa6.png",
+          "icon": null,
+          "domain": "cncf.io",
+          "hn": null,
+          "score": 0.393,
+          "coverage": 1
+        },
+        {
+          "title": "Remediating CVEs across the stack",
+          "link": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
+          "excerpt": "Back-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production. When the vulnerabilities affect different layers of your Kubernetes environments, each update comes with...",
+          "source": "Blog – Cloud Native Computing Foundation",
+          "date": "Dec 23",
+          "image": "https://www.cncf.io/wp-content/uploads/2026/12/Blog-Default-18.jpg",
+          "icon": "https://www.cncf.io/wp-content/themes/cncf-twenty-two/images/apple-touch-icon.png",
+          "domain": "cncf.io",
+          "hn": null,
+          "score": 0.345,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "News & Research",
+      "cards": [
+        {
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "excerpt": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+          "source": "TechCrunch",
+          "date": "Dec 23",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
+          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+          "domain": "techcrunch.com",
+          "hn": null,
+          "score": 3.431,
+          "coverage": 1
+        },
+        {
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+          "source": "TechCrunch",
+          "date": "Dec 23",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+          "domain": "techcrunch.com",
+          "hn": null,
+          "score": 3.773,
+          "coverage": 1
+        },
+        {
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "link": "https://devin.ai/blog/neon-vs-opus",
+          "excerpt": "Gemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We routed live Devin sessions to both models to measure why.",
+          "source": "devin.ai via Hacker News",
+          "date": "Dec 23",
+          "image": "https://devin.ai/images/blog/neon-vs-opus/cover.jpg",
+          "icon": "https://devin.ai/apple-icon.png",
+          "domain": "devin.ai",
+          "hn": "83 points · 30 comments",
+          "score": 3.848,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "excerpt": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing…",
+          "source": "The Verge",
+          "date": "Dec 23",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "icon": null,
+          "domain": "theverge.com",
+          "hn": null,
+          "score": 2.047,
+          "coverage": 1
+        },
+        {
+          "title": "Tools for building a golden library for all of mathematics",
+          "link": "https://www.anthropic.com/research/tools-for-a-golden-library",
+          "excerpt": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+          "source": "Anthropic Research",
+          "date": "Dec 23",
+          "image": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+          "icon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+          "domain": "anthropic.com",
+          "hn": null,
+          "score": 0.295,
+          "coverage": 1
+        },
+        {
+          "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+          "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "excerpt": "Text Generation model with 4B parameters. Download, explore files and run it on Hugging Face.",
+          "source": "huggingface.co via Hacker News",
+          "date": "Dec 24",
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF.png",
+          "icon": "https://huggingface.co/favicon.ico",
+          "domain": "huggingface.co",
+          "hn": "48 points · 14 comments",
+          "score": 3.686,
+          "coverage": 1
+        },
+        {
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+          "excerpt": "Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model. Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending! Here’s a chart of leaderboard Elo (y-axis)…",
+          "source": "micjm.com via Hacker News",
+          "date": "Dec 23",
+          "image": null,
+          "icon": "https://micjm.com/favicon.ico",
+          "domain": "micjm.com",
+          "hn": "192 points · 104 comments",
+          "score": 4.53,
+          "coverage": 1
+        },
+        {
+          "title": "I Stand with ASML",
+          "link": "https://lithowar.com/stand-with-asml/",
+          "excerpt": "An open letter on the MATCH Act and scanner sale and servicing restrictions. Read it and add your signature.",
+          "source": "lithowar.com via Hacker News",
+          "date": "Dec 23",
+          "image": "https://lithowar.com/stand-with-asml/og-stand-with-asml.png",
+          "icon": "https://lithowar.com/icons/favicon.ico?v=2",
+          "domain": "lithowar.com",
+          "hn": "75 points · 37 comments",
+          "score": 3.666,
+          "coverage": 1
+        }
+      ]
+    }
+  ]
+}
