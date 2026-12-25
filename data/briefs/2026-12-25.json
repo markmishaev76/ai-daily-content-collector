@@ -1,19 +1,19 @@
 {
   "date": "2026-12-25",
   "lead": {
-    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-    "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-    "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines,…",
-    "source": "Simon Willison",
+    "title": "Ruby 4.1.0 Released",
+    "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "excerpt": "We are pleased to announce the release of Ruby 4.1.0. Ruby 4.1 makes ZJIT faster, Lower memory usage, supports post-quantum cryptography in OpenSSL and RubyG...",
+    "source": "ruby-lang.org via Hacker News",
     "date": "Dec 25",
-    "image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
+    "image": "https://www.ruby-lang.org/images/og-image.png",
     "image_credit": null,
-    "section": "AI-Assisted Engineering",
+    "section": "News & Research",
     "pinned": false,
     "note": null,
     "labels": [
-      "AI-Assisted Engineering",
-      "under 1h ago"
+      "News & Research",
+      "1h ago"
     ],
     "also": []
   },
@@ -25,7 +25,7 @@
       "link_domain": "openwall.com",
       "source": "Lobsters",
       "domain": "openwall.com",
-      "meta": "Lobsters · 129 points · 21 comments · 15h ago",
+      "meta": "Lobsters · 141 points · 26 comments · 18h ago",
       "also": [
         {
           "source": "Hacker News",
@@ -42,34 +42,10 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 491 points · 219 comments · 15h ago",
+      "meta": "Hacker News · 498 points · 222 comments · 19h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/ef2a03d4c7866ab14f1564c100d0ee642857e2e51f026def29d142a678cc35de/openai/codex/issues/70477",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
-    },
-    {
-      "title": "OpenAI has banned composing music in Codex",
-      "thread": "https://news.ycombinator.com/item?id=51036911",
-      "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "link_domain": "reddit.com",
-      "source": "Hacker News",
-      "domain": "reddit.com",
-      "meta": "Hacker News · 348 points · 216 comments · 22h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://www.reddit.com/favicon.ico"
-    },
-    {
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "thread": "https://news.ycombinator.com/item?id=51039208",
-      "link": null,
-      "link_domain": "",
-      "source": "Hacker News",
-      "domain": "Hacker News",
-      "meta": "Hacker News · 133 points · 127 comments · 19h ago",
-      "also": [],
-      "image": null,
-      "icon": null
     },
     {
       "title": "Zerotier Data Security Incident",
@@ -78,10 +54,34 @@
       "link_domain": "status.zerotier.com",
       "source": "Hacker News",
       "domain": "status.zerotier.com",
-      "meta": "Hacker News · 127 points · 54 comments · 8h ago",
+      "meta": "Hacker News · 155 points · 63 comments · 12h ago",
       "also": [],
       "image": null,
       "icon": "https://d1jprqach4ypsh.cloudfront.net/image/b94e5377-4fd5-4a06-a618-20869c0874b1.png"
+    },
+    {
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "thread": "https://news.ycombinator.com/item?id=51046210",
+      "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "link_domain": "archive.org",
+      "source": "Hacker News",
+      "domain": "archive.org",
+      "meta": "Hacker News · 134 points · 36 comments · 10h ago",
+      "also": [],
+      "image": "https://archive.org/services/img/ibm-os2-v2.x-windows-3.1-source-code/full/pct:300/0/default.jpg",
+      "icon": "https://archive.org/apple-touch-icon.png"
+    },
+    {
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "thread": "https://news.ycombinator.com/item?id=51039208",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 133 points · 128 comments · 23h ago",
+      "also": [],
+      "image": null,
+      "icon": null
     },
     {
       "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
@@ -90,7 +90,7 @@
       "link_domain": "rockdesk.io",
       "source": "Hacker News",
       "domain": "rockdesk.io",
-      "meta": "Hacker News · 108 points · 34 comments · 13h ago",
+      "meta": "Hacker News · 110 points · 34 comments · 16h ago",
       "also": [],
       "image": null,
       "icon": "https://rockdesk.io/favicon.ico"
@@ -116,7 +116,20 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 4.375,
+          "score": 3.964,
+          "coverage": 1
+        },
+        {
+          "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+          "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines,…",
+          "source": "Simon Willison",
+          "date": "Dec 25",
+          "image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 5.8,
           "coverage": 1
         },
         {
@@ -129,9 +142,11 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 4.967,
+          "score": 4.209,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
           "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
@@ -142,11 +157,9 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.725,
+          "score": 0.641,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "“It builds” is not “it's trustworthy”",
           "link": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/",
@@ -157,7 +170,7 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 0.361,
+          "score": 0.339,
           "coverage": 1
         },
         {
@@ -170,7 +183,7 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 0.328,
+          "score": 0.31,
           "coverage": 1
         }
       ]
@@ -188,7 +201,20 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.528,
+          "score": 0.474,
+          "coverage": 1
+        },
+        {
+          "title": "The Best, the Worst and the Ugliest in Cybersecurity | 2026 Edition",
+          "link": "https://www.sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition/",
+          "excerpt": "In advance of the new year, SentinelOne reflects on some of the most formative cyber news stories that happened in 2026.",
+          "source": "SentinelOne",
+          "date": "Dec 25",
+          "image": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt7ec825672fcf9a46/6b2d9f878c5d37e7b73457eb/GBU_week52_2026.jpg",
+          "icon": null,
+          "domain": "sentinelone.com",
+          "hn": null,
+          "score": 1.149,
           "coverage": 1
         }
       ],
@@ -207,7 +233,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 3.666,
+          "score": 3.277,
           "coverage": 1
         }
       ],
@@ -226,7 +252,7 @@
           "icon": null,
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 0.512,
+          "score": 0.46,
           "coverage": 1
         }
       ],
@@ -244,8 +270,8 @@
           "image": "https://opengraph.githubassets.com/0ce6b259f8a440f71e9e23028d233de867ca1fa8f8d2d181d06ddb43107f606b/anthod0/fast-prompt-guard",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "14 points · 3 comments",
-          "score": 3.573,
+          "hn": "15 points · 3 comments",
+          "score": 3.26,
           "coverage": 1
         },
         {
@@ -258,7 +284,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.251,
+          "score": 0.235,
           "coverage": 1
         }
       ],
@@ -277,7 +303,7 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 3.084,
+          "score": 2.797,
           "coverage": 1
         }
       ],
@@ -296,7 +322,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.523,
+          "score": 0.423,
           "coverage": 1
         },
         {
@@ -309,7 +335,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.496,
+          "score": 0.405,
           "coverage": 1
         },
         {
@@ -322,7 +348,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.426,
+          "score": 0.357,
           "coverage": 1
         }
       ],
@@ -337,7 +363,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 2.86,
+          "score": 2.413,
           "coverage": 1
         },
         {
@@ -350,7 +376,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.4,
+          "score": 0.338,
           "coverage": 1
         },
         {
@@ -363,8 +389,21 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 2.495,
+          "score": 2.262,
           "coverage": 2
+        },
+        {
+          "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+          "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+          "excerpt": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.",
+          "source": "SecurityWeek",
+          "date": "Dec 25",
+          "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 3.479,
+          "coverage": 1
         },
         {
           "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
@@ -376,20 +415,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.204,
-          "coverage": 1
-        },
-        {
-          "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-          "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-          "excerpt": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.",
-          "source": "SecurityWeek",
-          "date": "Dec 24",
-          "image": "https://www.securityweek.com/wp-content/uploads/2024/09/update-patch-exploited.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 0.204,
+          "score": 0.187,
           "coverage": 1
         }
       ]
@@ -407,7 +433,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 2.568,
+          "score": 2.289,
           "coverage": 1
         },
         {
@@ -420,7 +446,35 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 3.366,
+          "score": 2.842,
+          "coverage": 1
+        },
+        {
+          "title": "When can you retire a signing algorithm?",
+          "link": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
+          "excerpt": "A path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your library...",
+          "source": "Blog – Cloud Native Computing Foundation",
+          "date": "Dec 25",
+          "image": "https://www.cncf.io/wp-content/uploads/2026/12/image-784b4e15.jpg",
+          "icon": null,
+          "domain": "cncf.io",
+          "hn": null,
+          "score": 3.491,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+          "link": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
+          "excerpt": "A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up. Both services create spans and nothing logs an error. But the consumer’s spans are in a different...",
+          "source": "Blog – Cloud Native Computing Foundation",
+          "date": "Dec 25",
+          "image": "https://www.cncf.io/wp-content/uploads/2026/12/image-077b67b6.png",
+          "icon": null,
+          "domain": "cncf.io",
+          "hn": null,
+          "score": 0.598,
           "coverage": 1
         },
         {
@@ -433,11 +487,9 @@
           "icon": null,
           "domain": "cncf.io",
           "hn": null,
-          "score": 0.329,
+          "score": 0.294,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
           "link": "https://blog.cloudflare.com/tepd-disaggregation/",
@@ -448,7 +500,7 @@
           "icon": null,
           "domain": "blog.cloudflare.com",
           "hn": null,
-          "score": 0.218,
+          "score": 0.205,
           "coverage": 1
         },
         {
@@ -461,7 +513,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.704,
+          "score": 0.561,
           "coverage": 1
         },
         {
@@ -474,33 +526,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.541,
-          "coverage": 1
-        },
-        {
-          "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
-          "link": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi",
-          "source": "InfoQ",
-          "date": "Dec 24",
-          "image": "https://res.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/en/headerimage/generatedHeaderImage-1797333856340.jpg",
-          "icon": null,
-          "domain": "infoq.com",
-          "hn": null,
-          "score": 0.252,
-          "coverage": 1
-        },
-        {
-          "title": "Testing AI Systems: Same Techniques on a Different Landscape",
-          "link": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "Testing is about looking for information to reduce uncertainty. AI adds new risks (hallucinations, biases, non-determinism), but risk-based testing remains the same. Teams can shift from single-run pass/fail to statistical thresholds, add drift monitoring via large-scale evaluations, and test the…",
-          "source": "InfoQ",
-          "date": "Dec 24",
-          "image": "https://res.infoq.com/news/2026/12/testing-AI-systems/en/headerimage/header-1797858314418.jpg",
-          "icon": null,
-          "domain": "infoq.com",
-          "hn": null,
-          "score": 0.249,
+          "score": 0.452,
           "coverage": 1
         }
       ]
@@ -518,7 +544,20 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 2.396,
+          "score": 2.122,
+          "coverage": 1
+        },
+        {
+          "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+          "link": "https://github.com/cl3m/swift-native",
+          "excerpt": "Write iOS and Android apps in Swift, with real native views and hot reload. - cl3m/swift-native",
+          "source": "github.com via Hacker News",
+          "date": "Dec 25",
+          "image": "https://opengraph.githubassets.com/e279ed40bc98ef47c2dcfd114e7f9ea3b8ea2219eb2499664da92865ffb25a50/cl3m/swift-native",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "12 points · 4 comments",
+          "score": 2.207,
           "coverage": 1
         },
         {
@@ -531,87 +570,61 @@
           "icon": null,
           "domain": "theverge.com",
           "hn": null,
-          "score": 1.209,
-          "coverage": 1
-        },
-        {
-          "title": "Windows 3.1 source code from OS/2 leaked",
-          "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-          "excerpt": "Raw dump of a CD containing source code for the IBM OS/2 v2.x implementation of Windows 3.1.",
-          "source": "archive.org via Hacker News",
-          "date": "Dec 25",
-          "image": "https://archive.org/services/img/ibm-os2-v2.x-windows-3.1-source-code/full/pct:300/0/default.jpg",
-          "icon": "https://archive.org/apple-touch-icon.png",
-          "domain": "archive.org",
-          "hn": "101 points · 21 comments",
-          "score": 4.261,
+          "score": 1.089,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-          "link": "https://regolith-desktop.com/",
-          "excerpt": "Productivity focused desktop environment for Debian and Ubuntu Linux",
-          "source": "regolith-desktop.com via Hacker News",
+          "title": "The Grug Brained Developer",
+          "link": "https://grugbrain.dev/",
+          "excerpt": "156 points · 43 comments",
+          "source": "grugbrain.dev via Hacker News",
           "date": "Dec 25",
           "image": null,
-          "icon": "https://regolith-desktop.com/apple-touch-icon.png",
-          "domain": "regolith-desktop.com",
-          "hn": "46 points · 16 comments",
-          "score": 2.297,
+          "icon": "https://grugbrain.dev/favicon.ico",
+          "domain": "grugbrain.dev",
+          "hn": "156 points · 43 comments",
+          "score": 3.595,
           "coverage": 1
         },
         {
-          "title": "Evenlab, a new color space",
-          "link": "https://meetevenlab.vercel.app/",
-          "excerpt": "59 points · 18 comments",
-          "source": "meetevenlab.vercel.app via Hacker News",
+          "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+          "link": "https://news.ycombinator.com/item?id=51048950",
+          "excerpt": "11 points · 3 comments",
+          "source": "Hacker News",
           "date": "Dec 25",
           "image": null,
-          "icon": "https://meetevenlab.vercel.app/favicon.ico",
-          "domain": "meetevenlab.vercel.app",
-          "hn": "59 points · 18 comments",
-          "score": 2.286,
+          "icon": null,
+          "domain": "news.ycombinator.com",
+          "hn": "11 points · 3 comments",
+          "score": 1.943,
           "coverage": 1
         },
         {
-          "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-          "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
-          "excerpt": "753 points · 253 comments",
+          "title": "Opus disagreed with my decisions changed my project and lied about it",
+          "link": "https://twitter.com/ky__zo/status/2136193907243286847",
+          "excerpt": "276 points · 90 comments",
           "source": "twitter.com via Hacker News",
           "date": "Dec 25",
           "image": null,
           "icon": "https://twitter.com/favicon.ico",
           "domain": "twitter.com",
-          "hn": "753 points · 253 comments",
-          "score": 3.364,
+          "hn": "276 points · 90 comments",
+          "score": 3.722,
           "coverage": 1
         },
         {
-          "title": "Anacron was backdoored, what now",
-          "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-          "excerpt": "Anacron got backdoored and nobody noticed for about a year. In this case the effective upstream for Anacron is also the Debian maintainer, but also the backdoor was embedded sufficiently weirdly that maintainer review wouldn’t obviously have flagged it. There’s no evidence of the sort of social…",
-          "source": "codon.org.uk via Hacker News",
+          "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+          "link": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+          "excerpt": "23 points · 1 comments",
+          "source": "science.org via Hacker News",
           "date": "Dec 25",
           "image": null,
-          "icon": "https://codon.org.uk/favicon.png",
-          "domain": "codon.org.uk",
-          "hn": "93 points · 68 comments",
-          "score": 2.256,
-          "coverage": 1
-        },
-        {
-          "title": "What's New in Ruby 4.1",
-          "link": "https://nithinbekal.com/posts/ruby-4-1/",
-          "excerpt": "Nithin Bekal's blog about programming - Ruby, Rails, Vim, Elixir.",
-          "source": "nithinbekal.com via Hacker News",
-          "date": "Dec 25",
-          "image": "https://s3.amazonaws.com/nithinbekal.com/og/ruby-4-1.png",
-          "icon": "https://nithinbekal.com/favicon.ico",
-          "domain": "nithinbekal.com",
-          "hn": "186 points · 68 comments",
-          "score": 2.418,
+          "icon": "https://www.science.org/favicon.ico",
+          "domain": "science.org",
+          "hn": "23 points · 1 comments",
+          "score": 2.2,
           "coverage": 1
         }
       ]
