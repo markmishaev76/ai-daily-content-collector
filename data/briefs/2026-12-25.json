@@ -1,19 +1,19 @@
 {
   "date": "2026-12-25",
   "lead": {
-    "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
-    "link": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
-    "excerpt": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey",
+    "title": "A Markdown file isn’t a guardrail",
+    "link": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+    "excerpt": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
     "source": "Stack Overflow Blog",
-    "date": "Dec 24",
-    "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/7b0a0d225d84c8f46d24e1c8719b7f6b50948f8e-2400x1260.png?w=1200&h=630&auto=format",
+    "date": "Dec 25",
+    "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format",
     "image_credit": null,
     "section": "AI-Assisted Engineering",
     "pinned": false,
     "note": null,
     "labels": [
       "AI-Assisted Engineering",
-      "11h ago"
+      "under 1h ago"
     ],
     "also": []
   },
@@ -25,10 +25,27 @@
       "link_domain": "vectorwire.ai",
       "source": "Hacker News",
       "domain": "vectorwire.ai",
-      "meta": "Hacker News · 1.1k points · 689 comments · 16h ago",
+      "meta": "Hacker News · 1.2k points · 711 comments · 18h ago",
       "also": [],
       "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
       "icon": "https://vectorwire.ai/apple-icon.png"
+    },
+    {
+      "title": "backdoor in upstream anacron since Dec 2025",
+      "thread": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "link_domain": "openwall.com",
+      "source": "Lobsters",
+      "domain": "openwall.com",
+      "meta": "Lobsters · 100 points · 19 comments · 9h ago",
+      "also": [
+        {
+          "source": "Hacker News",
+          "thread": "https://news.ycombinator.com/item?id=51041924"
+        }
+      ],
+      "image": null,
+      "icon": "https://www.openwall.com/favicon.ico"
     },
     {
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
@@ -37,7 +54,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 468 points · 198 comments · 8h ago",
+      "meta": "Hacker News · 473 points · 208 comments · 10h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/ef2a03d4c7866ab14f1564c100d0ee642857e2e51f026def29d142a678cc35de/openai/codex/issues/70477",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -49,19 +66,7 @@
       "link_domain": "reddit.com",
       "source": "Hacker News",
       "domain": "reddit.com",
-      "meta": "Hacker News · 345 points · 212 comments · 15h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://www.reddit.com/favicon.ico"
-    },
-    {
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "thread": "https://news.ycombinator.com/item?id=51033607",
-      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "link_domain": "reddit.com",
-      "source": "Hacker News",
-      "domain": "reddit.com",
-      "meta": "Hacker News · 198 points · 74 comments · 22h ago",
+      "meta": "Hacker News · 345 points · 213 comments · 17h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reddit.com/favicon.ico"
@@ -73,7 +78,7 @@
       "link_domain": "mkir.ch",
       "source": "Lobsters",
       "domain": "mkir.ch",
-      "meta": "Lobsters · 27 points · 18 comments · 19h ago",
+      "meta": "Lobsters · 29 points · 18 comments · 21h ago",
       "also": [],
       "image": null,
       "icon": "https://mkir.ch/favicon.ico"
@@ -85,7 +90,7 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 121 points · 122 comments · 12h ago",
+      "meta": "Hacker News · 125 points · 124 comments · 14h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -97,7 +102,7 @@
       "link_domain": "rockdesk.io",
       "source": "Hacker News",
       "domain": "rockdesk.io",
-      "meta": "Hacker News · 101 points · 33 comments · 5h ago",
+      "meta": "Hacker News · 102 points · 34 comments · 7h ago",
       "also": [],
       "image": null,
       "icon": "https://rockdesk.io/favicon.ico"
@@ -114,6 +119,19 @@
       "name": "AI-Assisted Engineering",
       "cards": [
         {
+          "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+          "link": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+          "excerpt": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey",
+          "source": "Stack Overflow Blog",
+          "date": "Dec 24",
+          "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/7b0a0d225d84c8f46d24e1c8719b7f6b50948f8e-2400x1260.png?w=1200&h=630&auto=format",
+          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+          "domain": "stackoverflow.blog",
+          "hn": null,
+          "score": 5.339,
+          "coverage": 1
+        },
+        {
           "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
           "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
           "excerpt": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite,…",
@@ -123,7 +141,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 1.05,
+          "score": 0.94,
           "coverage": 1
         },
         {
@@ -136,20 +154,7 @@
           "icon": null,
           "domain": "leaddev.com",
           "hn": null,
-          "score": 0.321,
-          "coverage": 1
-        },
-        {
-          "title": "Mind the gap: Closing the AI trust gap for developers",
-          "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
-          "excerpt": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
-          "source": "Stack Overflow Blog",
-          "date": "Dec 23",
-          "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/2b91cb6c6784765415373bfd00ceba147404ecb4-12000x6293.jpg?rect=7,0,11987,6293&w=1200&h=630&auto=format",
-          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
-          "domain": "stackoverflow.blog",
-          "hn": null,
-          "score": 0.382,
+          "score": 0.31,
           "coverage": 1
         }
       ],
@@ -164,7 +169,20 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 0.427,
+          "score": 0.408,
+          "coverage": 1
+        },
+        {
+          "title": "Mind the gap: Closing the AI trust gap for developers",
+          "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+          "excerpt": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
+          "source": "Stack Overflow Blog",
+          "date": "Dec 23",
+          "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/2b91cb6c6784765415373bfd00ceba147404ecb4-12000x6293.jpg?rect=7,0,11987,6293&w=1200&h=630&auto=format",
+          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+          "domain": "stackoverflow.blog",
+          "hn": null,
+          "score": 0.366,
           "coverage": 1
         }
       ]
@@ -182,20 +200,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.723,
-          "coverage": 1
-        },
-        {
-          "title": "What's New in Ruby 4.1",
-          "link": "https://nithinbekal.com/posts/ruby-4-1/",
-          "excerpt": "Nithin Bekal's blog about programming - Ruby, Rails, Vim, Elixir.",
-          "source": "nithinbekal.com via Hacker News",
-          "date": "Dec 25",
-          "image": "https://s3.amazonaws.com/nithinbekal.com/og/ruby-4-1.png",
-          "icon": "https://nithinbekal.com/favicon.ico",
-          "domain": "nithinbekal.com",
-          "hn": "37 points · 1 comments",
-          "score": 5.606,
+          "score": 0.66,
           "coverage": 1
         }
       ],
@@ -214,7 +219,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 5.085,
+          "score": 4.619,
           "coverage": 1
         }
       ],
@@ -233,7 +238,7 @@
           "icon": null,
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 0.693,
+          "score": 0.634,
           "coverage": 1
         }
       ],
@@ -242,19 +247,6 @@
     {
       "name": "Agent Identity & Authorization",
       "cards": [
-        {
-          "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
-          "link": "https://github.com/anthod0/fast-prompt-guard",
-          "excerpt": "Sub-millisecond, ~1 MB pure TypeScript prompt injection detector for browsers, edge, and Node.js - anthod0/fast-prompt-guard",
-          "source": "github.com via Hacker News",
-          "date": "Dec 24",
-          "image": "https://opengraph.githubassets.com/0ce6b259f8a440f71e9e23028d233de867ca1fa8f8d2d181d06ddb43107f606b/anthod0/fast-prompt-guard",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "13 points · 3 comments",
-          "score": 4.682,
-          "coverage": 1
-        },
         {
           "title": "3072-bit signing keys and the path to post-quantum readiness",
           "link": "https://workos.com/blog/3072-bit-signing-keys-path-to-post-quantum-readiness",
@@ -265,7 +257,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.299,
+          "score": 0.285,
           "coverage": 1
         }
       ],
@@ -284,7 +276,7 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 4.066,
+          "score": 3.755,
           "coverage": 1
         }
       ],
@@ -303,7 +295,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.29,
+          "score": 3.038,
           "coverage": 2
         },
         {
@@ -316,7 +308,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.261,
+          "score": 0.244,
           "coverage": 1
         },
         {
@@ -329,7 +321,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.26,
+          "score": 0.243,
           "coverage": 1
         }
       ],
@@ -344,7 +336,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.919,
+          "score": 0.886,
           "coverage": 1
         },
         {
@@ -357,7 +349,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 2.582,
+          "score": 2.343,
           "coverage": 1
         },
         {
@@ -370,7 +362,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 1.931,
+          "score": 1.794,
           "coverage": 1
         },
         {
@@ -383,7 +375,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 3.29,
+          "score": 3.038,
           "coverage": 2
         },
         {
@@ -396,7 +388,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 0.246,
+          "score": 0.23,
           "coverage": 1
         }
       ]
@@ -414,7 +406,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 3.6,
+          "score": 3.259,
           "coverage": 1
         },
         {
@@ -427,7 +419,7 @@
           "icon": null,
           "domain": "cncf.io",
           "hn": null,
-          "score": 0.457,
+          "score": 0.415,
           "coverage": 1
         },
         {
@@ -440,7 +432,7 @@
           "icon": null,
           "domain": "blog.cloudflare.com",
           "hn": null,
-          "score": 0.256,
+          "score": 0.245,
           "coverage": 1
         }
       ],
@@ -455,7 +447,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.32,
+          "score": 0.299,
           "coverage": 1
         },
         {
@@ -468,7 +460,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.317,
+          "score": 0.296,
           "coverage": 1
         },
         {
@@ -481,7 +473,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.297,
+          "score": 0.278,
           "coverage": 1
         },
         {
@@ -494,7 +486,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.274,
+          "score": 0.259,
           "coverage": 1
         }
       ]
@@ -512,7 +504,7 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 3.443,
+          "score": 3.091,
           "coverage": 1
         },
         {
@@ -525,7 +517,48 @@
           "icon": null,
           "domain": "theverge.com",
           "hn": null,
-          "score": 1.628,
+          "score": 1.493,
+          "coverage": 1
+        },
+        {
+          "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+          "link": "https://github.com/Ionavel/WPSplinter-askey",
+          "excerpt": "Port of WPSplinter (Broadcom WPS RCE) to the Askey RTF3505VW — Movistar GPON HGU router. Unauthenticated Wi-Fi takeover + root bind shell in one shot. - Ionavel/WPSplinter-askey",
+          "source": "github.com via Hacker News",
+          "date": "Dec 25",
+          "image": "https://opengraph.githubassets.com/ae9fb451f37d55b531198c2f43be4ca91fedcffe118ee2563815ffd560d44d71/Ionavel/WPSplinter-askey",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "11 points · 0 comments",
+          "score": 1.734,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "What's New in Ruby 4.1",
+          "link": "https://nithinbekal.com/posts/ruby-4-1/",
+          "excerpt": "Nithin Bekal's blog about programming - Ruby, Rails, Vim, Elixir.",
+          "source": "nithinbekal.com via Hacker News",
+          "date": "Dec 25",
+          "image": "https://s3.amazonaws.com/nithinbekal.com/og/ruby-4-1.png",
+          "icon": "https://nithinbekal.com/favicon.ico",
+          "domain": "nithinbekal.com",
+          "hn": "79 points · 13 comments",
+          "score": 2.793,
+          "coverage": 1
+        },
+        {
+          "title": "Zerotier Data Security Incident",
+          "link": "https://status.zerotier.com/posts/details/PEAUZTB",
+          "excerpt": "60 points · 26 comments",
+          "source": "status.zerotier.com via Hacker News",
+          "date": "Dec 25",
+          "image": null,
+          "icon": "https://d1jprqach4ypsh.cloudfront.net/image/b94e5377-4fd5-4a06-a618-20869c0874b1.png",
+          "domain": "status.zerotier.com",
+          "hn": "60 points · 26 comments",
+          "score": 2.73,
           "coverage": 1
         },
         {
@@ -537,36 +570,21 @@
           "image": "https://blog.ericgoldman.org/wp-content/uploads/2026/02/IMG_2022-1024x1020.jpg",
           "icon": "https://blog.ericgoldman.org/favicon.ico",
           "domain": "blog.ericgoldman.org",
-          "hn": "26 points · 3 comments",
-          "score": 2.212,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "Zerotier Data Security Incident",
-          "link": "https://status.zerotier.com/posts/details/PEAUZTB",
-          "excerpt": "21 points · 6 comments",
-          "source": "status.zerotier.com via Hacker News",
-          "date": "Dec 25",
-          "image": null,
-          "icon": "https://d1jprqach4ypsh.cloudfront.net/image/b94e5377-4fd5-4a06-a618-20869c0874b1.png",
-          "domain": "status.zerotier.com",
-          "hn": "21 points · 6 comments",
-          "score": 2.46,
+          "hn": "41 points · 6 comments",
+          "score": 2.172,
           "coverage": 1
         },
         {
           "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
           "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-          "excerpt": "202 points · 63 comments",
+          "excerpt": "258 points · 69 comments",
           "source": "rewirenewsgroup.com via Hacker News",
           "date": "Dec 24",
           "image": null,
           "icon": "https://rewirenewsgroup.com/favicon.ico",
           "domain": "rewirenewsgroup.com",
-          "hn": "202 points · 63 comments",
-          "score": 2.793,
+          "hn": "258 points · 69 comments",
+          "score": 2.599,
           "coverage": 1
         },
         {
@@ -578,34 +596,8 @@
           "image": "https://calif.io/og/airdrop.jpg",
           "icon": "https://calif.io/favicon-32x32.2236d26f.png",
           "domain": "calif.io",
-          "hn": "185 points · 58 comments",
-          "score": 2.714,
-          "coverage": 1
-        },
-        {
-          "title": "Roc is sans-io",
-          "link": "https://arjunbajaj.com/roc-is-sans-io/",
-          "excerpt": "The only way to perform side-effects in Roc is through a platform, a binding to a host written in another systems language.",
-          "source": "arjunbajaj.com via Hacker News",
-          "date": "Dec 24",
-          "image": "https://arjunbajaj.com/og/roc-is-sans-io.png",
-          "icon": "https://arjunbajaj.com/apple-touch-icon.png",
-          "domain": "arjunbajaj.com",
-          "hn": "108 points · 15 comments",
-          "score": 2.292,
-          "coverage": 1
-        },
-        {
-          "title": "Backdoor in upstream anacron since Dec 2025",
-          "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-          "excerpt": "380 points · 99 comments",
-          "source": "openwall.com via Hacker News",
-          "date": "Dec 24",
-          "image": null,
-          "icon": "https://www.openwall.com/favicon.ico",
-          "domain": "openwall.com",
-          "hn": "380 points · 99 comments",
-          "score": 2.725,
+          "hn": "231 points · 69 comments",
+          "score": 2.53,
           "coverage": 1
         }
       ]
