@@ -1,0 +1,601 @@
+{
+  "date": "2026-12-25",
+  "lead": {
+    "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+    "link": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+    "excerpt": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey",
+    "source": "Stack Overflow Blog",
+    "date": "Dec 24",
+    "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/7b0a0d225d84c8f46d24e1c8719b7f6b50948f8e-2400x1260.png?w=1200&h=630&auto=format",
+    "image_credit": null,
+    "section": "AI-Assisted Engineering",
+    "pinned": false,
+    "note": null,
+    "labels": [
+      "AI-Assisted Engineering",
+      "9h ago"
+    ],
+    "also": []
+  },
+  "pulse": [
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "thread": "https://news.ycombinator.com/item?id=51036170",
+      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "link_domain": "vectorwire.ai",
+      "source": "Hacker News",
+      "domain": "vectorwire.ai",
+      "meta": "Hacker News · 1.1k points · 664 comments · 14h ago",
+      "also": [],
+      "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+      "icon": "https://vectorwire.ai/apple-icon.png"
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "thread": "https://news.ycombinator.com/item?id=51042083",
+      "link": "https://github.com/openai/codex/issues/70477",
+      "link_domain": "github.com",
+      "source": "Hacker News",
+      "domain": "github.com",
+      "meta": "Hacker News · 448 points · 194 comments · 6h ago",
+      "also": [],
+      "image": "https://opengraph.githubassets.com/ef2a03d4c7866ab14f1564c100d0ee642857e2e51f026def29d142a678cc35de/openai/codex/issues/70477",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
+    },
+    {
+      "title": "A sonnet for another machine",
+      "thread": "https://news.ycombinator.com/item?id=51032133",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "link_domain": "openai.com",
+      "source": "Hacker News",
+      "domain": "openai.com",
+      "meta": "Hacker News · 444 points · 464 comments · 23h ago",
+      "also": [],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+      "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+    },
+    {
+      "title": "OpenAI has banned composing music in Codex",
+      "thread": "https://news.ycombinator.com/item?id=51036911",
+      "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "link_domain": "reddit.com",
+      "source": "Hacker News",
+      "domain": "reddit.com",
+      "meta": "Hacker News · 343 points · 212 comments · 13h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://www.reddit.com/favicon.ico"
+    },
+    {
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "thread": "https://news.ycombinator.com/item?id=51033607",
+      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "link_domain": "reddit.com",
+      "source": "Hacker News",
+      "domain": "reddit.com",
+      "meta": "Hacker News · 198 points · 74 comments · 20h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://www.reddit.com/favicon.ico"
+    },
+    {
+      "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+      "thread": "https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its",
+      "link": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+      "link_domain": "mkir.ch",
+      "source": "Lobsters",
+      "domain": "mkir.ch",
+      "meta": "Lobsters · 27 points · 17 comments · 17h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://mkir.ch/favicon.ico"
+    },
+    {
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "thread": "https://news.ycombinator.com/item?id=51039208",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 119 points · 121 comments · 10h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
+  ],
+  "sections": [
+    {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+          "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+          "excerpt": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite,…",
+          "source": "Simon Willison",
+          "date": "Dec 24",
+          "image": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.189,
+          "coverage": 1
+        },
+        {
+          "title": "AI makes engineers look more senior than they are",
+          "link": "https://leaddev.com/ai/ai-makes-engineers-look-more-senior-than-they-are?utm_source=leaddev&utm_medium=RSS",
+          "excerpt": "Assessing engineering seniority in the age of AI.",
+          "source": "LeadDev",
+          "date": "Dec 23",
+          "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/01/introvert-highlight-04-1.png",
+          "icon": null,
+          "domain": "leaddev.com",
+          "hn": null,
+          "score": 0.333,
+          "coverage": 1
+        },
+        {
+          "title": "Mind the gap: Closing the AI trust gap for developers",
+          "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+          "excerpt": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
+          "source": "Stack Overflow Blog",
+          "date": "Dec 23",
+          "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/2b91cb6c6784765415373bfd00ceba147404ecb4-12000x6293.jpg?rect=7,0,11987,6293&w=1200&h=630&auto=format",
+          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+          "domain": "stackoverflow.blog",
+          "hn": null,
+          "score": 0.399,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "“It builds” is not “it's trustworthy”",
+          "link": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/",
+          "excerpt": "Founded in 2008, Stack Overflow’s public platform is used by nearly everyone who codes to learn, share their knowledge, collaborate, and build their careers.",
+          "source": "Stack Overflow Blog",
+          "date": "Dec 23",
+          "image": null,
+          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+          "domain": "stackoverflow.blog",
+          "hn": null,
+          "score": 0.449,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "AI Agents & Agent Security",
+      "cards": [
+        {
+          "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+          "link": "https://latent.space/p/greptile/",
+          "excerpt": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+          "source": "Latent Space",
+          "date": "Dec 24",
+          "image": "https://i.ytimg.com/vi/-qR0XiuQCDo/maxresdefault.jpg",
+          "icon": null,
+          "domain": "latent.space",
+          "hn": null,
+          "score": 0.801,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "AI-Native SDLC & Software Factories",
+      "cards": [
+        {
+          "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+          "link": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+          "excerpt": "Moonshot AI’s Kimi K3.1 Pro passed only three out of 45 trials on Letta’s FrontierMemory benchmark, with or without access",
+          "source": "The New Stack",
+          "date": "Dec 24",
+          "image": "https://cdn.thenewstack.io/media/2026/12/c826d2a4-bhautik-patel-cfsjuub_q-y-unsplash-1024x576.jpg",
+          "icon": null,
+          "domain": "thenewstack.io",
+          "hn": null,
+          "score": 5.657,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Leadership",
+      "cards": [
+        {
+          "title": "The Software Setup",
+          "link": "https://randsinrepose.com/archives/the-software-setup/",
+          "excerpt": "I do 90% of my work on the desktop. Phone and Pad are mostly for consumption. Bear. This is where all writing goes. I used to keep one flat list of writing, but thanks to the robots, I am using tags to organize articles for books. I have been using the Panic Mode theme for… more",
+          "source": "Rands in Repose",
+          "date": "Dec 24",
+          "image": "https://randsinrepose.com/wp-content/uploads/2026/12/raycast-project-picker-1150x728.png",
+          "icon": null,
+          "domain": "randsinrepose.com",
+          "hn": null,
+          "score": 0.764,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Agent Identity & Authorization",
+      "cards": [
+        {
+          "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+          "link": "https://github.com/anthod0/fast-prompt-guard",
+          "excerpt": "Sub-millisecond, ~1 MB pure TypeScript prompt injection detector for browsers, edge, and Node.js - anthod0/fast-prompt-guard",
+          "source": "github.com via Hacker News",
+          "date": "Dec 24",
+          "image": "https://opengraph.githubassets.com/0ce6b259f8a440f71e9e23028d233de867ca1fa8f8d2d181d06ddb43107f606b/anthod0/fast-prompt-guard",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "11 points · 2 comments",
+          "score": 4.992,
+          "coverage": 1
+        },
+        {
+          "title": "3072-bit signing keys and the path to post-quantum readiness",
+          "link": "https://workos.com/blog/3072-bit-signing-keys-path-to-post-quantum-readiness",
+          "excerpt": "New WorkOS teams now sign tokens with 3072-bit RSA keys. It is an interim step, not post-quantum cryptography. Here is what changed and what is next.",
+          "source": "WorkOS Blog",
+          "date": "Dec 24",
+          "image": "https://images.workoscdn.com/images/186f821f-1f3e-4f56-b7fc-9f7793d8747b.png?auto=format&fit=clip&q=80",
+          "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
+          "domain": "workos.com",
+          "hn": null,
+          "score": 0.315,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Secrets & NHI",
+      "cards": [
+        {
+          "title": "AI Security Posture Management (AISPM): An Eight-Phase Guide to Auditing Agent Access",
+          "link": "https://blog.gitguardian.com/ai-security-posture-management/",
+          "excerpt": "Every AI agent, MCP server, and API key shifts your security posture. This eight-phase AI security posture management (AISPM) audit shows what your agents can reach, which credentials still work, and how to score your progress.",
+          "source": "GitGuardian",
+          "date": "Dec 24",
+          "image": "https://storage.ghost.io/c/42/5d/425d266f-cf99-406e-9436-597a19bed011/content/images/2026/12/aispm-thumbnail--1-.png",
+          "icon": null,
+          "domain": "blog.gitguardian.com",
+          "hn": null,
+          "score": 4.435,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+          "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+          "excerpt": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received…",
+          "source": "The Hacker News",
+          "date": "Dec 24",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 3.589,
+          "coverage": 2
+        },
+        {
+          "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+          "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+          "excerpt": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.",
+          "source": "SecurityWeek",
+          "date": "Dec 24",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.282,
+          "coverage": 1
+        },
+        {
+          "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+          "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+          "excerpt": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.",
+          "source": "SecurityWeek",
+          "date": "Dec 24",
+          "image": "https://www.securityweek.com/wp-content/uploads/2024/09/update-patch-exploited.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.28,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+          "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+          "excerpt": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers.",
+          "source": "SecurityWeek",
+          "date": "Dec 23",
+          "image": "https://www.securityweek.com/wp-content/uploads/2024/07/bank-cyber-heist-theft.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.954,
+          "coverage": 1
+        },
+        {
+          "title": "Singapore healthcare data breach impacts 1.1 million people",
+          "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+          "excerpt": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 24",
+          "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 2.878,
+          "coverage": 1
+        },
+        {
+          "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+          "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+          "excerpt": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 24",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 2.092,
+          "coverage": 1
+        },
+        {
+          "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+          "excerpt": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 24",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 3.589,
+          "coverage": 2
+        },
+        {
+          "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+          "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+          "excerpt": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 24",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 0.264,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "Platform, Cloud & Reliability",
+      "cards": [
+        {
+          "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+          "link": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
+          "source": "InfoQ",
+          "date": "Dec 24",
+          "image": "https://res.infoq.com/news/2026/12/openfrognano-4b-coding-agent/en/headerimage/openfrognano-4b-1798142675192.jpeg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 4.021,
+          "coverage": 1
+        },
+        {
+          "title": "How to build your own DBaaS",
+          "link": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
+          "excerpt": "First of all, we need to understand why users decide to use fully managed databases delivered by hyperscalers or managed service providers. There are a lot of perks, including reduced operational overhead, automated backups, built-in high...",
+          "source": "Blog – Cloud Native Computing Foundation",
+          "date": "Dec 24",
+          "image": "https://www.cncf.io/wp-content/uploads/2026/12/image-74af3b43.jpg",
+          "icon": null,
+          "domain": "cncf.io",
+          "hn": null,
+          "score": 0.509,
+          "coverage": 1
+        },
+        {
+          "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+          "link": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "excerpt": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+          "source": "Cloudflare Blog",
+          "date": "Dec 23",
+          "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HRKC25689X276V1CN1VY.png",
+          "icon": null,
+          "domain": "blog.cloudflare.com",
+          "hn": null,
+          "score": 0.268,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+          "link": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi",
+          "source": "InfoQ",
+          "date": "Dec 24",
+          "image": "https://res.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/en/headerimage/generatedHeaderImage-1797333856340.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.345,
+          "coverage": 1
+        },
+        {
+          "title": "Testing AI Systems: Same Techniques on a Different Landscape",
+          "link": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Testing is about looking for information to reduce uncertainty. AI adds new risks (hallucinations, biases, non-determinism), but risk-based testing remains the same. Teams can shift from single-run pass/fail to statistical thresholds, add drift monitoring via large-scale evaluations, and test the…",
+          "source": "InfoQ",
+          "date": "Dec 24",
+          "image": "https://res.infoq.com/news/2026/12/testing-AI-systems/en/headerimage/header-1797858314418.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.341,
+          "coverage": 1
+        },
+        {
+          "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+          "link": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Reactor, a winapp ask command that searches WinUI samples and Microsoft Learn, AAC audio capture in…",
+          "source": "InfoQ",
+          "date": "Dec 24",
+          "image": "https://res.infoq.com/news/2026/12/microsoft-winapp-cli-09/en/headerimage/generatedHeaderImage-1798055406893.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.318,
+          "coverage": 1
+        },
+        {
+          "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
+          "link": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It supports React, Vue, Svelte and vanilla JavaScript. It is at version 0.0.3, so the API may change,…",
+          "source": "InfoQ",
+          "date": "Dec 24",
+          "image": "https://res.infoq.com/news/2026/12/skullet-skeleton-loader-react/en/headerimage/generatedHeaderImage-1798014100855.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.292,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "News & Research",
+      "cards": [
+        {
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "source": "TechCrunch",
+          "date": "Dec 24",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
+          "domain": "techcrunch.com",
+          "hn": null,
+          "score": 3.887,
+          "coverage": 1
+        },
+        {
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in…",
+          "source": "The Verge",
+          "date": "Dec 24",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+          "icon": null,
+          "domain": "theverge.com",
+          "hn": null,
+          "score": 1.79,
+          "coverage": 1
+        },
+        {
+          "title": "Ombrine – a web browser written from scratch in Go",
+          "link": "https://github.com/ombrine/ombrine",
+          "excerpt": "The Ombrine web browser. Contribute to ombrine/ombrine development by creating an account on GitHub.",
+          "source": "github.com via Hacker News",
+          "date": "Dec 24",
+          "image": "https://opengraph.githubassets.com/df016a9a8e748abc4b5a65c20408956e6523d0d2794f96e1a057220485861f18/ombrine/ombrine",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "54 points · 40 comments",
+          "score": 2.74,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+          "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+          "excerpt": "159 points · 45 comments",
+          "source": "rewirenewsgroup.com via Hacker News",
+          "date": "Dec 24",
+          "image": null,
+          "icon": "https://rewirenewsgroup.com/favicon.ico",
+          "domain": "rewirenewsgroup.com",
+          "hn": "159 points · 45 comments",
+          "score": 3.011,
+          "coverage": 1
+        },
+        {
+          "title": "A full 0-click AirDrop chain from a TLS bug",
+          "link": "https://calif.io/research/airdrop",
+          "excerpt": "A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.",
+          "source": "calif.io via Hacker News",
+          "date": "Dec 24",
+          "image": "https://calif.io/og/airdrop.jpg",
+          "icon": "https://calif.io/favicon-32x32.2236d26f.png",
+          "domain": "calif.io",
+          "hn": "136 points · 36 comments",
+          "score": 2.879,
+          "coverage": 1
+        },
+        {
+          "title": "Roc is sans-io",
+          "link": "https://arjunbajaj.com/roc-is-sans-io/",
+          "excerpt": "The only way to perform side-effects in Roc is through a platform, a binding to a host written in another systems language.",
+          "source": "arjunbajaj.com via Hacker News",
+          "date": "Dec 24",
+          "image": "https://arjunbajaj.com/og/roc-is-sans-io.png",
+          "icon": "https://arjunbajaj.com/apple-touch-icon.png",
+          "domain": "arjunbajaj.com",
+          "hn": "93 points · 15 comments",
+          "score": 2.496,
+          "coverage": 1
+        },
+        {
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+          "excerpt": "315 points · 74 comments",
+          "source": "openwall.com via Hacker News",
+          "date": "Dec 24",
+          "image": null,
+          "icon": "https://www.openwall.com/favicon.ico",
+          "domain": "openwall.com",
+          "hn": "315 points · 74 comments",
+          "score": 2.933,
+          "coverage": 1
+        },
+        {
+          "title": "An Ode to Header Files",
+          "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+          "excerpt": "C and C++ have a somewhat distinctive feature that almost no language since hasdecided to replicate, which is to put public API declarations into separatefil...",
+          "source": "blog.reverberate.org via Hacker News",
+          "date": "Dec 24",
+          "image": null,
+          "icon": "https://blog.reverberate.org/favicon.ico",
+          "domain": "blog.reverberate.org",
+          "hn": "109 points · 75 comments",
+          "score": 2.443,
+          "coverage": 1
+        }
+      ]
+    }
+  ]
+}
