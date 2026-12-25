@@ -13,7 +13,7 @@
     "note": null,
     "labels": [
       "AI-Assisted Engineering",
-      "under 1h ago"
+      "3h ago"
     ],
     "also": []
   },
@@ -25,7 +25,7 @@
       "link_domain": "vectorwire.ai",
       "source": "Hacker News",
       "domain": "vectorwire.ai",
-      "meta": "Hacker News · 1.2k points · 711 comments · 18h ago",
+      "meta": "Hacker News · 1.2k points · 721 comments · 21h ago",
       "also": [],
       "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
       "icon": "https://vectorwire.ai/apple-icon.png"
@@ -37,7 +37,7 @@
       "link_domain": "openwall.com",
       "source": "Lobsters",
       "domain": "openwall.com",
-      "meta": "Lobsters · 100 points · 19 comments · 9h ago",
+      "meta": "Lobsters · 110 points · 21 comments · 12h ago",
       "also": [
         {
           "source": "Hacker News",
@@ -54,7 +54,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 473 points · 208 comments · 10h ago",
+      "meta": "Hacker News · 485 points · 210 comments · 13h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/ef2a03d4c7866ab14f1564c100d0ee642857e2e51f026def29d142a678cc35de/openai/codex/issues/70477",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -66,22 +66,10 @@
       "link_domain": "reddit.com",
       "source": "Hacker News",
       "domain": "reddit.com",
-      "meta": "Hacker News · 345 points · 213 comments · 17h ago",
+      "meta": "Hacker News · 347 points · 215 comments · 20h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reddit.com/favicon.ico"
-    },
-    {
-      "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
-      "thread": "https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its",
-      "link": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
-      "link_domain": "mkir.ch",
-      "source": "Lobsters",
-      "domain": "mkir.ch",
-      "meta": "Lobsters · 29 points · 18 comments · 21h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://mkir.ch/favicon.ico"
     },
     {
       "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
@@ -90,7 +78,7 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 125 points · 124 comments · 14h ago",
+      "meta": "Hacker News · 130 points · 126 comments · 17h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -102,10 +90,22 @@
       "link_domain": "rockdesk.io",
       "source": "Hacker News",
       "domain": "rockdesk.io",
-      "meta": "Hacker News · 102 points · 34 comments · 7h ago",
+      "meta": "Hacker News · 105 points · 34 comments · 10h ago",
       "also": [],
       "image": null,
       "icon": "https://rockdesk.io/favicon.ico"
+    },
+    {
+      "title": "Zerotier Data Security Incident",
+      "thread": "https://news.ycombinator.com/item?id=51045551",
+      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "link_domain": "status.zerotier.com",
+      "source": "Hacker News",
+      "domain": "status.zerotier.com",
+      "meta": "Hacker News · 101 points · 46 comments · 6h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://d1jprqach4ypsh.cloudfront.net/image/b94e5377-4fd5-4a06-a618-20869c0874b1.png"
     }
   ],
   "always": [
@@ -128,7 +128,7 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 5.339,
+          "score": 4.792,
           "coverage": 1
         },
         {
@@ -141,20 +141,20 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.94,
+          "score": 0.815,
           "coverage": 1
         },
         {
-          "title": "AI makes engineers look more senior than they are",
-          "link": "https://leaddev.com/ai/ai-makes-engineers-look-more-senior-than-they-are?utm_source=leaddev&utm_medium=RSS",
-          "excerpt": "Assessing engineering seniority in the age of AI.",
-          "source": "LeadDev",
+          "title": "Mind the gap: Closing the AI trust gap for developers",
+          "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+          "excerpt": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
+          "source": "Stack Overflow Blog",
           "date": "Dec 23",
-          "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/01/introvert-highlight-04-1.png",
-          "icon": null,
-          "domain": "leaddev.com",
+          "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/2b91cb6c6784765415373bfd00ceba147404ecb4-12000x6293.jpg?rect=7,0,11987,6293&w=1200&h=630&auto=format",
+          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+          "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 0.31,
+          "score": 0.346,
           "coverage": 1
         }
       ],
@@ -169,20 +169,7 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 0.408,
-          "coverage": 1
-        },
-        {
-          "title": "Mind the gap: Closing the AI trust gap for developers",
-          "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
-          "excerpt": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
-          "source": "Stack Overflow Blog",
-          "date": "Dec 23",
-          "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/2b91cb6c6784765415373bfd00ceba147404ecb4-12000x6293.jpg?rect=7,0,11987,6293&w=1200&h=630&auto=format",
-          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
-          "domain": "stackoverflow.blog",
-          "hn": null,
-          "score": 0.366,
+          "score": 0.382,
           "coverage": 1
         }
       ]
@@ -200,7 +187,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.66,
+          "score": 0.584,
           "coverage": 1
         }
       ],
@@ -219,7 +206,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 4.619,
+          "score": 4.071,
           "coverage": 1
         }
       ],
@@ -238,7 +225,7 @@
           "icon": null,
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 0.634,
+          "score": 0.564,
           "coverage": 1
         }
       ],
@@ -247,6 +234,19 @@
     {
       "name": "Agent Identity & Authorization",
       "cards": [
+        {
+          "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+          "link": "https://github.com/anthod0/fast-prompt-guard",
+          "excerpt": "Sub-millisecond, ~1 MB pure TypeScript prompt injection detector for browsers, edge, and Node.js - anthod0/fast-prompt-guard",
+          "source": "github.com via Hacker News",
+          "date": "Dec 24",
+          "image": "https://opengraph.githubassets.com/0ce6b259f8a440f71e9e23028d233de867ca1fa8f8d2d181d06ddb43107f606b/anthod0/fast-prompt-guard",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "14 points · 3 comments",
+          "score": 3.911,
+          "coverage": 1
+        },
         {
           "title": "3072-bit signing keys and the path to post-quantum readiness",
           "link": "https://workos.com/blog/3072-bit-signing-keys-path-to-post-quantum-readiness",
@@ -257,7 +257,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.285,
+          "score": 0.266,
           "coverage": 1
         }
       ],
@@ -276,7 +276,7 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 3.755,
+          "score": 3.375,
           "coverage": 1
         }
       ],
@@ -285,6 +285,47 @@
     {
       "name": "Security & AppSec",
       "cards": [
+        {
+          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+          "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+          "excerpt": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The…",
+          "source": "The Hacker News",
+          "date": "Dec 25",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.509,
+          "coverage": 1
+        },
+        {
+          "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+          "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+          "excerpt": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify…",
+          "source": "The Hacker News",
+          "date": "Dec 25",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 3.385,
+          "coverage": 1
+        },
+        {
+          "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+          "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+          "excerpt": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security…",
+          "source": "The Hacker News",
+          "date": "Dec 25",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.471,
+          "coverage": 1
+        }
+      ],
+      "more": [
         {
           "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
           "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
@@ -295,7 +336,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.038,
+          "score": 2.73,
           "coverage": 2
         },
         {
@@ -308,7 +349,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.244,
+          "score": 0.222,
           "coverage": 1
         },
         {
@@ -321,11 +362,9 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.243,
+          "score": 0.221,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Voya Financial Discloses Data Breach Impacting Thousands",
           "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
@@ -336,7 +375,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.886,
+          "score": 0.843,
           "coverage": 1
         },
         {
@@ -349,46 +388,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 2.343,
-          "coverage": 1
-        },
-        {
-          "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-          "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-          "excerpt": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 24",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 1.794,
-          "coverage": 1
-        },
-        {
-          "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-          "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-          "excerpt": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 24",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 3.038,
-          "coverage": 2
-        },
-        {
-          "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-          "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-          "excerpt": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 24",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 0.23,
+          "score": 2.061,
           "coverage": 1
         }
       ]
@@ -406,7 +406,20 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 3.259,
+          "score": 2.861,
+          "coverage": 1
+        },
+        {
+          "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+          "link": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking…",
+          "source": "InfoQ",
+          "date": "Dec 25",
+          "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 3.983,
           "coverage": 1
         },
         {
@@ -419,9 +432,11 @@
           "icon": null,
           "domain": "cncf.io",
           "hn": null,
-          "score": 0.415,
+          "score": 0.365,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
           "link": "https://blog.cloudflare.com/tepd-disaggregation/",
@@ -432,11 +447,22 @@
           "icon": null,
           "domain": "blog.cloudflare.com",
           "hn": null,
-          "score": 0.245,
+          "score": 0.23,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
+        {
+          "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+          "link": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance, telemetry, and backups, including point-in-time recovery across clusters. By…",
+          "source": "InfoQ",
+          "date": "Dec 25",
+          "image": "https://res.infoq.com/news/2026/12/aurora-database-cluster-groups/en/headerimage/generatedHeaderImage-1797707525184.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.648,
+          "coverage": 1
+        },
         {
           "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
           "link": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -447,7 +473,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.299,
+          "score": 0.272,
           "coverage": 1
         },
         {
@@ -460,7 +486,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.296,
+          "score": 0.27,
           "coverage": 1
         },
         {
@@ -473,20 +499,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.278,
-          "coverage": 1
-        },
-        {
-          "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
-          "link": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It supports React, Vue, Svelte and vanilla JavaScript. It is at version 0.0.3, so the API may change,…",
-          "source": "InfoQ",
-          "date": "Dec 24",
-          "image": "https://res.infoq.com/news/2026/12/skullet-skeleton-loader-react/en/headerimage/generatedHeaderImage-1798014100855.jpg",
-          "icon": null,
-          "domain": "infoq.com",
-          "hn": null,
-          "score": 0.259,
+          "score": 0.255,
           "coverage": 1
         }
       ]
@@ -504,7 +517,7 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 3.091,
+          "score": 2.688,
           "coverage": 1
         },
         {
@@ -517,87 +530,87 @@
           "icon": null,
           "domain": "theverge.com",
           "hn": null,
-          "score": 1.493,
+          "score": 1.331,
           "coverage": 1
         },
         {
-          "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
-          "link": "https://github.com/Ionavel/WPSplinter-askey",
-          "excerpt": "Port of WPSplinter (Broadcom WPS RCE) to the Askey RTF3505VW — Movistar GPON HGU router. Unauthenticated Wi-Fi takeover + root bind shell in one shot. - Ionavel/WPSplinter-askey",
-          "source": "github.com via Hacker News",
-          "date": "Dec 25",
-          "image": "https://opengraph.githubassets.com/ae9fb451f37d55b531198c2f43be4ca91fedcffe118ee2563815ffd560d44d71/Ionavel/WPSplinter-askey",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "11 points · 0 comments",
-          "score": 1.734,
+          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "excerpt": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+          "source": "Ars Technica",
+          "date": "Dec 24",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-500x500-1797969494.jpg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.274,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "What's New in Ruby 4.1",
-          "link": "https://nithinbekal.com/posts/ruby-4-1/",
-          "excerpt": "Nithin Bekal's blog about programming - Ruby, Rails, Vim, Elixir.",
-          "source": "nithinbekal.com via Hacker News",
-          "date": "Dec 25",
-          "image": "https://s3.amazonaws.com/nithinbekal.com/og/ruby-4-1.png",
-          "icon": "https://nithinbekal.com/favicon.ico",
-          "domain": "nithinbekal.com",
-          "hn": "79 points · 13 comments",
-          "score": 2.793,
-          "coverage": 1
-        },
-        {
-          "title": "Zerotier Data Security Incident",
-          "link": "https://status.zerotier.com/posts/details/PEAUZTB",
-          "excerpt": "60 points · 26 comments",
-          "source": "status.zerotier.com via Hacker News",
-          "date": "Dec 25",
-          "image": null,
-          "icon": "https://d1jprqach4ypsh.cloudfront.net/image/b94e5377-4fd5-4a06-a618-20869c0874b1.png",
-          "domain": "status.zerotier.com",
-          "hn": "60 points · 26 comments",
-          "score": 2.73,
-          "coverage": 1
-        },
-        {
-          "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-          "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-          "excerpt": "Meta recently has had a string of tough rulings in lawsuits over “scammy ads,” including the Forrest and Calise cases. A damaging 2025 Reuters report has inspired further litigation. This blog post covers two rulings from the past week where...",
-          "source": "blog.ericgoldman.org via Hacker News",
-          "date": "Dec 25",
-          "image": "https://blog.ericgoldman.org/wp-content/uploads/2026/02/IMG_2022-1024x1020.jpg",
-          "icon": "https://blog.ericgoldman.org/favicon.ico",
-          "domain": "blog.ericgoldman.org",
-          "hn": "41 points · 6 comments",
-          "score": 2.172,
-          "coverage": 1
-        },
-        {
-          "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-          "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-          "excerpt": "258 points · 69 comments",
-          "source": "rewirenewsgroup.com via Hacker News",
+          "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+          "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "excerpt": "Watching Earth from spacecraft to understand what living planets look like.",
+          "source": "Ars Technica",
           "date": "Dec 24",
-          "image": null,
-          "icon": "https://rewirenewsgroup.com/favicon.ico",
-          "domain": "rewirenewsgroup.com",
-          "hn": "258 points · 69 comments",
-          "score": 2.599,
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.24,
           "coverage": 1
         },
         {
-          "title": "A full 0-click AirDrop chain from a TLS bug",
-          "link": "https://calif.io/research/airdrop",
-          "excerpt": "A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.",
-          "source": "calif.io via Hacker News",
+          "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+          "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+          "excerpt": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+          "source": "Ars Technica",
           "date": "Dec 24",
-          "image": "https://calif.io/og/airdrop.jpg",
-          "icon": "https://calif.io/favicon-32x32.2236d26f.png",
-          "domain": "calif.io",
-          "hn": "231 points · 69 comments",
-          "score": 2.53,
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-500x500.jpg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.225,
+          "coverage": 1
+        },
+        {
+          "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+          "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+          "excerpt": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+          "source": "Ars Technica",
+          "date": "Dec 24",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-500x500.jpg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.218,
+          "coverage": 1
+        },
+        {
+          "title": "In Memoriam: Our top 12 Clint Eastwood films",
+          "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+          "excerpt": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+          "source": "Ars Technica",
+          "date": "Dec 23",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-500x500-1798053299.jpg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.157,
+          "coverage": 1
+        },
+        {
+          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+          "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+          "excerpt": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+          "source": "Ars Technica",
+          "date": "Dec 23",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-500x500-1763068267.jpg",
+          "icon": null,
+          "domain": "arstechnica.com",
+          "hn": null,
+          "score": 0.15,
           "coverage": 1
         }
       ]
