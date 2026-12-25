@@ -1,35 +1,23 @@
 {
   "date": "2026-12-25",
   "lead": {
-    "title": "A Markdown file isn’t a guardrail",
-    "link": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
-    "excerpt": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
-    "source": "Stack Overflow Blog",
+    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines,…",
+    "source": "Simon Willison",
     "date": "Dec 25",
-    "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format",
+    "image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
     "image_credit": null,
     "section": "AI-Assisted Engineering",
     "pinned": false,
     "note": null,
     "labels": [
       "AI-Assisted Engineering",
-      "3h ago"
+      "under 1h ago"
     ],
     "also": []
   },
   "pulse": [
-    {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "thread": "https://news.ycombinator.com/item?id=51036170",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "link_domain": "vectorwire.ai",
-      "source": "Hacker News",
-      "domain": "vectorwire.ai",
-      "meta": "Hacker News · 1.2k points · 721 comments · 21h ago",
-      "also": [],
-      "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
-      "icon": "https://vectorwire.ai/apple-icon.png"
-    },
     {
       "title": "backdoor in upstream anacron since Dec 2025",
       "thread": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
@@ -37,7 +25,7 @@
       "link_domain": "openwall.com",
       "source": "Lobsters",
       "domain": "openwall.com",
-      "meta": "Lobsters · 110 points · 21 comments · 12h ago",
+      "meta": "Lobsters · 129 points · 21 comments · 15h ago",
       "also": [
         {
           "source": "Hacker News",
@@ -54,7 +42,7 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 485 points · 210 comments · 13h ago",
+      "meta": "Hacker News · 491 points · 219 comments · 15h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/ef2a03d4c7866ab14f1564c100d0ee642857e2e51f026def29d142a678cc35de/openai/codex/issues/70477",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
@@ -66,7 +54,7 @@
       "link_domain": "reddit.com",
       "source": "Hacker News",
       "domain": "reddit.com",
-      "meta": "Hacker News · 347 points · 215 comments · 20h ago",
+      "meta": "Hacker News · 348 points · 216 comments · 22h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reddit.com/favicon.ico"
@@ -78,22 +66,10 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 130 points · 126 comments · 17h ago",
+      "meta": "Hacker News · 133 points · 127 comments · 19h ago",
       "also": [],
       "image": null,
       "icon": null
-    },
-    {
-      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-      "thread": "https://news.ycombinator.com/item?id=51043481",
-      "link": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "link_domain": "rockdesk.io",
-      "source": "Hacker News",
-      "domain": "rockdesk.io",
-      "meta": "Hacker News · 105 points · 34 comments · 10h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://rockdesk.io/favicon.ico"
     },
     {
       "title": "Zerotier Data Security Incident",
@@ -102,10 +78,22 @@
       "link_domain": "status.zerotier.com",
       "source": "Hacker News",
       "domain": "status.zerotier.com",
-      "meta": "Hacker News · 101 points · 46 comments · 6h ago",
+      "meta": "Hacker News · 127 points · 54 comments · 8h ago",
       "also": [],
       "image": null,
       "icon": "https://d1jprqach4ypsh.cloudfront.net/image/b94e5377-4fd5-4a06-a618-20869c0874b1.png"
+    },
+    {
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "thread": "https://news.ycombinator.com/item?id=51043481",
+      "link": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "link_domain": "rockdesk.io",
+      "source": "Hacker News",
+      "domain": "rockdesk.io",
+      "meta": "Hacker News · 108 points · 34 comments · 13h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://rockdesk.io/favicon.ico"
     }
   ],
   "always": [
@@ -128,7 +116,20 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 4.792,
+          "score": 4.375,
+          "coverage": 1
+        },
+        {
+          "title": "A Markdown file isn’t a guardrail",
+          "link": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+          "excerpt": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
+          "source": "Stack Overflow Blog",
+          "date": "Dec 25",
+          "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format",
+          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+          "domain": "stackoverflow.blog",
+          "hn": null,
+          "score": 4.967,
           "coverage": 1
         },
         {
@@ -141,20 +142,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.815,
-          "coverage": 1
-        },
-        {
-          "title": "Mind the gap: Closing the AI trust gap for developers",
-          "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
-          "excerpt": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
-          "source": "Stack Overflow Blog",
-          "date": "Dec 23",
-          "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/2b91cb6c6784765415373bfd00ceba147404ecb4-12000x6293.jpg?rect=7,0,11987,6293&w=1200&h=630&auto=format",
-          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
-          "domain": "stackoverflow.blog",
-          "hn": null,
-          "score": 0.346,
+          "score": 0.725,
           "coverage": 1
         }
       ],
@@ -169,7 +157,20 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 0.382,
+          "score": 0.361,
+          "coverage": 1
+        },
+        {
+          "title": "Mind the gap: Closing the AI trust gap for developers",
+          "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+          "excerpt": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
+          "source": "Stack Overflow Blog",
+          "date": "Dec 23",
+          "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/2b91cb6c6784765415373bfd00ceba147404ecb4-12000x6293.jpg?rect=7,0,11987,6293&w=1200&h=630&auto=format",
+          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+          "domain": "stackoverflow.blog",
+          "hn": null,
+          "score": 0.328,
           "coverage": 1
         }
       ]
@@ -187,7 +188,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.584,
+          "score": 0.528,
           "coverage": 1
         }
       ],
@@ -206,7 +207,7 @@
           "icon": null,
           "domain": "thenewstack.io",
           "hn": null,
-          "score": 4.071,
+          "score": 3.666,
           "coverage": 1
         }
       ],
@@ -225,7 +226,7 @@
           "icon": null,
           "domain": "randsinrepose.com",
           "hn": null,
-          "score": 0.564,
+          "score": 0.512,
           "coverage": 1
         }
       ],
@@ -244,7 +245,7 @@
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
           "hn": "14 points · 3 comments",
-          "score": 3.911,
+          "score": 3.573,
           "coverage": 1
         },
         {
@@ -257,7 +258,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 0.266,
+          "score": 0.251,
           "coverage": 1
         }
       ],
@@ -276,7 +277,7 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 3.375,
+          "score": 3.084,
           "coverage": 1
         }
       ],
@@ -285,6 +286,32 @@
     {
       "name": "Security & AppSec",
       "cards": [
+        {
+          "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+          "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+          "excerpt": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its…",
+          "source": "The Hacker News",
+          "date": "Dec 25",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.523,
+          "coverage": 1
+        },
+        {
+          "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+          "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+          "excerpt": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get…",
+          "source": "The Hacker News",
+          "date": "Dec 25",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.496,
+          "coverage": 1
+        },
         {
           "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
           "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
@@ -295,9 +322,11 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.509,
+          "score": 0.426,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
           "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
@@ -308,7 +337,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.385,
+          "score": 2.86,
           "coverage": 1
         },
         {
@@ -321,11 +350,9 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.471,
+          "score": 0.4,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
           "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
@@ -336,7 +363,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 2.73,
+          "score": 2.495,
           "coverage": 2
         },
         {
@@ -349,7 +376,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.222,
+          "score": 0.204,
           "coverage": 1
         },
         {
@@ -362,33 +389,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 0.221,
-          "coverage": 1
-        },
-        {
-          "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-          "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-          "excerpt": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers.",
-          "source": "SecurityWeek",
-          "date": "Dec 23",
-          "image": "https://www.securityweek.com/wp-content/uploads/2024/07/bank-cyber-heist-theft.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 0.843,
-          "coverage": 1
-        },
-        {
-          "title": "Singapore healthcare data breach impacts 1.1 million people",
-          "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-          "excerpt": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 24",
-          "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 2.061,
+          "score": 0.204,
           "coverage": 1
         }
       ]
@@ -406,7 +407,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 2.861,
+          "score": 2.568,
           "coverage": 1
         },
         {
@@ -419,7 +420,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 3.983,
+          "score": 3.366,
           "coverage": 1
         },
         {
@@ -432,7 +433,7 @@
           "icon": null,
           "domain": "cncf.io",
           "hn": null,
-          "score": 0.365,
+          "score": 0.329,
           "coverage": 1
         }
       ],
@@ -447,7 +448,20 @@
           "icon": null,
           "domain": "blog.cloudflare.com",
           "hn": null,
-          "score": 0.23,
+          "score": 0.218,
+          "coverage": 1
+        },
+        {
+          "title": "Presentation: All Tech Debt is NOT Created Equal",
+          "link": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Joy Ebertz explains how senior engineers and architects can prioritize technical debt without striving for costly perfection. She walks through six key evaluation questions, and shows how to translate technical trade-offs into dollar-based business cases for leadership, and explores how…",
+          "source": "InfoQ",
+          "date": "Dec 25",
+          "image": "https://res.infoq.com/presentations/prioritizing-technical-debt-business-case/en/mediumimage/medium-1795610109924.jpeg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.704,
           "coverage": 1
         },
         {
@@ -460,7 +474,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.648,
+          "score": 0.541,
           "coverage": 1
         },
         {
@@ -473,7 +487,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.272,
+          "score": 0.252,
           "coverage": 1
         },
         {
@@ -486,20 +500,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.27,
-          "coverage": 1
-        },
-        {
-          "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
-          "link": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Reactor, a winapp ask command that searches WinUI samples and Microsoft Learn, AAC audio capture in…",
-          "source": "InfoQ",
-          "date": "Dec 24",
-          "image": "https://res.infoq.com/news/2026/12/microsoft-winapp-cli-09/en/headerimage/generatedHeaderImage-1798055406893.jpg",
-          "icon": null,
-          "domain": "infoq.com",
-          "hn": null,
-          "score": 0.255,
+          "score": 0.249,
           "coverage": 1
         }
       ]
@@ -517,7 +518,7 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 2.688,
+          "score": 2.396,
           "coverage": 1
         },
         {
@@ -530,87 +531,87 @@
           "icon": null,
           "domain": "theverge.com",
           "hn": null,
-          "score": 1.331,
+          "score": 1.209,
           "coverage": 1
         },
         {
-          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-          "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-          "excerpt": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-          "source": "Ars Technica",
-          "date": "Dec 24",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-500x500-1797969494.jpg",
-          "icon": null,
-          "domain": "arstechnica.com",
-          "hn": null,
-          "score": 0.274,
+          "title": "Windows 3.1 source code from OS/2 leaked",
+          "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+          "excerpt": "Raw dump of a CD containing source code for the IBM OS/2 v2.x implementation of Windows 3.1.",
+          "source": "archive.org via Hacker News",
+          "date": "Dec 25",
+          "image": "https://archive.org/services/img/ibm-os2-v2.x-windows-3.1-source-code/full/pct:300/0/default.jpg",
+          "icon": "https://archive.org/apple-touch-icon.png",
+          "domain": "archive.org",
+          "hn": "101 points · 21 comments",
+          "score": 4.261,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-          "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-          "excerpt": "Watching Earth from spacecraft to understand what living planets look like.",
-          "source": "Ars Technica",
-          "date": "Dec 24",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg",
-          "icon": null,
-          "domain": "arstechnica.com",
-          "hn": null,
-          "score": 0.24,
+          "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+          "link": "https://regolith-desktop.com/",
+          "excerpt": "Productivity focused desktop environment for Debian and Ubuntu Linux",
+          "source": "regolith-desktop.com via Hacker News",
+          "date": "Dec 25",
+          "image": null,
+          "icon": "https://regolith-desktop.com/apple-touch-icon.png",
+          "domain": "regolith-desktop.com",
+          "hn": "46 points · 16 comments",
+          "score": 2.297,
           "coverage": 1
         },
         {
-          "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-          "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-          "excerpt": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-          "source": "Ars Technica",
-          "date": "Dec 24",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-500x500.jpg",
-          "icon": null,
-          "domain": "arstechnica.com",
-          "hn": null,
-          "score": 0.225,
+          "title": "Evenlab, a new color space",
+          "link": "https://meetevenlab.vercel.app/",
+          "excerpt": "59 points · 18 comments",
+          "source": "meetevenlab.vercel.app via Hacker News",
+          "date": "Dec 25",
+          "image": null,
+          "icon": "https://meetevenlab.vercel.app/favicon.ico",
+          "domain": "meetevenlab.vercel.app",
+          "hn": "59 points · 18 comments",
+          "score": 2.286,
           "coverage": 1
         },
         {
-          "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-          "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-          "excerpt": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-          "source": "Ars Technica",
-          "date": "Dec 24",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-500x500.jpg",
-          "icon": null,
-          "domain": "arstechnica.com",
-          "hn": null,
-          "score": 0.218,
+          "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+          "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+          "excerpt": "753 points · 253 comments",
+          "source": "twitter.com via Hacker News",
+          "date": "Dec 25",
+          "image": null,
+          "icon": "https://twitter.com/favicon.ico",
+          "domain": "twitter.com",
+          "hn": "753 points · 253 comments",
+          "score": 3.364,
           "coverage": 1
         },
         {
-          "title": "In Memoriam: Our top 12 Clint Eastwood films",
-          "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-          "excerpt": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-          "source": "Ars Technica",
-          "date": "Dec 23",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-500x500-1798053299.jpg",
-          "icon": null,
-          "domain": "arstechnica.com",
-          "hn": null,
-          "score": 0.157,
+          "title": "Anacron was backdoored, what now",
+          "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+          "excerpt": "Anacron got backdoored and nobody noticed for about a year. In this case the effective upstream for Anacron is also the Debian maintainer, but also the backdoor was embedded sufficiently weirdly that maintainer review wouldn’t obviously have flagged it. There’s no evidence of the sort of social…",
+          "source": "codon.org.uk via Hacker News",
+          "date": "Dec 25",
+          "image": null,
+          "icon": "https://codon.org.uk/favicon.png",
+          "domain": "codon.org.uk",
+          "hn": "93 points · 68 comments",
+          "score": 2.256,
           "coverage": 1
         },
         {
-          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-          "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-          "excerpt": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-          "source": "Ars Technica",
-          "date": "Dec 23",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-500x500-1763068267.jpg",
-          "icon": null,
-          "domain": "arstechnica.com",
-          "hn": null,
-          "score": 0.15,
+          "title": "What's New in Ruby 4.1",
+          "link": "https://nithinbekal.com/posts/ruby-4-1/",
+          "excerpt": "Nithin Bekal's blog about programming - Ruby, Rails, Vim, Elixir.",
+          "source": "nithinbekal.com via Hacker News",
+          "date": "Dec 25",
+          "image": "https://s3.amazonaws.com/nithinbekal.com/og/ruby-4-1.png",
+          "icon": "https://nithinbekal.com/favicon.ico",
+          "domain": "nithinbekal.com",
+          "hn": "186 points · 68 comments",
+          "score": 2.418,
           "coverage": 1
         }
       ]
