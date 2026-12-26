@@ -1,27 +1,21 @@
 {
   "date": "2026-12-26",
   "lead": {
-    "title": "Quoting Sholto Douglas, Anthropic",
-    "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-    "excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you…",
-    "source": "Simon Willison",
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "excerpt": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain…",
+    "source": "The Hacker News",
     "date": "Dec 26",
-    "image": null,
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
     "image_credit": null,
-    "section": "AI-Assisted Engineering",
+    "section": "Security & AppSec",
     "pinned": false,
     "note": null,
     "labels": [
-      "2 sources",
-      "AI-Assisted Engineering",
-      "3h ago"
+      "Security & AppSec",
+      "2h ago"
     ],
-    "also": [
-      {
-        "name": "twitter.com",
-        "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
-      }
-    ]
+    "also": []
   },
   "pulse": [
     {
@@ -31,10 +25,22 @@
       "link_domain": "discourse.nixos.org",
       "source": "Hacker News",
       "domain": "discourse.nixos.org",
-      "meta": "Hacker News · 591 points · 464 comments · 17h ago",
+      "meta": "Hacker News · 608 points · 475 comments · 20h ago",
       "also": [],
       "image": "https://discourse.nixos.org/uploads/default/original/3X/a/5/a5e0d7873e3d34aecf874c577c91a1c06490f436.svg",
       "icon": "https://discourse.nixos.org/uploads/default/optimized/3X/a/5/a5e0d7873e3d34aecf874c577c91a1c06490f436_2_180x180.svg"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "thread": "https://news.ycombinator.com/item?id=51053188",
+      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "link_domain": "twitter.com",
+      "source": "Hacker News",
+      "domain": "twitter.com",
+      "meta": "Hacker News · 393 points · 250 comments · 15h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://twitter.com/favicon.ico"
     },
     {
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
@@ -43,7 +49,7 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 305 points · 204 comments · 17h ago",
+      "meta": "Hacker News · 317 points · 214 comments · 19h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -55,22 +61,10 @@
       "link_domain": "blog.remote-mcp.com",
       "source": "Lobsters",
       "domain": "blog.remote-mcp.com",
-      "meta": "Lobsters · 39 points · 14 comments · 17h ago",
+      "meta": "Lobsters · 43 points · 14 comments · 20h ago",
       "also": [],
       "image": "https://substackcdn.com/image/fetch/$s_!OGnv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png",
       "icon": "https://substackcdn.com/image/fetch/$s_!AiUt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5cd7fac-a4a0-44f9-b882-fe20e876b0ed%2Fapple-touch-icon-57x57.png"
-    },
-    {
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "thread": "https://news.ycombinator.com/item?id=51048325",
-      "link": "https://japan.kfc.co.jp/news_release/8208",
-      "link_domain": "japan.kfc.co.jp",
-      "source": "Hacker News",
-      "domain": "japan.kfc.co.jp",
-      "meta": "Hacker News · 246 points · 173 comments · 21h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://japan.kfc.co.jp/favicon.ico"
     },
     {
       "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
@@ -79,10 +73,22 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 116 points · 90 comments · 17h ago",
+      "meta": "Hacker News · 117 points · 95 comments · 19h ago",
       "also": [],
       "image": null,
       "icon": null
+    },
+    {
+      "title": "Bash is the only tool a coding agent needs",
+      "thread": "https://news.ycombinator.com/item?id=51055600",
+      "link": "https://ytimesy.com/blog/bash-only",
+      "link_domain": "ytimesy.com",
+      "source": "Hacker News",
+      "domain": "ytimesy.com",
+      "meta": "Hacker News · 102 points · 102 comments · 10h ago",
+      "also": [],
+      "image": "https://ytimesy.com/blog/bash-only/banner.jpg",
+      "icon": "https://ytimesy.com/brand/favicon-192.png"
     }
   ],
   "always": [
@@ -105,7 +111,7 @@
           "icon": "https://eugeneyan.com/assets/favicon/apple-touch-icon.png",
           "domain": "eugeneyan.com",
           "hn": null,
-          "score": 0.87,
+          "score": 0.774,
           "coverage": 1
         },
         {
@@ -118,7 +124,7 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.622,
+          "score": 0.571,
           "coverage": 1
         },
         {
@@ -131,11 +137,25 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 0.606,
+          "score": 0.558,
           "coverage": 1
         }
       ],
-      "more": []
+      "more": [
+        {
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you…",
+          "source": "Simon Willison",
+          "date": "Dec 26",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.995,
+          "coverage": 1
+        }
+      ]
     },
     {
       "name": "AI Agents & Agent Security",
@@ -150,7 +170,7 @@
           "icon": "https://microsprite.com/assets/icons/favicon-180.png",
           "domain": "microsprite.com",
           "hn": "49 points · 13 comments",
-          "score": 5.88,
+          "score": 5.378,
           "coverage": 1
         },
         {
@@ -163,7 +183,7 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 0.662,
+          "score": 0.594,
           "coverage": 1
         }
       ],
@@ -182,7 +202,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.647,
+          "score": 0.546,
           "coverage": 1
         },
         {
@@ -195,7 +215,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.4,
+          "score": 0.359,
           "coverage": 1
         },
         {
@@ -208,7 +228,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.343,
+          "score": 0.313,
           "coverage": 1
         }
       ],
@@ -223,7 +243,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.329,
+          "score": 0.301,
           "coverage": 1
         },
         {
@@ -236,7 +256,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.313,
+          "score": 0.287,
           "coverage": 1
         },
         {
@@ -249,20 +269,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 0.307,
-          "coverage": 1
-        },
-        {
-          "title": "MongoDB warns of critical flaw enabling admin password resets",
-          "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-          "excerpt": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 24",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/mondogb_headpic.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 0.153,
+          "score": 0.282,
           "coverage": 1
         },
         {
@@ -275,7 +282,7 @@
           "icon": null,
           "domain": "theregister.com",
           "hn": null,
-          "score": 0.183,
+          "score": 0.174,
           "coverage": 1
         }
       ]
@@ -293,7 +300,20 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 4.387,
+          "score": 3.687,
+          "coverage": 1
+        },
+        {
+          "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+          "link": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing…",
+          "source": "InfoQ",
+          "date": "Dec 26",
+          "image": "https://res.infoq.com/news/2026/12/cloudflare-infire-rust-inference/en/headerimage/claude-code-creator-workflow-1798278977502.jpeg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.679,
           "coverage": 1
         },
         {
@@ -306,7 +326,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.579,
+          "score": 0.497,
           "coverage": 1
         }
       ],
@@ -316,16 +336,29 @@
       "name": "News & Research",
       "cards": [
         {
-          "title": "FTLC is a _fast_ C and C++ compiler",
-          "link": "https://github.com/rysana-os/ftlc",
-          "excerpt": "FTLC is a C and C++ compiler. Contribute to rysana-os/ftlc development by creating an account on GitHub.",
+          "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+          "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+          "excerpt": "Zero CUDA. Zero Python. Zero PyTorch. First Vulkan compute release with 14.5 MiB single .so, portable shaders, 6-7x initial speedup, and 1,094/1,094 tests passing on RTX 3050 and Intel Arc MTL.",
+          "source": "hardenedvault.com via Hacker News",
+          "date": "Dec 26",
+          "image": "https://hardenedvault.com/img/logo.png",
+          "icon": "https://hardenedvault.com/img/favicon.webp",
+          "domain": "hardenedvault.com",
+          "hn": "31 points · 0 comments",
+          "score": 4.2,
+          "coverage": 1
+        },
+        {
+          "title": "Bookworm is a 3D PDF reader",
+          "link": "https://github.com/resarytrew/bookworm",
+          "excerpt": "Bookworm is a 3D PDF reader with realistic page turns, handwritten annotations, adjustable lighting and a browser-local bookshelf. - resarytrew/bookworm",
           "source": "github.com via Hacker News",
           "date": "Dec 26",
-          "image": "https://opengraph.githubassets.com/327cacc7682cbaa20f7c6e9bcddd8d4a6b1f9746dc4cc5de58fc19e680b8bd9d/rysana-os/ftlc",
+          "image": "https://opengraph.githubassets.com/41c2b7cea40936fdf76276ec65299915ab3fed892c8383770f25124bc7cc6f11/resarytrew/bookworm",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "54 points · 32 comments",
-          "score": 2.307,
+          "hn": "28 points · 4 comments",
+          "score": 2.033,
           "coverage": 1
         },
         {
@@ -337,25 +370,38 @@
           "image": "https://cdn-prd-main.asm-media.cloud/uploads/2026/12/EDFA_012127_NbP-wires_400.webp",
           "icon": "https://cdn-prd-main.asm-media.cloud/uploads/2023/10/cropped-ASM_Logo_Hexagon_Favicon_Square-180x180.png",
           "domain": "asminternational.org",
-          "hn": "69 points · 43 comments",
-          "score": 2.187,
-          "coverage": 1
-        },
-        {
-          "title": "Dolphin Progress Release 2612",
-          "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-          "excerpt": "As we go through this holiday season, the Dolphin Team has just the present to lift your spirits. Regardless of whether you've been naughty or nice, these improvements are available to everyone. By now, we've made quite the fuss about shader generation/compilation stutter, but some of the…",
-          "source": "dolphin-emu.org via Hacker News",
-          "date": "Dec 26",
-          "image": "https://dolphin-emu.org/m/user/uploads/zinnia/2026/12/25/progressreportheader2612-social.png",
-          "icon": "https://dolphin-emu.org/m/static/img/favicon.0885422b72c1.ico",
-          "domain": "dolphin-emu.org",
-          "hn": "107 points · 20 comments",
-          "score": 2.234,
+          "hn": "91 points · 56 comments",
+          "score": 2.033,
           "coverage": 1
         }
       ],
       "more": [
+        {
+          "title": "Happy Eyeballs v3 in Firefox",
+          "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+          "excerpt": "63 points · 28 comments",
+          "source": "datatracker.ietf.org via Hacker News",
+          "date": "Dec 26",
+          "image": null,
+          "icon": "https://datatracker.ietf.org/favicon.ico",
+          "domain": "datatracker.ietf.org",
+          "hn": "63 points · 28 comments",
+          "score": 3.773,
+          "coverage": 1
+        },
+        {
+          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "excerpt": "63 points · 54 comments",
+          "source": "science.org via Hacker News",
+          "date": "Dec 26",
+          "image": null,
+          "icon": "https://www.science.org/favicon.ico",
+          "domain": "science.org",
+          "hn": "63 points · 54 comments",
+          "score": 2.611,
+          "coverage": 1
+        },
         {
           "title": "In-browser STM32 bare metal Arduino-like IDE",
           "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
@@ -365,8 +411,8 @@
           "image": null,
           "icon": "https://www.eevblog.com/favicon.ico",
           "domain": "eevblog.com",
-          "hn": "41 points · 3 comments",
-          "score": 1.94,
+          "hn": "55 points · 7 comments",
+          "score": 1.832,
           "coverage": 1
         },
         {
@@ -378,8 +424,8 @@
           "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
           "icon": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1497915096/favicon_lncumn.ico",
           "domain": "lesswrong.com",
-          "hn": "181 points · 112 comments",
-          "score": 2.403,
+          "hn": "204 points · 126 comments",
+          "score": 2.185,
           "coverage": 1
         },
         {
@@ -391,34 +437,8 @@
           "image": "https://spectrum.ieee.org/media-library/a-replica-of-alexander-graham-bells-liquid-transmitter-which-consists-of-a-funnel-shaped-diaphragm-with-a-needle-at-the-bottom.jpg?id=68992396&width=1200&height=600&coordinates=0%2C625%2C0%2C625",
           "icon": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy8yNjU5NjY0OS9vcmlnaW4ucG5nIiwiZXhwaXJlc19hdCI6MTg0ODgxODUwNn0.1LlzHtxZSVXyzapxWjeSrRIRu5qo3CeB8FaWpd2tl_o/img.png?width=192&height=192",
           "domain": "spectrum.ieee.org",
-          "hn": "92 points · 25 comments",
-          "score": 1.996,
-          "coverage": 1
-        },
-        {
-          "title": "End of an Era",
-          "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-          "excerpt": "338 points · 287 comments",
-          "source": "highcaffeinecontent.com via Hacker News",
-          "date": "Dec 25",
-          "image": "https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg",
-          "icon": "https://www.highcaffeinecontent.com/favicon.ico",
-          "domain": "highcaffeinecontent.com",
-          "hn": "338 points · 287 comments",
-          "score": 2.478,
-          "coverage": 1
-        },
-        {
-          "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-          "link": "https://github.com/daedlock/hyperbox",
-          "excerpt": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows. - daedlock/hyperbox",
-          "source": "github.com via Hacker News",
-          "date": "Dec 25",
-          "image": "https://opengraph.githubassets.com/a5dbaa7782b7ede907324be7e26dc3513673fa08e1dd82436a30f2d66558eabc/daedlock/hyperbox",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "166 points · 91 comments",
-          "score": 8.232,
+          "hn": "107 points · 34 comments",
+          "score": 1.848,
           "coverage": 1
         }
       ]
