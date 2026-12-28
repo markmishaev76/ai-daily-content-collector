@@ -1,34 +1,40 @@
 {
   "date": "2026-12-28",
   "lead": {
-    "title": "My Little Software Factory",
-    "link": "https://obryant.dev/p/little-software-factory/",
-    "excerpt": "If YAML doesn't solve your problem, you're not using enough",
-    "source": "obryant.dev via Hacker News",
+    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+    "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+    "excerpt": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.",
+    "source": "SecurityWeek",
     "date": "Dec 28",
-    "image": "https://platypub.sfo3.cdn.digitaloceanspaces.com/01a2ba16-4149-7dcd-bfe7-0ae8cd8eed7a.png",
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Mistral.webp",
     "image_credit": null,
-    "section": "AI-Native SDLC & Software Factories",
+    "section": "Security & AppSec",
     "pinned": false,
     "note": null,
     "labels": [
-      "AI-Native SDLC & Software Factories",
-      "7h ago"
+      "2 sources",
+      "Security & AppSec",
+      "1h ago"
     ],
-    "also": []
+    "also": [
+      {
+        "name": "thehackernews.com",
+        "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      }
+    ]
   },
   "pulse": [
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "thread": "https://news.ycombinator.com/item?id=51073598",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "link_domain": "epoch.ai",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "thread": "https://news.ycombinator.com/item?id=51080837",
+      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "link_domain": "twitter.com",
       "source": "Hacker News",
-      "domain": "epoch.ai",
-      "meta": "Hacker News · 406 points · 316 comments · 20h ago",
+      "domain": "twitter.com",
+      "meta": "Hacker News · 1.8k points · 520 comments · 11h ago",
       "also": [],
-      "image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
-      "icon": "https://epoch.ai/favicon.svg"
+      "image": null,
+      "icon": "https://twitter.com/favicon.ico"
     },
     {
       "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
@@ -37,22 +43,10 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 383 points · 304 comments · 10h ago",
+      "meta": "Hacker News · 492 points · 352 comments · 14h ago",
       "also": [],
       "image": null,
       "icon": "https://twitter.com/favicon.ico"
-    },
-    {
-      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "thread": "https://news.ycombinator.com/item?id=51080871",
-      "link": null,
-      "link_domain": "",
-      "source": "Hacker News",
-      "domain": "Hacker News",
-      "meta": "Hacker News · 295 points · 87 comments · 7h ago",
-      "also": [],
-      "image": null,
-      "icon": null
     },
     {
       "title": "Windows 3.1 source code leaked",
@@ -61,7 +55,7 @@
       "link_domain": "osnews.com",
       "source": "Lobsters",
       "domain": "osnews.com",
-      "meta": "Lobsters · 40 points · 5 comments · 17h ago",
+      "meta": "Lobsters · 47 points · 6 comments · 21h ago",
       "also": [
         {
           "source": "Hacker News",
@@ -72,13 +66,25 @@
       "icon": "https://www.osnews.com/favicon.ico"
     },
     {
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "thread": "https://news.ycombinator.com/item?id=51080871",
+      "link": null,
+      "link_domain": "",
+      "source": "Hacker News",
+      "domain": "Hacker News",
+      "meta": "Hacker News · 305 points · 92 comments · 11h ago",
+      "also": [],
+      "image": null,
+      "icon": null
+    },
+    {
       "title": "AI debt insurance cost surges to record level",
       "thread": "https://news.ycombinator.com/item?id=51077249",
       "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "link_domain": "ft.com",
       "source": "Hacker News",
       "domain": "ft.com",
-      "meta": "Hacker News · 221 points · 156 comments · 14h ago",
+      "meta": "Hacker News · 227 points · 158 comments · 18h ago",
       "also": [],
       "image": null,
       "icon": "https://www.ft.com/favicon.ico"
@@ -90,46 +96,10 @@
       "link_domain": "deepmind.google",
       "source": "Hacker News",
       "domain": "deepmind.google",
-      "meta": "Hacker News · 176 points · 211 comments · 18h ago",
+      "meta": "Hacker News · 179 points · 211 comments · 22h ago",
       "also": [],
       "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
       "icon": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_2x_96dp.png"
-    },
-    {
-      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-      "thread": "https://news.ycombinator.com/item?id=51080089",
-      "link": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-      "link_domain": "kotaku.com",
-      "source": "Hacker News",
-      "domain": "kotaku.com",
-      "meta": "Hacker News · 153 points · 8 comments · 8h ago",
-      "also": [],
-      "image": "https://kotaku.com/app/uploads/2026/07/terminator-2d-no-fate-1200x675.jpg",
-      "icon": "https://kotaku.com/apple-touch-icon.png"
-    },
-    {
-      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-      "thread": "https://news.ycombinator.com/item?id=51079731",
-      "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-      "link_domain": "zerohedge.com",
-      "source": "Hacker News",
-      "domain": "zerohedge.com",
-      "meta": "Hacker News · 151 points · 4 comments · 9h ago",
-      "also": [],
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/THREAT%20LEVEL%20DETECTED.jpeg",
-      "icon": "https://www.zerohedge.com/favicons/favicon-32x32.png"
-    },
-    {
-      "title": "New Collision Attacks on SHA-512",
-      "thread": "https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512",
-      "link": "https://eprint.iacr.org/2026/3595",
-      "link_domain": "eprint.iacr.org",
-      "source": "Lobsters",
-      "domain": "eprint.iacr.org",
-      "meta": "Lobsters · 22 points · 5 comments · 20h ago",
-      "also": [],
-      "image": "https://eprint.iacr.org/img/iacrlogo.png",
-      "icon": "https://eprint.iacr.org/img/apple-touch-icon-180x180.png"
     },
     {
       "title": "AI in 2050: Three obsessions and a utopia",
@@ -138,10 +108,46 @@
       "link_domain": "royalsociety.org",
       "source": "Hacker News",
       "domain": "royalsociety.org",
-      "meta": "Hacker News · 132 points · 80 comments · 9h ago",
+      "meta": "Hacker News · 157 points · 105 comments · 13h ago",
       "also": [],
       "image": "https://royalsociety.org/-/media/opinions/2026/12/ai-perspectives-ai-in-2050.jpg",
       "icon": "https://royalsociety.org/assets/icons/apple-touch-icon.png"
+    },
+    {
+      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+      "thread": "https://news.ycombinator.com/item?id=51080089",
+      "link": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "link_domain": "kotaku.com",
+      "source": "Hacker News",
+      "domain": "kotaku.com",
+      "meta": "Hacker News · 155 points · 8 comments · 12h ago",
+      "also": [],
+      "image": "https://kotaku.com/app/uploads/2026/07/terminator-2d-no-fate-1200x675.jpg",
+      "icon": "https://kotaku.com/apple-touch-icon.png"
+    },
+    {
+      "title": "New Collision Attacks on SHA-512",
+      "thread": "https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512",
+      "link": "https://eprint.iacr.org/2026/3595",
+      "link_domain": "eprint.iacr.org",
+      "source": "Lobsters",
+      "domain": "eprint.iacr.org",
+      "meta": "Lobsters · 23 points · 5 comments · 23h ago",
+      "also": [],
+      "image": "https://eprint.iacr.org/img/iacrlogo.png",
+      "icon": "https://eprint.iacr.org/img/apple-touch-icon-180x180.png"
+    },
+    {
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "thread": "https://news.ycombinator.com/item?id=51079731",
+      "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "link_domain": "zerohedge.com",
+      "source": "Hacker News",
+      "domain": "zerohedge.com",
+      "meta": "Hacker News · 152 points · 4 comments · 13h ago",
+      "also": [],
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/THREAT%20LEVEL%20DETECTED.jpeg",
+      "icon": "https://www.zerohedge.com/favicons/favicon-32x32.png"
     }
   ],
   "always": [
@@ -151,6 +157,44 @@
     "Secrets & NHI"
   ],
   "sections": [
+    {
+      "name": "AI Agents & Agent Security",
+      "cards": [
+        {
+          "title": "Backdoor in Debian Linux",
+          "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+          "excerpt": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but…",
+          "source": "Schneier on Security",
+          "date": "Dec 28",
+          "image": null,
+          "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
+          "domain": "schneier.com",
+          "hn": null,
+          "score": 0.882,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Leadership",
+      "cards": [
+        {
+          "title": "Five ecommerce trends in 2027: How agentic AI will reshape the way we shop",
+          "link": "https://www.mckinsey.com/cn/our-insights/our-insights/five-ecommerce-trends-in-2027-how-agentic-ai-will-reshape-the-way-we-shop",
+          "excerpt": "In 2027, the way we shop will begin to look fundamentally different from how we shop today.",
+          "source": "McKinsey Insights & Publications",
+          "date": "Dec 28",
+          "image": null,
+          "icon": "https://www.mckinsey.com/favicon.ico",
+          "domain": "mckinsey.com",
+          "hn": null,
+          "score": 3.865,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
     {
       "name": "Agent Identity & Authorization",
       "cards": [
@@ -164,7 +208,7 @@
           "icon": null,
           "domain": "cerbos.dev",
           "hn": null,
-          "score": 5.026,
+          "score": 3.916,
           "coverage": 1
         },
         {
@@ -177,7 +221,7 @@
           "icon": "https://openid.net/wp-content/uploads/2022/11/favicon_23-300x300.jpg",
           "domain": "openid.net",
           "hn": null,
-          "score": 0.51,
+          "score": 0.452,
           "coverage": 1
         }
       ],
@@ -196,7 +240,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.56,
+          "score": 0.452,
           "coverage": 1
         },
         {
@@ -209,8 +253,8 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.647,
-          "coverage": 1
+          "score": 7.378,
+          "coverage": 2
         },
         {
           "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
@@ -222,7 +266,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.512,
+          "score": 0.421,
           "coverage": 1
         }
       ],
@@ -237,7 +281,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.499,
+          "score": 0.412,
           "coverage": 1
         },
         {
@@ -250,8 +294,21 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.479,
+          "score": 0.398,
           "coverage": 1
+        },
+        {
+          "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+          "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+          "excerpt": "The company said “limited information” about some customers was accessed and that affected users were told by email.",
+          "source": "SecurityWeek",
+          "date": "Dec 28",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/AdobeStock_401881089_Editorial_Use_Only.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 2.863,
+          "coverage": 2
         },
         {
           "title": "Blackboard Breach Triggers Global Learning Platform Outage",
@@ -263,33 +320,7 @@
           "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
           "domain": "securityweek.com",
           "hn": null,
-          "score": 4.931,
-          "coverage": 1
-        },
-        {
-          "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-          "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-          "excerpt": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.",
-          "source": "SecurityWeek",
-          "date": "Dec 28",
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Meta-glasses.webp",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 0.642,
-          "coverage": 1
-        },
-        {
-          "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-          "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-          "excerpt": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28.",
-          "source": "SecurityWeek",
-          "date": "Dec 28",
-          "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 0.625,
+          "score": 3.797,
           "coverage": 1
         }
       ]
@@ -297,6 +328,19 @@
     {
       "name": "Platform, Cloud & Reliability",
       "cards": [
+        {
+          "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
+          "link": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/",
+          "excerpt": "Platform teams run AI models on shared Kubernetes clusters. With the Gateway API Inference Extension, a team routes traffic to a model the same way it routes traffic to any other backend: an HTTPRoute points at...",
+          "source": "Blog – Cloud Native Computing Foundation",
+          "date": "Dec 28",
+          "image": "https://www.cncf.io/wp-content/uploads/2026/12/image-a9c39e35.jpg",
+          "icon": null,
+          "domain": "cncf.io",
+          "hn": null,
+          "score": 5.529,
+          "coverage": 1
+        },
         {
           "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
           "link": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -307,9 +351,24 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 3.224,
+          "score": 2.595,
           "coverage": 1
         },
+        {
+          "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+          "link": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale disaster recovery exercises or simulated workloads. By Craig Risi",
+          "source": "InfoQ",
+          "date": "Dec 28",
+          "image": "https://res.infoq.com/news/2026/12/uber-failover-testing/en/headerimage/generatedHeaderImage-1797945964383.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.658,
+          "coverage": 1
+        }
+      ],
+      "more": [
         {
           "title": "SRE Weekly Issue #549",
           "link": "https://sreweekly.com/sre-weekly-issue-549/",
@@ -320,7 +379,46 @@
           "icon": "https://sreweekly.com/wp-content/uploads/2015/12/cropped-sreweekly-logo-axes-180x180.png",
           "domain": "sreweekly.com",
           "hn": null,
-          "score": 0.536,
+          "score": 0.437,
+          "coverage": 1
+        },
+        {
+          "title": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other",
+          "link": "https://www.infoq.com/news/2026/12/design-AI-interaction/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Conversational AI is shifting design from capturing attention to fostering attachment. Teams can study how people adapt to emotionally responsive products and explore how an AI interaction can help people engage with their own creativity and with each other, rather than with the chatbot itself. By…",
+          "source": "InfoQ",
+          "date": "Dec 28",
+          "image": "https://res.infoq.com/news/2026/12/design-AI-interaction/en/headerimage/header-1798453141241.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.642,
+          "coverage": 1
+        },
+        {
+          "title": "Article: InfoQ Java Trends Report 2026",
+          "link": "https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and JVM space in 2026. We focus on Java the language, as well as related languages like Kotlin and Scala, the Java Virtual Machine (JVM),…",
+          "source": "InfoQ",
+          "date": "Dec 28",
+          "image": "https://res.infoq.com/articles/java-trends-report-2026/en/headerimage/architecture-trends-2026-graph-1797929720938.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.613,
+          "coverage": 1
+        },
+        {
+          "title": "Podcast: Java Trends Report 2026 - Discussing Insights with Holly Cummins",
+          "link": "https://www.infoq.com/podcasts/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "In this episode, Holly Cummins, Senior Technical Staff Member at IBM, sat down with podcast host Michael Redlich to discuss the key trends in the Java ecosystem for 2026. Topics discussed included the release of Quarkus 4.0, the impact of AI in software development and IT jobs, post-quantum…",
+          "source": "InfoQ",
+          "date": "Dec 28",
+          "image": "https://res.infoq.com/podcasts/java-trends-report-2026/en/smallimage/trend-reports-thumbnail-1797341736568.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.613,
           "coverage": 1
         },
         {
@@ -333,119 +431,118 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.335,
+          "score": 0.293,
           "coverage": 1
         }
-      ],
-      "more": []
+      ]
     },
     {
       "name": "News & Research",
       "cards": [
         {
-          "title": "I'm Exhausted",
-          "link": "https://news.ycombinator.com/item?id=51083345",
-          "excerpt": "270 points · 120 comments",
-          "source": "Hacker News",
+          "title": "SomebodyGPT – Humans Replace AI",
+          "link": "https://somebodygpt.com/",
+          "excerpt": "Slower, moodier and wrong more often. Ask it anything, or be the upgrade.",
+          "source": "somebodygpt.com via Hacker News",
           "date": "Dec 28",
-          "image": null,
-          "icon": null,
-          "domain": "news.ycombinator.com",
-          "hn": "270 points · 120 comments",
-          "score": 3.78,
+          "image": "https://somebodygpt.com/og.png?v=2",
+          "icon": "https://somebodygpt.com/icon-192.png",
+          "domain": "somebodygpt.com",
+          "hn": "27 points · 5 comments",
+          "score": 2.613,
           "coverage": 1
         },
         {
-          "title": "Joining Thinking Machines",
-          "link": "https://www.andyrdt.com/posts/joining-thinking-machines",
-          "excerpt": "This post was written in a personal capacity, and all views expressed here are my own.",
-          "source": "andyrdt.com via Hacker News",
+          "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+          "excerpt": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
+          "source": "sciencedaily.com via Hacker News",
           "date": "Dec 28",
-          "image": null,
-          "icon": "https://www.andyrdt.com/favicon/apple-touch-icon.png",
-          "domain": "andyrdt.com",
-          "hn": "25 points · 6 comments",
-          "score": 2.568,
+          "image": "https://www.sciencedaily.com/images/1920/worker-bees-feeding.webp",
+          "icon": "https://www.sciencedaily.com/favicon.ico",
+          "domain": "sciencedaily.com",
+          "hn": "104 points · 20 comments",
+          "score": 3.074,
           "coverage": 1
         },
         {
-          "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-          "link": "https://arxiv.org/abs/2612.32252",
-          "excerpt": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to…",
-          "source": "arxiv.org via Hacker News",
+          "title": "I Give Up on Games",
+          "link": "https://ivysly.com/blog/i-give-up-on-games",
+          "excerpt": "sorry this post is kind of a mess. there are some things i donât address that you probably wish i did. i am just getting my feelings out on the page. maybe iâll clean it up later. maybe i wonât even...",
+          "source": "ivysly.com via Hacker News",
           "date": "Dec 28",
-          "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-          "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
-          "domain": "arxiv.org",
-          "hn": "113 points · 47 comments",
-          "score": 2.328,
+          "image": "https://ivysly.com/theme/images/card.png",
+          "icon": "https://ivysly.com/theme/images/apple-touch-icon.png",
+          "domain": "ivysly.com",
+          "hn": "238 points · 198 comments",
+          "score": 3.679,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "Playing Chess with Astra and Fable",
-          "link": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-          "excerpt": "28 points · 6 comments",
-          "source": "alexandershov.github.io via Hacker News",
+          "title": "FastAPI now supports MCP (powered by FastMCP)",
+          "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "excerpt": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+          "source": "fastapi.tiangolo.com via Hacker News",
           "date": "Dec 28",
           "image": null,
-          "icon": "https://alexandershov.github.io/favicon.ico",
-          "domain": "alexandershov.github.io",
-          "hn": "28 points · 6 comments",
-          "score": 2.585,
+          "icon": "https://fastapi.tiangolo.com/img/favicon.png",
+          "domain": "fastapi.tiangolo.com",
+          "hn": "11 points · 2 comments",
+          "score": 8.49,
           "coverage": 1
         },
         {
-          "title": "FM Radio Cartridge for Game Boy",
-          "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-          "excerpt": "I built a FM radio cartridge for the Game Boy. Unlike existing FM tuner accessories, this cartridge is fully controlled by the Game Boy, and can output sound...",
-          "source": "epbarger.github.io via Hacker News",
+          "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+          "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+          "excerpt": "87 points · 4 comments",
+          "source": "blog.hboeck.de via Hacker News",
           "date": "Dec 28",
           "image": null,
-          "icon": "https://epbarger.github.io/assets/touchicon.png",
-          "domain": "epbarger.github.io",
-          "hn": "89 points · 4 comments",
-          "score": 2.462,
+          "icon": "https://blog.hboeck.de/bicon.svg",
+          "domain": "blog.hboeck.de",
+          "hn": "87 points · 4 comments",
+          "score": 2.9,
           "coverage": 1
         },
         {
-          "title": "University of Arizona Systems Down After Cybersecurity Incident",
-          "link": "https://it.arizona.edu/incident",
-          "excerpt": "97 points · 8 comments",
-          "source": "it.arizona.edu via Hacker News",
+          "title": "Exploring CPU Caches",
+          "link": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+          "excerpt": "A few decades ago, performance was bottlenecked by CPU compute. Nowadays, even commodity hardware is ticking at extremely fast frequencies, 4 GHz+, with periods …",
+          "source": "david.alvarezrosa.com via Hacker News",
           "date": "Dec 28",
-          "image": null,
-          "icon": "https://it.arizona.edu/profiles/custom/az_quickstart/themes/custom/az_barrio/favicon.ico",
-          "domain": "it.arizona.edu",
-          "hn": "97 points · 8 comments",
-          "score": 2.393,
+          "image": "https://david.alvarezrosa.com/images/exploring-cpu-caches.png",
+          "icon": "https://david.alvarezrosa.com/apple-touch-icon.png",
+          "domain": "david.alvarezrosa.com",
+          "hn": "19 points · 3 comments",
+          "score": 2.052,
           "coverage": 1
         },
         {
-          "title": "Writing Leads to Thinking",
-          "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-          "excerpt": "388 points · 95 comments",
-          "source": "historians.org via Hacker News",
+          "title": "NetHack 5.0.1",
+          "link": "https://www.nethack.org/common/index.html",
+          "excerpt": "77 points · 15 comments",
+          "source": "nethack.org via Hacker News",
           "date": "Dec 28",
           "image": null,
-          "icon": "https://www.historians.org/favicon.ico",
-          "domain": "historians.org",
-          "hn": "388 points · 95 comments",
-          "score": 2.936,
+          "icon": "https://www.nethack.org/favicon.ico",
+          "domain": "nethack.org",
+          "hn": "77 points · 15 comments",
+          "score": 2.59,
           "coverage": 1
         },
         {
-          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-          "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-          "excerpt": "1402 points · 395 comments",
-          "source": "twitter.com via Hacker News",
+          "title": "U.S. Has Launched Military Strike on Cuba",
+          "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+          "excerpt": "527 points · 477 comments",
+          "source": "nytimes.com via Hacker News",
           "date": "Dec 28",
           "image": null,
-          "icon": "https://twitter.com/favicon.ico",
-          "domain": "twitter.com",
-          "hn": "1402 points · 395 comments",
-          "score": 3.41,
+          "icon": "https://www.nytimes.com/favicon.ico",
+          "domain": "nytimes.com",
+          "hn": "527 points · 477 comments",
+          "score": 3.706,
           "coverage": 1
         }
       ]
