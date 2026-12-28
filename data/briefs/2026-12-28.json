@@ -1,25 +1,29 @@
 {
   "date": "2026-12-28",
   "lead": {
-    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-    "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-    "excerpt": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.",
-    "source": "SecurityWeek",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "excerpt": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+    "source": "BleepingComputer",
     "date": "Dec 28",
-    "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Mistral.webp",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Mistral-AI.jpg",
     "image_credit": null,
     "section": "Security & AppSec",
     "pinned": false,
     "note": null,
     "labels": [
-      "2 sources",
+      "3 sources",
       "Security & AppSec",
-      "1h ago"
+      "2h ago"
     ],
     "also": [
       {
         "name": "thehackernews.com",
         "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      },
+      {
+        "name": "securityweek.com",
+        "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
       }
     ]
   },
@@ -31,7 +35,19 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 1.8k points · 520 comments · 11h ago",
+      "meta": "Hacker News · 2.3k points · 649 comments · 15h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://twitter.com/favicon.ico"
+    },
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "thread": "https://news.ycombinator.com/item?id=51086611",
+      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "link_domain": "twitter.com",
+      "source": "Hacker News",
+      "domain": "twitter.com",
+      "meta": "Hacker News · 1.1k points · 335 comments · 5h ago",
       "also": [],
       "image": null,
       "icon": "https://twitter.com/favicon.ico"
@@ -43,27 +59,22 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 492 points · 352 comments · 14h ago",
+      "meta": "Hacker News · 549 points · 396 comments · 18h ago",
       "also": [],
       "image": null,
       "icon": "https://twitter.com/favicon.ico"
     },
     {
-      "title": "Windows 3.1 source code leaked",
-      "thread": "https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked",
-      "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-      "link_domain": "osnews.com",
+      "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+      "thread": "https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport",
+      "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "link_domain": "blog.hboeck.de",
       "source": "Lobsters",
-      "domain": "osnews.com",
-      "meta": "Lobsters · 47 points · 6 comments · 21h ago",
-      "also": [
-        {
-          "source": "Hacker News",
-          "thread": "https://news.ycombinator.com/item?id=51075782"
-        }
-      ],
+      "domain": "blog.hboeck.de",
+      "meta": "Lobsters · 54 points · 8 comments · 6h ago",
+      "also": [],
       "image": null,
-      "icon": "https://www.osnews.com/favicon.ico"
+      "icon": "https://blog.hboeck.de/bicon.svg"
     },
     {
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
@@ -72,10 +83,22 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 305 points · 92 comments · 11h ago",
+      "meta": "Hacker News · 323 points · 104 comments · 15h ago",
       "also": [],
       "image": null,
       "icon": null
+    },
+    {
+      "title": "SomebodyGPT – Humans Replace AI",
+      "thread": "https://news.ycombinator.com/item?id=51086663",
+      "link": "https://somebodygpt.com/",
+      "link_domain": "somebodygpt.com",
+      "source": "Hacker News",
+      "domain": "somebodygpt.com",
+      "meta": "Hacker News · 319 points · 152 comments · 5h ago",
+      "also": [],
+      "image": "https://somebodygpt.com/og.png?v=2",
+      "icon": "https://somebodygpt.com/icon-192.png"
     },
     {
       "title": "AI debt insurance cost surges to record level",
@@ -84,22 +107,22 @@
       "link_domain": "ft.com",
       "source": "Hacker News",
       "domain": "ft.com",
-      "meta": "Hacker News · 227 points · 158 comments · 18h ago",
+      "meta": "Hacker News · 229 points · 160 comments · 22h ago",
       "also": [],
       "image": null,
       "icon": "https://www.ft.com/favicon.ico"
     },
     {
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "thread": "https://news.ycombinator.com/item?id=51074534",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "link_domain": "deepmind.google",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "thread": "https://news.ycombinator.com/item?id=51081476",
+      "link": "https://it.arizona.edu/incident",
+      "link_domain": "it.arizona.edu",
       "source": "Hacker News",
-      "domain": "deepmind.google",
-      "meta": "Hacker News · 179 points · 211 comments · 22h ago",
+      "domain": "it.arizona.edu",
+      "meta": "Hacker News · 206 points · 21 comments · 14h ago",
       "also": [],
-      "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
-      "icon": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_2x_96dp.png"
+      "image": null,
+      "icon": "https://it.arizona.edu/profiles/custom/az_quickstart/themes/custom/az_barrio/favicon.ico"
     },
     {
       "title": "AI in 2050: Three obsessions and a utopia",
@@ -108,7 +131,7 @@
       "link_domain": "royalsociety.org",
       "source": "Hacker News",
       "domain": "royalsociety.org",
-      "meta": "Hacker News · 157 points · 105 comments · 13h ago",
+      "meta": "Hacker News · 175 points · 135 comments · 17h ago",
       "also": [],
       "image": "https://royalsociety.org/-/media/opinions/2026/12/ai-perspectives-ai-in-2050.jpg",
       "icon": "https://royalsociety.org/assets/icons/apple-touch-icon.png"
@@ -120,34 +143,10 @@
       "link_domain": "kotaku.com",
       "source": "Hacker News",
       "domain": "kotaku.com",
-      "meta": "Hacker News · 155 points · 8 comments · 12h ago",
+      "meta": "Hacker News · 157 points · 9 comments · 16h ago",
       "also": [],
       "image": "https://kotaku.com/app/uploads/2026/07/terminator-2d-no-fate-1200x675.jpg",
       "icon": "https://kotaku.com/apple-touch-icon.png"
-    },
-    {
-      "title": "New Collision Attacks on SHA-512",
-      "thread": "https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512",
-      "link": "https://eprint.iacr.org/2026/3595",
-      "link_domain": "eprint.iacr.org",
-      "source": "Lobsters",
-      "domain": "eprint.iacr.org",
-      "meta": "Lobsters · 23 points · 5 comments · 23h ago",
-      "also": [],
-      "image": "https://eprint.iacr.org/img/iacrlogo.png",
-      "icon": "https://eprint.iacr.org/img/apple-touch-icon-180x180.png"
-    },
-    {
-      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-      "thread": "https://news.ycombinator.com/item?id=51079731",
-      "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-      "link_domain": "zerohedge.com",
-      "source": "Hacker News",
-      "domain": "zerohedge.com",
-      "meta": "Hacker News · 152 points · 4 comments · 13h ago",
-      "also": [],
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/THREAT%20LEVEL%20DETECTED.jpeg",
-      "icon": "https://www.zerohedge.com/favicons/favicon-32x32.png"
     }
   ],
   "always": [
@@ -158,8 +157,106 @@
   ],
   "sections": [
     {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
+          "link": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/",
+          "excerpt": "Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.",
+          "source": "Stack Overflow Blog",
+          "date": "Dec 28",
+          "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/d58aa70297f6b0073c30d4cc86d239114b86a423-12000x6300.jpg?w=1200&h=630&auto=format",
+          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+          "domain": "stackoverflow.blog",
+          "hn": null,
+          "score": 8.924,
+          "coverage": 1
+        },
+        {
+          "title": "Human Need: Economics OrXX Through Humanity",
+          "link": "https://newsletter.kentbeck.com/p/human-need-economics-orxx-through",
+          "excerpt": "(Can’t put strikethroughs in Substack titles.)",
+          "source": "Kent Beck",
+          "date": "Dec 28",
+          "image": "https://substackcdn.com/image/fetch/$s_!frhk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe9c89511-e63e-4017-a4b6-3b97f21f6a20_521x377.png",
+          "icon": null,
+          "domain": "newsletter.kentbeck.com",
+          "hn": null,
+          "score": 1.003,
+          "coverage": 1
+        },
+        {
+          "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+          "excerpt": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…",
+          "source": "GitHub AI & ML",
+          "date": "Dec 28",
+          "image": "https://blog.github.com/media/blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/legacy-dns.png",
+          "icon": null,
+          "domain": "blog.github.com",
+          "hn": null,
+          "score": 1.023,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?",
+          "link": "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html",
+          "excerpt": "Of the 110 open-weight LLMs I looked at in 2026, 88% of those below 100B parameters use GQA, and 68% of those at 500B or above use MLA.",
+          "source": "Sebastian Raschka",
+          "date": "Dec 28",
+          "image": "https://sebastianraschka.com/images/blog/2026/attention-in-open-weight-llms/llm-architectures-2026.webp",
+          "icon": null,
+          "domain": "sebastianraschka.com",
+          "hn": null,
+          "score": 0.962,
+          "coverage": 1
+        },
+        {
+          "title": "The productivity-experience paradox with Annie Vella",
+          "link": "https://newsletter.getdx.com/p/the-productivity-experience-paradox",
+          "excerpt": "Annie Vella explains why AI can make developers more productive while disrupting their flow and slowing down code review.",
+          "source": "DX",
+          "date": "Dec 28",
+          "image": "https://substackcdn.com/image/fetch/$s_!MBjb!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7179165a-a91e-41b4-816b-14fb2b88a4d7_2560x1440.png",
+          "icon": "https://substackcdn.com/image/fetch/$s_!6g5W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6135d637-27c9-4440-ba74-f9747a16267f%2Fapple-touch-icon-57x57.png",
+          "domain": "newsletter.getdx.com",
+          "hn": null,
+          "score": 0.932,
+          "coverage": 1
+        }
+      ]
+    },
+    {
       "name": "AI Agents & Agent Security",
       "cards": [
+        {
+          "title": "FastAPI now supports MCP (powered by FastMCP)",
+          "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "excerpt": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+          "source": "fastapi.tiangolo.com via Hacker News",
+          "date": "Dec 28",
+          "image": null,
+          "icon": "https://fastapi.tiangolo.com/img/favicon.png",
+          "domain": "fastapi.tiangolo.com",
+          "hn": "117 points · 32 comments",
+          "score": 8.154,
+          "coverage": 1
+        },
+        {
+          "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+          "link": "https://latent.space/p/ai-media-2026/",
+          "excerpt": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+          "source": "Latent Space",
+          "date": "Dec 28",
+          "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/6bf1c04c-84a7-46e5-b024-ebbe787e738e/AI_media_feature_image.png?t=1798036267",
+          "icon": null,
+          "domain": "latent.space",
+          "hn": null,
+          "score": 0.796,
+          "coverage": 1
+        },
         {
           "title": "Backdoor in Debian Linux",
           "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
@@ -170,7 +267,26 @@
           "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
           "domain": "schneier.com",
           "hn": null,
-          "score": 0.882,
+          "score": 0.666,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "AI-Native SDLC & Software Factories",
+      "cards": [
+        {
+          "title": "My Little Software Factory",
+          "link": "https://obryant.dev/p/little-software-factory/",
+          "excerpt": "If YAML doesn't solve your problem, you're not using enough",
+          "source": "obryant.dev via Hacker News",
+          "date": "Dec 28",
+          "image": "https://platypub.sfo3.cdn.digitaloceanspaces.com/01a2ba16-4149-7dcd-bfe7-0ae8cd8eed7a.png",
+          "icon": "https://obryant.dev/apple-touch-icon.png",
+          "domain": "obryant.dev",
+          "hn": "136 points · 62 comments",
+          "score": 6.901,
           "coverage": 1
         }
       ],
@@ -189,7 +305,20 @@
           "icon": "https://www.mckinsey.com/favicon.ico",
           "domain": "mckinsey.com",
           "hn": null,
-          "score": 3.865,
+          "score": 3.3,
+          "coverage": 1
+        },
+        {
+          "title": "The Display Setup",
+          "link": "https://randsinrepose.com/archives/the-display-setup/",
+          "excerpt": "The fundamental. I do not like stacked windows on a desktop. Stacked windows cause me to forget where I am. I default to as many visible pixels as possible. I will sacrifice for these pixels: fiscally and otherwise. Pixel square footage is what matters. Working (Display #1 and #2) Display 1: 80%…",
+          "source": "Rands in Repose",
+          "date": "Dec 28",
+          "image": "https://randsinrepose.com/wp-content/uploads/2026/12/display-setup-1-2-camera-1024x445.png",
+          "icon": null,
+          "domain": "randsinrepose.com",
+          "hn": null,
+          "score": 1.222,
           "coverage": 1
         }
       ],
@@ -208,7 +337,7 @@
           "icon": null,
           "domain": "cerbos.dev",
           "hn": null,
-          "score": 3.916,
+          "score": 3.122,
           "coverage": 1
         },
         {
@@ -221,7 +350,26 @@
           "icon": "https://openid.net/wp-content/uploads/2022/11/favicon_23-300x300.jpg",
           "domain": "openid.net",
           "hn": null,
-          "score": 0.452,
+          "score": 0.399,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Secrets & NHI",
+      "cards": [
+        {
+          "title": "Why Not Just Use an LLM to Detect Secrets?",
+          "link": "https://blog.gitguardian.com/llm-detect-secrets/",
+          "excerpt": "A single prompt can spot a hardcoded password, so why keep hundreds of detection rules? Because scanning 1 TB a day with an LLM costs $1,000,000 or more, against cents for rules. Here is how a hybrid setup combines the two.",
+          "source": "GitGuardian",
+          "date": "Dec 28",
+          "image": "https://storage.ghost.io/c/42/5d/425d266f-cf99-406e-9436-597a19bed011/content/images/2026/12/llm-secrets-detection-thumbnail.png",
+          "icon": null,
+          "domain": "blog.gitguardian.com",
+          "hn": null,
+          "score": 0.853,
           "coverage": 1
         }
       ],
@@ -230,6 +378,73 @@
     {
       "name": "Security & AppSec",
       "cards": [
+        {
+          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+          "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+          "excerpt": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started…",
+          "source": "The Hacker News",
+          "date": "Dec 28",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SrsNjP4rCrZnMpkiEKSU89zcOqaGUKUCj6zd1vZxVHmqiUkyKnfyMrLgdOh-s6CQusq6TXvpfwmIvAU4naHRLzmyrDIbxeUVDmEPp0SE6AbDJVASDLT5qhF9mMi7bwEg5ocEX0UAcHw27YwtRGAR2J6b43hesCeEO9PYQn1MvIyfavHgLXvtXPiWjIJO/s1600/c-recap.png",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 4.824,
+          "coverage": 1
+        },
+        {
+          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+          "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+          "excerpt": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's…",
+          "source": "The Hacker News",
+          "date": "Dec 28",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.661,
+          "coverage": 1
+        },
+        {
+          "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+          "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+          "excerpt": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that…",
+          "source": "The Hacker News",
+          "date": "Dec 28",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.647,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+          "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+          "excerpt": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single…",
+          "source": "The Hacker News",
+          "date": "Dec 28",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC95KY9wI6LrWqfzAPLD3F5NRr5a7u2vLJEAkKc6Dv8oFwypHHzSHjNgSXZ7R8tUY-HkQL-pRk5pyNlKBdGPfOZdSRUlAxQUP115Ppe_zAWclyhZuvsTUGtELkL3loW2WzDoFn60ZZgNS-laNDtBNI81iWmdLp03e6oHS8mKSco3TuGmm_eBoVYboun7Pl/s1600/npm-svg.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.643,
+          "coverage": 1
+        },
+        {
+          "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+          "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+          "excerpt": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI…",
+          "source": "The Hacker News",
+          "date": "Dec 28",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.63,
+          "coverage": 1
+        },
         {
           "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
           "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
@@ -240,7 +455,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.452,
+          "score": 0.371,
           "coverage": 1
         },
         {
@@ -253,8 +468,8 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 7.378,
-          "coverage": 2
+          "score": 9.431,
+          "coverage": 3
         },
         {
           "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
@@ -266,61 +481,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.421,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-          "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-          "excerpt": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service…",
-          "source": "The Hacker News",
-          "date": "Dec 28",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 0.412,
-          "coverage": 1
-        },
-        {
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-          "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "excerpt": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent…",
-          "source": "The Hacker News",
-          "date": "Dec 28",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 0.398,
-          "coverage": 1
-        },
-        {
-          "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-          "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-          "excerpt": "The company said “limited information” about some customers was accessed and that affected users were told by email.",
-          "source": "SecurityWeek",
-          "date": "Dec 28",
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/AdobeStock_401881089_Editorial_Use_Only.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 2.863,
-          "coverage": 2
-        },
-        {
-          "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-          "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-          "excerpt": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.",
-          "source": "SecurityWeek",
-          "date": "Dec 28",
-          "image": "https://www.securityweek.com/wp-content/uploads/2025/12/university.jpg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 3.797,
+          "score": 0.349,
           "coverage": 1
         }
       ]
@@ -328,6 +489,19 @@
     {
       "name": "Platform, Cloud & Reliability",
       "cards": [
+        {
+          "title": "Grafana Labs: Top 10 moments of 2026",
+          "link": "https://grafana.com/blog/grafana-labs-top-10-moments-of-2026/",
+          "excerpt": "What didn't change in 2026? \"The pace of change both internally within the company and externally around the world has just been staggering, breathtaking even,\" Raj Dutt, Grafana Labs co-founder and CEO, said at ObservabilityCON 2026.This year, from intelligent automation to major open source and…",
+          "source": "Grafana Labs blog on Grafana Labs",
+          "date": "Dec 28",
+          "image": "https://a-us.storyblok.com/f/1022730/1200x630/481cbc40d8/eoy-recaps-1.png/m/1200x630/filters:format(jpeg):quality(80)/",
+          "icon": "https://grafana.com/mw/icons/apple-icon.png",
+          "domain": "grafana.com",
+          "hn": null,
+          "score": 6.589,
+          "coverage": 1
+        },
         {
           "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
           "link": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/",
@@ -338,9 +512,24 @@
           "icon": null,
           "domain": "cncf.io",
           "hn": null,
-          "score": 5.529,
+          "score": 4.184,
           "coverage": 1
         },
+        {
+          "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
+          "link": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/",
+          "excerpt": "Organizations around the world are redefining modern work, security, and productivity with Google Intelligent Endpoints. From safeguarding sensitive data in heavily regulated industries to mobilizing frontline workforces at scale, our enterprise customers and partners are constantly pushing…",
+          "source": "Cloud Blog",
+          "date": "Dec 28",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/header_1.max-600x600.png",
+          "icon": null,
+          "domain": "cloud.google.com",
+          "hn": null,
+          "score": 2.697,
+          "coverage": 1
+        }
+      ],
+      "more": [
         {
           "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
           "link": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -351,24 +540,35 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 2.595,
+          "score": 2.119,
           "coverage": 1
         },
         {
-          "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
-          "link": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale disaster recovery exercises or simulated workloads. By Craig Risi",
-          "source": "InfoQ",
+          "title": "Astryx: Building a Design System With the Community",
+          "link": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+          "excerpt": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public,…",
+          "source": "Engineering at Meta",
           "date": "Dec 28",
-          "image": "https://res.infoq.com/news/2026/12/uber-failover-testing/en/headerimage/generatedHeaderImage-1797945964383.jpg",
+          "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Astryx-image-1b.png",
           "icon": null,
-          "domain": "infoq.com",
+          "domain": "engineering.fb.com",
           "hn": null,
-          "score": 0.658,
+          "score": 3.887,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
+        {
+          "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+          "link": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+          "excerpt": "How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting.Dewang Sultania, Harry Singh, Victor Chiapaikeo,…",
+          "source": "Netflix TechBlog - Medium",
+          "date": "Dec 28",
+          "image": "https://cdn-images-1.medium.com/max/1024/1*_v3FAo4-9mzPW4jx2v6BKA.gif",
+          "icon": null,
+          "domain": "netflixtechblog.com",
+          "hn": null,
+          "score": 3.826,
+          "coverage": 1
+        },
         {
           "title": "SRE Weekly Issue #549",
           "link": "https://sreweekly.com/sre-weekly-issue-549/",
@@ -379,59 +579,20 @@
           "icon": "https://sreweekly.com/wp-content/uploads/2015/12/cropped-sreweekly-logo-axes-180x180.png",
           "domain": "sreweekly.com",
           "hn": null,
-          "score": 0.437,
+          "score": 0.36,
           "coverage": 1
         },
         {
-          "title": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other",
-          "link": "https://www.infoq.com/news/2026/12/design-AI-interaction/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "Conversational AI is shifting design from capturing attention to fostering attachment. Teams can study how people adapt to emotionally responsive products and explore how an AI interaction can help people engage with their own creativity and with each other, rather than with the chatbot itself. By…",
+          "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
+          "link": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side caching to protect critical reads and limit cascading failures. By Leela Kumili",
           "source": "InfoQ",
           "date": "Dec 28",
-          "image": "https://res.infoq.com/news/2026/12/design-AI-interaction/en/headerimage/header-1798453141241.jpg",
+          "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.642,
-          "coverage": 1
-        },
-        {
-          "title": "Article: InfoQ Java Trends Report 2026",
-          "link": "https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and JVM space in 2026. We focus on Java the language, as well as related languages like Kotlin and Scala, the Java Virtual Machine (JVM),…",
-          "source": "InfoQ",
-          "date": "Dec 28",
-          "image": "https://res.infoq.com/articles/java-trends-report-2026/en/headerimage/architecture-trends-2026-graph-1797929720938.jpg",
-          "icon": null,
-          "domain": "infoq.com",
-          "hn": null,
-          "score": 0.613,
-          "coverage": 1
-        },
-        {
-          "title": "Podcast: Java Trends Report 2026 - Discussing Insights with Holly Cummins",
-          "link": "https://www.infoq.com/podcasts/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "In this episode, Holly Cummins, Senior Technical Staff Member at IBM, sat down with podcast host Michael Redlich to discuss the key trends in the Java ecosystem for 2026. Topics discussed included the release of Quarkus 4.0, the impact of AI in software development and IT jobs, post-quantum…",
-          "source": "InfoQ",
-          "date": "Dec 28",
-          "image": "https://res.infoq.com/podcasts/java-trends-report-2026/en/smallimage/trend-reports-thumbnail-1797341736568.jpg",
-          "icon": null,
-          "domain": "infoq.com",
-          "hn": null,
-          "score": 0.613,
-          "coverage": 1
-        },
-        {
-          "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
-          "link": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging, performance analysis, security, and Google Play compliance. By Sergio De Simone",
-          "source": "InfoQ",
-          "date": "Dec 27",
-          "image": "https://res.infoq.com/news/2026/12/android-cli-skills-updates/en/headerimage/google-agetn-distraction-1798396090425.jpeg",
-          "icon": null,
-          "domain": "infoq.com",
-          "hn": null,
-          "score": 0.293,
+          "score": 0.565,
           "coverage": 1
         }
       ]
@@ -440,109 +601,109 @@
       "name": "News & Research",
       "cards": [
         {
-          "title": "SomebodyGPT – Humans Replace AI",
-          "link": "https://somebodygpt.com/",
-          "excerpt": "Slower, moodier and wrong more often. Ask it anything, or be the upgrade.",
-          "source": "somebodygpt.com via Hacker News",
+          "title": "Major Breach of Ansible's Official Registry",
+          "link": "https://lava.security/blog/ansible-galaxy-compromise",
+          "excerpt": "Lava uncovered an exploited zero-day in Ansibleâs official registry, a supply chain risk for organizations worldwide. See how to verify your collections.",
+          "source": "lava.security via Hacker News",
           "date": "Dec 28",
-          "image": "https://somebodygpt.com/og.png?v=2",
-          "icon": "https://somebodygpt.com/icon-192.png",
-          "domain": "somebodygpt.com",
-          "hn": "27 points · 5 comments",
-          "score": 2.613,
+          "image": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&h=630&fit=crop&auto=format",
+          "icon": "https://lava.security/apple-touch-icon.png",
+          "domain": "lava.security",
+          "hn": "12 points · 2 comments",
+          "score": 4.935,
           "coverage": 1
         },
         {
-          "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-          "excerpt": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
-          "source": "sciencedaily.com via Hacker News",
+          "title": "Claymation with Three.js",
+          "link": "https://github.com/fournarin/claymation",
+          "excerpt": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent. - fournarin/claymation",
+          "source": "github.com via Hacker News",
           "date": "Dec 28",
-          "image": "https://www.sciencedaily.com/images/1920/worker-bees-feeding.webp",
-          "icon": "https://www.sciencedaily.com/favicon.ico",
-          "domain": "sciencedaily.com",
-          "hn": "104 points · 20 comments",
-          "score": 3.074,
+          "image": "https://repository-images.githubusercontent.com/1492355998/c19f4932-8d42-43ad-aeaa-0de4e45ad043",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "119 points · 16 comments",
+          "score": 3.434,
           "coverage": 1
         },
         {
-          "title": "I Give Up on Games",
-          "link": "https://ivysly.com/blog/i-give-up-on-games",
-          "excerpt": "sorry this post is kind of a mess. there are some things i donât address that you probably wish i did. i am just getting my feelings out on the page. maybe iâll clean it up later. maybe i wonât even...",
-          "source": "ivysly.com via Hacker News",
+          "title": "Geoffrey Hinton wants open weights banned",
+          "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+          "excerpt": "Hinton would ban open weights on powerful AI models and test AI like new drugs. Amazon’s cloud chief has called his nuclear comparison dangerous.",
+          "source": "thenextweb.com via Hacker News",
           "date": "Dec 28",
-          "image": "https://ivysly.com/theme/images/card.png",
-          "icon": "https://ivysly.com/theme/images/apple-touch-icon.png",
-          "domain": "ivysly.com",
-          "hn": "238 points · 198 comments",
-          "score": 3.679,
+          "image": "https://media.thenextweb.com/2026/12/geoffrey-hinton-collision-jun-2024-8.jpg",
+          "icon": "https://static.thenextweb.com/assets/img/favicon/apple-touch-icon-57x57.png",
+          "domain": "thenextweb.com",
+          "hn": "31 points · 34 comments",
+          "score": 2.977,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "FastAPI now supports MCP (powered by FastMCP)",
-          "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
-          "excerpt": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
-          "source": "fastapi.tiangolo.com via Hacker News",
+          "title": "Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba",
+          "link": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w",
+          "excerpt": "14 points · 2 comments",
+          "source": "wsj.com via Hacker News",
           "date": "Dec 28",
           "image": null,
-          "icon": "https://fastapi.tiangolo.com/img/favicon.png",
-          "domain": "fastapi.tiangolo.com",
-          "hn": "11 points · 2 comments",
-          "score": 8.49,
+          "icon": "https://www.wsj.com/favicon.ico",
+          "domain": "wsj.com",
+          "hn": "14 points · 2 comments",
+          "score": 2.266,
           "coverage": 1
         },
         {
-          "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
-          "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-          "excerpt": "87 points · 4 comments",
-          "source": "blog.hboeck.de via Hacker News",
+          "title": "Magic the Gathering and D&D staff have unionized",
+          "link": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+          "excerpt": "National Labor Relations Board statistics show that the majority of Magic: the Gathering and D&D staff turned out in favor of the union.",
+          "source": "wargamer.com via Hacker News",
           "date": "Dec 28",
-          "image": null,
-          "icon": "https://blog.hboeck.de/bicon.svg",
-          "domain": "blog.hboeck.de",
-          "hn": "87 points · 4 comments",
-          "score": 2.9,
+          "image": "https://www.wargamer.com/wp-content/sites/wargamer/2026/06/mtg-union-workers-union-vote.jpg",
+          "icon": "https://www.wargamer.com/wp-content/themes/wargamer/dist/images/favicon/apple-touch-icon.png",
+          "domain": "wargamer.com",
+          "hn": "164 points · 58 comments",
+          "score": 3.432,
           "coverage": 1
         },
         {
-          "title": "Exploring CPU Caches",
-          "link": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
-          "excerpt": "A few decades ago, performance was bottlenecked by CPU compute. Nowadays, even commodity hardware is ticking at extremely fast frequencies, 4 GHz+, with periods …",
-          "source": "david.alvarezrosa.com via Hacker News",
+          "title": "QBasically",
+          "link": "https://www.qbasically.com/",
+          "excerpt": "Free QBasic in your browser: the classic blue editor, graphics, sound and the QB64 extras, plus lessons with QBIT. No install, no account.",
+          "source": "qbasically.com via Hacker News",
           "date": "Dec 28",
-          "image": "https://david.alvarezrosa.com/images/exploring-cpu-caches.png",
-          "icon": "https://david.alvarezrosa.com/apple-touch-icon.png",
-          "domain": "david.alvarezrosa.com",
-          "hn": "19 points · 3 comments",
-          "score": 2.052,
+          "image": "https://www.qbasically.com/og.png",
+          "icon": "https://www.qbasically.com/apple-touch-icon.png",
+          "domain": "qbasically.com",
+          "hn": "71 points · 18 comments",
+          "score": 2.919,
           "coverage": 1
         },
         {
-          "title": "NetHack 5.0.1",
-          "link": "https://www.nethack.org/common/index.html",
-          "excerpt": "77 points · 15 comments",
-          "source": "nethack.org via Hacker News",
+          "title": "OpenSSH 10.7",
+          "link": "https://www.openssh.org/releasenotes.html",
+          "excerpt": "OpenSSH release notes",
+          "source": "openssh.org via Hacker News",
           "date": "Dec 28",
           "image": null,
-          "icon": "https://www.nethack.org/favicon.ico",
-          "domain": "nethack.org",
-          "hn": "77 points · 15 comments",
-          "score": 2.59,
+          "icon": "https://www.openssh.org/favicon.ico",
+          "domain": "openssh.org",
+          "hn": "340 points · 79 comments",
+          "score": 3.315,
           "coverage": 1
         },
         {
-          "title": "U.S. Has Launched Military Strike on Cuba",
-          "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-          "excerpt": "527 points · 477 comments",
-          "source": "nytimes.com via Hacker News",
+          "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+          "link": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+          "excerpt": "### Summary When Cacti 1.2.31 or develop runs behind nginx with PHP-FPM and nginx does not check that the PHP file exists, a stranger without a login can open any page and create a permanent admin...",
+          "source": "github.com via Hacker News",
           "date": "Dec 28",
-          "image": null,
-          "icon": "https://www.nytimes.com/favicon.ico",
-          "domain": "nytimes.com",
-          "hn": "527 points · 477 comments",
-          "score": 3.706,
+          "image": "https://opengraph.githubassets.com/dfc7821281ec99530cd6b9232b479222f8d74b1e6f2afce9df7ff66f3ec04502/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "22 points · 1 comments",
+          "score": 1.916,
           "coverage": 1
         }
       ]
