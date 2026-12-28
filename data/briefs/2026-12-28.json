@@ -1,21 +1,27 @@
 {
   "date": "2026-12-28",
   "lead": {
-    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-    "excerpt": "",
-    "source": "twitter.com via Hacker News",
+    "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+    "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+    "excerpt": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.",
+    "source": "SecurityWeek",
     "date": "Dec 28",
-    "image": null,
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Rogers.jpeg",
     "image_credit": null,
-    "section": "News & Research",
+    "section": "Security & AppSec",
     "pinned": false,
     "note": null,
     "labels": [
-      "News & Research",
-      "1h ago"
+      "2 sources",
+      "Security & AppSec",
+      "under 1h ago"
     ],
-    "also": []
+    "also": [
+      {
+        "name": "bleepingcomputer.com",
+        "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+      }
+    ]
   },
   "pulse": [
     {
@@ -25,7 +31,7 @@
       "link_domain": "nippon.com",
       "source": "Hacker News",
       "domain": "nippon.com",
-      "meta": "Hacker News · 533 points · 264 comments · 18h ago",
+      "meta": "Hacker News · 540 points · 266 comments · 20h ago",
       "also": [],
       "image": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
       "icon": "https://nippon.ismcdn.jp/common/images/apple-touch-icon.png"
@@ -37,7 +43,7 @@
       "link_domain": "epoch.ai",
       "source": "Hacker News",
       "domain": "epoch.ai",
-      "meta": "Hacker News · 375 points · 298 comments · 14h ago",
+      "meta": "Hacker News · 389 points · 302 comments · 16h ago",
       "also": [],
       "image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
       "icon": "https://epoch.ai/favicon.svg"
@@ -49,7 +55,7 @@
       "link_domain": "",
       "source": "Hacker News",
       "domain": "Hacker News",
-      "meta": "Hacker News · 269 points · 68 comments · 1h ago",
+      "meta": "Hacker News · 286 points · 84 comments · 3h ago",
       "also": [],
       "image": null,
       "icon": null
@@ -61,7 +67,7 @@
       "link_domain": "txt.ltdk.xyz",
       "source": "Lobsters",
       "domain": "txt.ltdk.xyz",
-      "meta": "Lobsters · 36 points · 34 comments · 19h ago",
+      "meta": "Lobsters · 36 points · 39 comments · 21h ago",
       "also": [],
       "image": "https://ht.ltdk.xyz/thumb/face/dk/lw.svg",
       "icon": "https://ht.ltdk.xyz/thumb/face/lt/i.svg"
@@ -73,7 +79,7 @@
       "link_domain": "osnews.com",
       "source": "Lobsters",
       "domain": "osnews.com",
-      "meta": "Lobsters · 33 points · 3 comments · 11h ago",
+      "meta": "Lobsters · 35 points · 3 comments · 13h ago",
       "also": [
         {
           "source": "Hacker News",
@@ -90,22 +96,10 @@
       "link_domain": "ft.com",
       "source": "Hacker News",
       "domain": "ft.com",
-      "meta": "Hacker News · 201 points · 140 comments · 8h ago",
+      "meta": "Hacker News · 212 points · 150 comments · 10h ago",
       "also": [],
       "image": null,
       "icon": "https://www.ft.com/favicon.ico"
-    },
-    {
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "thread": "https://news.ycombinator.com/item?id=51074534",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "link_domain": "deepmind.google",
-      "source": "Hacker News",
-      "domain": "deepmind.google",
-      "meta": "Hacker News · 173 points · 206 comments · 13h ago",
-      "also": [],
-      "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
-      "icon": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_2x_96dp.png"
     },
     {
       "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
@@ -114,22 +108,22 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 144 points · 70 comments · 5h ago",
+      "meta": "Hacker News · 211 points · 211 comments · 7h ago",
       "also": [],
       "image": null,
       "icon": "https://twitter.com/favicon.ico"
     },
     {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "thread": "https://news.ycombinator.com/item?id=51070459",
-      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "link_domain": "intel.com",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "thread": "https://news.ycombinator.com/item?id=51074534",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "link_domain": "deepmind.google",
       "source": "Hacker News",
-      "domain": "intel.com",
-      "meta": "Hacker News · 143 points · 71 comments · 23h ago",
+      "domain": "deepmind.google",
+      "meta": "Hacker News · 174 points · 211 comments · 15h ago",
       "also": [],
-      "image": "https://www.intel.com/content/dam/www/central-libraries/us/en/images/2022-05/adobestock-318017950.jpeg",
-      "icon": "https://www.intel.com/etc.clientlibs/settings/wcm/designs/intel/default/resources/favicon-32x32.png"
+      "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+      "icon": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_2x_96dp.png"
     },
     {
       "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
@@ -138,10 +132,22 @@
       "link_domain": "kotaku.com",
       "source": "Hacker News",
       "domain": "kotaku.com",
-      "meta": "Hacker News · 141 points · 72 comments · 3h ago",
+      "meta": "Hacker News · 151 points · 8 comments · 5h ago",
       "also": [],
       "image": "https://kotaku.com/app/uploads/2026/07/terminator-2d-no-fate-1200x675.jpg",
       "icon": "https://kotaku.com/apple-touch-icon.png"
+    },
+    {
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "thread": "https://news.ycombinator.com/item?id=51079731",
+      "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "link_domain": "zerohedge.com",
+      "source": "Hacker News",
+      "domain": "zerohedge.com",
+      "meta": "Hacker News · 150 points · 4 comments · 5h ago",
+      "also": [],
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/THREAT%20LEVEL%20DETECTED.jpeg",
+      "icon": "https://www.zerohedge.com/favicons/favicon-32x32.png"
     }
   ],
   "always": [
@@ -151,6 +157,25 @@
     "Secrets & NHI"
   ],
   "sections": [
+    {
+      "name": "AI-Native SDLC & Software Factories",
+      "cards": [
+        {
+          "title": "My Little Software Factory",
+          "link": "https://obryant.dev/p/little-software-factory/",
+          "excerpt": "If YAML doesn't solve your problem, you're not using enough",
+          "source": "obryant.dev via Hacker News",
+          "date": "Dec 28",
+          "image": "https://platypub.sfo3.cdn.digitaloceanspaces.com/01a2ba16-4149-7dcd-bfe7-0ae8cd8eed7a.png",
+          "icon": "https://obryant.dev/apple-touch-icon.png",
+          "domain": "obryant.dev",
+          "hn": "31 points · 16 comments",
+          "score": 10.724,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
     {
       "name": "Agent Identity & Authorization",
       "cards": [
@@ -164,7 +189,7 @@
           "icon": "https://openid.net/wp-content/uploads/2022/11/favicon_23-300x300.jpg",
           "domain": "openid.net",
           "hn": null,
-          "score": 0.634,
+          "score": 0.585,
           "coverage": 1
         }
       ],
@@ -173,6 +198,60 @@
     {
       "name": "Security & AppSec",
       "cards": [
+        {
+          "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+          "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+          "excerpt": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on…",
+          "source": "The Hacker News",
+          "date": "Dec 28",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.73,
+          "coverage": 1
+        },
+        {
+          "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+          "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+          "excerpt": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an…",
+          "source": "The Hacker News",
+          "date": "Dec 28",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 4.657,
+          "coverage": 1
+        },
+        {
+          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+          "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+          "excerpt": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend,…",
+          "source": "The Hacker News",
+          "date": "Dec 28",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.65,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+          "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+          "excerpt": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service…",
+          "source": "The Hacker News",
+          "date": "Dec 28",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.63,
+          "coverage": 1
+        },
         {
           "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
           "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
@@ -183,7 +262,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.69,
+          "score": 0.599,
           "coverage": 1
         },
         {
@@ -196,7 +275,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 2.689,
+          "score": 2.478,
           "coverage": 1
         },
         {
@@ -209,15 +288,27 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 2.573,
-          "coverage": 1
+          "score": 7.967,
+          "coverage": 2
         }
-      ],
-      "more": []
+      ]
     },
     {
       "name": "Platform, Cloud & Reliability",
       "cards": [
+        {
+          "title": "SRE Weekly Issue #549",
+          "link": "https://sreweekly.com/sre-weekly-issue-549/",
+          "excerpt": "View on sreweekly.com A message from our sponsor, incident.io: Security incidents are up, and so is the toll on responders: Out-of-hours work: about half of responders Two incidents in one day: 38%, up from 18% Incidents take 20% of responders’ work week Read the report → Every Incident Adds a…",
+          "source": "SRE WEEKLY",
+          "date": "Dec 28",
+          "image": null,
+          "icon": "https://sreweekly.com/wp-content/uploads/2015/12/cropped-sreweekly-logo-axes-180x180.png",
+          "domain": "sreweekly.com",
+          "hn": null,
+          "score": 0.69,
+          "coverage": 1
+        },
         {
           "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
           "link": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -228,7 +319,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.426,
+          "score": 0.389,
           "coverage": 1
         }
       ],
@@ -238,6 +329,19 @@
       "name": "News & Research",
       "cards": [
         {
+          "title": "How to make atomically precise materials",
+          "link": "https://playground.thrice.me/mbe/",
+          "excerpt": "Follow a wafer in 3D through molecular beam epitaxy (MBE), one way to grow crystal layers a few atoms thick.",
+          "source": "playground.thrice.me via Hacker News",
+          "date": "Dec 28",
+          "image": "https://playground.thrice.me/mbe/preview-2.jpg",
+          "icon": "https://playground.thrice.me/mbe/icon.svg",
+          "domain": "playground.thrice.me",
+          "hn": "10 points · 1 comments",
+          "score": 1.598,
+          "coverage": 1
+        },
+        {
           "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
           "link": "https://arxiv.org/abs/2612.32252",
           "excerpt": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to…",
@@ -246,21 +350,8 @@
           "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
           "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
           "domain": "arxiv.org",
-          "hn": "24 points · 11 comments",
-          "score": 2.427,
-          "coverage": 1
-        },
-        {
-          "title": "Why people don't use RSS readers",
-          "link": "https://dynomight.net/feed-readers/",
-          "excerpt": "for example being bad",
-          "source": "dynomight.net via Hacker News",
-          "date": "Dec 28",
-          "image": "https://dynomight.net/img/feed-readers/morgen-p%C3%A5-promenade.jpg",
-          "icon": "https://dynomight.net/favicon.png",
-          "domain": "dynomight.net",
-          "hn": "37 points · 22 comments",
-          "score": 2.588,
+          "hn": "62 points · 29 comments",
+          "score": 2.589,
           "coverage": 1
         },
         {
@@ -273,61 +364,74 @@
           "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
           "domain": "techcrunch.com",
           "hn": null,
-          "score": 0.403,
+          "score": 0.363,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "Ask HN: Why don't tech workers have a strong union?",
-          "link": "https://news.ycombinator.com/item?id=51081228",
-          "excerpt": "10 points · 8 comments",
+          "title": "FM Radio Cartridge for Game Boy",
+          "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+          "excerpt": "I built a FM radio cartridge for the Game Boy. Unlike existing FM tuner accessories, this cartridge is fully controlled by the Game Boy, and can output sound...",
+          "source": "epbarger.github.io via Hacker News",
+          "date": "Dec 28",
+          "image": null,
+          "icon": "https://epbarger.github.io/assets/touchicon.png",
+          "domain": "epbarger.github.io",
+          "hn": "12 points · 1 comments",
+          "score": 2.019,
+          "coverage": 1
+        },
+        {
+          "title": "University of Arizona Systems Down After Cybersecurity Incident",
+          "link": "https://it.arizona.edu/incident",
+          "excerpt": "31 points · 3 comments",
+          "source": "it.arizona.edu via Hacker News",
+          "date": "Dec 28",
+          "image": null,
+          "icon": "https://it.arizona.edu/profiles/custom/az_quickstart/themes/custom/az_barrio/favicon.ico",
+          "domain": "it.arizona.edu",
+          "hn": "31 points · 3 comments",
+          "score": 2.402,
+          "coverage": 1
+        },
+        {
+          "title": "Writing Leads to Thinking",
+          "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+          "excerpt": "113 points · 17 comments",
+          "source": "historians.org via Hacker News",
+          "date": "Dec 28",
+          "image": null,
+          "icon": "https://www.historians.org/favicon.ico",
+          "domain": "historians.org",
+          "hn": "113 points · 17 comments",
+          "score": 2.975,
+          "coverage": 1
+        },
+        {
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "excerpt": "717 points · 192 comments",
+          "source": "twitter.com via Hacker News",
+          "date": "Dec 28",
+          "image": null,
+          "icon": "https://twitter.com/favicon.ico",
+          "domain": "twitter.com",
+          "hn": "717 points · 192 comments",
+          "score": 3.881,
+          "coverage": 1
+        },
+        {
+          "title": "Ask HN: What are you building in your Christmas holidays?",
+          "link": "https://news.ycombinator.com/item?id=51080177",
+          "excerpt": "61 points · 131 comments",
           "source": "Hacker News",
           "date": "Dec 28",
           "image": null,
           "icon": null,
           "domain": "news.ycombinator.com",
-          "hn": "10 points · 8 comments",
-          "score": 2.308,
-          "coverage": 1
-        },
-        {
-          "title": "M4 Max on Linux: up to 2.8× the battery life",
-          "link": "https://axxzywastaken.github.io/aurora-feed/",
-          "excerpt": "Measured battery life of a 16-inch M4 Max MacBook Pro running Linux, before and after: 32% to 64% less power. Where the gains come from in plain English, plus a live changelog of the public Linux, Mesa and Omarchy work.",
-          "source": "axxzywastaken.github.io via Hacker News",
-          "date": "Dec 28",
-          "image": null,
-          "icon": "https://axxzywastaken.github.io/favicon.ico",
-          "domain": "axxzywastaken.github.io",
-          "hn": "235 points · 106 comments",
-          "score": 3.471,
-          "coverage": 1
-        },
-        {
-          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-          "link": "https://status.ansible.community",
-          "excerpt": "90 points · 27 comments",
-          "source": "status.ansible.community via Hacker News",
-          "date": "Dec 28",
-          "image": null,
-          "icon": "https://raw.githubusercontent.com/ansible/mkdocs-ansible/refs/heads/main/src/mkdocs_ansible/assets/images/favicon.ico",
-          "domain": "status.ansible.community",
-          "hn": "90 points · 27 comments",
-          "score": 2.879,
-          "coverage": 1
-        },
-        {
-          "title": "Tired of doomscrolling? Try these apps instead",
-          "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-          "excerpt": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-          "source": "TechCrunch",
-          "date": "Dec 27",
-          "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2149461717.jpg?resize=1200,900",
-          "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180",
-          "domain": "techcrunch.com",
-          "hn": null,
-          "score": 0.397,
+          "hn": "61 points · 131 comments",
+          "score": 2.851,
           "coverage": 1
         }
       ]
