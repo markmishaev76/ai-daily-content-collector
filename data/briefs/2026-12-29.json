@@ -1,41 +1,33 @@
 {
   "date": "2026-12-29",
   "lead": {
-    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-    "excerpt": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could…",
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "excerpt": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through…",
     "source": "The Hacker News",
     "date": "Dec 29",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
     "image_credit": null,
-    "section": "AI Agents & Agent Security",
+    "section": "Security & AppSec",
     "pinned": false,
     "note": null,
     "labels": [
-      "2 sources",
-      "AI Agents & Agent Security",
-      "1h ago"
+      "3 sources",
+      "Security & AppSec",
+      "2h ago"
     ],
     "also": [
       {
-        "name": "pluto.security",
-        "link": "https://pluto.security/blog/cvss-10-in-bytedance/"
+        "name": "securityweek.com",
+        "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+      },
+      {
+        "name": "bleepingcomputer.com",
+        "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
       }
     ]
   },
   "pulse": [
-    {
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "thread": "https://news.ycombinator.com/item?id=51086611",
-      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "link_domain": "twitter.com",
-      "source": "Hacker News",
-      "domain": "twitter.com",
-      "meta": "Hacker News · 2k points · 571 comments · 21h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://twitter.com/favicon.ico"
-    },
     {
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
       "thread": "https://news.ycombinator.com/item?id=51093851",
@@ -43,10 +35,22 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 947 points · 326 comments · 13h ago",
+      "meta": "Hacker News · 1k points · 342 comments · 16h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/aecd91e3b0204e41ecb670e73be1e7653096449ca243e0a92eb6d101b16ad07c/LayoutXML/Umber-Finch-check",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
+    },
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "thread": "https://news.ycombinator.com/item?id=51097445",
+      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "link_domain": "support.claude.com",
+      "source": "Hacker News",
+      "domain": "support.claude.com",
+      "meta": "Hacker News · 819 points · 587 comments · 11h ago",
+      "also": [],
+      "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+      "icon": "https://support.claude.com/assets/favicon"
     },
     {
       "title": "Major breach of Ansible's official registry",
@@ -55,22 +59,10 @@
       "link_domain": "lava.security",
       "source": "Hacker News",
       "domain": "lava.security",
-      "meta": "Hacker News · 562 points · 151 comments · 16h ago",
+      "meta": "Hacker News · 606 points · 167 comments · 20h ago",
       "also": [],
       "image": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&h=630&fit=crop&auto=format",
       "icon": "https://lava.security/apple-touch-icon.png"
-    },
-    {
-      "title": "Insecure RSA Keys in China's Passport-issuing certificates",
-      "thread": "https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport",
-      "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-      "link_domain": "blog.hboeck.de",
-      "source": "Lobsters",
-      "domain": "blog.hboeck.de",
-      "meta": "Lobsters · 84 points · 20 comments · 22h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://blog.hboeck.de/bicon.svg"
     },
     {
       "title": "Fraude – Anthropic Wall of Shame",
@@ -79,22 +71,10 @@
       "link_domain": "edison-land.github.io",
       "source": "Hacker News",
       "domain": "edison-land.github.io",
-      "meta": "Hacker News · 493 points · 95 comments · 12h ago",
+      "meta": "Hacker News · 500 points · 95 comments · 16h ago",
       "also": [],
       "image": null,
       "icon": "https://edison-land.github.io/fraude/favicon.svg"
-    },
-    {
-      "title": "SomebodyGPT – Humans Replace AI",
-      "thread": "https://news.ycombinator.com/item?id=51086663",
-      "link": "https://somebodygpt.com/",
-      "link_domain": "somebodygpt.com",
-      "source": "Hacker News",
-      "domain": "somebodygpt.com",
-      "meta": "Hacker News · 389 points · 177 comments · 20h ago",
-      "also": [],
-      "image": "https://somebodygpt.com/og.png?v=2",
-      "icon": "https://somebodygpt.com/icon-192.png"
     },
     {
       "title": "Every \"rogue AI\" incident was prompted to go rogue",
@@ -103,22 +83,22 @@
       "link_domain": "emeraldbook.org",
       "source": "Hacker News",
       "domain": "emeraldbook.org",
-      "meta": "Hacker News · 340 points · 166 comments · 5h ago",
+      "meta": "Hacker News · 383 points · 192 comments · 8h ago",
       "also": [],
       "image": "https://emeraldbook.org/wp-content/uploads/2026/12/amodei-altman.jpg",
       "icon": "https://emeraldbook.org/wp-content/uploads/2025/05/cropped-cropped-BA585950-5CBA-4BE6-85B1-BD34150DA8893-1-180x180.png"
     },
     {
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
-      "thread": "https://news.ycombinator.com/item?id=51086720",
-      "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "link_domain": "fastapi.tiangolo.com",
-      "source": "Hacker News",
-      "domain": "fastapi.tiangolo.com",
-      "meta": "Hacker News · 208 points · 47 comments · 20h ago",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "thread": "https://lobste.rs/s/gjg1w9/recovery_morris_worm_s_original_source",
+      "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "link_domain": "stratosphereips.org",
+      "source": "Lobsters",
+      "domain": "stratosphereips.org",
+      "meta": "Lobsters · 26 points · 2 comments · 10h ago",
       "also": [],
       "image": null,
-      "icon": "https://fastapi.tiangolo.com/img/favicon.png"
+      "icon": "https://images.squarespace-cdn.com/content/v1/5a01100f692ebe0459a1859f/1510076526263-H5676DRO9FLHCI9DST2F/favicon.ico?format=100w"
     },
     {
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
@@ -127,7 +107,7 @@
       "link_domain": "bleepingcomputer.com",
       "source": "Hacker News",
       "domain": "bleepingcomputer.com",
-      "meta": "Hacker News · 164 points · 26 comments · 15h ago",
+      "meta": "Hacker News · 165 points · 26 comments · 18h ago",
       "also": [],
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Mistral-AI.jpg",
       "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png"
@@ -139,10 +119,22 @@
       "link_domain": "thereader.mitpress.mit.edu",
       "source": "Hacker News",
       "domain": "thereader.mitpress.mit.edu",
-      "meta": "Hacker News · 122 points · 71 comments · 3h ago",
+      "meta": "Hacker News · 139 points · 73 comments · 7h ago",
       "also": [],
       "image": null,
       "icon": "https://thereader.mitpress.mit.edu/favicon.ico"
+    },
+    {
+      "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]",
+      "thread": "https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software",
+      "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "link_domain": "media.ccc.de",
+      "source": "Lobsters",
+      "domain": "media.ccc.de",
+      "meta": "Lobsters · 17 points · 0 comments · 21h ago",
+      "also": [],
+      "image": "https://static.media.ccc.de/media/congress/2026/3595-a43a7b29-fe68-5640-9124-d8eda725fd84_preview.jpg",
+      "icon": "https://media.ccc.de/apple-touch-icon-57x57.png"
     }
   ],
   "always": [
@@ -165,7 +157,7 @@
           "icon": "https://stackoverflow.blog/apple-touch-icon.png",
           "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 6.884,
+          "score": 5.683,
           "coverage": 1
         },
         {
@@ -178,7 +170,7 @@
           "icon": null,
           "domain": "blog.google",
           "hn": null,
-          "score": 0.486,
+          "score": 0.436,
           "coverage": 1
         }
       ],
@@ -197,7 +189,20 @@
           "icon": "https://latent.space/favicon.png",
           "domain": "latent.space",
           "hn": null,
-          "score": 0.789,
+          "score": 0.646,
+          "coverage": 1
+        },
+        {
+          "title": "On the AI Cryptography “Crisis”",
+          "link": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+          "excerpt": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let’s go back in…",
+          "source": "Schneier on Security",
+          "date": "Dec 29",
+          "image": null,
+          "icon": "https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-180x180.png",
+          "domain": "schneier.com",
+          "hn": null,
+          "score": 0.926,
           "coverage": 1
         }
       ],
@@ -216,7 +221,7 @@
           "icon": null,
           "domain": "ampcode.com",
           "hn": null,
-          "score": 0.329,
+          "score": 0.306,
           "coverage": 1
         }
       ],
@@ -235,7 +240,7 @@
           "icon": null,
           "domain": "embracethered.com",
           "hn": null,
-          "score": 9.504,
+          "score": 7.791,
           "coverage": 1
         }
       ],
@@ -245,16 +250,70 @@
       "name": "Security & AppSec",
       "cards": [
         {
-          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-          "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-          "excerpt": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through…",
+          "title": "A Defensive Framework to Mitigate Agentic Attacks",
+          "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+          "excerpt": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next…",
           "source": "The Hacker News",
           "date": "Dec 29",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9mvw6WcdzeNbYb_77FodHlv_ZEZy9fmHjhb2dYkaQQll49EZ-JAUO55BgRl3_q331NaVKzBE8UCxUAWshvXVzQNz_2z0CFHo92-QjW8OojwC3SD6UvVWZLm2fjztN6i5GdZTTbDqMj9FTlvNxvMeI1H3V14Q-u5quNmIRsM4U6pB1cGvd6ExVjE8qGEs/s1600/ctm360.jpg",
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 8.922,
+          "score": 4.853,
+          "coverage": 1
+        },
+        {
+          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+          "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+          "excerpt": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix,…",
+          "source": "The Hacker News",
+          "date": "Dec 29",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.587,
+          "coverage": 1
+        },
+        {
+          "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+          "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+          "excerpt": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier…",
+          "source": "The Hacker News",
+          "date": "Dec 29",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgck5k4l7XFQjJ7HTdL4C9dAvyDRSfeH67PHrOR_TVBEs5LmxDJjxdeGqKXkZA0i1Ln5VYJxpfEyTJY7I_UmwerfCBqGjU5Aijh3-nLMkDtvpt4nLbeldm3JvuJKtLzE91WesYU3RVn_EXlmHZjEu3Ml0vf3q4ZJ4HKh7SjkwS22mMNDZQQN_tGxwfVWPa_/s1600/php-code.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 2.877,
+          "coverage": 2
+        }
+      ],
+      "more": [
+        {
+          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+          "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+          "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV)…",
+          "source": "The Hacker News",
+          "date": "Dec 29",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjafgdqS3kdSM0LAuH29oY9hTpRX0JepDZHH612pRoqTiFCl5-MJvv7Z3LdiWEJj1AfjhLzplpfTc2cp45X8Afh3QRYH_8531vRKMZJnICr7ZRSbah-MQUMlMZksWVQQ7pDvyt0JTKpqnxk30YnKiaDHrk8QtjfD3bwag0oLppLcpchRvqOSFYzcDNAe1ZP/s1600/SONICWALL-cve.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.555,
+          "coverage": 1
+        },
+        {
+          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "excerpt": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could…",
+          "source": "The Hacker News",
+          "date": "Dec 29",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 10.387,
           "coverage": 2
         },
         {
@@ -267,7 +326,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 4.563,
+          "score": 3.82,
           "coverage": 2
         },
         {
@@ -280,61 +339,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 2.875,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-          "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-          "excerpt": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two…",
-          "source": "The Hacker News",
-          "date": "Dec 29",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 0.399,
-          "coverage": 1
-        },
-        {
-          "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-          "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-          "excerpt": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too,…",
-          "source": "The Hacker News",
-          "date": "Dec 29",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuWfWrDWgwR8xEkVlwuPvFvj-Sgp3k-aBtlIMpRWgSjPa3MXxbNjDH-6amkQ-tahBhb-WYK4QBPlauEATQ8OhdsNt0aGLonLG4tnBJcqZ8gYgn25kGF1CvFBOjuMo35ila0axuwK-cGmG7zxaQkeBfoiFPS4WuVjPExnHuy-0yi9S7LIyJXg7AY9KoeU/s1600/vega.png",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 0.392,
-          "coverage": 1
-        },
-        {
-          "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-          "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-          "excerpt": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users'…",
-          "source": "The Hacker News",
-          "date": "Dec 29",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 2.743,
-          "coverage": 1
-        },
-        {
-          "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-          "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-          "excerpt": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says…",
-          "source": "The Hacker News",
-          "date": "Dec 29",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 0.386,
+          "score": 2.411,
           "coverage": 1
         }
       ]
@@ -343,16 +348,29 @@
       "name": "Platform, Cloud & Reliability",
       "cards": [
         {
+          "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails",
+          "link": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/",
+          "excerpt": "Most teams start with AI coding agents the same way: a local markdown file in the repo, or a single-container Model Context Protocol (MCP) server on a laptop. For one engineer on one repo, that’s fine....",
+          "source": "Blog – Cloud Native Computing Foundation",
+          "date": "Dec 29",
+          "image": "https://www.cncf.io/wp-content/uploads/2026/12/KubeCon-EU-2026-Agenda-2.jpg",
+          "icon": "https://www.cncf.io/wp-content/themes/cncf-twenty-two/images/apple-touch-icon.png",
+          "domain": "cncf.io",
+          "hn": null,
+          "score": 7.257,
+          "coverage": 1
+        },
+        {
           "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
           "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and…",
+          "excerpt": "This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclipse Jersey…",
           "source": "InfoQ",
           "date": "Dec 28",
           "image": "https://res.infoq.com/news/2026/12/java-news-roundup-dec21-2026/en/headerimage/java-news-roundup-1798483790390.jpeg",
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 2.581,
+          "score": 2.291,
           "coverage": 1
         },
         {
@@ -365,26 +383,81 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 4.233,
+          "score": 3.48,
           "coverage": 1
         }
       ],
-      "more": []
+      "more": [
+        {
+          "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+          "link": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting, and incremental synchronization, followed by SQLite-based chunking and…",
+          "source": "InfoQ",
+          "date": "Dec 29",
+          "image": "https://res.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/en/headerimage/header-1798466130294.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 3.619,
+          "coverage": 1
+        }
+      ]
     },
     {
       "name": "News & Research",
       "cards": [
         {
-          "title": "LinkedIn is increasingly being used as a dating site",
-          "link": "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site",
-          "excerpt": "Despite the companyâs attempts to dissuade matchmaking on its platform, a survey this year showed that about one in four professionals believe LinkedIn is an acceptable dating tool.",
-          "source": "semafor.com via Hacker News",
+          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "excerpt": "Sony has updated the PlayStation Privacy Policy to say it may use players' personal information to train AI and machine learning models. The rules took effect in late September, yet many users were only emailed nearly three months later, and there is no dedicated way to opt out.",
+          "source": "notebookcheck.net via Hacker News",
           "date": "Dec 29",
-          "image": "https://img.semafor.com/d4c2e27f9d595efd7fc59ca073a14c98d07f435d-3000x2000.jpg?rect=0,213,3000,1575&w=1200&h=630&q=75&auto=format",
-          "icon": "https://www.semafor.com/apple-touch-icon.png",
-          "domain": "semafor.com",
-          "hn": "12 points · 2 comments",
-          "score": 2.627,
+          "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png",
+          "icon": "https://www.notebookcheck.net/logo_nbc_small_shaded_interior_white_rectangular_180px.png",
+          "domain": "notebookcheck.net",
+          "hn": "142 points · 76 comments",
+          "score": 4.578,
+          "coverage": 1
+        },
+        {
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "excerpt": "The undocumented “Umber Finch” module was collecting information about users’ computers without clear notice.﻿",
+          "source": "theverge.com via Hacker News",
+          "date": "Dec 29",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png",
+          "domain": "theverge.com",
+          "hn": "97 points · 45 comments",
+          "score": 4.133,
+          "coverage": 1
+        },
+        {
+          "title": "Those times the US military tried to shoot down the planet Venus",
+          "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+          "excerpt": "Venus has sparked centuries of confusion—from Napoleon-era crowds to WWII defenses. TXST astronomer Donald Olson uncovers these cases in Sky & Telescope (May 2026).",
+          "source": "news.txst.edu via Hacker News",
+          "date": "Dec 29",
+          "image": "https://docs.gato.txst.edu/779096/w/2000/iHFK-55BSw1T/Figure%2010%20Bullet%20Cluster%20NASA%2011235x4714%2010MB.jpg",
+          "icon": "https://news.txst.edu/.resources/1797384502798/calicoappletouchicon.png",
+          "domain": "news.txst.edu",
+          "hn": "75 points · 12 comments",
+          "score": 3.7,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Weight-loss drugs could slow ageing process, say scientists",
+          "link": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+          "excerpt": "28 points · 23 comments",
+          "source": "theguardian.com via Hacker News",
+          "date": "Dec 29",
+          "image": null,
+          "icon": "https://www.theguardian.com/favicon.ico",
+          "domain": "theguardian.com",
+          "hn": "28 points · 23 comments",
+          "score": 3.231,
           "coverage": 1
         },
         {
@@ -396,8 +469,8 @@
           "image": "https://opengraph.githubassets.com/539613f273b3c2f916ba4be8271da5147597b447838b86d72b920e9ed85f5c94/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "81 points · 24 comments",
-          "score": 3.344,
+          "hn": "112 points · 49 comments",
+          "score": 2.983,
           "coverage": 1
         },
         {
@@ -409,23 +482,8 @@
           "image": "https://opengraph.githubassets.com/3b032de722a2e847f48b6f56ca59046a3f868fdfe29100ccf9ff5d87a8356d57/JacksonDam/32Silicon",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "19 points · 2 comments",
-          "score": 2.36,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "Building a joyful and extensive font-testing machine",
-          "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
-          "excerpt": "Building by designing a software simulator that ends up becoming the system itself.",
-          "source": "lucassifoni.info via Hacker News",
-          "date": "Dec 29",
-          "image": null,
-          "icon": "https://lucassifoni.info/favicon.svg",
-          "domain": "lucassifoni.info",
-          "hn": "10 points · 0 comments",
-          "score": 2.254,
+          "hn": "42 points · 10 comments",
+          "score": 2.4,
           "coverage": 1
         },
         {
@@ -437,8 +495,8 @@
           "image": "https://i0.wp.com/zeldman.com/wp-content/uploads/z-red-1260x675-social-image.png?fit=1200%2C675&quality=57&ssl=1",
           "icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=180%2C180&quality=57&ssl=1",
           "domain": "zeldman.com",
-          "hn": "65 points · 17 comments",
-          "score": 2.895,
+          "hn": "106 points · 32 comments",
+          "score": 2.677,
           "coverage": 1
         },
         {
@@ -450,34 +508,8 @@
           "image": "https://facebookresearch.github.io/DeFormer/media/explainer-poster.jpg",
           "icon": "https://facebookresearch.github.io/favicon.ico",
           "domain": "facebookresearch.github.io",
-          "hn": "42 points · 14 comments",
-          "score": 2.512,
-          "coverage": 1
-        },
-        {
-          "title": "OpenRouter for Uncensored Models",
-          "link": "https://openuncensored.com",
-          "excerpt": "OpenRouter for uncensored models.",
-          "source": "openuncensored.com via Hacker News",
-          "date": "Dec 29",
-          "image": "https://openuncensored.com/opengraph-image?9607a8cd821d50a5",
-          "icon": "https://openuncensored.com/apple-icon.png?5cce25a0ed7e8ac5",
-          "domain": "openuncensored.com",
-          "hn": "263 points · 109 comments",
-          "score": 3.308,
-          "coverage": 1
-        },
-        {
-          "title": "Removing a fraud prevention test from Claude",
-          "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-          "excerpt": "571 points · 388 comments",
-          "source": "support.claude.com via Hacker News",
-          "date": "Dec 29",
-          "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
-          "icon": "https://support.claude.com/assets/favicon",
-          "domain": "support.claude.com",
-          "hn": "571 points · 388 comments",
-          "score": 3.741,
+          "hn": "60 points · 18 comments",
+          "score": 2.279,
           "coverage": 1
         }
       ]
