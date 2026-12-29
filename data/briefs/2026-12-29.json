@@ -1,21 +1,27 @@
 {
   "date": "2026-12-29",
   "lead": {
-    "title": "What about Bob? The coding agent with governance baked in",
-    "link": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
-    "excerpt": "Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one.",
-    "source": "Stack Overflow Blog",
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "excerpt": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could…",
+    "source": "The Hacker News",
     "date": "Dec 29",
-    "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg",
     "image_credit": null,
-    "section": "AI-Assisted Engineering",
+    "section": "AI Agents & Agent Security",
     "pinned": false,
     "note": null,
     "labels": [
-      "AI-Assisted Engineering",
-      "under 1h ago"
+      "2 sources",
+      "AI Agents & Agent Security",
+      "1h ago"
     ],
-    "also": []
+    "also": [
+      {
+        "name": "pluto.security",
+        "link": "https://pluto.security/blog/cvss-10-in-bytedance/"
+      }
+    ]
   },
   "pulse": [
     {
@@ -25,7 +31,7 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 2k points · 566 comments · 17h ago",
+      "meta": "Hacker News · 2k points · 571 comments · 21h ago",
       "also": [],
       "image": null,
       "icon": "https://twitter.com/favicon.ico"
@@ -37,22 +43,10 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 851 points · 299 comments · 9h ago",
+      "meta": "Hacker News · 947 points · 326 comments · 13h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/aecd91e3b0204e41ecb670e73be1e7653096449ca243e0a92eb6d101b16ad07c/LayoutXML/Umber-Finch-check",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
-    },
-    {
-      "title": "Insecure RSA Keys in China's Passport-issuing certificates",
-      "thread": "https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport",
-      "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-      "link_domain": "blog.hboeck.de",
-      "source": "Lobsters",
-      "domain": "blog.hboeck.de",
-      "meta": "Lobsters · 82 points · 16 comments · 18h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://blog.hboeck.de/bicon.svg"
     },
     {
       "title": "Major breach of Ansible's official registry",
@@ -61,10 +55,22 @@
       "link_domain": "lava.security",
       "source": "Hacker News",
       "domain": "lava.security",
-      "meta": "Hacker News · 521 points · 136 comments · 13h ago",
+      "meta": "Hacker News · 562 points · 151 comments · 16h ago",
       "also": [],
       "image": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&h=630&fit=crop&auto=format",
       "icon": "https://lava.security/apple-touch-icon.png"
+    },
+    {
+      "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+      "thread": "https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport",
+      "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "link_domain": "blog.hboeck.de",
+      "source": "Lobsters",
+      "domain": "blog.hboeck.de",
+      "meta": "Lobsters · 84 points · 20 comments · 22h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://blog.hboeck.de/bicon.svg"
     },
     {
       "title": "Fraude – Anthropic Wall of Shame",
@@ -73,7 +79,7 @@
       "link_domain": "edison-land.github.io",
       "source": "Hacker News",
       "domain": "edison-land.github.io",
-      "meta": "Hacker News · 475 points · 93 comments · 9h ago",
+      "meta": "Hacker News · 493 points · 95 comments · 12h ago",
       "also": [],
       "image": null,
       "icon": "https://edison-land.github.io/fraude/favicon.svg"
@@ -85,10 +91,22 @@
       "link_domain": "somebodygpt.com",
       "source": "Hacker News",
       "domain": "somebodygpt.com",
-      "meta": "Hacker News · 387 points · 176 comments · 17h ago",
+      "meta": "Hacker News · 389 points · 177 comments · 20h ago",
       "also": [],
       "image": "https://somebodygpt.com/og.png?v=2",
       "icon": "https://somebodygpt.com/icon-192.png"
+    },
+    {
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "thread": "https://news.ycombinator.com/item?id=51098769",
+      "link": "https://emeraldbook.org/news/dec-2526-2/",
+      "link_domain": "emeraldbook.org",
+      "source": "Hacker News",
+      "domain": "emeraldbook.org",
+      "meta": "Hacker News · 340 points · 166 comments · 5h ago",
+      "also": [],
+      "image": "https://emeraldbook.org/wp-content/uploads/2026/12/amodei-altman.jpg",
+      "icon": "https://emeraldbook.org/wp-content/uploads/2025/05/cropped-cropped-BA585950-5CBA-4BE6-85B1-BD34150DA8893-1-180x180.png"
     },
     {
       "title": "FastAPI now supports MCP (powered by FastMCP)",
@@ -97,7 +115,7 @@
       "link_domain": "fastapi.tiangolo.com",
       "source": "Hacker News",
       "domain": "fastapi.tiangolo.com",
-      "meta": "Hacker News · 204 points · 45 comments · 17h ago",
+      "meta": "Hacker News · 208 points · 47 comments · 20h ago",
       "also": [],
       "image": null,
       "icon": "https://fastapi.tiangolo.com/img/favicon.png"
@@ -109,22 +127,22 @@
       "link_domain": "bleepingcomputer.com",
       "source": "Hacker News",
       "domain": "bleepingcomputer.com",
-      "meta": "Hacker News · 155 points · 26 comments · 12h ago",
+      "meta": "Hacker News · 164 points · 26 comments · 15h ago",
       "also": [],
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Mistral-AI.jpg",
       "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png"
     },
     {
-      "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]",
-      "thread": "https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software",
-      "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-      "link_domain": "media.ccc.de",
-      "source": "Lobsters",
-      "domain": "media.ccc.de",
-      "meta": "Lobsters · 16 points · 0 comments · 14h ago",
+      "title": "AI is making everything sound the same",
+      "thread": "https://news.ycombinator.com/item?id=51099528",
+      "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "link_domain": "thereader.mitpress.mit.edu",
+      "source": "Hacker News",
+      "domain": "thereader.mitpress.mit.edu",
+      "meta": "Hacker News · 122 points · 71 comments · 3h ago",
       "also": [],
-      "image": "https://static.media.ccc.de/media/congress/2026/3595-a43a7b29-fe68-5640-9124-d8eda725fd84_preview.jpg",
-      "icon": "https://media.ccc.de/apple-touch-icon-57x57.png"
+      "image": null,
+      "icon": "https://thereader.mitpress.mit.edu/favicon.ico"
     }
   ],
   "always": [
@@ -138,6 +156,19 @@
       "name": "AI-Assisted Engineering",
       "cards": [
         {
+          "title": "What about Bob? The coding agent with governance baked in",
+          "link": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
+          "excerpt": "Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one.",
+          "source": "Stack Overflow Blog",
+          "date": "Dec 29",
+          "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format",
+          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+          "domain": "stackoverflow.blog",
+          "hn": null,
+          "score": 6.884,
+          "coverage": 1
+        },
+        {
           "title": "6 ways to stick to your 2027 resolutions with Search",
           "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
           "excerpt": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
@@ -147,7 +178,26 @@
           "icon": null,
           "domain": "blog.google",
           "hn": null,
-          "score": 0.552,
+          "score": 0.486,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "AI Agents & Agent Security",
+      "cards": [
+        {
+          "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+          "link": "https://latent.space/p/ainews-declaude/",
+          "excerpt": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+          "source": "Latent Space",
+          "date": "Dec 29",
+          "image": "https://latent.space/og/card/post/ainews-declaude/1fadfe56399a39b72e34489839ea93141474b283d9d61a98d33bd184ebfb0b93.png",
+          "icon": "https://latent.space/favicon.png",
+          "domain": "latent.space",
+          "hn": null,
+          "score": 0.789,
           "coverage": 1
         }
       ],
@@ -166,39 +216,26 @@
           "icon": null,
           "domain": "ampcode.com",
           "hn": null,
-          "score": 0.356,
+          "score": 0.329,
           "coverage": 1
         }
       ],
       "more": []
     },
     {
-      "name": "Secrets & NHI",
+      "name": "Agent Identity & Authorization",
       "cards": [
         {
-          "title": "Windows 3.1 source code leaked",
-          "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-          "excerpt": "195 points · 50 comments",
-          "source": "osnews.com via Hacker News",
-          "date": "Dec 27",
-          "image": null,
-          "icon": "https://www.osnews.com/favicon.ico",
-          "domain": "osnews.com",
-          "hn": "195 points · 50 comments",
-          "score": 2.942,
-          "coverage": 1
-        },
-        {
-          "title": "The Fault Lines Under the AI Boom",
-          "link": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
-          "excerpt": "AI works. The money behind it might not. Six cracks under one boom, which one is most likely to break, when, and what builders can do about it.",
-          "source": "innerkore.com via Hacker News",
-          "date": "Dec 28",
-          "image": "https://innerkore.com/assets/images/blog/ai-fault-lines.png",
-          "icon": "https://www.innerkore.com/apple-icon.png?apple-icon.2h-tt1mmlw8y3.png",
-          "domain": "innerkore.com",
-          "hn": "13 points · 4 comments",
-          "score": 1.48,
+          "title": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+          "link": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+          "excerpt": "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user…",
+          "source": "Embrace The Red",
+          "date": "Dec 29",
+          "image": "https://embracethered.com/blog/images/2026/azure-arc/azure-arc-thumbnail.png",
+          "icon": null,
+          "domain": "embracethered.com",
+          "hn": null,
+          "score": 9.504,
           "coverage": 1
         }
       ],
@@ -217,8 +254,8 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 6.352,
-          "coverage": 1
+          "score": 8.922,
+          "coverage": 2
         },
         {
           "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
@@ -230,7 +267,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 5.735,
+          "score": 4.563,
           "coverage": 2
         },
         {
@@ -243,7 +280,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.605,
+          "score": 2.875,
           "coverage": 1
         }
       ],
@@ -258,7 +295,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.497,
+          "score": 0.399,
           "coverage": 1
         },
         {
@@ -271,7 +308,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.486,
+          "score": 0.392,
           "coverage": 1
         },
         {
@@ -284,7 +321,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.4,
+          "score": 2.743,
           "coverage": 1
         },
         {
@@ -297,20 +334,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.477,
-          "coverage": 1
-        },
-        {
-          "title": "Japan suspends some online services after My Number Portal breach",
-          "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-          "excerpt": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 28",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/japan.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 2.617,
+          "score": 0.386,
           "coverage": 1
         }
       ]
@@ -328,7 +352,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 2.977,
+          "score": 2.581,
           "coverage": 1
         },
         {
@@ -341,7 +365,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 5.477,
+          "score": 4.233,
           "coverage": 1
         }
       ],
@@ -351,6 +375,19 @@
       "name": "News & Research",
       "cards": [
         {
+          "title": "LinkedIn is increasingly being used as a dating site",
+          "link": "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site",
+          "excerpt": "Despite the companyâs attempts to dissuade matchmaking on its platform, a survey this year showed that about one in four professionals believe LinkedIn is an acceptable dating tool.",
+          "source": "semafor.com via Hacker News",
+          "date": "Dec 29",
+          "image": "https://img.semafor.com/d4c2e27f9d595efd7fc59ca073a14c98d07f435d-3000x2000.jpg?rect=0,213,3000,1575&w=1200&h=630&q=75&auto=format",
+          "icon": "https://www.semafor.com/apple-touch-icon.png",
+          "domain": "semafor.com",
+          "hn": "12 points · 2 comments",
+          "score": 2.627,
+          "coverage": 1
+        },
+        {
           "title": "rm -rf /usr (2011)",
           "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
           "excerpt": "An extra space at line 351: rm -rf /usr /lib/nvidia-current/xorg/xorg causes the install.sh script to do an rm -rf on the /usr directory for people installing in ubuntu. Totally uncool dude!!! The ...",
@@ -359,21 +396,36 @@
           "image": "https://opengraph.githubassets.com/539613f273b3c2f916ba4be8271da5147597b447838b86d72b920e9ed85f5c94/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
           "icon": "https://github.githubassets.com/favicons/favicon.svg",
           "domain": "github.com",
-          "hn": "24 points · 2 comments",
-          "score": 3.204,
+          "hn": "81 points · 24 comments",
+          "score": 3.344,
           "coverage": 1
         },
         {
-          "title": "Every \"rogue AI\" incident was prompted to go rogue",
-          "link": "https://emeraldbook.org/news/dec-2526-2/",
-          "excerpt": "◆ Emerald Pages ◆ AI & Accountability Not One Case: How Every Single “Rogue AI” Incident Was Prompted to Go Rogue Emerald Book Publication December 25, 2026 8 min read There has never been a single documented case of an AI system acting against its instructions. Every headline-making incident…",
-          "source": "emeraldbook.org via Hacker News",
+          "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+          "link": "https://github.com/JacksonDam/32Silicon",
+          "excerpt": "Run 32-bit Intel Mac apps and games on Apple silicon, without Rosetta. Custom OpenGL-to-Metal layer. Breakthrough performance and rapidly improving compatibility. - JacksonDam/32Silicon",
+          "source": "github.com via Hacker News",
           "date": "Dec 29",
-          "image": "https://emeraldbook.org/wp-content/uploads/2026/12/amodei-altman.jpg",
-          "icon": "https://emeraldbook.org/wp-content/uploads/2025/05/cropped-cropped-BA585950-5CBA-4BE6-85B1-BD34150DA8893-1-180x180.png",
-          "domain": "emeraldbook.org",
-          "hn": "194 points · 103 comments",
-          "score": 4.64,
+          "image": "https://opengraph.githubassets.com/3b032de722a2e847f48b6f56ca59046a3f868fdfe29100ccf9ff5d87a8356d57/JacksonDam/32Silicon",
+          "icon": "https://github.githubassets.com/favicons/favicon.svg",
+          "domain": "github.com",
+          "hn": "19 points · 2 comments",
+          "score": 2.36,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Building a joyful and extensive font-testing machine",
+          "link": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+          "excerpt": "Building by designing a software simulator that ends up becoming the system itself.",
+          "source": "lucassifoni.info via Hacker News",
+          "date": "Dec 29",
+          "image": null,
+          "icon": "https://lucassifoni.info/favicon.svg",
+          "domain": "lucassifoni.info",
+          "hn": "10 points · 0 comments",
+          "score": 2.254,
           "coverage": 1
         },
         {
@@ -385,23 +437,8 @@
           "image": "https://i0.wp.com/zeldman.com/wp-content/uploads/z-red-1260x675-social-image.png?fit=1200%2C675&quality=57&ssl=1",
           "icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=180%2C180&quality=57&ssl=1",
           "domain": "zeldman.com",
-          "hn": "21 points · 2 comments",
-          "score": 2.749,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "Why Did the US Strike Cuba Now? The stated rationale doesn't make sense",
-          "link": "https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/",
-          "excerpt": "25 points · 13 comments",
-          "source": "theatlantic.com via Hacker News",
-          "date": "Dec 29",
-          "image": null,
-          "icon": "https://www.theatlantic.com/favicon.ico",
-          "domain": "theatlantic.com",
-          "hn": "25 points · 13 comments",
-          "score": 3.401,
+          "hn": "65 points · 17 comments",
+          "score": 2.895,
           "coverage": 1
         },
         {
@@ -413,8 +450,8 @@
           "image": "https://facebookresearch.github.io/DeFormer/media/explainer-poster.jpg",
           "icon": "https://facebookresearch.github.io/favicon.ico",
           "domain": "facebookresearch.github.io",
-          "hn": "21 points · 4 comments",
-          "score": 2.582,
+          "hn": "42 points · 14 comments",
+          "score": 2.512,
           "coverage": 1
         },
         {
@@ -426,34 +463,21 @@
           "image": "https://openuncensored.com/opengraph-image?9607a8cd821d50a5",
           "icon": "https://openuncensored.com/apple-icon.png?5cce25a0ed7e8ac5",
           "domain": "openuncensored.com",
-          "hn": "91 points · 51 comments",
-          "score": 3.439,
+          "hn": "263 points · 109 comments",
+          "score": 3.308,
           "coverage": 1
         },
         {
           "title": "Removing a fraud prevention test from Claude",
           "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-          "excerpt": "300 points · 209 comments",
+          "excerpt": "571 points · 388 comments",
           "source": "support.claude.com via Hacker News",
           "date": "Dec 29",
           "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
           "icon": "https://support.claude.com/assets/favicon",
           "domain": "support.claude.com",
-          "hn": "300 points · 209 comments",
-          "score": 4.155,
-          "coverage": 1
-        },
-        {
-          "title": "Humane",
-          "link": "https://www.yanirnulman.com/humane",
-          "excerpt": "I joined as employee #4 and helped design, build, and launch the Ai Pin.",
-          "source": "yanirnulman.com via Hacker News",
-          "date": "Dec 29",
-          "image": "https://www.yanirnulman.com/og/humane.png",
-          "icon": "https://www.yanirnulman.com/apple-touch-icon.png",
-          "domain": "yanirnulman.com",
-          "hn": "136 points · 59 comments",
-          "score": 3.57,
+          "hn": "571 points · 388 comments",
+          "score": 3.741,
           "coverage": 1
         }
       ]
