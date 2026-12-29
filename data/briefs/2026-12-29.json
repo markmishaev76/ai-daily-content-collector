@@ -1,41 +1,23 @@
 {
   "date": "2026-12-29",
   "lead": {
-    "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-    "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-    "excerpt": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it…",
-    "source": "The Verge",
-    "date": "Dec 28",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "excerpt": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through…",
+    "source": "The Hacker News",
+    "date": "Dec 29",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
     "image_credit": null,
-    "section": "News & Research",
+    "section": "Security & AppSec",
     "pinned": false,
     "note": null,
     "labels": [
-      "2 sources",
-      "News & Research",
-      "1h ago"
+      "Security & AppSec",
+      "under 1h ago"
     ],
-    "also": [
-      {
-        "name": "science.org",
-        "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
-      }
-    ]
+    "also": []
   },
   "pulse": [
-    {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "thread": "https://news.ycombinator.com/item?id=51080837",
-      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "link_domain": "twitter.com",
-      "source": "Hacker News",
-      "domain": "twitter.com",
-      "meta": "Hacker News · 2.9k points · 765 comments · 23h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://twitter.com/favicon.ico"
-    },
     {
       "title": "Anthropic is stealing researchers' work and banning their accounts?",
       "thread": "https://news.ycombinator.com/item?id=51086611",
@@ -43,10 +25,22 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 1.8k points · 535 comments · 13h ago",
+      "meta": "Hacker News · 1.9k points · 555 comments · 16h ago",
       "also": [],
       "image": null,
       "icon": "https://twitter.com/favicon.ico"
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "thread": "https://news.ycombinator.com/item?id=51093851",
+      "link": "https://github.com/LayoutXML/Umber-Finch-check",
+      "link_domain": "github.com",
+      "source": "Hacker News",
+      "domain": "github.com",
+      "meta": "Hacker News · 790 points · 284 comments · 8h ago",
+      "also": [],
+      "image": "https://opengraph.githubassets.com/aecd91e3b0204e41ecb670e73be1e7653096449ca243e0a92eb6d101b16ad07c/LayoutXML/Umber-Finch-check",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
     },
     {
       "title": "Insecure RSA Keys in China's Passport-issuing certificates",
@@ -55,7 +49,7 @@
       "link_domain": "blog.hboeck.de",
       "source": "Lobsters",
       "domain": "blog.hboeck.de",
-      "meta": "Lobsters · 78 points · 14 comments · 14h ago",
+      "meta": "Lobsters · 82 points · 16 comments · 17h ago",
       "also": [],
       "image": null,
       "icon": "https://blog.hboeck.de/bicon.svg"
@@ -67,10 +61,22 @@
       "link_domain": "lava.security",
       "source": "Hacker News",
       "domain": "lava.security",
-      "meta": "Hacker News · 442 points · 100 comments · 9h ago",
+      "meta": "Hacker News · 501 points · 128 comments · 11h ago",
       "also": [],
       "image": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&h=630&fit=crop&auto=format",
       "icon": "https://lava.security/apple-touch-icon.png"
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "thread": "https://news.ycombinator.com/item?id=51093899",
+      "link": "https://edison-land.github.io/fraude/?lang=en",
+      "link_domain": "edison-land.github.io",
+      "source": "Hacker News",
+      "domain": "edison-land.github.io",
+      "meta": "Hacker News · 463 points · 93 comments · 8h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://edison-land.github.io/fraude/favicon.svg"
     },
     {
       "title": "SomebodyGPT – Humans Replace AI",
@@ -79,34 +85,10 @@
       "link_domain": "somebodygpt.com",
       "source": "Hacker News",
       "domain": "somebodygpt.com",
-      "meta": "Hacker News · 380 points · 176 comments · 13h ago",
+      "meta": "Hacker News · 385 points · 176 comments · 16h ago",
       "also": [],
       "image": "https://somebodygpt.com/og.png?v=2",
       "icon": "https://somebodygpt.com/icon-192.png"
-    },
-    {
-      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "thread": "https://news.ycombinator.com/item?id=51080871",
-      "link": null,
-      "link_domain": "",
-      "source": "Hacker News",
-      "domain": "Hacker News",
-      "meta": "Hacker News · 335 points · 107 comments · 23h ago",
-      "also": [],
-      "image": null,
-      "icon": null
-    },
-    {
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "thread": "https://news.ycombinator.com/item?id=51081476",
-      "link": "https://it.arizona.edu/incident",
-      "link_domain": "it.arizona.edu",
-      "source": "Hacker News",
-      "domain": "it.arizona.edu",
-      "meta": "Hacker News · 230 points · 26 comments · 22h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://it.arizona.edu/profiles/custom/az_quickstart/themes/custom/az_barrio/favicon.ico"
     },
     {
       "title": "FastAPI now supports MCP (powered by FastMCP)",
@@ -115,7 +97,7 @@
       "link_domain": "fastapi.tiangolo.com",
       "source": "Hacker News",
       "domain": "fastapi.tiangolo.com",
-      "meta": "Hacker News · 198 points · 45 comments · 13h ago",
+      "meta": "Hacker News · 202 points · 45 comments · 15h ago",
       "also": [],
       "image": null,
       "icon": "https://fastapi.tiangolo.com/img/favicon.png"
@@ -127,22 +109,22 @@
       "link_domain": "bleepingcomputer.com",
       "source": "Hacker News",
       "domain": "bleepingcomputer.com",
-      "meta": "Hacker News · 146 points · 24 comments · 7h ago",
+      "meta": "Hacker News · 154 points · 26 comments · 10h ago",
       "also": [],
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Mistral-AI.jpg",
       "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png"
     },
     {
-      "title": "My Little Software Factory",
-      "thread": "https://news.ycombinator.com/item?id=51080911",
-      "link": "https://obryant.dev/p/little-software-factory/",
-      "link_domain": "obryant.dev",
-      "source": "Hacker News",
-      "domain": "obryant.dev",
-      "meta": "Hacker News · 143 points · 68 comments · 23h ago",
+      "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]",
+      "thread": "https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software",
+      "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "link_domain": "media.ccc.de",
+      "source": "Lobsters",
+      "domain": "media.ccc.de",
+      "meta": "Lobsters · 15 points · 0 comments · 13h ago",
       "also": [],
-      "image": "https://platypub.sfo3.cdn.digitaloceanspaces.com/01a2ba16-4149-7dcd-bfe7-0ae8cd8eed7a.png",
-      "icon": "https://obryant.dev/apple-touch-icon.png"
+      "image": "https://static.media.ccc.de/media/congress/2026/3595-a43a7b29-fe68-5640-9124-d8eda725fd84_preview.jpg",
+      "icon": "https://media.ccc.de/apple-touch-icon-57x57.png"
     }
   ],
   "always": [
@@ -165,26 +147,7 @@
           "icon": null,
           "domain": "blog.google",
           "hn": null,
-          "score": 0.651,
-          "coverage": 1
-        }
-      ],
-      "more": []
-    },
-    {
-      "name": "AI Agents & Agent Security",
-      "cards": [
-        {
-          "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
-          "link": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
-          "excerpt": "Be model citizens: buy the Meta perv glasses, buy the Dyson surveillance toothbrush! But what if our wealth of European open-source soft...",
-          "source": "media.ccc.de via Hacker News",
-          "date": "Dec 29",
-          "image": "https://static.media.ccc.de/media/congress/2026/3515-1d9f0547-13a1-53dc-913c-f0ac0450847f_preview.jpg",
-          "icon": "https://media.ccc.de/apple-touch-icon-57x57.png",
-          "domain": "media.ccc.de",
-          "hn": "19 points · 7 comments",
-          "score": 4.186,
+          "score": 0.583,
           "coverage": 1
         }
       ],
@@ -203,7 +166,7 @@
           "icon": null,
           "domain": "ampcode.com",
           "hn": null,
-          "score": 0.394,
+          "score": 0.369,
           "coverage": 1
         }
       ],
@@ -212,6 +175,86 @@
     {
       "name": "Security & AppSec",
       "cards": [
+        {
+          "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+          "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+          "excerpt": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted…",
+          "source": "The Hacker News",
+          "date": "Dec 29",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPxaUQOIcWFYmMpbAc9xiLug0R7W2zdc10q95I2mjt-6q-r8BS-a_wxUzQU_YbdioReNLph2vwgdR8-G6r1uVz_uXktMS1n1K2cBDvYvy-nar4zqy1ZrTkckk-zsrkSWu5F9vFsp3RKpkQX75PYISRitWvtWUC4i7wad2gJ7KEYweeHNuD3v5cyLxotZqU/s1600/halo2shell.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 6.388,
+          "coverage": 2
+        },
+        {
+          "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+          "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+          "excerpt": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public…",
+          "source": "The Hacker News",
+          "date": "Dec 29",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 4.009,
+          "coverage": 1
+        },
+        {
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "excerpt": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two…",
+          "source": "The Hacker News",
+          "date": "Dec 29",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.55,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+          "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+          "excerpt": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too,…",
+          "source": "The Hacker News",
+          "date": "Dec 29",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuWfWrDWgwR8xEkVlwuPvFvj-Sgp3k-aBtlIMpRWgSjPa3MXxbNjDH-6amkQ-tahBhb-WYK4QBPlauEATQ8OhdsNt0aGLonLG4tnBJcqZ8gYgn25kGF1CvFBOjuMo35ila0axuwK-cGmG7zxaQkeBfoiFPS4WuVjPExnHuy-0yi9S7LIyJXg7AY9KoeU/s1600/vega.png",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.537,
+          "coverage": 1
+        },
+        {
+          "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+          "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+          "excerpt": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users'…",
+          "source": "The Hacker News",
+          "date": "Dec 29",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 3.757,
+          "coverage": 1
+        },
+        {
+          "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+          "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+          "excerpt": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says…",
+          "source": "The Hacker News",
+          "date": "Dec 29",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.526,
+          "coverage": 1
+        },
         {
           "title": "Japan suspends some online services after My Number Portal breach",
           "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
@@ -222,100 +265,7 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 3.305,
-          "coverage": 1
-        },
-        {
-          "title": "Blackboard confirms security breach behind global LMS outage",
-          "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-          "excerpt": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 28",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/blackboard.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 3.059,
-          "coverage": 1
-        },
-        {
-          "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-          "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-          "excerpt": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 28",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/10/21/cloud-servers.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 2.783,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "Anthropic removes Claude app system scanner after privacy backlash",
-          "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-          "excerpt": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 28",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/10/12/anthropic.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 0.317,
-          "coverage": 1
-        },
-        {
-          "title": "Microsoft to disable Exchange Online basic auth by default in January",
-          "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-          "excerpt": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 28",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Exchange-Online.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 0.307,
-          "coverage": 1
-        },
-        {
-          "title": "Microsoft Teams now lets admins block custom file extensions",
-          "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-          "excerpt": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 28",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/10/23/Microsoft-Teams-phishing.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 0.292,
-          "coverage": 1
-        },
-        {
-          "title": "Academic publishing giant Springer Nature hit by cyberattack",
-          "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-          "excerpt": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-          "source": "BleepingComputer",
-          "date": "Dec 28",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Springer-Nature-laptop.jpg",
-          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-          "domain": "bleepingcomputer.com",
-          "hn": null,
-          "score": 0.28,
-          "coverage": 1
-        },
-        {
-          "title": "Anthropic under fire for hoovering up metadata on Claude users",
-          "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-          "excerpt": "The Claudefather is watching",
-          "source": "The Register",
-          "date": "Dec 28",
-          "image": "https://image.theregister.com/?imageId=5318509&width=800",
-          "icon": null,
-          "domain": "theregister.com",
-          "hn": null,
-          "score": 0.449,
+          "score": 2.824,
           "coverage": 1
         }
       ]
@@ -333,7 +283,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 3.601,
+          "score": 3.17,
           "coverage": 1
         }
       ],
@@ -343,6 +293,99 @@
       "name": "News & Research",
       "cards": [
         {
+          "title": "A rare look inside the shuttered San Francisco Centre mall",
+          "link": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+          "excerpt": "The San Francisco Centre mall closed in January 2026. Let's see what's inside a year later.",
+          "source": "mrericsir.com via Hacker News",
+          "date": "Dec 29",
+          "image": "https://www.mrericsir.com/blog/wp-content/uploads/IMG_1656-scaled.jpeg",
+          "icon": "https://www.mrericsir.com/blog/wp-content/uploads/cropped-new-mrericsir-favicon-180x180.png",
+          "domain": "mrericsir.com",
+          "hn": "21 points · 5 comments",
+          "score": 3.063,
+          "coverage": 1
+        },
+        {
+          "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+          "link": "https://facebookresearch.github.io/DeFormer/",
+          "excerpt": "Twelve stems, one pass. Method, results and listening examples.",
+          "source": "facebookresearch.github.io via Hacker News",
+          "date": "Dec 29",
+          "image": "https://facebookresearch.github.io/DeFormer/media/explainer-poster.jpg",
+          "icon": "https://facebookresearch.github.io/favicon.ico",
+          "domain": "facebookresearch.github.io",
+          "hn": "11 points · 2 comments",
+          "score": 2.403,
+          "coverage": 1
+        },
+        {
+          "title": "OpenRouter for Uncensored Models",
+          "link": "https://openuncensored.com",
+          "excerpt": "OpenRouter for uncensored models.",
+          "source": "openuncensored.com via Hacker News",
+          "date": "Dec 29",
+          "image": "https://openuncensored.com/opengraph-image?9607a8cd821d50a5",
+          "icon": "https://openuncensored.com/apple-icon.png?5cce25a0ed7e8ac5",
+          "domain": "openuncensored.com",
+          "hn": "43 points · 25 comments",
+          "score": 3.28,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Removing a fraud prevention test from Claude",
+          "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "excerpt": "142 points · 122 comments",
+          "source": "support.claude.com via Hacker News",
+          "date": "Dec 29",
+          "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+          "icon": "https://support.claude.com/assets/favicon",
+          "domain": "support.claude.com",
+          "hn": "142 points · 122 comments",
+          "score": 4.112,
+          "coverage": 1
+        },
+        {
+          "title": "Humane",
+          "link": "https://www.yanirnulman.com/humane",
+          "excerpt": "I joined as employee #4 and helped design, build, and launch the Ai Pin.",
+          "source": "yanirnulman.com via Hacker News",
+          "date": "Dec 29",
+          "image": "https://www.yanirnulman.com/og/humane.png",
+          "icon": "https://www.yanirnulman.com/apple-touch-icon.png",
+          "domain": "yanirnulman.com",
+          "hn": "92 points · 32 comments",
+          "score": 3.605,
+          "coverage": 1
+        },
+        {
+          "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+          "link": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+          "excerpt": "Be model citizens: buy the Meta perv glasses, buy the Dyson surveillance toothbrush! But what if our wealth of European open-source soft...",
+          "source": "media.ccc.de via Hacker News",
+          "date": "Dec 29",
+          "image": "https://static.media.ccc.de/media/congress/2026/3515-1d9f0547-13a1-53dc-913c-f0ac0450847f_preview.jpg",
+          "icon": "https://media.ccc.de/apple-touch-icon-57x57.png",
+          "domain": "media.ccc.de",
+          "hn": "48 points · 30 comments",
+          "score": 3.304,
+          "coverage": 1
+        },
+        {
+          "title": "Springer Nature websites offline for days after cyberattack",
+          "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+          "excerpt": "53 points · 30 comments",
+          "source": "science.org via Hacker News",
+          "date": "Dec 29",
+          "image": null,
+          "icon": "https://www.science.org/favicon.ico",
+          "domain": "science.org",
+          "hn": "53 points · 30 comments",
+          "score": 6.214,
+          "coverage": 2
+        },
+        {
           "title": "Inference Cooperative",
           "link": "https://inference.coop/",
           "excerpt": "A member-governed cooperative for AI inference. Direct the models, the values, and the direction — together.",
@@ -351,101 +394,8 @@
           "image": "https://inference.coop/inference-card.png",
           "icon": "https://inference.coop/favicon.svg",
           "domain": "inference.coop",
-          "hn": "23 points · 5 comments",
-          "score": 2.988,
-          "coverage": 1
-        },
-        {
-          "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
-          "link": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
-          "excerpt": "You don't need a ChipWhisperer or a five-figure oscilloscope for side-channel power analysis. We'll show a lab built from discrete parts ...",
-          "source": "media.ccc.de via Hacker News",
-          "date": "Dec 28",
-          "image": "https://static.media.ccc.de/media/congress/2026/2800-25fc36cf-1f1e-54a4-9cea-0810cc480215_preview.jpg",
-          "icon": "https://media.ccc.de/apple-touch-icon-57x57.png",
-          "domain": "media.ccc.de",
-          "hn": "20 points · 0 comments",
-          "score": 2.37,
-          "coverage": 1
-        },
-        {
-          "title": "Show HN: Stem Fission, a new music source separation model",
-          "link": "https://github.com/facebookresearch/stem-fission",
-          "excerpt": "Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments. - facebookresearch/stem-fission",
-          "source": "github.com via Hacker News",
-          "date": "Dec 28",
-          "image": "https://opengraph.githubassets.com/d1d1679a0a14e62b7bbbab227480c0ddbc6c71e3791b2608bab83c51e82089c4/facebookresearch/stem-fission",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "56 points · 14 comments",
-          "score": 3.016,
-          "coverage": 1
-        }
-      ],
-      "more": [
-        {
-          "title": "Springer Nature websites offline for days after cyberattack",
-          "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-          "excerpt": "16 points · 11 comments",
-          "source": "science.org via Hacker News",
-          "date": "Dec 29",
-          "image": null,
-          "icon": "https://www.science.org/favicon.ico",
-          "domain": "science.org",
-          "hn": "16 points · 11 comments",
-          "score": 6.464,
-          "coverage": 2
-        },
-        {
-          "title": "Progress in the slow removal of high memory",
-          "link": "https://lwn.net/Articles/1111617/",
-          "excerpt": "The Linux kernel has evolved considerably over the years, a process that often requires moving [...]",
-          "source": "lwn.net via Hacker News",
-          "date": "Dec 28",
-          "image": null,
-          "icon": "https://static.lwn.net/images/favicon.png",
-          "domain": "lwn.net",
-          "hn": "19 points · 0 comments",
-          "score": 2.51,
-          "coverage": 1
-        },
-        {
-          "title": "The recovery of the Morris Worm's original source code, after 38 years",
-          "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-          "excerpt": "One of the most important moments of our cybersecurity history was the execution of the Morris worm in 1988. But all reports are incomplete or wrong because, to this day, no researcher has ever seen its original source code. Until now, 38 years later.",
-          "source": "stratosphereips.org via Hacker News",
-          "date": "Dec 28",
-          "image": null,
-          "icon": "https://images.squarespace-cdn.com/content/v1/5a01100f692ebe0459a1859f/1510076526263-H5676DRO9FLHCI9DST2F/favicon.ico?format=100w",
-          "domain": "stratosphereips.org",
-          "hn": "78 points · 15 comments",
-          "score": 3.333,
-          "coverage": 1
-        },
-        {
-          "title": "Fraude – Anthropic Wall of Shame",
-          "link": "https://edison-land.github.io/fraude/?lang=en",
-          "excerpt": "Fraude — Anthropic Wall of Shame. A bilingual public evidence archive of primary sources and community reports.",
-          "source": "edison-land.github.io via Hacker News",
-          "date": "Dec 28",
-          "image": null,
-          "icon": "https://edison-land.github.io/fraude/favicon.svg",
-          "domain": "edison-land.github.io",
-          "hn": "405 points · 83 comments",
-          "score": 3.978,
-          "coverage": 1
-        },
-        {
-          "title": "Check if Claude's trojan ran on your device",
-          "link": "https://github.com/LayoutXML/Umber-Finch-check",
-          "excerpt": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check",
-          "source": "github.com via Hacker News",
-          "date": "Dec 28",
-          "image": "https://opengraph.githubassets.com/aecd91e3b0204e41ecb670e73be1e7653096449ca243e0a92eb6d101b16ad07c/LayoutXML/Umber-Finch-check",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "682 points · 228 comments",
-          "score": 4.321,
+          "hn": "50 points · 9 comments",
+          "score": 2.957,
           "coverage": 1
         }
       ]
