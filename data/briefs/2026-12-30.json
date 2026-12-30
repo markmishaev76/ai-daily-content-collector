@@ -1,38 +1,31 @@
 {
   "date": "2026-12-30",
   "lead": {
-    "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
-    "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
-    "excerpt": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM.",
-    "source": "SecurityWeek",
+    "title": "Automated Checks in Agentic Factories",
+    "link": "https://tessl.io/blog/automated-checks-in-agentic-factories",
+    "excerpt": "The pipeline checks that catch what coding agents miss, and the guardrails agents can't loosen.",
+    "source": "Tessl",
     "date": "Dec 30",
-    "image": "https://www.securityweek.com/wp-content/uploads/2026/10/php-exploit-code.webp",
+    "image": "https://cdn.sanity.io/images/ojuglg5y/production/914ba2481fcbdd9479f303f8fd6e58999a813426-2400x1260.png?w=450",
     "image_credit": null,
-    "section": "Security & AppSec",
+    "section": "AI-Native SDLC & Software Factories",
     "pinned": false,
     "note": null,
     "labels": [
-      "2 sources",
-      "CVE-2026-81735",
-      "Security & AppSec",
-      "3h ago"
+      "AI-Native SDLC & Software Factories",
+      "2h ago"
     ],
-    "also": [
-      {
-        "name": "bleepingcomputer.com",
-        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
-      }
-    ]
+    "also": []
   },
   "pulse": [
     {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "thread": "https://news.ycombinator.com/item?id=51104148",
-      "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "thread": "https://news.ycombinator.com/item?id=51114459",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 966 points · 426 comments · 21h ago",
+      "meta": "Hacker News · 950 points · 400 comments · 10h ago",
       "also": [],
       "image": null,
       "icon": "https://twitter.com/favicon.ico"
@@ -44,7 +37,7 @@
       "link_domain": "osano.ai",
       "source": "Hacker News",
       "domain": "osano.ai",
-      "meta": "Hacker News · 729 points · 343 comments · 17h ago",
+      "meta": "Hacker News · 748 points · 351 comments · 20h ago",
       "also": [],
       "image": "https://osano.ai/words/og/583fa2c2-e09d-45dd-8b9f-3be817b88a78.jpg",
       "icon": "https://osano.ai/icons/apple-touch-icon.png"
@@ -56,22 +49,10 @@
       "link_domain": "wakefield.co",
       "source": "Lobsters",
       "domain": "wakefield.co",
-      "meta": "Lobsters · 35 points · 12 comments · 15h ago",
+      "meta": "Lobsters · 44 points · 15 comments · 18h ago",
       "also": [],
       "image": "https://wakefield.co/og/research-glibc-lpe.png",
       "icon": "https://wakefield.co/apple-touch-icon.png?v=2"
-    },
-    {
-      "title": "ChatGPT is not your friend",
-      "thread": "https://news.ycombinator.com/item?id=51112813",
-      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-      "link_domain": "schwitzsplinters.blogspot.com",
-      "source": "Hacker News",
-      "domain": "schwitzsplinters.blogspot.com",
-      "meta": "Hacker News · 224 points · 250 comments · 11h ago",
-      "also": [],
-      "image": null,
-      "icon": null
     },
     {
       "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
@@ -80,34 +61,22 @@
       "link_domain": "pentester.ca",
       "source": "Hacker News",
       "domain": "pentester.ca",
-      "meta": "Hacker News · 222 points · 73 comments · 17h ago",
+      "meta": "Hacker News · 259 points · 85 comments · 20h ago",
       "also": [],
       "image": "https://pentester.ca/assets/images/blogs/troomi/blogHeader.png",
       "icon": "https://pentester.ca/assets/images/Favicon/Pentester.ca_Pink_Icon.svg"
     },
     {
-      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-      "thread": "https://news.ycombinator.com/item?id=51104907",
-      "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-      "link_domain": "reddit.com",
+      "title": "ChatGPT is not your friend",
+      "thread": "https://news.ycombinator.com/item?id=51112813",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "link_domain": "schwitzsplinters.blogspot.com",
       "source": "Hacker News",
-      "domain": "reddit.com",
-      "meta": "Hacker News · 213 points · 27 comments · 20h ago",
+      "domain": "schwitzsplinters.blogspot.com",
+      "meta": "Hacker News · 241 points · 268 comments · 14h ago",
       "also": [],
       "image": null,
-      "icon": "https://www.reddit.com/favicon.ico"
-    },
-    {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "thread": "https://lobste.rs/s/gr2lrw/unauthorized_exfiltration_from_testing",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "link_domain": "blog.google",
-      "source": "Lobsters",
-      "domain": "blog.google",
-      "meta": "Lobsters · 23 points · 4 comments · 21h ago",
-      "also": [],
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
-      "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+      "icon": null
     },
     {
       "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
@@ -116,22 +85,10 @@
       "link_domain": "openwall.com",
       "source": "Lobsters",
       "domain": "openwall.com",
-      "meta": "Lobsters · 20 points · 2 comments · 14h ago",
+      "meta": "Lobsters · 22 points · 3 comments · 17h ago",
       "also": [],
       "image": null,
       "icon": "https://www.openwall.com/favicon.ico"
-    },
-    {
-      "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
-      "thread": "https://news.ycombinator.com/item?id=51105698",
-      "link": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
-      "link_domain": "web.archive.org",
-      "source": "Hacker News",
-      "domain": "web.archive.org",
-      "meta": "Hacker News · 101 points · 17 comments · 20h ago",
-      "also": [],
-      "image": "https://web.archive.org/web/20261215104839im_/https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "icon": "https://web.archive.org/web/20261215104839im_/https://www.anthropic.com/images/icons/apple-touch-icon.png"
     },
     {
       "title": "Trust in Claude Is Eroding",
@@ -140,10 +97,34 @@
       "link_domain": "daringfireball.net",
       "source": "Hacker News",
       "domain": "daringfireball.net",
-      "meta": "Hacker News · 101 points · 24 comments · 15h ago",
+      "meta": "Hacker News · 104 points · 25 comments · 18h ago",
       "also": [],
       "image": "https://daringfireball.net/graphics/df-wide-card.png",
       "icon": "https://daringfireball.net/graphics/apple-touch-icon.png"
+    },
+    {
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "thread": "https://news.ycombinator.com/item?id=51113632",
+      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "link_domain": "soullessmusic.com",
+      "source": "Hacker News",
+      "domain": "soullessmusic.com",
+      "meta": "Hacker News · 103 points · 119 comments · 12h ago",
+      "also": [],
+      "image": "https://soullessmusic.com/guides/artists/top-ai-artists-v2.jpg",
+      "icon": "https://soullessmusic.com/apple-icon.png?apple-icon.0_jm6k2qn-nsy.png"
+    },
+    {
+      "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+      "thread": "https://news.ycombinator.com/item?id=51105698",
+      "link": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+      "link_domain": "web.archive.org",
+      "source": "Hacker News",
+      "domain": "web.archive.org",
+      "meta": "Hacker News · 102 points · 17 comments · 23h ago",
+      "also": [],
+      "image": "https://web.archive.org/web/20261215104839im_/https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "icon": "https://web.archive.org/web/20261215104839im_/https://www.anthropic.com/images/icons/apple-touch-icon.png"
     }
   ],
   "always": [
@@ -166,7 +147,7 @@
           "icon": "https://blog.github.com/apple-touch-icon.png",
           "domain": "blog.github.com",
           "hn": null,
-          "score": 3.752,
+          "score": 3.409,
           "coverage": 1
         },
         {
@@ -179,7 +160,7 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 3.797,
+          "score": 3.401,
           "coverage": 1
         },
         {
@@ -192,7 +173,7 @@
           "icon": null,
           "domain": "matklad.github.io",
           "hn": null,
-          "score": 0.594,
+          "score": 0.524,
           "coverage": 1
         }
       ],
@@ -207,7 +188,20 @@
           "icon": null,
           "domain": "newsletter.getdx.com",
           "hn": null,
-          "score": 1.084,
+          "score": 0.871,
+          "coverage": 1
+        },
+        {
+          "title": "Quoting Helen Toner",
+          "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+          "excerpt": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner, responding to Google's…",
+          "source": "Simon Willison",
+          "date": "Dec 30",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 0.976,
           "coverage": 1
         },
         {
@@ -220,7 +214,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.632,
+          "score": 0.553,
           "coverage": 1
         },
         {
@@ -233,33 +227,20 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.628,
+          "score": 0.55,
           "coverage": 1
         },
         {
-          "title": "60 of our biggest announcements in 2026",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-          "excerpt": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
-          "source": "Google AI",
-          "date": "Dec 29",
-          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
-          "icon": null,
-          "domain": "blog.google",
+          "title": "Building shared coding guidelines for AI (and people too)",
+          "link": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+          "excerpt": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.",
+          "source": "Stack Overflow Blog",
+          "date": "Dec 30",
+          "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/7743f41e5318616af0c6940a0cbcaa8534a4f7a0-12000x6300.jpg?w=1200&h=630&auto=format",
+          "icon": "https://stackoverflow.blog/apple-touch-icon.png",
+          "domain": "stackoverflow.blog",
           "hn": null,
-          "score": 0.433,
-          "coverage": 1
-        },
-        {
-          "title": "The latest AI news we announced in December 2026",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-          "excerpt": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
-          "source": "Google AI",
-          "date": "Dec 29",
-          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
-          "icon": null,
-          "domain": "blog.google",
-          "hn": null,
-          "score": 0.433,
+          "score": 1.153,
           "coverage": 1
         }
       ]
@@ -277,7 +258,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.884,
+          "score": 0.713,
           "coverage": 1
         },
         {
@@ -290,7 +271,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.456,
+          "score": 0.406,
           "coverage": 1
         },
         {
@@ -303,7 +284,45 @@
           "icon": "https://www.daytona.com/apple-touch-icon.png",
           "domain": "daytona.com",
           "hn": null,
-          "score": 0.495,
+          "score": 0.437,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "AI-Native SDLC & Software Factories",
+      "cards": [
+        {
+          "title": "Ask HN: Why Build a Software Factory?",
+          "link": "https://news.ycombinator.com/item?id=51103021",
+          "excerpt": "91 points · 111 comments",
+          "source": "Hacker News",
+          "date": "Dec 29",
+          "image": null,
+          "icon": null,
+          "domain": "news.ycombinator.com",
+          "hn": "91 points · 111 comments",
+          "score": 4.919,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Leadership",
+      "cards": [
+        {
+          "title": "How is AI changing the way we build software? Essays from software engineers",
+          "link": "https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/",
+          "excerpt": "How is AI changing the way we build software? Excerpts from six category winners of our recent essay contest, with links to 80 more by software engineers and experts",
+          "source": "The Pragmatic Engineer",
+          "date": "Dec 30",
+          "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2026/12/HaoMMLkWoAATK8x.jpeg",
+          "icon": null,
+          "domain": "blog.pragmaticengineer.com",
+          "hn": null,
+          "score": 1.048,
           "coverage": 1
         }
       ],
@@ -322,7 +341,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 2.105,
+          "score": 1.971,
           "coverage": 1
         },
         {
@@ -335,7 +354,7 @@
           "icon": null,
           "domain": "workos.com",
           "hn": null,
-          "score": 1.645,
+          "score": 1.542,
           "coverage": 1
         }
       ],
@@ -354,7 +373,20 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 2.74,
+          "score": 2.489,
+          "coverage": 1
+        },
+        {
+          "title": "GitHub Actions Security Best Practices [cheat sheet included]",
+          "link": "https://blog.gitguardian.com/github-actions-security-cheat-sheet/",
+          "excerpt": "Learn how to secure your GitHub Actions workflows with this cheat sheet. From pinning actions to full commit SHAs and scoping GITHUB_TOKEN to replacing long-lived cloud keys with OpenID Connect, these best practices help you reduce supply chain risk and catch stolen credentials sooner.",
+          "source": "GitGuardian",
+          "date": "Dec 30",
+          "image": "https://storage.ghost.io/c/42/5d/425d266f-cf99-406e-9436-597a19bed011/content/images/2026/12/github-actions-security-cheat-sheet-thumbnail.png",
+          "icon": null,
+          "domain": "blog.gitguardian.com",
+          "hn": null,
+          "score": 4.448,
           "coverage": 1
         }
       ],
@@ -373,7 +405,7 @@
           "icon": null,
           "domain": "openssf.org",
           "hn": null,
-          "score": 3.425,
+          "score": 3.028,
           "coverage": 1
         }
       ],
@@ -382,6 +414,19 @@
     {
       "name": "Security & AppSec",
       "cards": [
+        {
+          "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+          "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+          "excerpt": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM.",
+          "source": "SecurityWeek",
+          "date": "Dec 30",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/10/php-exploit-code.webp",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 6.932,
+          "coverage": 2
+        },
         {
           "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
           "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
@@ -392,9 +437,24 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 8.35,
+          "score": 6.932,
           "coverage": 2
         },
+        {
+          "title": "The Proof Is in the Pudding: The Best of Snyk Content in 2026",
+          "link": "https://snyk.io/blog/best-of-snyk-content-2026-proof-is-in-the-pudding/",
+          "excerpt": "The Snyk work that mattered the most helped people separate trust from proof, from our Axios and TanStack advisories to ToxicSkills, State of Agentic AI Adoption, VulnBench, VulnBump, and the Agent Baseline. Here's our Best Of for 2026, and what it says about 2027.",
+          "source": "Blog RSS Feed | Snyk",
+          "date": "Dec 30",
+          "image": "https://snyk.io/images/fallbacks/default-blog.svg",
+          "icon": null,
+          "domain": "snyk.io",
+          "hn": null,
+          "score": 1.732,
+          "coverage": 1
+        }
+      ],
+      "more": [
         {
           "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
           "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
@@ -405,7 +465,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.545,
+          "score": 2.816,
           "coverage": 1
         },
         {
@@ -418,11 +478,9 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.442,
+          "score": 0.369,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
           "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
@@ -433,7 +491,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 2.662,
+          "score": 2.273,
           "coverage": 1
         },
         {
@@ -446,8 +504,8 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 2.333,
-          "coverage": 1
+          "score": 5.86,
+          "coverage": 2
         },
         {
           "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -459,21 +517,8 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.568,
+          "score": 3.222,
           "coverage": 3
-        },
-        {
-          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-          "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-          "excerpt": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described…",
-          "source": "The Hacker News",
-          "date": "Dec 29",
-          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9nyTdbG-fq6iN5KJYG5VZmL4FCPyFjr8IciYaIbJXtyMvm75GKZdDnmhAh7hpwJCGgQye9VvOEPAQIQniiY8ITckTKISSJrhALWcckerUxpDhWfmYGTCc0PcDA5mWI5yJ9BMSnu3dQH2hM6k61Q02YPti5cJ7j7BCfSFJGWspFBKkDETuPxgUDB2FMBoS/s1600/claude-ai.jpg",
-          "icon": null,
-          "domain": "thehackernews.com",
-          "hn": null,
-          "score": 0.225,
-          "coverage": 1
         }
       ]
     },
@@ -490,33 +535,33 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 1.493,
+          "score": 1.348,
           "coverage": 1
         },
         {
-          "title": "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races",
-          "link": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "In this article, we will examine how to manage asynchronous state update involving shared network requests and late responses. We will explore why actor isolation and Sendable alone cannot guarantee correct UI state and how ownership and cancellation govern an operation’s lifetime, while commit…",
+          "title": "Agoda Simplifies Complex Filter State Management with RSQL in URLs",
+          "link": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable. The approach uses a common filter expression that the frontend and backend independently parse, while application-controlled mappings and SQL parameter binding…",
           "source": "InfoQ",
           "date": "Dec 30",
-          "image": "https://res.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/en/headerimage/swift-concurrency-stale-results-cancellation-races-header-1797933465394.jpg",
+          "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.59,
+          "score": 0.71,
           "coverage": 1
         },
         {
-          "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
-          "link": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "excerpt": "Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory use than Parcel 2. It supports native plugins and a QuickJS runtime for JavaScript plugins. Scope hoisting and some…",
+          "title": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+          "link": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modeling streams as queryable tables backed by Apache Arrow, RocksDB, and zero-copy lakehouse tiering simplifies stateful Flink processing,…",
           "source": "InfoQ",
           "date": "Dec 30",
-          "image": "https://res.infoq.com/news/2026/12/parcel-3-alpha-rust/en/headerimage/generatedHeaderImage-1798044942573.jpg",
+          "image": "https://res.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/en/mediumimage/medium-1795610225564.jpg",
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 0.549,
+          "score": 0.546,
           "coverage": 1
         }
       ],
@@ -531,7 +576,33 @@
           "icon": "https://kubernetes.io/icons/favicon-64.png",
           "domain": "kubernetes.io",
           "hn": null,
-          "score": 1.891,
+          "score": 1.705,
+          "coverage": 1
+        },
+        {
+          "title": "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races",
+          "link": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "In this article, we will examine how to manage asynchronous state update involving shared network requests and late responses. We will explore why actor isolation and Sendable alone cannot guarantee correct UI state and how ownership and cancellation govern an operation’s lifetime, while commit…",
+          "source": "InfoQ",
+          "date": "Dec 30",
+          "image": "https://res.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/en/headerimage/swift-concurrency-stale-results-cancellation-races-header-1797933465394.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.487,
+          "coverage": 1
+        },
+        {
+          "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
+          "link": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory use than Parcel 2. It supports native plugins and a QuickJS runtime for JavaScript plugins. Scope hoisting and some…",
+          "source": "InfoQ",
+          "date": "Dec 30",
+          "image": "https://res.infoq.com/news/2026/12/parcel-3-alpha-rust/en/headerimage/generatedHeaderImage-1798044942573.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.459,
           "coverage": 1
         }
       ]
@@ -539,6 +610,19 @@
     {
       "name": "News & Research",
       "cards": [
+        {
+          "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+          "link": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+          "excerpt": "This article is brought to you by Spotfire.Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment…",
+          "source": "IEEE Spectrum",
+          "date": "Dec 29",
+          "image": "https://spectrum.ieee.org/media-library/engineer-in-chip-fabrication-lab-inspecting-a-shiny-silicon-wafer-beside-a-microscope.jpg?id=68951948&width=980",
+          "icon": null,
+          "domain": "spectrum.ieee.org",
+          "hn": null,
+          "score": 2.224,
+          "coverage": 1
+        },
         {
           "title": "Who Gets the Moon’s Radio Spectrum?",
           "link": "https://spectrum.ieee.org/moon-radio-spectrum",
@@ -549,7 +633,7 @@
           "icon": null,
           "domain": "spectrum.ieee.org",
           "hn": null,
-          "score": 1.528,
+          "score": 1.392,
           "coverage": 1
         },
         {
@@ -562,7 +646,35 @@
           "icon": null,
           "domain": "spectrum.ieee.org",
           "hn": null,
-          "score": 1.539,
+          "score": 1.385,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Debunking the cats vs. snakes response time myth",
+          "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+          "excerpt": "12 points · 7 comments",
+          "source": "reptilis.net via Hacker News",
+          "date": "Dec 30",
+          "image": null,
+          "icon": "https://reptilis.net/wordpress/wp-content/uploads/2017/07/cropped-Reptilis_gravatar-180x180.jpg",
+          "domain": "reptilis.net",
+          "hn": "12 points · 7 comments",
+          "score": 2.883,
+          "coverage": 1
+        },
+        {
+          "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+          "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+          "excerpt": "In the early days of computing, we used terminals to let other people’s computers draw on our screens. They never really went away, they ...",
+          "source": "media.ccc.de via Hacker News",
+          "date": "Dec 30",
+          "image": "https://static.media.ccc.de/media/congress/2026/3767-ff1a9559-8855-5db4-a1ea-d4742e2df11a_preview.jpg",
+          "icon": "https://media.ccc.de/apple-touch-icon-57x57.png",
+          "domain": "media.ccc.de",
+          "hn": "36 points · 13 comments",
+          "score": 3.364,
           "coverage": 1
         },
         {
@@ -574,12 +686,10 @@
           "image": "https://www.adriankrebs.ch/_astro/holiday-shutdowns.Bk72hvRF.png",
           "icon": "https://www.adriankrebs.ch/favicon.svg?v=2",
           "domain": "adriankrebs.ch",
-          "hn": "61 points · 38 comments",
-          "score": 3.933,
+          "hn": "191 points · 116 comments",
+          "score": 3.841,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "A fast, formally verified, and trustworthy Wasm compiler",
           "link": "https://arxiv.org/abs/2612.42643",
@@ -589,8 +699,8 @@
           "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
           "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
           "domain": "arxiv.org",
-          "hn": "83 points · 26 comments",
-          "score": 3.338,
+          "hn": "136 points · 46 comments",
+          "score": 3.044,
           "coverage": 1
         },
         {
@@ -602,47 +712,8 @@
           "image": "https://trinkle23897.github.io/beating-neural-nets/figures/code-vs-nets-card.jpeg",
           "icon": "https://trinkle23897.github.io/favicon.ico",
           "domain": "trinkle23897.github.io",
-          "hn": "143 points · 57 comments",
-          "score": 3.427,
-          "coverage": 1
-        },
-        {
-          "title": "Beating Super Mario Bros. In Under 1 Minute",
-          "link": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
-          "excerpt": "On December 25 I released a tool-assisted movie that finishes Super Mario Bros. from World 1-2. It takes 3,416 frames, or 56.8 seconds, from the first press of Start. This beat the previous best ti…",
-          "source": "0fps.net via Hacker News",
-          "date": "Dec 30",
-          "image": "https://0fps.net/wp-content/uploads/2026/12/two-koopas.png",
-          "icon": "https://s2.wp.com/i/webclip.png?m=1713868326i",
-          "domain": "0fps.net",
-          "hn": "60 points · 28 comments",
-          "score": 2.738,
-          "coverage": 1
-        },
-        {
-          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-          "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-          "excerpt": "646 points · 265 comments",
-          "source": "twitter.com via Hacker News",
-          "date": "Dec 30",
-          "image": null,
-          "icon": "https://twitter.com/favicon.ico",
-          "domain": "twitter.com",
-          "hn": "646 points · 265 comments",
-          "score": 3.859,
-          "coverage": 1
-        },
-        {
-          "title": "Happy 17th Birthday to Krebsonsecurity.com",
-          "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-          "excerpt": "299 points · 24 comments",
-          "source": "krebsonsecurity.com via Hacker News",
-          "date": "Dec 29",
-          "image": null,
-          "icon": "https://krebsonsecurity.com/favicon.ico",
-          "domain": "krebsonsecurity.com",
-          "hn": "299 points · 24 comments",
-          "score": 2.461,
+          "hn": "212 points · 70 comments",
+          "score": 3.058,
           "coverage": 1
         }
       ]
