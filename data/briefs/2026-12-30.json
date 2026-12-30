@@ -1,0 +1,578 @@
+{
+  "date": "2026-12-30",
+  "lead": {
+    "title": "Datasette video advent calendar retrospective",
+    "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "excerpt": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.…",
+    "source": "Simon Willison",
+    "date": "Dec 29",
+    "image": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
+    "image_credit": null,
+    "section": "AI-Assisted Engineering",
+    "pinned": false,
+    "note": null,
+    "labels": [
+      "AI-Assisted Engineering",
+      "5h ago"
+    ],
+    "also": []
+  },
+  "pulse": [
+    {
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "thread": "https://news.ycombinator.com/item?id=51104148",
+      "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "link_domain": "twitter.com",
+      "source": "Hacker News",
+      "domain": "twitter.com",
+      "meta": "Hacker News · 904 points · 402 comments · 11h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://twitter.com/favicon.ico"
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "thread": "https://news.ycombinator.com/item?id=51102198",
+      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "link_domain": "notebookcheck.net",
+      "source": "Hacker News",
+      "domain": "notebookcheck.net",
+      "meta": "Hacker News · 695 points · 393 comments · 14h ago",
+      "also": [],
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png",
+      "icon": "https://www.notebookcheck.net/logo_nbc_small_shaded_interior_white_rectangular_180px.png"
+    },
+    {
+      "title": "Why Anthropic is a bad company",
+      "thread": "https://news.ycombinator.com/item?id=51107845",
+      "link": "https://osano.ai/words/anthropic-is-evil",
+      "link_domain": "osano.ai",
+      "source": "Hacker News",
+      "domain": "osano.ai",
+      "meta": "Hacker News · 633 points · 281 comments · 7h ago",
+      "also": [],
+      "image": "https://osano.ai/words/og/583fa2c2-e09d-45dd-8b9f-3be817b88a78.jpg",
+      "icon": "https://osano.ai/icons/apple-touch-icon.png"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "thread": "https://news.ycombinator.com/item?id=51101985",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "link_domain": "theverge.com",
+      "source": "Hacker News",
+      "domain": "theverge.com",
+      "meta": "Hacker News · 627 points · 250 comments · 14h ago",
+      "also": [],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+    },
+    {
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "thread": "https://news.ycombinator.com/item?id=51098769",
+      "link": "https://emeraldbook.org/news/dec-2526-2/",
+      "link_domain": "emeraldbook.org",
+      "source": "Hacker News",
+      "domain": "emeraldbook.org",
+      "meta": "Hacker News · 461 points · 234 comments · 21h ago",
+      "also": [],
+      "image": "https://emeraldbook.org/wp-content/uploads/2026/12/amodei-altman.jpg",
+      "icon": "https://emeraldbook.org/wp-content/uploads/2025/05/cropped-cropped-BA585950-5CBA-4BE6-85B1-BD34150DA8893-1-180x180.png"
+    },
+    {
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "thread": "https://lobste.rs/s/gjg1w9/recovery_morris_worm_s_original_source",
+      "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "link_domain": "stratosphereips.org",
+      "source": "Lobsters",
+      "domain": "stratosphereips.org",
+      "meta": "Lobsters · 38 points · 5 comments · 23h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://images.squarespace-cdn.com/content/v1/5a01100f692ebe0459a1859f/1510076526263-H5676DRO9FLHCI9DST2F/favicon.ico?format=100w"
+    },
+    {
+      "title": "Anthropic has lost the plot",
+      "thread": "https://news.ycombinator.com/item?id=51101800",
+      "link": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "link_domain": "garymarcus.substack.com",
+      "source": "Hacker News",
+      "domain": "garymarcus.substack.com",
+      "meta": "Hacker News · 189 points · 47 comments · 15h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://garymarcus.substack.com/favicon.ico"
+    },
+    {
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+      "thread": "https://news.ycombinator.com/item?id=51104907",
+      "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "link_domain": "reddit.com",
+      "source": "Hacker News",
+      "domain": "reddit.com",
+      "meta": "Hacker News · 186 points · 27 comments · 10h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://www.reddit.com/favicon.ico"
+    },
+    {
+      "title": "AI is making everything sound the same",
+      "thread": "https://news.ycombinator.com/item?id=51099528",
+      "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "link_domain": "thereader.mitpress.mit.edu",
+      "source": "Hacker News",
+      "domain": "thereader.mitpress.mit.edu",
+      "meta": "Hacker News · 154 points · 81 comments · 20h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://thereader.mitpress.mit.edu/favicon.ico"
+    },
+    {
+      "title": "Using Merkle trees as a final line of defense (and a challenge!)",
+      "thread": "https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense",
+      "link": "https://blog.magnolia-ca.eu/signer/",
+      "link_domain": "blog.magnolia-ca.eu",
+      "source": "Lobsters",
+      "domain": "blog.magnolia-ca.eu",
+      "meta": "Lobsters · 22 points · 0 comments · 23h ago",
+      "also": [],
+      "image": "https://blog.magnolia-ca.eu/images/magnolia_signer.png",
+      "icon": "https://blog.magnolia-ca.eu/images/magnolia_apple_touch_icon.png"
+    }
+  ],
+  "always": [
+    "AI-Assisted Engineering",
+    "AI Agents & Agent Security",
+    "AI-Native SDLC & Software Factories",
+    "Secrets & NHI"
+  ],
+  "sections": [
+    {
+      "name": "AI-Assisted Engineering",
+      "cards": [
+        {
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+          "excerpt": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
+          "source": "GitHub AI & ML",
+          "date": "Dec 29",
+          "image": "https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png",
+          "icon": "https://blog.github.com/apple-touch-icon.png",
+          "domain": "blog.github.com",
+          "hn": null,
+          "score": 5.473,
+          "coverage": 1
+        },
+        {
+          "title": "A Brief History of Human Condition",
+          "link": "https://matklad.github.io/2026/12/30/history-of-human-condition.html",
+          "excerpt": "Not related to programming. Instead, I want to write a bit about a hobby of mine: the big sweep of the history of the humanity. I am very much not an expert, expect major embarrassing mistakes in what follows. But perhaps some surprising claims will spark your curiosity!",
+          "source": "matklad",
+          "date": "Dec 30",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hieronymus_Bosch_-_The_Garden_of_Earthly_Delights_-_The_Earthly_Paradise_%28Garden_of_Eden%29.jpg",
+          "icon": null,
+          "domain": "matklad.github.io",
+          "hn": null,
+          "score": 1.021,
+          "coverage": 1
+        },
+        {
+          "title": "60 of our biggest announcements in 2026",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "excerpt": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+          "source": "Google AI",
+          "date": "Dec 29",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+          "icon": null,
+          "domain": "blog.google",
+          "hn": null,
+          "score": 0.623,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Jarvis",
+          "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+          "excerpt": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai, openai, 3d-printing, ai, llms",
+          "source": "Simon Willison",
+          "date": "Dec 30",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.14,
+          "coverage": 1
+        },
+        {
+          "title": "Quoting Amos Wenger",
+          "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+          "excerpt": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of…",
+          "source": "Simon Willison",
+          "date": "Dec 30",
+          "image": null,
+          "icon": "https://simonwillison.net/favicon.ico",
+          "domain": "simonwillison.net",
+          "hn": null,
+          "score": 1.127,
+          "coverage": 1
+        },
+        {
+          "title": "The latest AI news we announced in December 2026",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "excerpt": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+          "source": "Google AI",
+          "date": "Dec 29",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+          "icon": null,
+          "domain": "blog.google",
+          "hn": null,
+          "score": 0.623,
+          "coverage": 1
+        }
+      ]
+    },
+    {
+      "name": "AI Agents & Agent Security",
+      "cards": [
+        {
+          "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+          "link": "https://latent.space/p/dailygram/",
+          "excerpt": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+          "source": "Latent Space",
+          "date": "Dec 29",
+          "image": "https://i.ytimg.com/vi/Qsw8ZwEOick/maxresdefault.jpg",
+          "icon": null,
+          "domain": "latent.space",
+          "hn": null,
+          "score": 0.743,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Agent Identity & Authorization",
+      "cards": [
+        {
+          "title": "How to secure FastAPI MCP tools with WorkOS AuthKit",
+          "link": "https://workos.com/blog/fastapi-mcp-authentication-workos-authkit",
+          "excerpt": "FastAPI dependencies, even global ones, don’t apply to MCP tools. Secure your app.mcp() with WorkOS AuthKit and keep each organization’s data separate.",
+          "source": "WorkOS Blog",
+          "date": "Dec 29",
+          "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/6b32fba54299f2e880ae4fea_fastapi-mcp-cover-f0d0t8bnnpk.webp",
+          "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
+          "domain": "workos.com",
+          "hn": null,
+          "score": 2.67,
+          "coverage": 1
+        },
+        {
+          "title": "Custom roles and per-resource permissions for multi-tenant SaaS: Build or buy?",
+          "link": "https://workos.com/blog/multi-tenant-roles-permissions-build-or-buy",
+          "excerpt": "Build or buy multi-tenant RBAC? How per-org custom roles and per-resource permissions work in WorkOS RBAC and FGA, and when to build instead.",
+          "source": "WorkOS Blog",
+          "date": "Dec 29",
+          "image": "https://cdn.prod.website-files.com/621f84dc15b5ed16dc85a18a/6b34107148c0ebdaaa48c933_multi-tenant-roles-permissions-cover.webp",
+          "icon": null,
+          "domain": "workos.com",
+          "hn": null,
+          "score": 2.083,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Secrets & NHI",
+      "cards": [
+        {
+          "title": "What the AWS Credential Daemon Means for AI Agent Secrets",
+          "link": "https://blog.gitguardian.com/what-the-aws-credential-daemon-means-for-ai-agent-secrets/",
+          "excerpt": "AWS Credential Daemon protects the keys you hand it, not the ones you forgot. Here is what to do before you roll it out.",
+          "source": "GitGuardian",
+          "date": "Dec 29",
+          "image": "https://storage.ghost.io/c/42/5d/425d266f-cf99-406e-9436-597a19bed011/content/images/2026/12/aws-credential-daemon-thumbnail-coral.png",
+          "icon": null,
+          "domain": "blog.gitguardian.com",
+          "hn": null,
+          "score": 4.002,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Supply Chain & Builds",
+      "cards": [
+        {
+          "title": "OpenSSF Newsletter – December 2026",
+          "link": "https://openssf.org/newsletter/2026/12/29/openssf-newsletter-december-2026/",
+          "excerpt": "As the year wraps up, here's what's new in the OpenSSF community: mentorship applications are closed and notifications are coming, SLSA tooling is changing, and CloudNativePG shares a new case study. We also wrap Season 3 of \"What's in the SOSS?\"",
+          "source": "Open Source Security Foundation",
+          "date": "Dec 29",
+          "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f393.png",
+          "icon": null,
+          "domain": "openssf.org",
+          "hn": null,
+          "score": 5.808,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "Security & AppSec",
+      "cards": [
+        {
+          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+          "excerpt": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+          "source": "BleepingComputer",
+          "date": "Dec 29",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/10/09/hacker-box.jpg",
+          "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
+          "domain": "bleepingcomputer.com",
+          "hn": null,
+          "score": 5.511,
+          "coverage": 1
+        },
+        {
+          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+          "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "excerpt": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing…",
+          "source": "The Hacker News",
+          "date": "Dec 29",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE9QFtTmjKb5SuLFh7Q7spn_TsGsve0uD5MrPQfQNqhYyzHMxoQfCVGKJw8wm8v99RImL66TwSF2wvLsq1Ag4sKdQwO4bcC4SFz8GJ4tMxlDodX-K695o6XKPvcFXES97q6KGcY57tQoJigaKAplM8w9so7l4dr_-TWFweWD_hwA80S4m3mEbbUyUHdMq5/s1600/gemini-code.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 5.365,
+          "coverage": 3
+        },
+        {
+          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+          "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+          "excerpt": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described…",
+          "source": "The Hacker News",
+          "date": "Dec 29",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9nyTdbG-fq6iN5KJYG5VZmL4FCPyFjr8IciYaIbJXtyMvm75GKZdDnmhAh7hpwJCGgQye9VvOEPAQIQniiY8ITckTKISSJrhALWcckerUxpDhWfmYGTCc0PcDA5mWI5yJ9BMSnu3dQH2hM6k61Q02YPti5cJ7j7BCfSFJGWspFBKkDETuPxgUDB2FMBoS/s1600/claude-ai.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.329,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+          "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+          "excerpt": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host…",
+          "source": "The Hacker News",
+          "date": "Dec 29",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8SlUaWVYy1PjYvrQMuTLc7Czj9mgLuKrAMqcO8uTcQxlD7NHprK8DlL_bW0r8XPwG287Rn89zqmoDvviqM4iy9-VLfvhDeuc9Mi1vPtD90y9rnTxO3oHdJIfnlvJVQHbwa_rlbAMKQAbxsTz62M0ZL5Mn9LPs7yhc4lLSJdlNWm36nMsISZ2zgKrF3uo/s1600/servers.jpg",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.328,
+          "coverage": 1
+        },
+        {
+          "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+          "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+          "excerpt": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.",
+          "source": "SecurityWeek",
+          "date": "Dec 29",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/04/Gemini.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 5.365,
+          "coverage": 3
+        },
+        {
+          "title": "CISO Conversations: James Blake, CISO of CISOs",
+          "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+          "excerpt": "James Blake is a British – one could say ‘very British’ – cybersecurity expert.",
+          "source": "SecurityWeek",
+          "date": "Dec 29",
+          "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.287,
+          "coverage": 1
+        },
+        {
+          "title": "Red Hat Investigating Ansible Galaxy Hack",
+          "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+          "excerpt": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs.",
+          "source": "SecurityWeek",
+          "date": "Dec 29",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/10/Red-Hat.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 0.287,
+          "coverage": 1
+        },
+        {
+          "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+          "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+          "excerpt": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data.",
+          "source": "SecurityWeek",
+          "date": "Dec 29",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/08/Citrix-vulnerability.jpeg",
+          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+          "domain": "securityweek.com",
+          "hn": null,
+          "score": 2.904,
+          "coverage": 2
+        }
+      ]
+    },
+    {
+      "name": "Platform, Cloud & Reliability",
+      "cards": [
+        {
+          "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+          "link": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+          "excerpt": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd. Closing this gap exposed a very different bottleneck. With enough disk performance headroom,…",
+          "source": "Kubernetes Blog",
+          "date": "Dec 29",
+          "image": null,
+          "icon": "https://kubernetes.io/icons/favicon-64.png",
+          "domain": "kubernetes.io",
+          "hn": null,
+          "score": 2.869,
+          "coverage": 1
+        },
+        {
+          "title": "QCon AI New York 2026: The Future of the Engineering Org",
+          "link": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By Daniel Dominguez",
+          "source": "InfoQ",
+          "date": "Dec 29",
+          "image": "https://res.infoq.com/news/2026/12/future-engineering-org/en/headerimage/generatedHeaderImage-1798560678206.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 2.249,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "News & Research",
+      "cards": [
+        {
+          "title": "Who Gets the Moon’s Radio Spectrum?",
+          "link": "https://spectrum.ieee.org/moon-radio-spectrum",
+          "excerpt": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications—on Earth, and now on the moon, too.They’ll gather at the International Telecommunication Union’sWorld Radiocommunication Conference…",
+          "source": "IEEE Spectrum",
+          "date": "Dec 29",
+          "image": "https://spectrum.ieee.org/media-library/digital-collage-of-earth-and-moon-linked-by-colorful-geometric-data-patterns.png?id=68942953&width=980",
+          "icon": null,
+          "domain": "spectrum.ieee.org",
+          "hn": null,
+          "score": 2.198,
+          "coverage": 1
+        },
+        {
+          "title": "Teen Mentors Open the Door to STEM Research",
+          "link": "https://spectrum.ieee.org/teen-mentors-stem-research",
+          "excerpt": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference. Her mentor and co-author, 10th-grader Diana Soltani, presented with her.The…",
+          "source": "IEEE Spectrum",
+          "date": "Dec 29",
+          "image": "https://spectrum.ieee.org/media-library/a-classroom-of-middle-school-students-working-on-origami-at-their-desks.jpg?id=69028399&width=980",
+          "icon": null,
+          "domain": "spectrum.ieee.org",
+          "hn": null,
+          "score": 2.355,
+          "coverage": 1
+        },
+        {
+          "title": "Why is everyone making the same game?",
+          "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+          "excerpt": "On the Déjà vu every time I open a social media feed",
+          "source": "hkattelu.com via Hacker News",
+          "date": "Dec 29",
+          "image": "https://hkattelu.com/images/mirage/neon-breaker-zh_hu_6cf982bcfb24e77e.jpg",
+          "icon": "https://hkattelu.com/favicon.ico",
+          "domain": "hkattelu.com",
+          "hn": "286 points · 209 comments",
+          "score": 4.357,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "ChatGPT is not your friend",
+          "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+          "excerpt": "19 points · 7 comments",
+          "source": "schwitzsplinters.blogspot.com via Hacker News",
+          "date": "Dec 30",
+          "image": null,
+          "icon": null,
+          "domain": "schwitzsplinters.blogspot.com",
+          "hn": "19 points · 7 comments",
+          "score": 3.128,
+          "coverage": 1
+        },
+        {
+          "title": "Oooops they did it again",
+          "link": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+          "excerpt": "Live streaming from the 40th Chaos Communication Congress",
+          "source": "streaming.media.ccc.de via Hacker News",
+          "date": "Dec 30",
+          "image": null,
+          "icon": "https://streaming.media.ccc.de/40c3/relive/assets/img/apple-touch-icon/57x57.png",
+          "domain": "streaming.media.ccc.de",
+          "hn": "18 points · 4 comments",
+          "score": 2.774,
+          "coverage": 1
+        },
+        {
+          "title": "Happy 17th Birthday to Krebsonsecurity.com",
+          "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+          "excerpt": "108 points · 6 comments",
+          "source": "krebsonsecurity.com via Hacker News",
+          "date": "Dec 29",
+          "image": null,
+          "icon": "https://krebsonsecurity.com/favicon.ico",
+          "domain": "krebsonsecurity.com",
+          "hn": "108 points · 6 comments",
+          "score": 3.49,
+          "coverage": 1
+        },
+        {
+          "title": "String operations are evil",
+          "link": "https://boppreh.com/strings",
+          "excerpt": "Have you ever seen a CSV parser that's a bit optimistic?",
+          "source": "boppreh.com via Hacker News",
+          "date": "Dec 29",
+          "image": "https://boppreh.com/preview.png",
+          "icon": "https://boppreh.com/favicon.svg",
+          "domain": "boppreh.com",
+          "hn": "80 points · 34 comments",
+          "score": 3.306,
+          "coverage": 1
+        },
+        {
+          "title": "Ask HN: Best short but information dense books?",
+          "link": "https://news.ycombinator.com/item?id=51109767",
+          "excerpt": "297 points · 234 comments",
+          "source": "Hacker News",
+          "date": "Dec 29",
+          "image": null,
+          "icon": null,
+          "domain": "news.ycombinator.com",
+          "hn": "297 points · 234 comments",
+          "score": 4.069,
+          "coverage": 1
+        }
+      ]
+    }
+  ]
+}
