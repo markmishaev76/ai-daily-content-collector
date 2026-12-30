@@ -41,6 +41,12 @@
   "icon": "https://00f.net/favicon.ico",
   "image": "https://00f.net/favicon.ico"
  },
+ "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/": {
+  "description": "On December 25 I released a tool-assisted movie that finishes Super Mario Bros. from World 1-2. It takes 3,416 frames, or 56.8 seconds, from the first press of Start. This beat the previous best ti…",
+  "fetched": "2026-12-30",
+  "icon": "https://s2.wp.com/i/webclip.png?m=1713868326i",
+  "image": "https://0fps.net/wp-content/uploads/2026/12/two-koopas.png"
+ },
  "https://1password.com/blog/security-incident-technical-analysis-nov-2026": {
   "description": "Read a technical analysis of 1Password’s November 2026 security incident, including the root causes, what happened, and the security improvements we’ve made.",
   "fetched": "2026-12-18",
@@ -386,6 +392,12 @@
  "https://arxiv.org/abs/2612.32252": {
   "description": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems. We fine-tune three open-weight models and evaluate them on four public benchmarks. In all twelve comparisons, one attempt after training succeeds more often than four attempts before training. For each model, theorems missed in all four original attempts contribute over three quarters of the gain in mean pass@1. For Qwen3.8-27B, pass@4 rises from 39.34% to 70.49% on miniF2F and from 8.60% to 22.04% on ProofNet. Our project page is at https://github.com/waltonfuture/Riemann-8K.",
   "fetched": "2026-12-28",
+  "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+  "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+ },
+ "https://arxiv.org/abs/2612.42643": {
+  "description": "We describe Unute, the first formally verified WebAssembly (Wasm) compiler. Wasm is widely used as an intermediate language for isolation: systems ranging from Firefox to Akamai's serverless platform simply compile untrusted code to Wasm (before compiling to native code) to get isolation \"for free\". Alas, the recent flurry of AI-driven vulnerability reports has not spared the Wasm ecosystem: toolchains like Wasmtime release security patches almost weekly. Rather than chasing bugs, we address correctness at the source: we implement Unute in Rocq and, like recent verification efforts, use AI agents to develop its proof. Unlike these efforts, however, we write the specifications ourselves. Our initial attempt took a wholly agent-driven approach and produced a compiler with a mechanically checked 100KLOC proof that passed all Wasm specification tests, but whose seemingly reasonable specifications were subtly wrong. Instead, we build on trustworthy semantics from WasmCert-Coq and CompCert, write our own ~2.4 KLOC specification, and implement the compiler in ~4 KLOC. This simplifies the proof (we generate a ~50 KLOC proof in roughly 20 hours) and lets agents optimize the compiler without compromising correctness. Unute implements Wasm 1.0 to spec and is fast: on SPEC 2006, it matches production wasm2c (compiled with Clang) and is more than twice as fast as vWasm, even with CompCert as its backend, while providing much stronger guarantees.",
+  "fetched": "2026-12-30",
   "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
  },
@@ -1623,6 +1635,12 @@
   "description": "Notes on mathematics and puzzles.",
   "fetched": "2026-12-28",
   "icon": "https://echo.ls/favicon.svg",
+  "image": null
+ },
+ "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south": {
+  "description": null,
+  "fetched": "2026-12-30",
+  "icon": null,
   "image": null
  },
  "https://edison-land.github.io/fraude/?lang=en": {
@@ -5843,6 +5861,12 @@
   "icon": "https://tornikeo.com/assets/favicon/apple-touch-icon.png",
   "image": "https://tornikeo.com/assets/media/your-attention-costs-100k/share-card.png"
  },
+ "https://trinkle23897.github.io/beating-neural-nets/": {
+  "description": "No neural nets. Nearly 10 points ahead of AlexNet on ImageNet.",
+  "fetched": "2026-12-30",
+  "icon": "https://trinkle23897.github.io/favicon.ico",
+  "image": "https://trinkle23897.github.io/beating-neural-nets/figures/code-vs-nets-card.jpeg"
+ },
  "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html": {
   "description": "A fictional satirical homage to Adequacy.orgâs 2001 article, reimagined for the open-weight AI era.",
   "fetched": "2026-12-11",
@@ -7649,6 +7673,12 @@
   "icon": null,
   "image": "https://web-assets.dd-static.net/42588/1795443330-vertical-rightsizing-hero.png"
  },
+ "https://www.daytona.com/blog/web-agents-that-never-hold-your-api-key-daytona-tinyfish": {
+  "description": "Daytona is the secure and elastic cloud infrastructure built for autonomous agents.",
+  "fetched": "2026-12-30",
+  "icon": "https://www.daytona.com/apple-touch-icon.png",
+  "image": "https://www.datocms-assets.com/103916/1798125153-daytona-tiny-fish-dark.png?auto=format&fit=crop"
+ },
  "https://www.daytona.io/dotfiles/the-7-best-software-factories-features-and-tradeoffs": {
   "description": "A practical comparison of seven software factories: how each turns issues into pull requests, where each falls short, and how to choose.",
   "fetched": "2026-12-03",
@@ -9298,6 +9328,12 @@
   "fetched": "2026-12-21",
   "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
   "image": "https://www.securityweek.com/wp-content/uploads/2026/07/AI-artificial-intelligence-alliance.webp"
+ },
+ "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/": {
+  "description": "Hackers are exploiting CVE-2026-81735, a max-severity flaw in UI-TARS MCP servers that was never fixed in the project’s NPM package.",
+  "fetched": "2026-12-30",
+  "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
+  "image": "https://www.securityweek.com/wp-content/uploads/2026/10/php-exploit-code.webp"
  },
  "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/": {
   "description": "Threat actors are exploiting CVE-2026-133146, a critical flaw in default self-hosted PingAM installations leading to elevated access.",

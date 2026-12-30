@@ -1,21 +1,28 @@
 {
   "date": "2026-12-30",
   "lead": {
-    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-    "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-    "excerpt": "",
-    "source": "twitter.com via Hacker News",
+    "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+    "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+    "excerpt": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM.",
+    "source": "SecurityWeek",
     "date": "Dec 30",
-    "image": null,
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/10/php-exploit-code.webp",
     "image_credit": null,
-    "section": "AI Agents & Agent Security",
+    "section": "Security & AppSec",
     "pinned": false,
     "note": null,
     "labels": [
-      "AI Agents & Agent Security",
-      "1h ago"
+      "2 sources",
+      "CVE-2026-81735",
+      "Security & AppSec",
+      "under 1h ago"
     ],
-    "also": []
+    "also": [
+      {
+        "name": "bleepingcomputer.com",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+      }
+    ]
   },
   "pulse": [
     {
@@ -25,22 +32,10 @@
       "link_domain": "twitter.com",
       "source": "Hacker News",
       "domain": "twitter.com",
-      "meta": "Hacker News · 929 points · 413 comments · 15h ago",
+      "meta": "Hacker News · 952 points · 420 comments · 18h ago",
       "also": [],
       "image": null,
       "icon": "https://twitter.com/favicon.ico"
-    },
-    {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "thread": "https://news.ycombinator.com/item?id=51102198",
-      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "link_domain": "notebookcheck.net",
-      "source": "Hacker News",
-      "domain": "notebookcheck.net",
-      "meta": "Hacker News · 704 points · 405 comments · 18h ago",
-      "also": [],
-      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png",
-      "icon": "https://www.notebookcheck.net/logo_nbc_small_shaded_interior_white_rectangular_180px.png"
     },
     {
       "title": "Why Anthropic is a bad company",
@@ -49,10 +44,22 @@
       "link_domain": "osano.ai",
       "source": "Hacker News",
       "domain": "osano.ai",
-      "meta": "Hacker News · 674 points · 307 comments · 11h ago",
+      "meta": "Hacker News · 719 points · 335 comments · 14h ago",
       "also": [],
       "image": "https://osano.ai/words/og/583fa2c2-e09d-45dd-8b9f-3be817b88a78.jpg",
       "icon": "https://osano.ai/icons/apple-touch-icon.png"
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "thread": "https://news.ycombinator.com/item?id=51102198",
+      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "link_domain": "notebookcheck.net",
+      "source": "Hacker News",
+      "domain": "notebookcheck.net",
+      "meta": "Hacker News · 708 points · 408 comments · 21h ago",
+      "also": [],
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png",
+      "icon": "https://www.notebookcheck.net/logo_nbc_small_shaded_interior_white_rectangular_180px.png"
     },
     {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -61,10 +68,22 @@
       "link_domain": "theverge.com",
       "source": "Hacker News",
       "domain": "theverge.com",
-      "meta": "Hacker News · 642 points · 254 comments · 18h ago",
+      "meta": "Hacker News · 646 points · 256 comments · 22h ago",
       "also": [],
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+    },
+    {
+      "title": "ChatGPT is not your friend",
+      "thread": "https://news.ycombinator.com/item?id=51112813",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "link_domain": "schwitzsplinters.blogspot.com",
+      "source": "Hacker News",
+      "domain": "schwitzsplinters.blogspot.com",
+      "meta": "Hacker News · 210 points · 226 comments · 8h ago",
+      "also": [],
+      "image": null,
+      "icon": null
     },
     {
       "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
@@ -73,34 +92,10 @@
       "link_domain": "reddit.com",
       "source": "Hacker News",
       "domain": "reddit.com",
-      "meta": "Hacker News · 201 points · 27 comments · 14h ago",
+      "meta": "Hacker News · 208 points · 27 comments · 18h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reddit.com/favicon.ico"
-    },
-    {
-      "title": "Anthropic has lost the plot",
-      "thread": "https://news.ycombinator.com/item?id=51101800",
-      "link": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-      "link_domain": "garymarcus.substack.com",
-      "source": "Hacker News",
-      "domain": "garymarcus.substack.com",
-      "meta": "Hacker News · 193 points · 49 comments · 19h ago",
-      "also": [],
-      "image": null,
-      "icon": "https://garymarcus.substack.com/favicon.ico"
-    },
-    {
-      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
-      "thread": "https://news.ycombinator.com/item?id=51108351",
-      "link": "https://pentester.ca/blog/troomi",
-      "link_domain": "pentester.ca",
-      "source": "Hacker News",
-      "domain": "pentester.ca",
-      "meta": "Hacker News · 154 points · 54 comments · 10h ago",
-      "also": [],
-      "image": "https://pentester.ca/assets/images/blogs/troomi/blogHeader.png",
-      "icon": "https://pentester.ca/assets/images/Favicon/Pentester.ca_Pink_Icon.svg"
     },
     {
       "title": "glibc local privilege escalation bug",
@@ -109,10 +104,34 @@
       "link_domain": "wakefield.co",
       "source": "Lobsters",
       "domain": "wakefield.co",
-      "meta": "Lobsters · 22 points · 6 comments · 9h ago",
+      "meta": "Lobsters · 30 points · 10 comments · 12h ago",
       "also": [],
       "image": "https://wakefield.co/og/research-glibc-lpe.png",
       "icon": "https://wakefield.co/apple-touch-icon.png?v=2"
+    },
+    {
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "thread": "https://news.ycombinator.com/item?id=51108351",
+      "link": "https://pentester.ca/blog/troomi",
+      "link_domain": "pentester.ca",
+      "source": "Hacker News",
+      "domain": "pentester.ca",
+      "meta": "Hacker News · 196 points · 69 comments · 14h ago",
+      "also": [],
+      "image": "https://pentester.ca/assets/images/blogs/troomi/blogHeader.png",
+      "icon": "https://pentester.ca/assets/images/Favicon/Pentester.ca_Pink_Icon.svg"
+    },
+    {
+      "title": "Anthropic has lost the plot",
+      "thread": "https://news.ycombinator.com/item?id=51101800",
+      "link": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "link_domain": "garymarcus.substack.com",
+      "source": "Hacker News",
+      "domain": "garymarcus.substack.com",
+      "meta": "Hacker News · 194 points · 50 comments · 22h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://garymarcus.substack.com/favicon.ico"
     },
     {
       "title": "Unauthorized exfiltration from a testing environment",
@@ -121,7 +140,7 @@
       "link_domain": "blog.google",
       "source": "Lobsters",
       "domain": "blog.google",
-      "meta": "Lobsters · 19 points · 4 comments · 15h ago",
+      "meta": "Lobsters · 22 points · 4 comments · 18h ago",
       "also": [],
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
       "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
@@ -147,7 +166,7 @@
           "icon": "https://blog.github.com/apple-touch-icon.png",
           "domain": "blog.github.com",
           "hn": null,
-          "score": 4.634,
+          "score": 4.118,
           "coverage": 1
         },
         {
@@ -160,7 +179,7 @@
           "icon": null,
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 4.871,
+          "score": 4.233,
           "coverage": 1
         },
         {
@@ -173,7 +192,7 @@
           "icon": null,
           "domain": "matklad.github.io",
           "hn": null,
-          "score": 0.795,
+          "score": 0.674,
           "coverage": 1
         }
       ],
@@ -188,7 +207,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.866,
+          "score": 0.723,
           "coverage": 1
         },
         {
@@ -201,7 +220,7 @@
           "icon": "https://simonwillison.net/favicon.ico",
           "domain": "simonwillison.net",
           "hn": null,
-          "score": 0.858,
+          "score": 0.718,
           "coverage": 1
         },
         {
@@ -214,7 +233,7 @@
           "icon": null,
           "domain": "blog.google",
           "hn": null,
-          "score": 0.531,
+          "score": 0.474,
           "coverage": 1
         },
         {
@@ -227,7 +246,7 @@
           "icon": null,
           "domain": "blog.google",
           "hn": null,
-          "score": 0.531,
+          "score": 0.474,
           "coverage": 1
         }
       ]
@@ -245,7 +264,20 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 0.595,
+          "score": 0.512,
+          "coverage": 1
+        },
+        {
+          "title": "Web Agents That Never Hold Your API Key: Daytona + TinyFish",
+          "link": "https://www.daytona.com/blog/web-agents-that-never-hold-your-api-key-daytona-tinyfish",
+          "excerpt": "Daytona is the secure and elastic cloud infrastructure built for autonomous agents.",
+          "source": "Daytona",
+          "date": "Dec 30",
+          "image": "https://www.datocms-assets.com/103916/1798125153-daytona-tiny-fish-dark.png?auto=format&fit=crop",
+          "icon": "https://www.daytona.com/apple-touch-icon.png",
+          "domain": "daytona.com",
+          "hn": null,
+          "score": 0.561,
           "coverage": 1
         }
       ],
@@ -264,7 +296,7 @@
           "icon": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png",
           "domain": "workos.com",
           "hn": null,
-          "score": 2.414,
+          "score": 2.239,
           "coverage": 1
         },
         {
@@ -277,7 +309,7 @@
           "icon": null,
           "domain": "workos.com",
           "hn": null,
-          "score": 1.885,
+          "score": 1.749,
           "coverage": 1
         }
       ],
@@ -296,7 +328,7 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 3.386,
+          "score": 3.008,
           "coverage": 1
         }
       ],
@@ -315,7 +347,7 @@
           "icon": null,
           "domain": "openssf.org",
           "hn": null,
-          "score": 4.557,
+          "score": 3.875,
           "coverage": 1
         }
       ],
@@ -334,7 +366,20 @@
           "icon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
           "domain": "bleepingcomputer.com",
           "hn": null,
-          "score": 4.545,
+          "score": 10.193,
+          "coverage": 2
+        },
+        {
+          "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+          "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+          "excerpt": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal…",
+          "source": "The Hacker News",
+          "date": "Dec 30",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png",
+          "icon": null,
+          "domain": "thehackernews.com",
+          "hn": null,
+          "score": 0.537,
           "coverage": 1
         },
         {
@@ -347,9 +392,11 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.939,
+          "score": 3.137,
           "coverage": 1
-        },
+        }
+      ],
+      "more": [
         {
           "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
           "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
@@ -360,11 +407,9 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.26,
+          "score": 2.691,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
           "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
@@ -375,7 +420,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 4.475,
+          "score": 3.941,
           "coverage": 3
         },
         {
@@ -388,7 +433,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.278,
+          "score": 0.247,
           "coverage": 1
         },
         {
@@ -401,33 +446,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.277,
-          "coverage": 1
-        },
-        {
-          "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-          "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-          "excerpt": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.",
-          "source": "SecurityWeek",
-          "date": "Dec 29",
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/04/Gemini.jpeg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 4.475,
-          "coverage": 3
-        },
-        {
-          "title": "CISO Conversations: James Blake, CISO of CISOs",
-          "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-          "excerpt": "James Blake is a British – one could say ‘very British’ – cybersecurity expert.",
-          "source": "SecurityWeek",
-          "date": "Dec 29",
-          "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
-          "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg",
-          "domain": "securityweek.com",
-          "hn": null,
-          "score": 0.248,
+          "score": 0.246,
           "coverage": 1
         }
       ]
@@ -435,19 +454,6 @@
     {
       "name": "Platform, Cloud & Reliability",
       "cards": [
-        {
-          "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
-          "link": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
-          "excerpt": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd. Closing this gap exposed a very different bottleneck. With enough disk performance headroom,…",
-          "source": "Kubernetes Blog",
-          "date": "Dec 29",
-          "image": null,
-          "icon": "https://kubernetes.io/icons/favicon-64.png",
-          "domain": "kubernetes.io",
-          "hn": null,
-          "score": 2.383,
-          "coverage": 1
-        },
         {
           "title": "QCon AI New York 2026: The Future of the Engineering Org",
           "link": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -458,11 +464,51 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 1.875,
+          "score": 1.65,
+          "coverage": 1
+        },
+        {
+          "title": "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races",
+          "link": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "In this article, we will examine how to manage asynchronous state update involving shared network requests and late responses. We will explore why actor isolation and Sendable alone cannot guarantee correct UI state and how ownership and cancellation govern an operation’s lifetime, while commit…",
+          "source": "InfoQ",
+          "date": "Dec 30",
+          "image": "https://res.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/en/headerimage/swift-concurrency-stale-results-cancellation-races-header-1797933465394.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.727,
+          "coverage": 1
+        },
+        {
+          "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
+          "link": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory use than Parcel 2. It supports native plugins and a QuickJS runtime for JavaScript plugins. Scope hoisting and some…",
+          "source": "InfoQ",
+          "date": "Dec 30",
+          "image": "https://res.infoq.com/news/2026/12/parcel-3-alpha-rust/en/headerimage/generatedHeaderImage-1798044942573.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 0.666,
           "coverage": 1
         }
       ],
-      "more": []
+      "more": [
+        {
+          "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+          "link": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+          "excerpt": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd. Closing this gap exposed a very different bottleneck. With enough disk performance headroom,…",
+          "source": "Kubernetes Blog",
+          "date": "Dec 29",
+          "image": null,
+          "icon": "https://kubernetes.io/icons/favicon-64.png",
+          "domain": "kubernetes.io",
+          "hn": null,
+          "score": 2.093,
+          "coverage": 1
+        }
+      ]
     },
     {
       "name": "News & Research",
@@ -477,7 +523,7 @@
           "icon": null,
           "domain": "spectrum.ieee.org",
           "hn": null,
-          "score": 1.874,
+          "score": 1.672,
           "coverage": 1
         },
         {
@@ -490,87 +536,87 @@
           "icon": null,
           "domain": "spectrum.ieee.org",
           "hn": null,
-          "score": 1.948,
+          "score": 1.706,
           "coverage": 1
         },
         {
-          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-          "excerpt": "The biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 14.3 million down to 4.9 million. Who fell furthest, who held on, and the one that grew.",
-          "source": "soullessmusic.com via Hacker News",
+          "title": "A fast, formally verified, and trustworthy Wasm compiler",
+          "link": "https://arxiv.org/abs/2612.42643",
+          "excerpt": "We describe Unute, the first formally verified WebAssembly (Wasm) compiler. Wasm is widely used as an intermediate language for isolation: systems ranging from Firefox to Akamai's serverless platform simply compile untrusted code to Wasm (before compiling to native code) to get isolation \"for…",
+          "source": "arxiv.org via Hacker News",
           "date": "Dec 30",
-          "image": "https://soullessmusic.com/guides/artists/top-ai-artists-v2.jpg",
-          "icon": "https://soullessmusic.com/apple-icon.png?apple-icon.0_jm6k2qn-nsy.png",
-          "domain": "soullessmusic.com",
-          "hn": "66 points · 63 comments",
-          "score": 3.666,
+          "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+          "domain": "arxiv.org",
+          "hn": "27 points · 3 comments",
+          "score": 3.112,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "France's National Assembly website defaced",
-          "link": "https://www.assemblee-nationale.fr/",
-          "excerpt": "Defaced by 0xRuby.",
-          "source": "assemblee-nationale.fr via Hacker News",
+          "title": "Surging electricity investment is transforming life in the global south",
+          "link": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+          "excerpt": "46 points · 27 comments",
+          "source": "economist.com via Hacker News",
           "date": "Dec 30",
           "image": null,
-          "icon": "https://www.assemblee-nationale.fr/favicon.ico",
-          "domain": "assemblee-nationale.fr",
-          "hn": "49 points · 11 comments",
-          "score": 3.452,
+          "icon": "https://economist.com/favicon.ico",
+          "domain": "economist.com",
+          "hn": "46 points · 27 comments",
+          "score": 3.706,
           "coverage": 1
         },
         {
-          "title": "ChatGPT is not your friend",
-          "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-          "excerpt": "154 points · 171 comments",
-          "source": "schwitzsplinters.blogspot.com via Hacker News",
+          "title": "Beating Neural Nets with Code",
+          "link": "https://trinkle23897.github.io/beating-neural-nets/",
+          "excerpt": "No neural nets. Nearly 10 points ahead of AlexNet on ImageNet.",
+          "source": "trinkle23897.github.io via Hacker News",
+          "date": "Dec 30",
+          "image": "https://trinkle23897.github.io/beating-neural-nets/figures/code-vs-nets-card.jpeg",
+          "icon": "https://trinkle23897.github.io/favicon.ico",
+          "domain": "trinkle23897.github.io",
+          "hn": "86 points · 22 comments",
+          "score": 3.679,
+          "coverage": 1
+        },
+        {
+          "title": "Beating Super Mario Bros. In Under 1 Minute",
+          "link": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+          "excerpt": "On December 25 I released a tool-assisted movie that finishes Super Mario Bros. from World 1-2. It takes 3,416 frames, or 56.8 seconds, from the first press of Start. This beat the previous best ti…",
+          "source": "0fps.net via Hacker News",
+          "date": "Dec 30",
+          "image": "https://0fps.net/wp-content/uploads/2026/12/two-koopas.png",
+          "icon": "https://s2.wp.com/i/webclip.png?m=1713868326i",
+          "domain": "0fps.net",
+          "hn": "27 points · 7 comments",
+          "score": 2.649,
+          "coverage": 1
+        },
+        {
+          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+          "excerpt": "409 points · 180 comments",
+          "source": "twitter.com via Hacker News",
           "date": "Dec 30",
           "image": null,
-          "icon": null,
-          "domain": "schwitzsplinters.blogspot.com",
-          "hn": "154 points · 171 comments",
-          "score": 3.855,
+          "icon": "https://twitter.com/favicon.ico",
+          "domain": "twitter.com",
+          "hn": "409 points · 180 comments",
+          "score": 4.261,
           "coverage": 1
         },
         {
           "title": "Happy 17th Birthday to Krebsonsecurity.com",
           "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-          "excerpt": "218 points · 18 comments",
+          "excerpt": "263 points · 24 comments",
           "source": "krebsonsecurity.com via Hacker News",
           "date": "Dec 29",
           "image": null,
           "icon": "https://krebsonsecurity.com/favicon.ico",
           "domain": "krebsonsecurity.com",
-          "hn": "218 points · 18 comments",
-          "score": 3.109,
-          "coverage": 1
-        },
-        {
-          "title": "Why is everyone making the same game?",
-          "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-          "excerpt": "On the Déjà vu every time I open a social media feed",
-          "source": "hkattelu.com via Hacker News",
-          "date": "Dec 29",
-          "image": "https://hkattelu.com/images/mirage/neon-breaker-zh_hu_6cf982bcfb24e77e.jpg",
-          "icon": "https://hkattelu.com/favicon.ico",
-          "domain": "hkattelu.com",
-          "hn": "437 points · 306 comments",
-          "score": 3.686,
-          "coverage": 1
-        },
-        {
-          "title": "String operations are evil",
-          "link": "https://boppreh.com/strings",
-          "excerpt": "Have you ever seen a CSV parser that's a bit optimistic?",
-          "source": "boppreh.com via Hacker News",
-          "date": "Dec 29",
-          "image": "https://boppreh.com/preview.png",
-          "icon": "https://boppreh.com/favicon.svg",
-          "domain": "boppreh.com",
-          "hn": "135 points · 65 comments",
-          "score": 2.935,
+          "hn": "263 points · 24 comments",
+          "score": 2.731,
           "coverage": 1
         }
       ]
