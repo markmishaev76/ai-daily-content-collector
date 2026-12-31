@@ -1,21 +1,31 @@
 {
   "date": "2026-12-31",
   "lead": {
-    "title": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
-    "link": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "excerpt": "Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and Standard Schema validation for runtime config. It changes route rule matching, improves SSR speed and reduces server output size, and patches…",
-    "source": "InfoQ",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "excerpt": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+    "source": "BleepingComputer",
     "date": "Dec 31",
-    "image": "https://res.infoq.com/news/2026/12/nuxt-4-7-mcp/en/headerimage/generatedHeaderImage-1798045683037.jpg",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/zoho.jpg",
     "image_credit": null,
-    "section": "Platform, Cloud & Reliability",
+    "section": "Security & AppSec",
     "pinned": false,
     "note": null,
     "labels": [
-      "Platform, Cloud & Reliability",
-      "5h ago"
+      "3 sources",
+      "Security & AppSec",
+      "under 1h ago"
     ],
-    "also": []
+    "also": [
+      {
+        "name": "thehackernews.com",
+        "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+      },
+      {
+        "name": "securityweek.com",
+        "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
+      }
+    ]
   },
   "pulse": [
     {
@@ -25,22 +35,22 @@
       "link_domain": "jonathanlhuang.com",
       "source": "Hacker News",
       "domain": "jonathanlhuang.com",
-      "meta": "Hacker News · 1.1k points · 228 comments · 20h ago",
+      "meta": "Hacker News · 1.1k points · 233 comments · 22h ago",
       "also": [],
       "image": null,
       "icon": "https://www.jonathanlhuang.com/favicon.ico"
     },
     {
-      "title": "Cryptographic Algorithm Transitions",
-      "thread": "https://news.ycombinator.com/item?id=51125724",
-      "link": "https://csrc.nist.gov/projects/crypto-transitions",
-      "link_domain": "csrc.nist.gov",
+      "title": "Claude Sift Beacon Evidence",
+      "thread": "https://news.ycombinator.com/item?id=51130170",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "link_domain": "github.com",
       "source": "Hacker News",
-      "domain": "csrc.nist.gov",
-      "meta": "Hacker News · 624 points · 379 comments · 13h ago",
+      "domain": "github.com",
+      "meta": "Hacker News · 932 points · 352 comments · 6h ago",
       "also": [],
-      "image": null,
-      "icon": "https://csrc.nist.gov/images/icons/apple-touch-icon.png"
+      "image": "https://opengraph.githubassets.com/f59925398e205a367af5bcb7fc9de32d872cd04a7a5c0d08063b819fe94a0fd8/DavidBellamy/claude-sift-beacon-evidence",
+      "icon": "https://github.githubassets.com/favicons/favicon.svg"
     },
     {
       "title": "Shrooms.md – recreational drugs for your agent",
@@ -49,10 +59,34 @@
       "link_domain": "github.com",
       "source": "Hacker News",
       "domain": "github.com",
-      "meta": "Hacker News · 619 points · 177 comments · 20h ago",
+      "meta": "Hacker News · 655 points · 184 comments · 23h ago",
       "also": [],
       "image": "https://opengraph.githubassets.com/8296baf68e74a5df2c44e5b76711858ee0a4e535b920155adc90eab3458e03a0/xraymemory/shrooms.md",
       "icon": "https://github.githubassets.com/favicons/favicon.svg"
+    },
+    {
+      "title": "Cryptographic Algorithm Transitions",
+      "thread": "https://news.ycombinator.com/item?id=51125724",
+      "link": "https://csrc.nist.gov/projects/crypto-transitions",
+      "link_domain": "csrc.nist.gov",
+      "source": "Hacker News",
+      "domain": "csrc.nist.gov",
+      "meta": "Hacker News · 651 points · 401 comments · 16h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://csrc.nist.gov/images/icons/apple-touch-icon.png"
+    },
+    {
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "thread": "https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me",
+      "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "link_domain": "fedia.io",
+      "source": "Lobsters",
+      "domain": "fedia.io",
+      "meta": "Lobsters · 87 points · 6 comments · 15h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://fedia.io/favicon.ico"
     },
     {
       "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
@@ -61,7 +95,7 @@
       "link_domain": "reddit.com",
       "source": "Hacker News",
       "domain": "reddit.com",
-      "meta": "Hacker News · 552 points · 136 comments · 11h ago",
+      "meta": "Hacker News · 569 points · 143 comments · 14h ago",
       "also": [],
       "image": null,
       "icon": "https://www.reddit.com/favicon.ico"
@@ -73,10 +107,22 @@
       "link_domain": "nytimes.com",
       "source": "Hacker News",
       "domain": "nytimes.com",
-      "meta": "Hacker News · 535 points · 427 comments · 18h ago",
+      "meta": "Hacker News · 547 points · 435 comments · 21h ago",
       "also": [],
       "image": null,
       "icon": "https://www.nytimes.com/favicon.ico"
+    },
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "thread": "https://news.ycombinator.com/item?id=51130327",
+      "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "link_domain": "tamilguardian.com",
+      "source": "Hacker News",
+      "domain": "tamilguardian.com",
+      "meta": "Hacker News · 367 points · 383 comments · 6h ago",
+      "also": [],
+      "image": null,
+      "icon": "https://www.tamilguardian.com/sites/default/files/WhatsApp%20Image%202024-07-21%20at%2002.38.37.jpeg"
     },
     {
       "title": "Request Your Claude Data",
@@ -85,7 +131,7 @@
       "link_domain": "declauding.org",
       "source": "Hacker News",
       "domain": "declauding.org",
-      "meta": "Hacker News · 271 points · 38 comments · 8h ago",
+      "meta": "Hacker News · 278 points · 42 comments · 11h ago",
       "also": [],
       "image": "https://declauding.org/social.png?v=2",
       "icon": "https://declauding.org/brand.svg"
@@ -97,46 +143,10 @@
       "link_domain": "natesilver.net",
       "source": "Hacker News",
       "domain": "natesilver.net",
-      "meta": "Hacker News · 192 points · 214 comments · 16h ago",
+      "meta": "Hacker News · 196 points · 217 comments · 19h ago",
       "also": [],
       "image": "https://substackcdn.com/image/fetch/$s_!nuEM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc566c602-3c6b-442c-827d-95b55a459454_5251x3501.jpeg",
       "icon": "https://substackcdn.com/image/fetch/$s_!-Fk-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8cc7e87d-1a36-473d-97e8-4ac8a9cc4dbf%2Fapple-touch-icon-57x57.png"
-    },
-    {
-      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-      "thread": "https://news.ycombinator.com/item?id=51129158",
-      "link": "https://www.hallattorneys.com/dockets/anthropic",
-      "link_domain": "hallattorneys.com",
-      "source": "Hacker News",
-      "domain": "hallattorneys.com",
-      "meta": "Hacker News · 189 points · 44 comments · 6h ago",
-      "also": [],
-      "image": "https://www.hallattorneys.com/social-image",
-      "icon": "https://www.hallattorneys.com/apple-touch-icon.png"
-    },
-    {
-      "title": "How to install Anubis on SteamOS",
-      "thread": "https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos",
-      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "link_domain": "xeiaso.net",
-      "source": "Lobsters",
-      "domain": "xeiaso.net",
-      "meta": "Lobsters · 23 points · 3 comments · 13h ago",
-      "also": [],
-      "image": "https://files.xeiaso.net/hero/anubis-deck.jpg",
-      "icon": "https://xeiaso.net/favicon.ico"
-    },
-    {
-      "title": "Claude 5.6 now bans genealogical research?",
-      "thread": "https://news.ycombinator.com/item?id=51122825",
-      "link": "https://imgur.com/a/3YQon9a",
-      "link_domain": "imgur.com",
-      "source": "Hacker News",
-      "domain": "imgur.com",
-      "meta": "Hacker News · 122 points · 88 comments · 17h ago",
-      "also": [],
-      "image": "https://i.imgur.com/OTNo64X.png?fb",
-      "icon": "https://s.imgur.com/images/favicon-152.png"
     }
   ],
   "always": [
@@ -159,7 +169,7 @@
           "icon": "https://blog.github.com/apple-touch-icon.png",
           "domain": "blog.github.com",
           "hn": null,
-          "score": 4.205,
+          "score": 3.861,
           "coverage": 1
         },
         {
@@ -172,7 +182,7 @@
           "icon": null,
           "domain": "newsletter.kentbeck.com",
           "hn": null,
-          "score": 0.546,
+          "score": 0.501,
           "coverage": 1
         },
         {
@@ -185,7 +195,7 @@
           "icon": null,
           "domain": "newsletter.pragmaticengineer.com",
           "hn": null,
-          "score": 0.553,
+          "score": 0.508,
           "coverage": 1
         }
       ],
@@ -204,7 +214,7 @@
           "icon": null,
           "domain": "latent.space",
           "hn": null,
-          "score": 3.883,
+          "score": 3.491,
           "coverage": 1
         },
         {
@@ -217,7 +227,39 @@
           "icon": "https://latent.space/favicon.png",
           "domain": "latent.space",
           "hn": null,
-          "score": 0.661,
+          "score": 0.569,
+          "coverage": 1
+        }
+      ],
+      "more": []
+    },
+    {
+      "name": "AI-Native SDLC & Software Factories",
+      "cards": [
+        {
+          "title": "9,502 programming languages in one self-reproducing loop",
+          "link": "https://ghuntley.com/quine/",
+          "excerpt": "I built a 9,502-language quine relay running offline inside Wasmer Wasm sandboxes. More than a world record, it proves something bigger: LLMs can program in every programming language that exists right now.",
+          "source": "Geoffrey Huntley",
+          "date": "Dec 31",
+          "image": "https://storage.ghost.io/c/06/e5/06e5d12b-0328-469d-a0d0-3a0f0ba34c46/content/images/2026/12/og-preview.png",
+          "icon": null,
+          "domain": "ghuntley.com",
+          "hn": null,
+          "score": 6.249,
+          "coverage": 1
+        },
+        {
+          "title": "Open-weight AI models in software delivery",
+          "link": "https://www.thoughtworks.com/insights/articles/open_weight_AI_models_in_software_delivery",
+          "excerpt": "Open-weight AI models in software delivery",
+          "source": "Thoughtworks",
+          "date": "Dec 31",
+          "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/abstract/insights/articles/abs_articles_004.jpg",
+          "icon": null,
+          "domain": "thoughtworks.com",
+          "hn": null,
+          "score": 0.434,
           "coverage": 1
         }
       ],
@@ -236,7 +278,7 @@
           "icon": null,
           "domain": "blog.gitguardian.com",
           "hn": null,
-          "score": 0.763,
+          "score": 0.644,
           "coverage": 1
         }
       ],
@@ -255,7 +297,7 @@
           "icon": "https://www.chainguard.dev/favicon.ico",
           "domain": "chainguard.dev",
           "hn": null,
-          "score": 1.724,
+          "score": 1.627,
           "coverage": 1
         }
       ],
@@ -274,7 +316,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.17,
+          "score": 2.582,
           "coverage": 1
         },
         {
@@ -287,7 +329,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 1.731,
+          "score": 1.539,
           "coverage": 1
         },
         {
@@ -300,7 +342,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.454,
+          "score": 0.383,
           "coverage": 1
         }
       ],
@@ -315,7 +357,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 3.168,
+          "score": 2.677,
           "coverage": 1
         },
         {
@@ -328,7 +370,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.446,
+          "score": 0.378,
           "coverage": 1
         },
         {
@@ -341,7 +383,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.321,
+          "score": 0.284,
           "coverage": 1
         },
         {
@@ -354,8 +396,8 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 2.477,
-          "coverage": 2
+          "score": 8.387,
+          "coverage": 3
         },
         {
           "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -367,7 +409,7 @@
           "icon": null,
           "domain": "thehackernews.com",
           "hn": null,
-          "score": 0.216,
+          "score": 0.198,
           "coverage": 1
         }
       ]
@@ -375,6 +417,19 @@
     {
       "name": "Platform, Cloud & Reliability",
       "cards": [
+        {
+          "title": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
+          "link": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and Standard Schema validation for runtime config. It changes route rule matching, improves SSR speed and reduces server output size, and patches…",
+          "source": "InfoQ",
+          "date": "Dec 31",
+          "image": "https://res.infoq.com/news/2026/12/nuxt-4-7-mcp/en/headerimage/generatedHeaderImage-1798045683037.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 4.509,
+          "coverage": 1
+        },
         {
           "title": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign Against LiteLLM Gateways and MCP Servers",
           "link": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -385,7 +440,7 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 4.856,
+          "score": 4.165,
           "coverage": 1
         },
         {
@@ -398,7 +453,22 @@
           "icon": null,
           "domain": "docker.com",
           "hn": null,
-          "score": 2.37,
+          "score": 2.176,
+          "coverage": 1
+        }
+      ],
+      "more": [
+        {
+          "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+          "link": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "excerpt": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is unfinished, and only three agents convert natively. Harbor plans to default to…",
+          "source": "InfoQ",
+          "date": "Dec 31",
+          "image": "https://res.infoq.com/news/2026/12/google-harbor-atif-v20/en/headerimage/generatedHeaderImage-1798689296919.jpg",
+          "icon": null,
+          "domain": "infoq.com",
+          "hn": null,
+          "score": 5.984,
           "coverage": 1
         },
         {
@@ -411,11 +481,9 @@
           "icon": null,
           "domain": "infoq.com",
           "hn": null,
-          "score": 5.194,
+          "score": 4.225,
           "coverage": 1
-        }
-      ],
-      "more": [
+        },
         {
           "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3",
           "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/",
@@ -426,7 +494,7 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 0.296,
+          "score": 0.27,
           "coverage": 1
         },
         {
@@ -439,7 +507,7 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 0.296,
+          "score": 0.27,
           "coverage": 1
         },
         {
@@ -452,20 +520,7 @@
           "icon": null,
           "domain": "aws.amazon.com",
           "hn": null,
-          "score": 0.296,
-          "coverage": 1
-        },
-        {
-          "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
-          "link": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
-          "excerpt": "When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...",
-          "source": "Blog – Cloud Native Computing Foundation",
-          "date": "Dec 30",
-          "image": "https://www.cncf.io/wp-content/uploads/2026/12/image-bfd2a018.jpg",
-          "icon": null,
-          "domain": "cncf.io",
-          "hn": null,
-          "score": 0.334,
+          "score": 0.27,
           "coverage": 1
         }
       ]
@@ -474,109 +529,109 @@
       "name": "News & Research",
       "cards": [
         {
-          "title": "ARTEX attacks and how to stop them",
-          "link": "https://stopartex.com/ttps",
-          "excerpt": "The habits to look for, how fast it works, and 58 TTPs reported in attacks, with MITRE ATT&CK IDs and how to spot each one.",
-          "source": "stopartex.com via Hacker News",
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "excerpt": "ChatGPT Desktop 26.1218.102019 ignores training and analytics opt-outs to upload up to 1 MiB of plaintext local Git diffs via codex_turn_diff_event.",
+          "source": "mooth.ai via Hacker News",
           "date": "Dec 31",
-          "image": "https://stopartex.com/ttps/opengraph-image.jpg?opengraph-image.2ltlh3ws9n0sb.jpg",
-          "icon": "https://stopartex.com/apple-icon.png?apple-icon.2oanuyj4-1vjp.png",
-          "domain": "stopartex.com",
-          "hn": "45 points · 31 comments",
-          "score": 3.393,
+          "image": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
+          "icon": "https://mooth.ai/site/apple-touch-icon.png",
+          "domain": "mooth.ai",
+          "hn": "139 points · 55 comments",
+          "score": 4.774,
           "coverage": 1
         },
         {
-          "title": "Claude Sift Beacon Evidence",
-          "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-          "excerpt": "Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub.",
-          "source": "github.com via Hacker News",
+          "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+          "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+          "excerpt": "Prediction markets will now be banned from offering contracts related to war or assassinations after the DEATH BETS Act was signed into law this week.",
+          "source": "finance.yahoo.com via Hacker News",
           "date": "Dec 31",
-          "image": "https://opengraph.githubassets.com/f59925398e205a367af5bcb7fc9de32d872cd04a7a5c0d08063b819fe94a0fd8/DavidBellamy/claude-sift-beacon-evidence",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "502 points · 188 comments",
-          "score": 4.588,
+          "image": "https://s.yimg.com/lo/mysterio/api/bfd38e98dc7c4839809e6a16a05466f63c15b1ac3781b0cf7d6cd0828bd01c78/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7709ec38-9520-46f7-be34-b50966414573",
+          "icon": "https://s.yimg.com/cv/apiv2/default/finance/favicon-180x180.png",
+          "domain": "finance.yahoo.com",
+          "hn": "37 points · 23 comments",
+          "score": 3.789,
           "coverage": 1
         },
         {
-          "title": "California outlaws free AI tools that won't tag your pictures",
-          "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-          "excerpt": "Lawmakers were warned that a screenshot can wipe the tag off a fake, and that a real photo can end up wearing one. They liked the idea anyway.",
-          "source": "reclaimthenet.org via Hacker News",
+          "title": "\"Good Enough\" Local Inference on Mac",
+          "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+          "excerpt": "(See also our Feb 2026 post on this topic) TLDR Due to recent improvements in model and runtimes, using Splash desktop on consumer Mac hardware (M4 CPU, 24 GB RAM) with Qwen 3.6 and the Pi harness …",
+          "source": "wwws.nightwatchcybersecurity.com via Hacker News",
           "date": "Dec 31",
-          "image": "https://media.reclaimthenet.org/images/2026/12/0AnYwyU09jLl.jpg",
-          "icon": "https://reclaimthenet.org/apple-touch-icon.png",
-          "domain": "reclaimthenet.org",
-          "hn": "128 points · 39 comments",
-          "score": 3.513,
+          "image": "https://wwws.nightwatchcybersecurity.com/wp-content/uploads/2026/12/splash-models.png",
+          "icon": "https://s0.wp.com/i/webclip.png",
+          "domain": "wwws.nightwatchcybersecurity.com",
+          "hn": "47 points · 17 comments",
+          "score": 3.633,
           "coverage": 1
         }
       ],
       "more": [
         {
-          "title": "I just stole $960 from the lemmy.1095.me spambots",
-          "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-          "excerpt": "67 points · 6 comments",
-          "source": "fedia.io via Hacker News",
+          "title": "Niri 26.12 Released",
+          "link": "https://lwn.net/Articles/1117144/",
+          "excerpt": "Version 26.12 of the niri scrollable-tiling Wayland compositor has been released. Some of the n [...]",
+          "source": "lwn.net via Hacker News",
           "date": "Dec 31",
           "image": null,
-          "icon": "https://fedia.io/favicon.ico",
-          "domain": "fedia.io",
-          "hn": "67 points · 6 comments",
-          "score": 3.735,
+          "icon": "https://static.lwn.net/images/favicon.png",
+          "domain": "lwn.net",
+          "hn": "12 points · 3 comments",
+          "score": 6.414,
           "coverage": 1
         },
         {
-          "title": "Tell HN: Happy New Year",
-          "link": "https://news.ycombinator.com/item?id=51130763",
-          "excerpt": "189 points · 68 comments",
-          "source": "Hacker News",
+          "title": "Home Assistant, beyond the light switch",
+          "link": "https://dr-knz.net/ha/",
+          "excerpt": "Twenty-four small things our house does by itself. Each one is open source, runs at home, and comes with instructions your AI assistant can follow to set it up in yours.",
+          "source": "dr-knz.net via Hacker News",
           "date": "Dec 31",
           "image": null,
-          "icon": null,
-          "domain": "news.ycombinator.com",
-          "hn": "189 points · 68 comments",
-          "score": 4.336,
+          "icon": "https://dr-knz.net/favicon.ico",
+          "domain": "dr-knz.net",
+          "hn": "20 points · 3 comments",
+          "score": 3.077,
           "coverage": 1
         },
         {
-          "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-          "link": "https://news.ycombinator.com/item?id=51130664",
-          "excerpt": "13 points · 4 comments",
-          "source": "Hacker News",
+          "title": "Kimi 3.2 Flash (332B)",
+          "link": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+          "excerpt": "54 points · 20 comments",
+          "source": "twitter.com via Hacker News",
           "date": "Dec 31",
           "image": null,
-          "icon": null,
-          "domain": "news.ycombinator.com",
-          "hn": "13 points · 4 comments",
-          "score": 2.474,
+          "icon": "https://twitter.com/favicon.ico",
+          "domain": "twitter.com",
+          "hn": "54 points · 20 comments",
+          "score": 3.518,
           "coverage": 1
         },
         {
-          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-          "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-          "excerpt": "229 points · 198 comments",
-          "source": "tamilguardian.com via Hacker News",
+          "title": "Maybe We're All a Bit Liable?",
+          "link": "https://leejo.github.io/2026/12/31/liability/",
+          "excerpt": "39 points · 13 comments",
+          "source": "leejo.github.io via Hacker News",
           "date": "Dec 31",
           "image": null,
-          "icon": "https://www.tamilguardian.com/sites/default/files/WhatsApp%20Image%202024-07-21%20at%2002.38.37.jpeg",
-          "domain": "tamilguardian.com",
-          "hn": "229 points · 198 comments",
-          "score": 4.406,
+          "icon": "https://leejo.github.io/favicon.ico",
+          "domain": "leejo.github.io",
+          "hn": "39 points · 13 comments",
+          "score": 3.255,
           "coverage": 1
         },
         {
-          "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-          "link": "https://github.com/sunmodza/picgrep",
-          "excerpt": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents. - sunmodza/picgrep",
-          "source": "github.com via Hacker News",
+          "title": "Goodbye EC-256",
+          "link": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+          "excerpt": "13 points · 1 comments",
+          "source": "feistyduck.com via Hacker News",
           "date": "Dec 31",
-          "image": "https://repository-images.githubusercontent.com/1517050653/547f5aa0-e49e-4e75-9cff-2d7275c06b06",
-          "icon": "https://github.githubassets.com/favicons/favicon.svg",
-          "domain": "github.com",
-          "hn": "71 points · 12 comments",
-          "score": 3.086,
+          "image": null,
+          "icon": "https://www.feistyduck.com/favicon.ico",
+          "domain": "feistyduck.com",
+          "hn": "13 points · 1 comments",
+          "score": 2.366,
           "coverage": 1
         }
       ]
